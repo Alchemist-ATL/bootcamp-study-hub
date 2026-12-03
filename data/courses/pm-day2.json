@@ -5559,5 +5559,324 @@
     "First certification for a trainee: **CAPM**. PMP later (needs experience)."
    ]
   }
+ ],
+ "worked": [
+  {
+   "id": "ev1",
+   "module": "Execution & control",
+   "title": "Earned value: the slide example",
+   "problem": "Budget is N100m. At month 5 you planned to be 50% done. You are actually 40% done and have spent N55m.",
+   "ask": "What is the SPI (Schedule Performance Index)? Give two decimal places.",
+   "input": {
+    "type": "number",
+    "answer": 0.8,
+    "tol": 0.011
+   },
+   "steps": [
+    "PV (planned value) = budget × % planned = 100m × 50% = **N50m**.",
+    "EV (earned value) = budget × % actually done = 100m × 40% = **N40m**.",
+    "AC (actual cost) = what you spent = **N55m**.",
+    "SPI = EV ÷ PV = 40 ÷ 50 = **0.80**."
+   ],
+   "answer": "SPI = 0.80, so the project is 20% behind schedule.",
+   "why": "SPI below 1.0 means less work done than planned. Watch out: SPI uses PV, CPI uses AC. Mixing them up is the classic exam trap."
+  },
+  {
+   "id": "ev2",
+   "module": "Execution & control",
+   "title": "Earned value: CPI from the same figures",
+   "problem": "Same project: EV = N40m, PV = N50m, AC = N55m.",
+   "ask": "What is the CPI (Cost Performance Index)? Give two decimal places.",
+   "input": {
+    "type": "number",
+    "answer": 0.73,
+    "tol": 0.011
+   },
+   "steps": [
+    "CPI = EV ÷ AC.",
+    "40 ÷ 55 = **0.727**, which rounds to **0.73**."
+   ],
+   "answer": "CPI = 0.73, so the project is over budget.",
+   "why": "CPI below 1.0 means you are paying more than the value of the work done: about 73 kobo of value for every naira spent."
+  },
+  {
+   "id": "ev3",
+   "module": "Execution & control",
+   "title": "Earned value: ahead or behind?",
+   "problem": "Budget N200m. You planned to be 60% done and are actually 66% done. You have spent N110m.",
+   "ask": "Is the project ahead or behind schedule, and over or under budget?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "Ahead of schedule, under budget",
+     "Ahead of schedule, over budget",
+     "Behind schedule, under budget",
+     "Behind schedule, over budget"
+    ],
+    "answer": "Ahead of schedule, under budget"
+   },
+   "steps": [
+    "PV = 200m × 60% = **N120m**.",
+    "EV = 200m × 66% = **N132m**.",
+    "AC = **N110m**.",
+    "SPI = 132 ÷ 120 = **1.10** (above 1, so ahead).",
+    "CPI = 132 ÷ 110 = **1.20** (above 1, so under budget)."
+   ],
+   "answer": "Ahead of schedule (SPI 1.10) and under budget (CPI 1.20).",
+   "why": "Above 1.0 is good for both indices. Always work out PV, EV and AC first, then divide."
+  },
+  {
+   "id": "pert1",
+   "module": "Planning",
+   "title": "Three-point (PERT) estimate",
+   "problem": "Testing: optimistic 4 weeks, most likely 6 weeks, pessimistic 14 weeks.",
+   "ask": "What is the PERT estimate in weeks?",
+   "input": {
+    "type": "number",
+    "answer": 7,
+    "tol": 0.01,
+    "unit": "weeks"
+   },
+   "steps": [
+    "Formula: (O + 4 × M + P) ÷ 6.",
+    "4 × 6 = 24.",
+    "4 + 24 + 14 = 42.",
+    "42 ÷ 6 = **7 weeks**."
+   ],
+   "answer": "7 weeks.",
+   "why": "The most likely value gets 4 times the weight. The answer is pulled above 6 because the pessimistic case (14) is far out. PERT makes people state their uncertainty."
+  },
+  {
+   "id": "pert2",
+   "module": "Planning",
+   "title": "PERT with days",
+   "problem": "Data migration: optimistic 10 days, most likely 13 days, pessimistic 22 days.",
+   "ask": "What is the PERT estimate in days?",
+   "input": {
+    "type": "number",
+    "answer": 14,
+    "tol": 0.01,
+    "unit": "days"
+   },
+   "steps": [
+    "(10 + 4 × 13 + 22) ÷ 6.",
+    "4 × 13 = 52.",
+    "10 + 52 + 22 = 84.",
+    "84 ÷ 6 = **14 days**."
+   ],
+   "answer": "14 days.",
+   "why": "Same formula every time. Do the multiplication first, then add, then divide by 6."
+  },
+  {
+   "id": "param1",
+   "module": "Planning",
+   "title": "Parametric estimate",
+   "problem": "Signage costs N180,000 per branch. You are rebranding 25 branches.",
+   "ask": "What is the parametric estimate in naira?",
+   "input": {
+    "type": "number",
+    "answer": 4500000,
+    "tol": 1,
+    "unit": "N"
+   },
+   "steps": [
+    "Parametric = rate per unit × number of units.",
+    "180,000 × 25 = **N4,500,000** (N4.5m)."
+   ],
+   "answer": "N4.5m.",
+   "why": "Parametric works when the unit of work is genuinely repeatable, like identical signs. It would be poor for a one-off software build."
+  },
+  {
+   "id": "cont1",
+   "module": "Planning",
+   "title": "Contingency buffer",
+   "problem": "Your estimate is N500m. You hold contingency openly at 10 to 15%.",
+   "ask": "What range of contingency should you hold? (Write it, then reveal.)",
+   "input": null,
+   "steps": [
+    "10% of 500m = **N50m**.",
+    "15% of 500m = **N75m**."
+   ],
+   "answer": "N50m to N75m, held openly at project level.",
+   "why": "Buffer, not padding: hidden padding inside every task gets used up silently."
+  },
+  {
+   "id": "risk1",
+   "module": "Planning",
+   "title": "Risk score and response",
+   "problem": "Risk: the vendor underperforms. Probability: High (4). Impact: High (4). You plan to add penalty clauses and a fixed-price contract.",
+   "ask": "What is the risk score, out of the maximum of 25?",
+   "input": {
+    "type": "number",
+    "answer": 16,
+    "tol": 0.01
+   },
+   "steps": [
+    "Risk score = probability × impact.",
+    "4 × 4 = **16** out of 25.",
+    "Penalty clauses and fixed price move the impact to the vendor, so the response is **Transfer**."
+   ],
+   "answer": "16 out of 25. Response: Transfer.",
+   "why": "Avoid = change the plan so it cannot happen. Transfer = move the impact to someone else. Mitigate = reduce probability or impact. Accept = live with it, with contingency and a trigger."
+  },
+  {
+   "id": "raci1",
+   "module": "Planning",
+   "title": "Fix the RACI row",
+   "problem": "Row 'Approve go-live': Sponsor = A, Project Manager = A, Tech Lead = R, Branch Ops = C.",
+   "ask": "What is wrong with this row?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "Two people are Accountable",
+     "Nobody is Informed",
+     "There is no Responsible",
+     "Nothing is wrong"
+    ],
+    "answer": "Two people are Accountable"
+   },
+   "steps": [
+    "Count the A's in the row: Sponsor and Project Manager, so **two**.",
+    "The rule is **exactly one A per row**.",
+    "Fix: the Sponsor stays A; the Project Manager becomes R or C."
+   ],
+   "answer": "Two Accountables. There must be exactly one A per row.",
+   "why": "Accountable means owns the outcome. Shared accountability means nobody is accountable."
+  },
+  {
+   "id": "stake1",
+   "module": "Initiation",
+   "title": "Place stakeholders on the power/interest grid",
+   "problem": "Place each one: (a) Internal Audit, (b) branch staff, (c) the Sponsor, (d) other departments.",
+   "ask": "Write the strategy for each, then reveal.",
+   "input": null,
+   "steps": [
+    "(a) Internal Audit: high power, low interest → **Keep satisfied**.",
+    "(b) Branch staff: low power, high interest → **Keep informed**.",
+    "(c) Sponsor: high power, high interest → **Manage closely**.",
+    "(d) Other departments: low power, low interest → **Monitor**."
+   ],
+   "answer": "Keep satisfied · Keep informed · Manage closely · Monitor.",
+   "why": "Map in week one and re-map at each stage gate. InfoSec and Compliance belong in Manage closely from the start: they are the quiet veto."
+  },
+  {
+   "id": "ri1",
+   "module": "Execution & control",
+   "title": "Risk, issue or dependency?",
+   "problem": "(a) 'The vendor may not deliver the API on time.' (b) 'The vendor missed the API deadline by three weeks.' (c) 'We need the core upgrade team's test environment in March.'",
+   "ask": "Classify each one, then reveal.",
+   "input": null,
+   "steps": [
+    "(a) Might happen → **Risk** (risk register, reviewed weekly).",
+    "(b) Has happened → **Issue** (issue log, owner and target date, daily if critical).",
+    "(c) Outside your control, and you need it → **Dependency** (dependency log, named external owner)."
+   ],
+   "answer": "Risk · Issue · Dependency.",
+   "why": "A risk that happens becomes an issue. Treat it differently."
+  },
+  {
+   "id": "rag1",
+   "module": "Execution & control",
+   "title": "Choose the honest RAG status",
+   "problem": "Testing is two weeks late. You have a specific recovery plan (weekend test cycles) that does not need any decision from the sponsor.",
+   "ask": "What RAG status do you report?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "Green",
+     "Amber",
+     "Red"
+    ],
+    "answer": "Amber"
+   },
+   "steps": [
+    "Green = on track, no help needed. Not true: testing is late.",
+    "Red = cannot recover without a sponsor or steerco decision. Not true: you have a plan.",
+    "Amber = a specific issue and a specific recovery plan. **This fits.**"
+   ],
+   "answer": "Amber, naming both the issue and the recovery plan.",
+   "why": "Reporting green here starts a watermelon project: green outside, red inside."
+  },
+  {
+   "id": "chg1",
+   "module": "Execution & control",
+   "title": "Who decides this change?",
+   "problem": "A change request would move the go-live date by three weeks.",
+   "ask": "Who should decide, and what must happen first?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "The PM, straight away",
+     "The sponsor or steering committee, after an impact assessment",
+     "The vendor",
+     "Nobody; reject all changes"
+    ],
+    "answer": "The sponsor or steering committee, after an impact assessment"
+   },
+   "steps": [
+    "Steps: request → **impact assessed** → decision → re-baseline → inform.",
+    "It touches the **date**, so it is beyond PM tolerance.",
+    "So the **sponsor or steering committee** decides, then the plan is re-baselined and everyone informed."
+   ],
+   "answer": "The sponsor or steering committee, after an impact assessment.",
+   "why": "Anything touching budget, date or benefit goes up. The PM decides only small changes within tolerance."
+  },
+  {
+   "id": "caseA",
+   "module": "Initiation",
+   "title": "Case Study A: Project X (mobile app relaunch)",
+   "problem": "App rated 2.4 stars. Head of Digital wants a full rebuild in 9 months for N1.4bn. Core banking upgrade is in month six. Security not consulted. Sponsor is 'the Executive Committee'. No named benefit owner.",
+   "ask": "Name three gaps that stop this being approved as a project.",
+   "input": null,
+   "steps": [
+    "Gap 1: **no single named sponsor**. A committee cannot be accountable.",
+    "Gap 2: **no named benefit owner**, so nobody will measure the outcome.",
+    "Gap 3: **security not consulted**. InfoSec is the quiet veto.",
+    "Also: the **month-six clash** with the core upgrade, and no business case with a 'do nothing' option."
+   ],
+   "answer": "No named sponsor, no benefit owner, security not consulted (plus the month-six clash).",
+   "why": "No named sponsor, no project. Accountability sits with one person, never a committee."
+  },
+  {
+   "id": "caseB",
+   "module": "Execution & control",
+   "title": "Case Study B: Project Horizon (core migration)",
+   "problem": "Month 14 of 18. Reported GREEN for 11 months. 4.2% of balances do not reconcile after three failed dry runs. Training not started. The sponsor says 'keep it green'.",
+   "ask": "What status do you report, and what do you do first?",
+   "input": null,
+   "steps": [
+    "Recognise a **watermelon project**: green outside, red inside.",
+    "Report **Amber or Red with a recovery plan**. Do not keep it green.",
+    "Tell the sponsor **privately first**, with facts and a recommendation.",
+    "Ask for a decision on the go-live date at the steering committee."
+   ],
+   "answer": "Amber or Red with a recovery plan. Brief the sponsor privately first.",
+   "why": "Bad news does not improve with age. In week three the sponsor can help; in week eleven they can only be angry."
+  },
+  {
+   "id": "caseC",
+   "module": "Closure & benefits",
+   "title": "Case Study C: Project Reach (agency banking)",
+   "problem": "512 agents live, two weeks early, 4% under budget. But 41% of agents did fewer than 10 transactions, new accounts are 63,000 (target 180,000), branch traffic is unchanged, and nobody measured the baseline.",
+   "ask": "Was it a success?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "Yes: early and under budget",
+     "No: outputs delivered, outcomes not",
+     "Too early to say",
+     "Yes, because the PM was promoted"
+    ],
+    "answer": "No: outputs delivered, outcomes not"
+   },
+   "steps": [
+    "Outputs (agents live) were delivered.",
+    "Outcomes (accounts, deposits, less branch traffic) were not.",
+    "No **baseline** was measured before launch, so benefits cannot be proven.",
+    "Failure points: initiation (no benefit owner or baseline) and closure (no benefits review)."
+   ],
+   "answer": "Not a success. Outputs are not outcomes.",
+   "why": "Go-live is not success; benefit is success. Benefits are measured 6 to 12 months after go-live, against a baseline taken before the change."
+  }
  ]
 }

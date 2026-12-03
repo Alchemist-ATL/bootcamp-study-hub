@@ -4917,5 +4917,226 @@
     "Plan review **monthly**; 30/60/90-day commitments."
    ]
   }
+ ],
+ "worked": [
+  {
+   "id": "joh1",
+   "module": "Self-awareness",
+   "title": "Johari Window: which area?",
+   "problem": "A manager believes she is clear in meetings, but her team says her instructions are vague.",
+   "ask": "Which Johari area is this?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "Open",
+     "Blind spot",
+     "Hidden",
+     "Unknown"
+    ],
+    "answer": "Blind spot"
+   },
+   "steps": [
+    "Is it known to her? **No**: she thinks she is clear.",
+    "Is it known to others? **Yes**: the team sees it.",
+    "Not known to self + known to others = **Blind spot**."
+   ],
+   "answer": "Blind spot.",
+   "why": "Regular feedback moves it into the Open area, which builds trust."
+  },
+  {
+   "id": "smart1",
+   "module": "Goals & priorities",
+   "title": "Rewrite a goal as SMART",
+   "problem": "Weak goal: 'Get better at presentations.'",
+   "ask": "Rewrite it as a SMART goal, then reveal the model answer.",
+   "input": null,
+   "steps": [
+    "Specific: what exactly? → team presentations.",
+    "Measurable: a number → three of them, scoring 4 out of 5.",
+    "Achievable: realistic → three, not thirty.",
+    "Relevant: supports your role and vision.",
+    "Time-bound: a deadline → by 31 March."
+   ],
+   "answer": "'Deliver three team presentations by 31 March and score at least 4 out of 5 on audience feedback.'",
+   "why": "Vague goals produce vague results. Anyone should be able to tell whether a SMART goal was achieved."
+  },
+  {
+   "id": "eis1",
+   "module": "Goals & priorities",
+   "title": "Sort tasks into the Eisenhower matrix",
+   "problem": "(a) A system outage blocking payments now. (b) Planning next quarter's training. (c) A colleague's urgent request to reformat a slide. (d) Scrolling social media.",
+   "ask": "Put each into a quadrant, then reveal.",
+   "input": null,
+   "steps": [
+    "(a) Urgent + important → **Q1: do now**.",
+    "(b) Important, not urgent → **Q2: schedule** (where growth happens).",
+    "(c) Urgent, not important → **Q3: delegate or limit**.",
+    "(d) Neither → **Q4: eliminate**."
+   ],
+   "answer": "Q1 · Q2 · Q3 · Q4.",
+   "why": "Quadrant 2 work (planning, learning, relationships, prevention) is what stops crises. Protect it first."
+  },
+  {
+   "id": "no1",
+   "module": "Goals & priorities",
+   "title": "Say no well",
+   "problem": "Your manager asks you to take on a new report this week, but you are finishing the client analysis.",
+   "ask": "Write your reply, then reveal the model answer.",
+   "input": null,
+   "steps": [
+    "**Pause**: 'Let me check my priorities and come back to you.'",
+    "**Explain the trade-off**: 'I can do it, but the client analysis would slip to Friday.'",
+    "**Offer an alternative**: 'Which matters more? Or I could do a short version by Thursday.'",
+    "Be **brief and kind**. Do not over-apologise."
+   ],
+   "answer": "'I can do this, but then the client analysis will be delayed. Which matters more?'",
+   "why": "Every yes is a no to something else. A polite no protects your priorities and your reputation."
+  },
+  {
+   "id": "tb1",
+   "module": "Time & productivity",
+   "title": "Plan a time-blocked morning",
+   "problem": "Your best energy is before lunch. You have one important report, plus email.",
+   "ask": "How would you block the morning? Write it, then reveal.",
+   "input": null,
+   "steps": [
+    "Block **08:30 to 10:30** for the report, notifications off (deep work).",
+    "Handle email at **set times**: 12:00 and 16:00.",
+    "Leave about **20% buffer** for surprises."
+   ],
+   "answer": "08:30–10:30 deep work on the report; email at 12:00 and 16:00; 20% buffer.",
+   "why": "Time blocking makes trade-offs visible. Put your top priorities in your best energy hours."
+  },
+  {
+   "id": "pom1",
+   "module": "Time & productivity",
+   "title": "Pomodoro maths",
+   "problem": "You do four Pomodoro rounds (25 minutes of focus, then a 5-minute break after each round).",
+   "ask": "How many minutes of focused work is that?",
+   "input": {
+    "type": "number",
+    "answer": 100,
+    "tol": 0.01,
+    "unit": "minutes"
+   },
+   "steps": [
+    "Each round = 25 minutes of focus.",
+    "4 × 25 = **100 minutes** of focus.",
+    "After four rounds, take a **longer break**."
+   ],
+   "answer": "100 minutes of focus.",
+   "why": "Pomodoro is best for starting tasks you avoid. Deep work blocks (60 to 120 minutes) suit complex thinking."
+  },
+  {
+   "id": "hab1",
+   "module": "Habits & energy",
+   "title": "Design a habit with the habit loop",
+   "problem": "You want to review your priorities every morning.",
+   "ask": "Write the cue, routine and reward, and a habit formula. Then reveal.",
+   "input": null,
+   "steps": [
+    "**Cue**: pouring your morning coffee (an existing habit).",
+    "**Routine**: review your top three priorities (start tiny: 5 minutes).",
+    "**Reward**: a sense of control and progress.",
+    "Formula: **'After I pour my coffee, I will review my priorities at my desk.'**"
+   ],
+   "answer": "After I pour my coffee, I will review my priorities at my desk.",
+   "why": "You rarely need more motivation. You need a clear cue, a small routine and an immediate reward. Never miss twice."
+  },
+  {
+   "id": "hab2",
+   "module": "Habits & energy",
+   "title": "Break a bad habit",
+   "problem": "You check your phone every time you feel bored at your desk.",
+   "ask": "What should you do first?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "Rely on willpower",
+     "Identify the cue and change the environment",
+     "Punish yourself",
+     "Check it more often"
+    ],
+    "answer": "Identify the cue and change the environment"
+   },
+   "steps": [
+    "Identify the **cue**: boredom, or a notification.",
+    "Remove or hide it: phone in another room, notifications off.",
+    "Replace the routine with something that gives a similar reward.",
+    "Add **friction** to the bad habit."
+   ],
+   "answer": "Identify the cue and change the environment.",
+   "why": "Relying on willpower alone often fails. Change the environment first."
+  },
+  {
+   "id": "ass1",
+   "module": "Communication",
+   "title": "Make it assertive",
+   "problem": "Passive reply: 'Okay, I'll try to get it done by Tuesday…' (you know you can't).",
+   "ask": "Rewrite it assertively, then reveal.",
+   "input": null,
+   "steps": [
+    "Acknowledge the other person: 'I understand the deadline is tight.'",
+    "State what you can do: 'I can finish the analysis by Thursday.'",
+    "State the trade-off clearly: 'If you need it Tuesday, we need to remove another task.'"
+   ],
+   "answer": "'I understand the deadline is tight. I can finish by Thursday. If you need it Tuesday, we need to remove another task.'",
+   "why": "Assertive = clear, honest and respectful about needs and limits. It builds trust. Passive leads to resentment; aggressive leads to fear."
+  },
+  {
+   "id": "sbi1",
+   "module": "Communication",
+   "title": "Write SBI feedback",
+   "problem": "In yesterday's client meeting a colleague interrupted the client twice, and the client went quiet.",
+   "ask": "Write it as SBI feedback, then reveal.",
+   "input": null,
+   "steps": [
+    "**Situation**: 'In yesterday's client meeting…'",
+    "**Behaviour**: '…you interrupted the client twice…'",
+    "**Impact**: '…and the client stopped sharing ideas.'"
+   ],
+   "answer": "'In yesterday's client meeting, you interrupted the client twice, and the client stopped sharing ideas.'",
+   "why": "Give it soon, in private, about behaviour, not personality. Feedback is information, not judgment."
+  },
+  {
+   "id": "ref1",
+   "module": "Resilience",
+   "title": "Reframe a setback",
+   "problem": "Thought: 'I failed the presentation. I am useless.'",
+   "ask": "Reframe it, then reveal.",
+   "input": null,
+   "steps": [
+    "Name what happened without labelling yourself: 'This did not work.'",
+    "Turn it to learning: 'What can I learn and change?'",
+    "Pick the next small step."
+   ],
+   "answer": "'This did not work. What can I learn and change? What is the next small step?'",
+   "why": "You cannot always control events, but you can choose your response. Reframing is choosing a more useful interpretation, not pretending nothing happened."
+  },
+  {
+   "id": "stress1",
+   "module": "Resilience",
+   "title": "Spot the stress signal area",
+   "problem": "Signal: working longer hours but getting less done.",
+   "ask": "Which area of stress signals is this?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "Body",
+     "Thoughts",
+     "Feelings",
+     "Behaviour"
+    ],
+    "answer": "Behaviour"
+   },
+   "steps": [
+    "Body: headaches, tiredness, poor sleep.",
+    "Thoughts: racing thoughts, poor concentration.",
+    "Feelings: irritability, anxiety.",
+    "Behaviour: procrastination, withdrawing, **longer hours with less result** → **Behaviour**."
+   ],
+   "answer": "Behaviour.",
+   "why": "Knowing your early warning signs lets you act sooner: control what you can, breathe 4 in / 6 out, move, plan, connect."
+  }
  ]
 }

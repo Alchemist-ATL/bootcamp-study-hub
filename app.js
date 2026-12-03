@@ -490,7 +490,7 @@
       }).join('') + '</nav><div id="tab"></div>');
     var a = $('.tabs a.active'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
     var el = $('#tab');
-    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: function (c, el) { el.innerHTML = docHTML(c.examples); }, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, slides: slides, glossary: glossary, match: match }[tab] || overview)(c, el, q, s);
+    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, slides: slides, glossary: glossary, match: match }[tab] || overview)(c, el, q, s);
   }
 
   function overview(c, el, q, s) {
@@ -637,12 +637,13 @@
   function qById(c) { var m = {}; c.questions.forEach(function (q) { m[q.id] = q; }); return m; }
 
   function quiz(c, el, query) {
+    if (S.session[c.id] && query.get('go')) return run(c, el);
     if (S.session[c.id] && !query.get('new')) return resumePrompt(c, el, query);
     var ss = secStats(c);
     var pre = query.get('section');
     var st = { tm: query.get('mode') === 'exam' ? 'total' : (S.prefs.tm || 'off'), per: S.prefs.per || 45, tot: 'auto', mode: query.get('mode') === 'exam' ? 'exam' : 'practice', pool: 'all', n: query.get('mode') === 'exam' ? 100 : 20, diff: query.get('diff') || 'all' };
     el.innerHTML = '<div class="builder"><div>' +
-      '<div class="field"><span class="eyebrow">Mode</span><div class="seg wide" id="mode"><button data-m="practice">Practice<small>See answers as you go</small></button><button data-m="exam">Exam<small>Results at the end</small></button></div></div>' +
+      '<div class="field"><span class="eyebrow">When to see answers</span><div class="seg wide" id="mode"><button data-m="practice">After each question<small>Answer and explanation straight away</small></button><button data-m="exam">At the end<small>Exam style, then a full review</small></button></div></div>' +
       '<div class="field"><span class="eyebrow">Timer</span><div class="seg" id="tmr"><button data-t="off">No timer</button><button data-t="per">Time per question</button><button data-t="total">Total time</button></div><div id="tmOpts" style="margin-top:12px"></div></div>' +
       '<div class="field"><span class="eyebrow">How many questions</span><div class="how-many"><div class="stepper"><button type="button" data-step="-5" aria-label="Five fewer">−</button><input id="n" type="number" inputmode="numeric" min="1" aria-label="Number of questions"><button type="button" data-step="5" aria-label="Five more">+</button></div>' +
       '<div class="chips" id="chips">' + [10, 20, 50, 100, 200].map(function (n) { return '<button class="chip" data-n="' + n + '">' + n + '</button>'; }).join('') + '<button class="chip" data-n="all">All</button></div></div>' +
@@ -671,7 +672,7 @@
       $('#diffHelp').textContent = st.diff === 'adapt' ? 'Starts at ' + LV[startLevel(c)] + ' (based on your accuracy). Two right in a row and the questions get harder; a miss eases off.' : st.diff === 'all' ? cnt[1] + ' easy, ' + cnt[2] + ' medium and ' + cnt[3] + ' hard questions. Hard ones are scenarios and calculations, like the real exam.' : LV[st.diff] + ' questions only. Hard ones earn double XP.';
       $$('#chips .chip').forEach(function (b) { var v = b.getAttribute('data-n'); b.classList.toggle('on', v === 'all' ? n === max && max > 0 : +v === n); b.disabled = v !== 'all' && +v > max; });
       $('#sumN').textContent = max ? n + (n === 1 ? ' question' : ' questions') : 'No questions';
-      $('#sumM').textContent = (st.mode === 'exam' ? 'Exam' : 'Practice') + (st.diff === 'all' ? '' : ' · ' + (st.diff === 'adapt' ? 'Adaptive' : LV[st.diff]));
+      $('#sumM').textContent = (st.mode === 'exam' ? 'Answers at the end' : 'Answers as you go') + (st.diff === 'all' ? '' : ' · ' + (st.diff === 'adapt' ? 'Adaptive' : LV[st.diff]));
       $$('#tmr button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-t') === st.tm); });
       $('#tmOpts').innerHTML = st.tm === 'per' ? '<div class="chips">' + [15, 30, 45, 60, 90].map(function (v) { return '<button class="chip' + (st.per === v ? ' on' : '') + '" data-ps="' + v + '">' + v + 's</button>'; }).join('') + '</div><p class="small muted" style="margin:8px 0 0;font-weight:700">Each question gets its own countdown. If it runs out, the question counts as wrong.</p>'
         : st.tm === 'total' ? '<div class="chips"><button class="chip' + (st.tot === 'auto' ? ' on' : '') + '" data-tt="auto">Exam pace</button>' + [5, 10, 15, 20, 30, 45, 60, 90].map(function (v) { return '<button class="chip' + (st.tot === v ? ' on' : '') + '" data-tt="' + v + '">' + v + ' min</button>'; }).join('') + '</div><p class="small muted" style="margin:8px 0 0;font-weight:700">Exam pace gives 36 seconds a question. When time is up, the quiz ends.</p>'
@@ -848,17 +849,95 @@
       '<div class="row"><a class="btn btn-ink" href="#/course/' + c.id + '/quiz?new=1">New quiz ' + ARROW + '</a>' + (sc < items.length ? '<a class="btn" href="#/course/' + c.id + '/mistakes">Fix mistakes</a>' : '') + '</div></div></div>' +
       '<section class="section"><div class="section-head"><h2 class="h2">By section</h2></div><table class="table"><tbody>' +
       Object.keys(by).sort().map(function (k) { var b = by[k]; return '<tr><td style="width:32px" class="num muted">' + k + '</td><td>' + esc(c.sections[k]) + '</td><td class="num">' + b.r + '/' + b.t + '</td><td class="num" style="width:64px">' + pct(b.r, b.t) + '%</td></tr>'; }).join('') +
-      '</tbody></table></section><section class="section"><div class="section-head"><h2 class="h2">Every answer</h2></div><div class="review">' + reviewHTML(items, Q) + '</div></section>';
+      '</tbody></table></section><section class="section" id="rev"><div class="section-head"><h2 class="h2">Review your answers</h2></div>' + reviewBar(items, Q) + '<div class="review">' + reviewHTML(items, Q) + '</div></section>';
     window.scrollTo(0, 0);
+    var miss = items.filter(function (it) { return rkind(it, Q) !== 'right'; }).map(function (it) { return Q[it.id]; });
+    app.onclick = function (e) {
+      var b = e.target.closest('[data-rf]');
+      if (b) { var f = b.getAttribute('data-rf'); el.querySelectorAll('[data-rf]').forEach(function (x) { x.classList.toggle('on', x === b); }); var shown = 0; el.querySelectorAll('.ritem').forEach(function (r) { var on = f === 'all' || r.getAttribute('data-k') === f; r.hidden = !on; if (on) shown++; }); var em = el.querySelector('.rev-empty'); em.hidden = shown > 0; return; }
+      if (e.target.closest('#retryMiss') && miss.length) { S.session[c.id] = makeSession(c, shuffle(miss), 'practice'); save(); go('#/course/' + c.id + '/quiz?go=' + Date.now()); }
+    };
     if (p >= 70) setTimeout(function () { confetti(p >= 85 ? 160 : 90); }, 250);
+  }
+  function rkind(it, Q) { return it.picked == null || it.picked === -1 ? 'none' : it.picked === it.opts.indexOf(Q[it.id].answer) ? 'right' : 'wrong'; }
+  function reviewBar(items, Q) {
+    var n = { all: items.length, wrong: 0, right: 0, none: 0 };
+    items.forEach(function (it) { n[rkind(it, Q)]++; });
+    return '<div class="rev-bar"><div class="chips">' + [['all', 'All'], ['wrong', 'Wrong'], ['right', 'Right'], ['none', 'Unanswered']].map(function (f) {
+      return '<button class="chip' + (f[0] === 'all' ? ' on' : '') + '" data-rf="' + f[0] + '"' + (n[f[0]] ? '' : ' disabled') + '>' + f[1] + ' <span class="num">' + n[f[0]] + '</span></button>';
+    }).join('') + '</div>' + (n.wrong + n.none ? '<button class="btn btn-sm" id="retryMiss">Retry the ' + (n.wrong + n.none) + ' I missed ' + ARROW + '</button>' : '') + '</div><p class="rev-empty muted" hidden>Nothing in this filter.</p>';
   }
   function reviewHTML(items, Q) {
     return items.map(function (it, n) {
-      var q = Q[it.id], ok = it.picked === it.opts.indexOf(q.answer);
-      return '<div class="ritem ' + (ok ? 'ok' : 'no') + '"><span class="n">' + pad(n + 1) + '</span><div><div class="q">' + rich(q.q) + '</div>' +
-        '<div class="a">' + (ok ? '<span style="color:var(--good)">✓</span> ' + rich(q.answer) : (it.picked == null ? '<span class="muted">Skipped.</span> ' : it.picked === -1 ? '<span class="muted">Time ran out.</span> ' : '<s class="muted">' + rich(it.opts[it.picked]) + '</s> → ') + '<strong>' + rich(q.answer) + '</strong>') + '</div>' +
-        '<div class="w">' + rich(q.why) + '</div></div></div>';
+      var q = Q[it.id], k = rkind(it, Q), ok = k === 'right';
+      var yours = k === 'none' ? '<span class="muted">' + (it.picked === -1 ? 'Time ran out' : 'Not answered') + '</span>' : (ok ? '<span style="color:var(--good)">✓</span> ' : '<span style="color:var(--bad)">✗</span> ') + rich(it.opts[it.picked]);
+      return '<div class="ritem ' + (ok ? 'ok' : k === 'none' ? 'skip' : 'no') + '" data-k="' + k + '"><span class="n">' + pad(n + 1) + '</span><div><div class="q">' + rich(q.q) + '</div>' +
+        '<dl class="rv"><dt>Your answer</dt><dd>' + yours + '</dd>' + (ok ? '' : '<dt>Correct answer</dt><dd><strong>' + rich(q.answer) + '</strong></dd>') + '<dt>Explanation</dt><dd class="w">' + rich(q.why) + '</dd></dl></div></div>';
     }).join('');
+  }
+
+  /* ---------------- Worked examples: try it first, or see it solved ---------------- */
+  function examples(c, el) {
+    var W = c.worked || [], P = (S.prefs[c.id] = S.prefs[c.id] || {}), done = (S.wx = S.wx || {})[c.id] = (S.wx[c.id] || {});
+    var mode = P.wx || 'try', st = {}; // st[id] = {step, res}
+    function num(v) { v = String(v).replace(/[₦n,\s]|naira|weeks?|days?|minutes?/gi, ''); return v === '' || isNaN(+v) ? null : +v; }
+    function card(w, i) {
+      var s = st[w.id] || (st[w.id] = { step: mode === 'show' ? w.steps.length : 0, res: null }), open = mode === 'show' || s.step >= w.steps.length, inp = w.input;
+      var h = '<article class="wx' + (open ? ' open' : '') + '" data-w="' + w.id + '"><div class="wx-head"><span class="wx-n">' + (i + 1) + '</span><div><div class="eyebrow">' + esc(w.module) + (done[w.id] === 1 ? ' · <span style="color:var(--good)">solved ✓</span>' : '') + '</div><h3>' + rich(w.title) + '</h3></div></div>' +
+        '<p class="wx-prob">' + rich(w.problem) + '</p><p class="wx-ask">' + rich(w.ask) + '</p>';
+      if (mode === 'try') {
+        if (s.res) h += '<div class="wx-res ' + (s.res.ok ? 'ok' : 'no') + '">' + (s.res.ok ? IC.check + ' Correct! ' : '✗ Not quite. ') + esc(s.res.msg) + '</div>';
+        if (!open) {
+          if (inp && inp.type === 'number' && !s.res) h += '<div class="wx-in"><input type="text" inputmode="decimal" placeholder="Your answer' + (inp.unit ? ' (' + esc(inp.unit) + ')' : '') + '" aria-label="Your answer"><button class="btn btn-ink btn-sm" data-act="check">Check</button></div>';
+          else if (inp && inp.type === 'choice' && !s.res) h += '<div class="wx-opts">' + inp.options.map(function (o, k) { return '<button class="opt" data-act="pick" data-k="' + k + '">' + esc(o) + '</button>'; }).join('') + '</div>';
+          else if (!inp && !s.res) h += '<textarea class="wx-pad" rows="3" placeholder="Work it out here first. Nothing is marked, it just helps you commit to an answer.">' + esc(s.pad || '') + '</textarea>';
+        }
+      }
+      if (s.step > 0 || open) {
+        h += '<div class="wx-sol"><div class="eyebrow">Step by step</div><ol class="wx-steps">' + w.steps.slice(0, open ? w.steps.length : s.step).map(function (t) { return '<li>' + rich(t) + '</li>'; }).join('') + '</ol>';
+        if (open) h += '<div class="wx-ans"><span class="lab">Answer</span>' + rich(w.answer) + '</div><div class="note key"><span class="lab">Why it matters</span>' + rich(w.why) + '</div>';
+        h += '</div>';
+      }
+      if (mode === 'try' && !open) h += '<div class="row wx-btns"><button class="btn btn-sm" data-act="step">' + (s.step ? 'Next step' : 'Show me step 1') + '</button><button class="btn btn-sm" data-act="all">Reveal full solution</button></div>';
+      else if (mode === 'try') h += '<div class="row wx-btns"><button class="btn btn-sm" data-act="again">Try it again</button></div>';
+      return h + '</article>';
+    }
+    function draw() {
+      var n = W.filter(function (w) { return done[w.id] === 1; }).length;
+      el.innerHTML = '<div class="intro-card wx-intro"><div><h2 class="h2">Worked examples</h2><p class="muted" style="margin:4px 0 0">' +
+        (mode === 'try' ? 'Answer each one yourself first. Then check, or reveal the solution one step at a time, with the explanation.' : 'Every solution is open: the steps, the answer and why it matters.') + '</p></div>' +
+        (W.length ? '<div class="pill" style="color:var(--good)">' + IC.check + n + ' of ' + W.length + ' solved</div>' : '') + '</div>' +
+        '<div class="seg wide" id="wxmode" style="margin:16px 0"><button data-wm="try" class="' + (mode === 'try' ? 'on' : '') + '">Try it first<small>Answer, then see the solution</small></button><button data-wm="show" class="' + (mode === 'show' ? 'on' : '') + '">Show solutions<small>See every answer straight away</small></button></div>' +
+        '<div class="wx-list">' + W.map(card).join('') + '</div>' +
+        '<details class="wx-hand"><summary>' + IC.cards + ' The full worked examples from the handout</summary><div class="doc">' + docHTML(c.examples) + '</div></details>';
+    }
+    function settle(w, ok, msg) {
+      var s = st[w.id]; s.res = { ok: ok, msg: msg }; s.step = w.steps.length;
+      if (ok && done[w.id] !== 1) { done[w.id] = 1; save(); addXP(5, el.querySelector('[data-w="' + w.id + '"]')); }
+      else if (!done[w.id]) { done[w.id] = 2; save(); }
+    }
+    draw();
+    app.oninput = function (e) { var t = e.target.closest('.wx-pad'); if (t) st[t.closest('[data-w]').getAttribute('data-w')].pad = t.value; };
+    app.onclick = function (e) {
+      var b = e.target.closest('[data-wm]');
+      if (b) { mode = P.wx = b.getAttribute('data-wm'); save(); st = {}; draw(); return; }
+      b = e.target.closest('[data-act]'); if (!b) return;
+      var id = b.closest('[data-w]').getAttribute('data-w'), w = W.filter(function (x) { return x.id === id; })[0], s = st[id], a = b.getAttribute('data-act');
+      if (a === 'check') {
+        var v = num(b.parentNode.querySelector('input').value);
+        if (v == null) { toast('Type a number first'); return; }
+        var ok = Math.abs(v - w.input.answer) <= (w.input.tol || 0.01);
+        settle(w, ok, ok ? 'Here is how it works.' : 'You wrote ' + v + '. Follow the steps below.');
+      } else if (a === 'pick') {
+        var o = w.input.options[+b.getAttribute('data-k')], ok2 = o === w.input.answer;
+        settle(w, ok2, ok2 ? 'Here is how it works.' : 'You chose "' + o + '". Follow the steps below.');
+      } else if (a === 'step') { s.step++; if (s.step >= w.steps.length && !done[id]) { done[id] = 2; save(); } }
+      else if (a === 'all') { s.step = w.steps.length; if (!done[id]) { done[id] = 2; save(); } }
+      else if (a === 'again') { st[id] = { step: 0, res: null }; }
+      var y = b.closest('[data-w]').getBoundingClientRect().top;
+      draw();
+      var nw = el.querySelector('[data-w="' + id + '"]'); window.scrollBy(0, nw.getBoundingClientRect().top - y);
+    };
   }
 
   function mistakes(c, el) {
@@ -866,7 +945,7 @@
     if (!list.length) { el.innerHTML = '<div class="empty">' + mascot('cheer', 'sm') + '<p class="h2">Nothing to fix</p><p>Questions you get wrong land here until you get them right.</p><a class="btn btn-ink" href="#/course/' + c.id + '/quiz">Build a quiz ' + ARROW + '</a></div>'; return; }
     el.innerHTML = '<div class="row" style="margin-bottom:8px"><div><h2 class="h2">' + list.length + ' to fix</h2><p class="muted" style="margin:4px 0 0">Answer one correctly and it leaves this list.</p></div><span class="spacer"></span><button class="btn btn-ink" id="retry">Retry them now ' + ARROW + '</button></div>' +
       '<div class="review">' + list.map(function (q, n) { var a = S.answers[q.id] || { w: 0 }; return '<div class="ritem no"><span class="n">' + pad(n + 1) + '</span><div><div class="q">' + rich(q.q) + '</div><div class="a"><strong>' + rich(q.answer) + '</strong> <span class="small muted num">· missed ' + a.w + '×</span></div><div class="w">' + rich(q.why) + '</div></div></div>'; }).join('') + '</div>';
-    app.onclick = function (e) { if (e.target.closest('#retry')) { S.session[c.id] = makeSession(c, shuffle(list), 'practice'); save(); go('#/course/' + c.id + '/quiz'); } };
+    app.onclick = function (e) { if (e.target.closest('#retry')) { S.session[c.id] = makeSession(c, shuffle(list), 'practice'); save(); go('#/course/' + c.id + '/quiz?go=' + Date.now()); } };
   }
 
   /* ---------------- Plan ---------------- */
