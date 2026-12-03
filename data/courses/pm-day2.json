@@ -2289,7 +2289,8 @@
     "Any task assigned by a manager",
     "A permanent team with a fixed structure"
    ],
-   "why": "The slide definition: temporary, organized, specific and unique result."
+   "why": "The slide definition: temporary, organized, specific and unique result.",
+   "level": 2
   },
   {
    "id": "pm2-002",
@@ -2301,7 +2302,8 @@
     "Work funded from the capital budget",
     "Efforts that produce a unique output"
    ],
-   "why": "Operations are ongoing and repetitive with no planned end date."
+   "why": "Operations are ongoing and repetitive with no planned end date.",
+   "level": 2
   },
   {
    "id": "pm2-003",
@@ -2313,7 +2315,8 @@
     "Unique output",
     "Constraints"
    ],
-   "why": "A project has a defined beginning and end. 'No planned end date' describes operations."
+   "why": "A project has a defined beginning and end. 'No planned end date' describes operations.",
+   "level": 3
   },
   {
    "id": "pm2-004",
@@ -2325,7 +2328,8 @@
     "Customer deposits",
     "The PMO's salary budget"
    ],
-   "why": "Projects use capital/change budget; operations use the operating budget."
+   "why": "Projects use capital/change budget; operations use the operating budget.",
+   "level": 1
   },
   {
    "id": "pm2-005",
@@ -2337,7 +2341,8 @@
     "Number of change requests",
     "The critical path"
    ],
-   "why": "Projects are measured on scope, time, cost and benefit; operations on service levels and efficiency."
+   "why": "Projects are measured on scope, time, cost and benefit; operations on service levels and efficiency.",
+   "level": 1
   },
   {
    "id": "pm2-006",
@@ -2349,7 +2354,8 @@
     "Daily reconciliation",
     "Answering the contact centre"
    ],
-   "why": "Core migration is temporary and unique. The others repeat."
+   "why": "Core migration is temporary and unique. The others repeat.",
+   "level": 1
   },
   {
    "id": "pm2-007",
@@ -2361,7 +2367,8 @@
     "Implementing IFRS 9 reporting",
     "Opening 40 branches"
    ],
-   "why": "Month-end close repeats every month."
+   "why": "Month-end close repeats every month.",
+   "level": 1
   },
   {
    "id": "pm2-008",
@@ -2373,7 +2380,8 @@
     "Both",
     "Depends"
    ],
-   "why": "It is routine and repeated."
+   "why": "It is routine and repeated.",
+   "level": 2
   },
   {
    "id": "pm2-009",
@@ -2385,7 +2393,8 @@
     "Both",
     "Neither"
    ],
-   "why": "It is a one-time implementation with a unique result."
+   "why": "It is a one-time implementation with a unique result.",
+   "level": 2
   },
   {
    "id": "pm2-010",
@@ -2397,7 +2406,8 @@
     "Always an operation",
     "Neither a project nor an operation"
    ],
-   "why": "It was one of the three contested cards."
+   "why": "It was one of the three contested cards.",
+   "level": 2
   },
   {
    "id": "pm2-011",
@@ -2409,7 +2419,8 @@
     "It decides who gets promoted",
     "It has no practical effect"
    ],
-   "why": "Trainer note: the label changes the governance you apply."
+   "why": "Trainer note: the label changes the governance you apply.",
+   "level": 2
   },
   {
    "id": "pm2-012",
@@ -2421,7 +2432,8 @@
     "10 to 20",
     "200 to 300"
    ],
-   "why": "Slide: 40–80 concurrent initiatives."
+   "why": "Slide: 40–80 concurrent initiatives.",
+   "level": 2
   },
   {
    "id": "pm2-013",
@@ -2433,7 +2445,8 @@
     "25 to 30%",
     "50%"
    ],
-   "why": "Slide: often 8–12% of operating cost."
+   "why": "Slide: often 8–12% of operating cost.",
+   "level": 2
   },
   {
    "id": "pm2-014",
@@ -2445,7 +2458,8 @@
     "About 30%",
     "About 95%"
    ],
-   "why": "Slide statistic: ~70%."
+   "why": "Slide statistic: ~70%.",
+   "level": 2
   },
   {
    "id": "pm2-015",
@@ -2457,7 +2471,8 @@
     "1 in 20",
     "1 in 100"
    ],
-   "why": "Slide statistic: 1 in 6."
+   "why": "Slide statistic: 1 in 6.",
+   "level": 2
   },
   {
    "id": "pm2-016",
@@ -2469,7 +2484,8 @@
     "Half",
     "Ten times"
    ],
-   "why": "Slide statistic: ≈ 2×."
+   "why": "Slide statistic: ≈ 2×.",
+   "level": 2
   },
   {
    "id": "pm2-017",
@@ -2481,7 +2497,8 @@
     "People, process and technology",
     "Budget, sponsor and PMO"
    ],
-   "why": "Scope, time, cost with quality in the middle."
+   "why": "Scope, time, cost with quality in the middle.",
+   "level": 1
   },
   {
    "id": "pm2-018",
@@ -2493,7 +2510,8 @@
     "Time",
     "Cost"
    ],
-   "why": "Quality sits in the middle and is what you sacrifice first, usually silently."
+   "why": "Quality sits in the middle and is what you sacrifice first, usually silently.",
+   "level": 2
   },
   {
    "id": "pm2-019",
@@ -2505,7 +2523,8 @@
     "Scope",
     "Quality"
    ],
-   "why": "Time is fixed, so scope must flex."
+   "why": "Time is fixed, so scope must flex.",
+   "level": 2
   },
   {
    "id": "pm2-020",
@@ -2517,7 +2536,8 @@
     "Scope",
     "Risk"
    ],
-   "why": "Slide: for a fixed-price vendor build, cost is fixed."
+   "why": "Slide: for a fixed-price vendor build, cost is fixed.",
+   "level": 1
   },
   {
    "id": "pm2-021",
@@ -2529,7 +2549,8 @@
     "Sponsor and PMO",
     "Benefits and lessons"
    ],
-   "why": "Risk appetite and resource availability."
+   "why": "Risk appetite and resource availability.",
+   "level": 2
   },
   {
    "id": "pm2-022",
@@ -2541,7 +2562,8 @@
     "Office space",
     "Laptops"
    ],
-   "why": "Slide: rarely money; it is the three people who understand the core system."
+   "why": "Slide: rarely money; it is the three people who understand the core system.",
+   "level": 1
   },
   {
    "id": "pm2-023",
@@ -2553,7 +2575,8 @@
     "Initiating, Executing, Planning, Closing, Monitoring",
     "Planning, Executing, Initiating, Monitoring, Closing"
    ],
-   "why": "This is the lifecycle on the slide."
+   "why": "This is the lifecycle on the slide.",
+   "level": 1
   },
   {
    "id": "pm2-024",
@@ -2565,7 +2588,8 @@
     "Deliverables built",
     "Sign-off and lessons"
    ],
-   "why": "Initiating asks 'Is this worth doing?' and ends with an approved charter."
+   "why": "Initiating asks 'Is this worth doing?' and ends with an approved charter.",
+   "level": 1
   },
   {
    "id": "pm2-025",
@@ -2577,7 +2601,8 @@
     "Status and change log",
     "Deliverables built"
    ],
-   "why": "Planning asks 'How will we do it?'"
+   "why": "Planning asks 'How will we do it?'",
+   "level": 1
   },
   {
    "id": "pm2-026",
@@ -2589,7 +2614,8 @@
     "Closing",
     "Executing"
    ],
-   "why": "Its output is status plus change log."
+   "why": "Its output is status plus change log.",
+   "level": 1
   },
   {
    "id": "pm2-027",
@@ -2601,7 +2627,8 @@
     "Baselined plan",
     "Status report"
    ],
-   "why": "Closing: hand over and learn."
+   "why": "Closing: hand over and learn.",
+   "level": 1
   },
   {
    "id": "pm2-028",
@@ -2613,7 +2640,8 @@
     "It is only a reporting chore",
     "It starts at Closing"
    ],
-   "why": "Slide: it is not a phase; it runs across all the others."
+   "why": "Slide: it is not a phase; it runs across all the others.",
+   "level": 2
   },
   {
    "id": "pm2-029",
@@ -2625,7 +2653,8 @@
     "Analogous planning",
     "Re-baselining"
    ],
-   "why": "Trainer note: planning is progressively elaborated."
+   "why": "Trainer note: planning is progressively elaborated.",
+   "level": 1
   },
   {
    "id": "pm2-030",
@@ -2637,7 +2666,8 @@
     "Hybrid",
     "Kanban"
    ],
-   "why": "Definition of waterfall."
+   "why": "Definition of waterfall.",
+   "level": 2
   },
   {
    "id": "pm2-031",
@@ -2649,7 +2679,8 @@
     "6 months",
     "Year"
    ],
-   "why": "Slide: working output every 2–4 weeks."
+   "why": "Slide: working output every 2–4 weeks.",
+   "level": 1
   },
   {
    "id": "pm2-032",
@@ -2661,7 +2692,8 @@
     "Customer journey redesign",
     "Internal digital tools"
    ],
-   "why": "Requirements known and rework very expensive."
+   "why": "Requirements known and rework very expensive.",
+   "level": 2
   },
   {
    "id": "pm2-033",
@@ -2673,7 +2705,8 @@
     "Regulatory reporting build",
     "Core banking migration"
    ],
-   "why": "Anywhere feedback beats forecasting."
+   "why": "Anywhere feedback beats forecasting.",
+   "level": 2
   },
   {
    "id": "pm2-034",
@@ -2685,7 +2718,8 @@
     "Too much user involvement",
     "No documentation"
    ],
-   "why": "Slide 'watch out' for waterfall."
+   "why": "Slide 'watch out' for waterfall.",
+   "level": 1
   },
   {
    "id": "pm2-035",
@@ -2697,7 +2731,8 @@
     "Scope is fixed too early",
     "Rework becomes very expensive"
    ],
-   "why": "Slide 'watch out' for agile."
+   "why": "Slide 'watch out' for agile.",
+   "level": 1
   },
   {
    "id": "pm2-036",
@@ -2709,7 +2744,8 @@
     "Whatever the vendor prefers",
     "The cheapest tool"
    ],
-   "why": "Slide heading: choose by risk, not by fashion."
+   "why": "Slide heading: choose by risk, not by fashion.",
+   "level": 1
   },
   {
    "id": "pm2-037",
@@ -2721,7 +2757,8 @@
     "Pure Agile",
     "No approach"
    ],
-   "why": "Steering committee gets stage gates; build team gets sprints."
+   "why": "Steering committee gets stage gates; build team gets sprints.",
+   "level": 2
   },
   {
    "id": "pm2-038",
@@ -2733,7 +2770,8 @@
     "The colour of the status report",
     "Who is the PMO head"
    ],
-   "why": "Slide 'watch out' for hybrid."
+   "why": "Slide 'watch out' for hybrid.",
+   "level": 1
   },
   {
    "id": "pm2-039",
@@ -2745,7 +2783,8 @@
     "The project's budget",
     "The list of deliverables"
    ],
-   "why": "Slide definition."
+   "why": "Slide definition.",
+   "level": 1
   },
   {
    "id": "pm2-040",
@@ -2757,7 +2796,8 @@
     "Technical Lead",
     "Branch staff"
    ],
-   "why": "The steering committee meets monthly."
+   "why": "The steering committee meets monthly.",
+   "level": 2
   },
   {
    "id": "pm2-041",
@@ -2769,7 +2809,8 @@
     "Weekly",
     "Yearly"
    ],
-   "why": "Slide: meets monthly."
+   "why": "Slide: meets monthly.",
+   "level": 1
   },
   {
    "id": "pm2-042",
@@ -2781,7 +2822,8 @@
     "The PMO",
     "The vendor"
    ],
-   "why": "One accountable executive."
+   "why": "One accountable executive.",
+   "level": 3
   },
   {
    "id": "pm2-043",
@@ -2793,7 +2835,8 @@
     "Business Analyst",
     "Tester"
    ],
-   "why": "Slide statement about the sponsor."
+   "why": "Slide statement about the sponsor.",
+   "level": 3
   },
   {
    "id": "pm2-044",
@@ -2805,7 +2848,8 @@
     "Steering Committee",
     "Product Owner"
    ],
-   "why": "Slide description of the PM."
+   "why": "Slide description of the PM.",
+   "level": 2
   },
   {
    "id": "pm2-045",
@@ -2817,7 +2861,8 @@
     "PMO",
     "Steering Committee"
    ],
-   "why": "Slide description of the BA."
+   "why": "Slide description of the BA.",
+   "level": 1
   },
   {
    "id": "pm2-046",
@@ -2829,7 +2874,8 @@
     "PMO",
     "Vendor"
    ],
-   "why": "Prioritises, signs off requirements, owns the process."
+   "why": "Prioritises, signs off requirements, owns the process.",
+   "level": 2
   },
   {
    "id": "pm2-047",
@@ -2841,7 +2887,8 @@
     "After go-live",
     "Only if something goes wrong"
    ],
-   "why": "Slide: engage them at initiation, not at UAT."
+   "why": "Slide: engage them at initiation, not at UAT.",
+   "level": 1
   },
   {
    "id": "pm2-048",
@@ -2853,7 +2900,8 @@
     "Sponsor",
     "Technical team"
    ],
-   "why": "PMO = Project Management Office."
+   "why": "PMO = Project Management Office.",
+   "level": 2
   },
   {
    "id": "pm2-049",
@@ -2865,7 +2913,8 @@
     "The committee is always accountable",
     "The vendor is accountable"
    ],
-   "why": "'The team' is not accountable for anything."
+   "why": "'The team' is not accountable for anything.",
+   "level": 1
   },
   {
    "id": "pm2-050",
@@ -2877,7 +2926,8 @@
     "Are we on track?",
     "What did we learn?"
    ],
-   "why": "Slide heading for the business case."
+   "why": "Slide heading for the business case.",
+   "level": 3
   },
   {
    "id": "pm2-051",
@@ -2889,7 +2939,8 @@
     "Hire a new PM",
     "Double the budget"
    ],
-   "why": "Always include 'do nothing', then at least two real alternatives."
+   "why": "Always include 'do nothing', then at least two real alternatives.",
+   "level": 3
   },
   {
    "id": "pm2-052",
@@ -2901,7 +2952,8 @@
     "Avoid, transfer, accept",
     "Red, amber, green"
    ],
-   "why": "Slide: build, buy, or partner."
+   "why": "Slide: build, buy, or partner.",
+   "level": 3
   },
   {
    "id": "pm2-053",
@@ -2913,7 +2965,8 @@
     "Ten",
     "Zero; run cost is not included"
    ],
-   "why": "Slide: plus the run cost for three years."
+   "why": "Slide: plus the run cost for three years.",
+   "level": 3
   },
   {
    "id": "pm2-054",
@@ -2925,7 +2978,8 @@
     "A RACI entry",
     "A lesson learned"
    ],
-   "why": "Business case section 1: problem or opportunity in numbers."
+   "why": "Business case section 1: problem or opportunity in numbers.",
+   "level": 2
   },
   {
    "id": "pm2-055",
@@ -2937,7 +2991,8 @@
     "Cost down",
     "Loss avoided"
    ],
-   "why": "Non-financial: compliance, risk reduction, customer experience."
+   "why": "Non-financial: compliance, risk reduction, customer experience.",
+   "level": 1
   },
   {
    "id": "pm2-056",
@@ -2949,7 +3004,8 @@
     "Net Present Value",
     "Internal Rate of Return"
    ],
-   "why": "SPI is an earned value measure used during execution."
+   "why": "SPI is an earned value measure used during execution.",
+   "level": 3
   },
   {
    "id": "pm2-057",
@@ -2961,7 +3017,8 @@
     "Net Planned Variance",
     "Negative Payback Value"
    ],
-   "why": "Common business case measure."
+   "why": "Common business case measure.",
+   "level": 1
   },
   {
    "id": "pm2-058",
@@ -2973,7 +3030,8 @@
     "Is written after the project closes",
     "Replaces the business case"
    ],
-   "why": "Slide definition of the charter."
+   "why": "Slide definition of the charter.",
+   "level": 1
   },
   {
    "id": "pm2-059",
@@ -2985,7 +3043,8 @@
     "As long as needed",
     "Fifty pages"
    ],
-   "why": "If it does not fit on one page, you have written a plan, not a charter."
+   "why": "If it does not fit on one page, you have written a plan, not a charter.",
+   "level": 1
   },
   {
    "id": "pm2-060",
@@ -2997,7 +3056,8 @@
     "Twenty to thirty",
     "As many as possible"
    ],
-   "why": "Slide: five to eight dated checkpoints, no more."
+   "why": "Slide: five to eight dated checkpoints, no more.",
+   "level": 1
   },
   {
    "id": "pm2-061",
@@ -3009,7 +3069,8 @@
     "Project name",
     "Team"
    ],
-   "why": "Stating explicitly what the project will not deliver."
+   "why": "Stating explicitly what the project will not deliver.",
+   "level": 1
   },
   {
    "id": "pm2-062",
@@ -3021,7 +3082,8 @@
     "None",
     "One hundred"
    ],
-   "why": "Slide: the three that could kill it."
+   "why": "Slide: the three that could kill it.",
+   "level": 1
   },
   {
    "id": "pm2-063",
@@ -3033,7 +3095,8 @@
     "A list of tasks",
     "Left blank"
    ],
-   "why": "Slide wording."
+   "why": "Slide wording.",
+   "level": 1
   },
   {
    "id": "pm2-064",
@@ -3045,7 +3108,8 @@
     "Keep informed",
     "Monitor"
    ],
-   "why": "High power, high interest."
+   "why": "High power, high interest.",
+   "level": 2
   },
   {
    "id": "pm2-065",
@@ -3057,7 +3121,8 @@
     "Keep informed",
     "Monitor"
    ],
-   "why": "High power, low interest."
+   "why": "High power, low interest.",
+   "level": 2
   },
   {
    "id": "pm2-066",
@@ -3069,7 +3134,8 @@
     "Keep satisfied",
     "Manage closely"
    ],
-   "why": "Low power, high interest."
+   "why": "Low power, high interest.",
+   "level": 2
   },
   {
    "id": "pm2-067",
@@ -3081,7 +3147,8 @@
     "Kept satisfied",
     "Ignored completely"
    ],
-   "why": "Monitor: other departments, future users."
+   "why": "Monitor: other departments, future users.",
+   "level": 1
   },
   {
    "id": "pm2-068",
@@ -3093,7 +3160,8 @@
     "A lesson learned",
     "A dependency"
    ],
-   "why": "Slide: map in week one."
+   "why": "Slide: map in week one.",
+   "level": 1
   },
   {
    "id": "pm2-069",
@@ -3105,7 +3173,8 @@
     "Other departments",
     "The marketing team"
    ],
-   "why": "Put them in 'manage closely' from the start."
+   "why": "Put them in 'manage closely' from the start.",
+   "level": 2
   },
   {
    "id": "pm2-070",
@@ -3117,7 +3186,8 @@
     "Only at closure",
     "Every ten years"
    ],
-   "why": "Positions change; re-map at each gate."
+   "why": "Positions change; re-map at each gate.",
+   "level": 1
   },
   {
    "id": "pm2-071",
@@ -3129,7 +3199,8 @@
     "It costs too much",
     "The committee has no power"
    ],
-   "why": "No named sponsor, no project."
+   "why": "No named sponsor, no project.",
+   "level": 3
   },
   {
    "id": "pm2-072",
@@ -3141,7 +3212,8 @@
     "1 star",
     "3.9 stars"
    ],
-   "why": "Situation: 2.4 stars; 61% of reviews mention failed transfers and slow login."
+   "why": "Situation: 2.4 stars; 61% of reviews mention failed transfers and slow login.",
+   "level": 3
   },
   {
    "id": "pm2-073",
@@ -3153,7 +3225,8 @@
     "Hire staff",
     "Close the project"
    ],
-   "why": "Slide: decompose until you can estimate."
+   "why": "Slide: decompose until you can estimate.",
+   "level": 1
   },
   {
    "id": "pm2-074",
@@ -3165,7 +3238,8 @@
     "The sponsor must do it",
     "It is an operation"
    ],
-   "why": "This is how you defend against scope creep."
+   "why": "This is how you defend against scope creep.",
+   "level": 3
   },
   {
    "id": "pm2-075",
@@ -3177,7 +3251,8 @@
     "Start-to-start",
     "Finish-to-finish"
    ],
-   "why": "Testing cannot start until build ends."
+   "why": "Testing cannot start until build ends.",
+   "level": 1
   },
   {
    "id": "pm2-076",
@@ -3189,7 +3264,8 @@
     "The list of risks",
     "The most expensive task"
    ],
-   "why": "Any slip on it slips the whole project."
+   "why": "Any slip on it slips the whole project.",
+   "level": 1
   },
   {
    "id": "pm2-077",
@@ -3201,7 +3277,8 @@
     "Buffer",
     "Baseline"
    ],
-   "why": "Float = spare time on non-critical tasks."
+   "why": "Float = spare time on non-critical tasks.",
+   "level": 1
   },
   {
    "id": "pm2-078",
@@ -3213,7 +3290,8 @@
     "With the vendor only",
     "Nowhere"
    ],
-   "why": "Buffer, not padding."
+   "why": "Buffer, not padding.",
+   "level": 1
   },
   {
    "id": "pm2-079",
@@ -3225,7 +3303,8 @@
     "Parametric",
     "Three-point"
    ],
-   "why": "Compare to a similar past project."
+   "why": "Compare to a similar past project.",
+   "level": 1
   },
   {
    "id": "pm2-080",
@@ -3237,7 +3316,8 @@
     "Bottom-up",
     "Three-point"
    ],
-   "why": "Rate per unit x number of units."
+   "why": "Rate per unit x number of units.",
+   "level": 2
   },
   {
    "id": "pm2-081",
@@ -3249,7 +3329,8 @@
     "N45,000,000",
     "N7,200,000"
    ],
-   "why": "180,000 x 25 = 4.5 million."
+   "why": "180,000 x 25 = 4.5 million.",
+   "level": 1
   },
   {
    "id": "pm2-082",
@@ -3261,7 +3342,8 @@
     "Parametric",
     "Guessing"
    ],
-   "why": "Estimate every WBS work package and sum."
+   "why": "Estimate every WBS work package and sum.",
+   "level": 2
   },
   {
    "id": "pm2-083",
@@ -3273,7 +3355,8 @@
     "(O + M + P) / 3",
     "Most likely x 6"
    ],
-   "why": "Slide formula."
+   "why": "Slide formula.",
+   "level": 1
   },
   {
    "id": "pm2-084",
@@ -3285,7 +3368,8 @@
     "8 weeks",
     "24 weeks"
    ],
-   "why": "(4 + 24 + 14) / 6 = 42 / 6 = 7."
+   "why": "(4 + 24 + 14) / 6 = 42 / 6 = 7.",
+   "level": 2
   },
   {
    "id": "pm2-085",
@@ -3297,7 +3381,8 @@
     "Plus or minus 5%",
     "They are always exact"
    ],
-   "why": "Slide: say so."
+   "why": "Slide: say so.",
+   "level": 1
   },
   {
    "id": "pm2-086",
@@ -3309,7 +3394,8 @@
     "40 to 50%",
     "100%"
    ],
-   "why": "Slide: typically 10–15%."
+   "why": "Slide: typically 10–15%.",
+   "level": 1
   },
   {
    "id": "pm2-087",
@@ -3321,7 +3407,8 @@
     "Hardware",
     "Software licence for year one"
    ],
-   "why": "Internal staff time is not free."
+   "why": "Internal staff time is not free.",
+   "level": 1
   },
   {
    "id": "pm2-088",
@@ -3333,7 +3420,8 @@
     "Approved",
     "Assigned"
    ],
-   "why": "Owns the outcome."
+   "why": "Owns the outcome.",
+   "level": 1
   },
   {
    "id": "pm2-089",
@@ -3345,7 +3433,8 @@
     "Two",
     "As many as needed"
    ],
-   "why": "One A per row, always."
+   "why": "One A per row, always.",
+   "level": 1
   },
   {
    "id": "pm2-090",
@@ -3357,7 +3446,8 @@
     "Does the work",
     "Owns the outcome"
    ],
-   "why": "Slide legend."
+   "why": "Slide legend.",
+   "level": 1
   },
   {
    "id": "pm2-091",
@@ -3369,7 +3459,8 @@
     "Owns the outcome",
     "Does the work"
    ],
-   "why": "Slide legend."
+   "why": "Slide legend.",
+   "level": 1
   },
   {
    "id": "pm2-092",
@@ -3381,7 +3472,8 @@
     "Nothing changes",
     "The PMO decides"
    ],
-   "why": "Trainer note: two As create a standoff."
+   "why": "Trainer note: two As create a standoff.",
+   "level": 1
   },
   {
    "id": "pm2-093",
@@ -3393,7 +3485,8 @@
     "Cost x Time",
     "Impact / Probability"
    ],
-   "why": "Grid runs from 1 to 25."
+   "why": "Grid runs from 1 to 25.",
+   "level": 1
   },
   {
    "id": "pm2-094",
@@ -3405,7 +3498,8 @@
     "5",
     "15"
    ],
-   "why": "5 x 5 = 25."
+   "why": "5 x 5 = 25.",
+   "level": 2
   },
   {
    "id": "pm2-095",
@@ -3417,7 +3511,8 @@
     "Mitigate",
     "Accept"
    ],
-   "why": "Change the plan so the risk cannot occur."
+   "why": "Change the plan so the risk cannot occur.",
+   "level": 2
   },
   {
    "id": "pm2-096",
@@ -3429,7 +3524,8 @@
     "Mitigate",
     "Accept"
    ],
-   "why": "Move the impact to someone else."
+   "why": "Move the impact to someone else.",
+   "level": 2
   },
   {
    "id": "pm2-097",
@@ -3441,7 +3537,8 @@
     "Transfer",
     "Accept"
    ],
-   "why": "Reduce probability or impact."
+   "why": "Reduce probability or impact.",
+   "level": 2
   },
   {
    "id": "pm2-098",
@@ -3453,7 +3550,8 @@
     "Passing it to the vendor",
     "Removing it from the plan"
    ],
-   "why": "Slide definition of accept."
+   "why": "Slide definition of accept.",
+   "level": 1
   },
   {
    "id": "pm2-099",
@@ -3465,7 +3563,8 @@
     "Only at closure",
     "Never"
    ],
-   "why": "Useful only if reviewed weekly and risks get closed."
+   "why": "Useful only if reviewed weekly and risks get closed.",
+   "level": 1
   },
   {
    "id": "pm2-100",
@@ -3477,7 +3576,8 @@
     "Daily stand-up",
     "Only at go-live"
    ],
-   "why": "Slide communication plan."
+   "why": "Slide communication plan.",
+   "level": 2
   },
   {
    "id": "pm2-101",
@@ -3489,7 +3589,8 @@
     "Yearly",
     "Never"
    ],
-   "why": "Email brief, intranet post, team huddle."
+   "why": "Email brief, intranet post, team huddle.",
+   "level": 1
   },
   {
    "id": "pm2-102",
@@ -3501,7 +3602,8 @@
     "One month",
     "Whenever convenient"
    ],
-   "why": "Slide: minutes out within 24 hours."
+   "why": "Slide: minutes out within 24 hours.",
+   "level": 1
   },
   {
    "id": "pm2-103",
@@ -3513,7 +3615,8 @@
     "...is ready to close",
     "...must be re-approved"
    ],
-   "why": "Keep the plan honest."
+   "why": "Keep the plan honest.",
+   "level": 3
   },
   {
    "id": "pm2-104",
@@ -3525,7 +3628,8 @@
     "It saves money",
     "The PMO requires it"
    ],
-   "why": "Status reports show what people are willing to write down."
+   "why": "Status reports show what people are willing to write down.",
+   "level": 1
   },
   {
    "id": "pm2-105",
@@ -3537,7 +3641,8 @@
     "Off track, needs a sponsor decision",
     "The project is closed"
    ],
-   "why": "Slide RAG definition."
+   "why": "Slide RAG definition.",
+   "level": 1
   },
   {
    "id": "pm2-106",
@@ -3549,7 +3654,8 @@
     "On track",
     "Waiting for vendor"
    ],
-   "why": "Slide RAG definition."
+   "why": "Slide RAG definition.",
+   "level": 1
   },
   {
    "id": "pm2-107",
@@ -3561,7 +3667,8 @@
     "A fruit-processing project",
     "A project with no budget"
    ],
-   "why": "It happens when reporting green is rewarded and amber is punished."
+   "why": "It happens when reporting green is rewarded and amber is punished.",
+   "level": 1
   },
   {
    "id": "pm2-108",
@@ -3573,7 +3680,8 @@
     "PV / AC",
     "AC / EV"
    ],
-   "why": "Schedule Performance Index."
+   "why": "Schedule Performance Index.",
+   "level": 1
   },
   {
    "id": "pm2-109",
@@ -3585,7 +3693,8 @@
     "PV / EV",
     "AC / PV"
    ],
-   "why": "Cost Performance Index."
+   "why": "Cost Performance Index.",
+   "level": 1
   },
   {
    "id": "pm2-110",
@@ -3597,7 +3706,8 @@
     "Under budget",
     "Over budget"
    ],
-   "why": "SPI < 1 = behind schedule."
+   "why": "SPI < 1 = behind schedule.",
+   "level": 1
   },
   {
    "id": "pm2-111",
@@ -3609,7 +3719,8 @@
     "Behind schedule",
     "Ahead of schedule"
    ],
-   "why": "CPI < 1 = over budget."
+   "why": "CPI < 1 = over budget.",
+   "level": 1
   },
   {
    "id": "pm2-112",
@@ -3621,7 +3732,8 @@
     "1.25",
     "1.37"
    ],
-   "why": "40 / 50 = 0.80, so 20% behind schedule."
+   "why": "40 / 50 = 0.80, so 20% behind schedule.",
+   "level": 2
   },
   {
    "id": "pm2-113",
@@ -3633,7 +3745,8 @@
     "1.10",
     "1.37"
    ],
-   "why": "40 / 55 = 0.73."
+   "why": "40 / 55 = 0.73.",
+   "level": 2
   },
   {
    "id": "pm2-114",
@@ -3645,7 +3758,8 @@
     "N1.00",
     "N2.00"
    ],
-   "why": "55 / 40 = 1.37."
+   "why": "55 / 40 = 1.37.",
+   "level": 3
   },
   {
    "id": "pm2-115",
@@ -3657,7 +3771,8 @@
     "Good planning",
     "The sponsor"
    ],
-   "why": "Slide: not caused by change, caused by unmanaged change."
+   "why": "Slide: not caused by change, caused by unmanaged change.",
+   "level": 1
   },
   {
    "id": "pm2-116",
@@ -3669,7 +3784,8 @@
     "Baseline updated, request raised, decision made, impact assessed, everyone informed",
     "Impact assessed, baseline updated, request raised, decision made, everyone informed"
    ],
-   "why": "Five steps on the slide."
+   "why": "Five steps on the slide.",
+   "level": 1
   },
   {
    "id": "pm2-117",
@@ -3681,7 +3797,8 @@
     "Only the PM",
     "Only the vendor"
    ],
-   "why": "Anyone can raise a change, and they should."
+   "why": "Anyone can raise a change, and they should.",
+   "level": 1
   },
   {
    "id": "pm2-118",
@@ -3693,7 +3810,8 @@
     "The business analyst",
     "Branch staff"
    ],
-   "why": "Small changes within tolerance: PM. Bigger ones go up."
+   "why": "Small changes within tolerance: PM. Bigger ones go up.",
+   "level": 2
   },
   {
    "id": "pm2-119",
@@ -3705,7 +3823,8 @@
     "Close the project",
     "Hide the change"
    ],
-   "why": "Otherwise you are reporting against a fiction."
+   "why": "Otherwise you are reporting against a fiction.",
+   "level": 1
   },
   {
    "id": "pm2-120",
@@ -3717,7 +3836,8 @@
     "An assumption",
     "A milestone"
    ],
-   "why": "Slide: a risk that happened is an issue."
+   "why": "Slide: a risk that happened is an issue.",
+   "level": 1
   },
   {
    "id": "pm2-121",
@@ -3729,7 +3849,8 @@
     "A dependency",
     "An assumption"
    ],
-   "why": "It has already happened."
+   "why": "It has already happened.",
+   "level": 2
   },
   {
    "id": "pm2-122",
@@ -3741,7 +3862,8 @@
     "An issue",
     "A lesson"
    ],
-   "why": "Something outside your control that you need."
+   "why": "Something outside your control that you need.",
+   "level": 2
   },
   {
    "id": "pm2-123",
@@ -3753,7 +3875,8 @@
     "Stuck after two attempts",
     "Material risk emerging"
    ],
-   "why": "The four: authority, tolerance, two attempts, material risk."
+   "why": "The four: authority, tolerance, two attempts, material risk.",
+   "level": 3
   },
   {
    "id": "pm2-124",
@@ -3765,7 +3888,8 @@
     "Five",
     "Ten"
    ],
-   "why": "Stuck after two attempts."
+   "why": "Stuck after two attempts.",
+   "level": 2
   },
   {
    "id": "pm2-125",
@@ -3777,7 +3901,8 @@
     "Only by email to everyone",
     "Anonymously"
    ],
-   "why": "Escalation is a control, not failure."
+   "why": "Escalation is a control, not failure.",
+   "level": 1
   },
   {
    "id": "pm2-126",
@@ -3789,7 +3914,8 @@
     "No status until go-live",
     "Green until something concrete happens"
    ],
-   "why": "Trainer note: never falsify a status."
+   "why": "Trainer note: never falsify a status.",
+   "level": 3
   },
   {
    "id": "pm2-127",
@@ -3801,7 +3927,8 @@
     "The press",
     "The vendor"
    ],
-   "why": "Tell the sponsor privately first."
+   "why": "Tell the sponsor privately first.",
+   "level": 3
   },
   {
    "id": "pm2-128",
@@ -3813,7 +3940,8 @@
     "Archive and learn",
     "Close the finances"
    ],
-   "why": "Deliverables formally accepted in writing."
+   "why": "Deliverables formally accepted in writing.",
+   "level": 1
   },
   {
    "id": "pm2-129",
@@ -3825,7 +3953,8 @@
     "Writing the business case",
     "Building the WBS"
    ],
-   "why": "Slide: hand over to operations."
+   "why": "Slide: hand over to operations.",
+   "level": 1
   },
   {
    "id": "pm2-130",
@@ -3837,7 +3966,8 @@
     "Speed",
     "Documentation"
    ],
-   "why": "Benefits realisation slide."
+   "why": "Benefits realisation slide.",
+   "level": 3
   },
   {
    "id": "pm2-131",
@@ -3849,7 +3979,8 @@
     "The vendor",
     "The PMO"
    ],
-   "why": "Benefits are owned by the business."
+   "why": "Benefits are owned by the business.",
+   "level": 1
   },
   {
    "id": "pm2-132",
@@ -3861,7 +3992,8 @@
     "5 years after go-live",
     "Before the business case"
    ],
-   "why": "Timeline: +3 months."
+   "why": "Timeline: +3 months.",
+   "level": 1
   },
   {
    "id": "pm2-133",
@@ -3873,7 +4005,8 @@
     "Only if the sponsor asks",
     "At the lessons-learned session"
    ],
-   "why": "Baseline these BEFORE you change anything."
+   "why": "Baseline these BEFORE you change anything.",
+   "level": 2
   },
   {
    "id": "pm2-134",
@@ -3885,7 +4018,8 @@
     "One day of initiation",
     "Six months of closure"
    ],
-   "why": "While memory is fresh."
+   "why": "While memory is fresh.",
+   "level": 1
   },
   {
    "id": "pm2-135",
@@ -3897,7 +4031,8 @@
     "Find who is to blame",
     "Lessons are optional"
    ],
-   "why": "It makes the session safe."
+   "why": "It makes the session safe.",
+   "level": 1
   },
   {
    "id": "pm2-136",
@@ -3909,7 +4044,8 @@
     "Capture actions",
     "Send the output to the PMO"
    ],
-   "why": "The other options are good practice."
+   "why": "The other options are good practice.",
+   "level": 1
   },
   {
    "id": "pm2-137",
@@ -3921,7 +4057,8 @@
     "The PM did a bad job",
     "The budget was too large"
    ],
-   "why": "Success is the benefit realised, not the deliverable shipped."
+   "why": "Success is the benefit realised, not the deliverable shipped.",
+   "level": 3
   },
   {
    "id": "pm2-138",
@@ -3933,7 +4070,8 @@
     "In vendor contracting",
     "In the agile sprints"
    ],
-   "why": "Trainer note: not in delivery."
+   "why": "Trainer note: not in delivery.",
+   "level": 3
   },
   {
    "id": "pm2-139",
@@ -3945,7 +4083,8 @@
     "Jira",
     "Trello"
    ],
-   "why": "Slide: still the most-used tool."
+   "why": "Slide: still the most-used tool.",
+   "level": 1
   },
   {
    "id": "pm2-140",
@@ -3957,7 +4096,8 @@
     "PowerPoint",
     "WhatsApp"
    ],
-   "why": "Powerful and easy to over-engineer."
+   "why": "Powerful and easy to over-engineer.",
+   "level": 2
   },
   {
    "id": "pm2-141",
@@ -3969,7 +4109,8 @@
     "Excel",
     "Primavera"
    ],
-   "why": "If you cannot explain status on one page, you do not understand it."
+   "why": "If you cannot explain status on one page, you do not understand it.",
+   "level": 1
   },
   {
    "id": "pm2-142",
@@ -3981,7 +4122,8 @@
     "PhD",
     "MBA"
    ],
-   "why": "CAPM is designed for people with little or no experience."
+   "why": "CAPM is designed for people with little or no experience.",
+   "level": 2
   },
   {
    "id": "pm2-143",
@@ -3993,7 +4135,8 @@
     "Funded from the operating budget",
     "Staffed by a permanent team"
    ],
-   "why": "Projects have a defined beginning and end."
+   "why": "Projects have a defined beginning and end.",
+   "level": 1
   },
   {
    "id": "pm2-144",
@@ -4005,7 +4148,8 @@
     "Only external vendors",
     "The board of directors"
    ],
-   "why": "Operations use permanent teams; projects use temporary teams."
+   "why": "Operations use permanent teams; projects use temporary teams.",
+   "level": 1
   },
   {
    "id": "pm2-145",
@@ -4017,7 +4161,8 @@
     "A programme",
     "A business case"
    ],
-   "why": "Operations are repetitive."
+   "why": "Operations are repetitive.",
+   "level": 1
   },
   {
    "id": "pm2-146",
@@ -4029,7 +4174,8 @@
     "Both",
     "Depends"
    ],
-   "why": "Activity 1 card answer: Operation."
+   "why": "Activity 1 card answer: Operation.",
+   "level": 2
   },
   {
    "id": "pm2-147",
@@ -4041,7 +4187,8 @@
     "Pure operation",
     "Not work at all"
    ],
-   "why": "Contested card."
+   "why": "Contested card.",
+   "level": 2
   },
   {
    "id": "pm2-148",
@@ -4053,7 +4200,8 @@
     "Regulators pay for projects",
     "Regulators choose the PM"
    ],
-   "why": "A missed compliance date can mean sanctions or licence conditions."
+   "why": "A missed compliance date can mean sanctions or licence conditions.",
+   "level": 2
   },
   {
    "id": "pm2-149",
@@ -4065,7 +4213,8 @@
     "The sponsor's budget",
     "The PMO"
    ],
-   "why": "Triple constraint slide."
+   "why": "Triple constraint slide.",
+   "level": 2
   },
   {
    "id": "pm2-150",
@@ -4077,7 +4226,8 @@
     "Executing",
     "Closing"
    ],
-   "why": "Initiating ends with an approved charter."
+   "why": "Initiating ends with an approved charter.",
+   "level": 1
   },
   {
    "id": "pm2-151",
@@ -4089,7 +4239,8 @@
     "Initiating",
     "Closing"
    ],
-   "why": "Executing = do the work."
+   "why": "Executing = do the work.",
+   "level": 1
   },
   {
    "id": "pm2-152",
@@ -4101,7 +4252,8 @@
     "Starting it too early",
     "Giving it to the vendor"
    ],
-   "why": "Slide: 'It is the job.'"
+   "why": "Slide: 'It is the job.'",
+   "level": 2
   },
   {
    "id": "pm2-153",
@@ -4113,7 +4265,8 @@
     "Hybrid only",
     "PRINCE2"
    ],
-   "why": "Agile delivers every 2–4 weeks."
+   "why": "Agile delivers every 2–4 weeks.",
+   "level": 2
   },
   {
    "id": "pm2-154",
@@ -4125,7 +4278,8 @@
     "No method",
     "Daily stand-ups only"
    ],
-   "why": "Requirements known, rework expensive."
+   "why": "Requirements known, rework expensive.",
+   "level": 2
   },
   {
    "id": "pm2-155",
@@ -4137,7 +4291,8 @@
     "No information",
     "Only the code"
    ],
-   "why": "The build team gets sprints."
+   "why": "The build team gets sprints.",
+   "level": 1
   },
   {
    "id": "pm2-156",
@@ -4149,7 +4304,8 @@
     "Avoid reporting problems",
     "Work only on their own tasks"
    ],
-   "why": "Trainer note on governance slide."
+   "why": "Trainer note on governance slide.",
+   "level": 1
   },
   {
    "id": "pm2-157",
@@ -4161,7 +4317,8 @@
     "Vendor",
     "Steering Committee"
    ],
-   "why": "The business voice."
+   "why": "The business voice.",
+   "level": 1
   },
   {
    "id": "pm2-158",
@@ -4173,7 +4330,8 @@
     "Costs",
     "Options"
    ],
-   "why": "What must be true for this to work?"
+   "why": "What must be true for this to work?",
+   "level": 3
   },
   {
    "id": "pm2-159",
@@ -4185,7 +4343,8 @@
     "A vague suggestion",
     "Left to the steering committee"
    ],
-   "why": "Slide: 'approve N___ million, this sponsor, this timeline, these gates'."
+   "why": "Slide: 'approve N___ million, this sponsor, this timeline, these gates'.",
+   "level": 3
   },
   {
    "id": "pm2-160",
@@ -4197,7 +4356,8 @@
     "Risks",
     "Constraints"
    ],
-   "why": "Business case benefits section."
+   "why": "Business case benefits section.",
+   "level": 1
   },
   {
    "id": "pm2-161",
@@ -4209,7 +4369,8 @@
     "Budget",
     "Milestones"
    ],
-   "why": "Charter template."
+   "why": "Charter template.",
+   "level": 2
   },
   {
    "id": "pm2-162",
@@ -4221,7 +4382,8 @@
     "Business need",
     "Deliverables"
    ],
-   "why": "Charter template."
+   "why": "Charter template.",
+   "level": 2
   },
   {
    "id": "pm2-163",
@@ -4233,7 +4395,8 @@
     "Removed",
     "Approved by the regulator"
    ],
-   "why": "Activity 2 instructions."
+   "why": "Activity 2 instructions.",
+   "level": 1
   },
   {
    "id": "pm2-164",
@@ -4245,7 +4408,8 @@
     "Keep informed",
     "Ignored"
    ],
-   "why": "High power, low interest."
+   "why": "High power, low interest.",
+   "level": 1
   },
   {
    "id": "pm2-165",
@@ -4257,7 +4421,8 @@
     "A vendor",
     "The PMO"
    ],
-   "why": "Positions change; re-map at each gate."
+   "why": "Positions change; re-map at each gate.",
+   "level": 1
   },
   {
    "id": "pm2-166",
@@ -4269,7 +4434,8 @@
     "One-page steering report",
     "Formal review pack only"
    ],
-   "why": "One size does not fit all."
+   "why": "One size does not fit all.",
+   "level": 2
   },
   {
    "id": "pm2-167",
@@ -4281,7 +4447,8 @@
     "N2.1bn",
     "N14bn"
    ],
-   "why": "Including a vendor front-end team."
+   "why": "Including a vendor front-end team.",
+   "level": 3
   },
   {
    "id": "pm2-168",
@@ -4293,7 +4460,8 @@
     "1.4 Testing",
     "1.5 Launch & Adoption"
    ],
-   "why": "Integration: core API, payment switch, BVN, SMS/OTP."
+   "why": "Integration: core API, payment switch, BVN, SMS/OTP.",
+   "level": 1
   },
   {
    "id": "pm2-169",
@@ -4305,7 +4473,8 @@
     "Pilot",
     "Launch"
    ],
-   "why": "Slide note on float."
+   "why": "Slide note on float.",
+   "level": 2
   },
   {
    "id": "pm2-170",
@@ -4317,7 +4486,8 @@
     "Is returned to Finance",
     "Shortens the critical path"
    ],
-   "why": "Buffer, not padding."
+   "why": "Buffer, not padding.",
+   "level": 1
   },
   {
    "id": "pm2-171",
@@ -4329,7 +4499,8 @@
     "A corridor guess",
     "Parametric"
    ],
-   "why": "Estimating slide."
+   "why": "Estimating slide.",
+   "level": 2
   },
   {
    "id": "pm2-172",
@@ -4341,7 +4512,8 @@
     "Skip the WBS",
     "Avoid ranges"
    ],
-   "why": "PERT slide note."
+   "why": "PERT slide note.",
+   "level": 1
   },
   {
    "id": "pm2-173",
@@ -4353,7 +4525,8 @@
     "The sponsor's salary",
     "Office rent of another bank"
    ],
-   "why": "What trainees forget to cost."
+   "why": "What trainees forget to cost.",
+   "level": 1
   },
   {
    "id": "pm2-174",
@@ -4365,7 +4538,8 @@
     "Tech Lead",
     "Branch Ops"
    ],
-   "why": "Sponsor is A for approving go-live."
+   "why": "Sponsor is A for approving go-live.",
+   "level": 2
   },
   {
    "id": "pm2-175",
@@ -4377,7 +4551,8 @@
     "Branch Ops",
     "Business Analyst"
    ],
-   "why": "R = does the work."
+   "why": "R = does the work.",
+   "level": 2
   },
   {
    "id": "pm2-176",
@@ -4389,7 +4564,8 @@
     "Risk & Compliance",
     "Business Analyst"
    ],
-   "why": "Branch Ops is R; Tech Lead is A."
+   "why": "Branch Ops is R; Tech Lead is A.",
+   "level": 2
   },
   {
    "id": "pm2-177",
@@ -4401,7 +4577,8 @@
     "It becomes Agile",
     "Nothing"
    ],
-   "why": "Do not consult everybody."
+   "why": "Do not consult everybody.",
+   "level": 1
   },
   {
    "id": "pm2-178",
@@ -4413,7 +4590,8 @@
     "Fortnightly poster",
     "Town hall"
    ],
-   "why": "Communication plan."
+   "why": "Communication plan.",
+   "level": 1
   },
   {
    "id": "pm2-179",
@@ -4425,7 +4603,8 @@
     "Only email the sponsor",
     "Communicate once at go-live"
    ],
-   "why": "Communication plan slide."
+   "why": "Communication plan slide.",
+   "level": 1
   },
   {
    "id": "pm2-180",
@@ -4437,7 +4616,8 @@
     "Approving budgets",
     "Avoiding meetings"
    ],
-   "why": "Remove blockers."
+   "why": "Remove blockers.",
+   "level": 1
   },
   {
    "id": "pm2-181",
@@ -4449,7 +4629,8 @@
     "Run useful meetings",
     "Remove blockers"
    ],
-   "why": "A panicked team delivers worse, not faster."
+   "why": "A panicked team delivers worse, not faster.",
+   "level": 2
   },
   {
    "id": "pm2-182",
@@ -4461,7 +4642,8 @@
     "Keep the plan honest",
     "Manage by walking around"
    ],
-   "why": "Execution slide."
+   "why": "Execution slide.",
+   "level": 3
   },
   {
    "id": "pm2-183",
@@ -4473,7 +4655,8 @@
     "There are too many risks",
     "Agile is used"
    ],
-   "why": "Monitoring & Control slide."
+   "why": "Monitoring & Control slide.",
+   "level": 1
   },
   {
    "id": "pm2-184",
@@ -4485,7 +4668,8 @@
     "The budget at the start",
     "The planned work"
    ],
-   "why": "EV = budget x % actually complete."
+   "why": "EV = budget x % actually complete.",
+   "level": 1
   },
   {
    "id": "pm2-185",
@@ -4497,7 +4681,8 @@
     "Over budget",
     "Exactly on budget"
    ],
-   "why": "SPI above 1 = ahead."
+   "why": "SPI above 1 = ahead.",
+   "level": 1
   },
   {
    "id": "pm2-186",
@@ -4509,7 +4694,8 @@
     "Stuck after two attempts",
     "Material risk emerging"
    ],
-   "why": "Four triggers."
+   "why": "Four triggers.",
+   "level": 2
   },
   {
    "id": "pm2-187",
@@ -4521,7 +4707,8 @@
     "WBS",
     "Business case"
    ],
-   "why": "Risk vs issue slide."
+   "why": "Risk vs issue slide.",
+   "level": 1
   },
   {
    "id": "pm2-188",
@@ -4533,7 +4720,8 @@
     "42%",
     "78%"
    ],
-   "why": "Data migration failed three dry runs."
+   "why": "Data migration failed three dry runs.",
+   "level": 3
   },
   {
    "id": "pm2-189",
@@ -4545,7 +4733,8 @@
     "Opening a new project",
     "Reporting green"
    ],
-   "why": "Closing step 5."
+   "why": "Closing step 5.",
+   "level": 1
   },
   {
    "id": "pm2-190",
@@ -4557,7 +4746,8 @@
     "Operational benefits",
     "Project costs"
    ],
-   "why": "Benefits realisation slide."
+   "why": "Benefits realisation slide.",
+   "level": 1
   },
   {
    "id": "pm2-191",
@@ -4569,7 +4759,8 @@
     "Customer benefits",
     "Risks"
    ],
-   "why": "Benefits realisation slide."
+   "why": "Benefits realisation slide.",
+   "level": 1
   },
   {
    "id": "pm2-192",
@@ -4581,7 +4772,8 @@
     "Only the PM",
     "Only the vendor"
    ],
-   "why": "Lessons learned slide."
+   "why": "Lessons learned slide.",
+   "level": 1
   },
   {
    "id": "pm2-193",
@@ -4593,7 +4785,8 @@
     "The press",
     "Nowhere"
    ],
-   "why": "So the next project inherits it."
+   "why": "So the next project inherits it.",
+   "level": 1
   },
   {
    "id": "pm2-194",
@@ -4605,7 +4798,8 @@
     "Excel",
     "SharePoint"
    ],
-   "why": "Toolkit slide."
+   "why": "Toolkit slide.",
+   "level": 2
   },
   {
    "id": "pm2-195",
@@ -4617,7 +4811,8 @@
     "Town halls",
     "Charters"
    ],
-   "why": "Toolkit slide."
+   "why": "Toolkit slide.",
+   "level": 1
   },
   {
    "id": "pm2-196",
@@ -4629,7 +4824,8 @@
     "Tasks for after go-live",
     "Vendor responsibilities only"
    ],
-   "why": "Banking guardrails."
+   "why": "Banking guardrails.",
+   "level": 2
   },
   {
    "id": "pm2-197",
@@ -4641,7 +4837,8 @@
     "A tweet",
     "Nothing"
    ],
-   "why": "Operational risk & change management."
+   "why": "Operational risk & change management.",
+   "level": 1
   },
   {
    "id": "pm2-198",
@@ -4653,7 +4850,8 @@
     "What colour is the app?",
     "When is lunch?"
    ],
-   "why": "Banking guardrails."
+   "why": "Banking guardrails.",
+   "level": 1
   },
   {
    "id": "pm2-199",
@@ -4665,7 +4863,8 @@
     "PRINCE2 Foundation",
     "None of them"
    ],
-   "why": "Target PMP in 2–3 years."
+   "why": "Target PMP in 2–3 years.",
+   "level": 1
   },
   {
    "id": "pm2-200",
@@ -4677,7 +4876,606 @@
     "No named sponsor, no project",
     "Bad news early is a gift"
    ],
-   "why": "Takeaway 5."
+   "why": "Takeaway 5.",
+   "level": 1
+  },
+  {
+   "id": "pm2-h01",
+   "section": "A",
+   "q": "A bank must produce its monthly regulatory returns pack, and this year it must also build a brand-new IFRS 9 reporting engine. How should each be classified?",
+   "answer": "Returns pack is an operation; IFRS 9 engine is a project",
+   "wrong": [
+    "Both are projects because regulators are involved",
+    "Both are operations because they are reporting",
+    "Returns pack is a project; IFRS 9 engine is an operation"
+   ],
+   "why": "Repeated monthly output = operation. A new capability with a start and end = project.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h02",
+   "section": "A",
+   "q": "Which pair of measures would you use to judge a PROJECT rather than an operation?",
+   "answer": "Scope, time, cost and benefit",
+   "wrong": [
+    "Service levels and efficiency",
+    "Headcount and attrition",
+    "Transaction volumes and uptime"
+   ],
+   "why": "Projects are judged on scope, time, cost and benefit. Operations are judged on service levels and efficiency.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h03",
+   "section": "A",
+   "q": "A sponsor adds two features with no extra time or budget. According to the slides, what usually breaks first?",
+   "answer": "Quality, often silently",
+   "wrong": [
+    "Cost, because the vendor bills more",
+    "The schedule, because it slips publicly",
+    "Scope, because features get dropped"
+   ],
+   "why": "Quality sits in the middle of the triple constraint and is what you sacrifice first, usually silently.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h04",
+   "section": "A",
+   "q": "A central bank compliance deadline is fixed. Which constraint should flex?",
+   "answer": "Scope",
+   "wrong": [
+    "Time",
+    "Quality",
+    "The regulator's deadline"
+   ],
+   "why": "For a regulatory deadline, time is fixed and scope must flex.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h05",
+   "section": "A",
+   "q": "In a bank, the slides say the scarcest resource is rarely money. What usually is?",
+   "answer": "The few people who understand the core system",
+   "wrong": [
+    "Office space for the project team",
+    "Vendor licences",
+    "Steering committee meeting time"
+   ],
+   "why": "Risk and resources are the fourth and fifth constraints; the scarce resource is the three people who know the core system.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h06",
+   "section": "A",
+   "q": "Responding to a new central bank circular is best described as:",
+   "answer": "Assess it as an operation, implement it as a project",
+   "wrong": [
+    "Always an operation",
+    "Always a project",
+    "Neither, it is a compliance task"
+   ],
+   "why": "It was one of the three contested cards: 'Depends: assess as operation, implement as project'.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h07",
+   "section": "A",
+   "q": "Roughly what share of a bank's operating cost goes on technology and change?",
+   "answer": "8 to 12%",
+   "wrong": [
+    "1 to 2%",
+    "25 to 30%",
+    "40 to 80%"
+   ],
+   "why": "Technology and change spend is often 8–12% of operating cost. 40–80 is the number of concurrent initiatives.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h08",
+   "section": "B",
+   "q": "Which statement about Monitoring & Controlling is correct?",
+   "answer": "It runs across all the other process groups",
+   "wrong": [
+    "It starts after Executing ends",
+    "It is a reporting chore done at month-end",
+    "It only happens in the Closing phase"
+   ],
+   "why": "Monitoring and Controlling is not a phase; it runs from charter sign-off to closure.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h09",
+   "section": "B",
+   "q": "Match the process group to its exit deliverable. Which pairing is WRONG?",
+   "answer": "Planning: approved charter",
+   "wrong": [
+    "Initiating: approved charter",
+    "Executing: deliverables built",
+    "Closing: sign-off and lessons"
+   ],
+   "why": "Planning ends with a baselined plan. The approved charter closes Initiating.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h10",
+   "section": "B",
+   "q": "A team is redesigning the mobile app customer journey and wants user feedback every few weeks. Which approach fits best?",
+   "answer": "Agile",
+   "wrong": [
+    "Waterfall",
+    "Predictive with formal change control only",
+    "No approach; just build"
+   ],
+   "why": "Agile suits mobile/internet banking features where feedback beats forecasting, with output every 2–4 weeks.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h11",
+   "section": "B",
+   "q": "A core banking migration where rework would be extremely costly is best suited to:",
+   "answer": "Waterfall (predictive)",
+   "wrong": [
+    "Agile (adaptive)",
+    "Trial and error",
+    "Whatever is fashionable"
+   ],
+   "why": "Waterfall fits known requirements and huge rework cost. Choose by risk, not fashion.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h12",
+   "section": "B",
+   "q": "What is the main warning about Agile in the slides?",
+   "answer": "Without discipline it becomes an excuse for no plan and no budget control",
+   "wrong": [
+    "It is too slow for digital work",
+    "It needs heavy documentation",
+    "It cannot be used in banks"
+   ],
+   "why": "Agile without discipline turns into no plan and no budget control.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h13",
+   "section": "B",
+   "q": "Case: the sponsor of a proposed app rebuild is listed as 'the Executive Committee'. What is the problem?",
+   "answer": "Accountability must sit with one named person, not a committee",
+   "wrong": [
+    "Committees cannot approve budgets",
+    "The sponsor should be the project manager",
+    "There is no problem if the committee meets monthly"
+   ],
+   "why": "No named sponsor, no project. Accountability sits with one person, never a committee.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h14",
+   "section": "B",
+   "q": "Who owns the process after go-live and signs off requirements?",
+   "answer": "The product or process owner",
+   "wrong": [
+    "The project manager",
+    "The PMO",
+    "The vendor technical lead"
+   ],
+   "why": "The product/process owner is the business voice and owns the process after go-live.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h15",
+   "section": "B",
+   "q": "Which role is accountable for delivery but rarely has line authority over the team?",
+   "answer": "Project manager",
+   "wrong": [
+    "Sponsor",
+    "Steering committee",
+    "Business analyst"
+   ],
+   "why": "The PM plans, coordinates and reports, but rarely has line authority.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h16",
+   "section": "C",
+   "q": "A business case lists 'build' and 'buy' options only. What is missing?",
+   "answer": "The 'do nothing' option",
+   "wrong": [
+    "A Gantt chart",
+    "The RACI matrix",
+    "The lessons-learned log"
+   ],
+   "why": "Always include 'do nothing', then at least two real alternatives.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h17",
+   "section": "C",
+   "q": "When costing options in a business case, what should you include besides the one-off build cost?",
+   "answer": "The run cost for three years",
+   "wrong": [
+    "Only the vendor's first invoice",
+    "The cost of the steering committee",
+    "Nothing else; run costs belong to operations"
+   ],
+   "why": "Costs = one-off build cost plus the run cost for three years.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h18",
+   "section": "C",
+   "q": "Which is the best way to state the problem in a business case?",
+   "answer": "38% of account openings are abandoned at document upload",
+   "wrong": [
+    "Customers are unhappy with onboarding",
+    "Our app is not modern",
+    "Competitors are doing better"
+   ],
+   "why": "State the problem in numbers.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h19",
+   "section": "C",
+   "q": "A draft charter runs to six pages with detailed task lists. What does the slide say about this?",
+   "answer": "It has become a plan, not a charter",
+   "wrong": [
+    "It is fine; more detail is safer",
+    "It should be split into two charters",
+    "It needs a seventh page for risks"
+   ],
+   "why": "If it does not fit on one page, you have written a plan, not a charter.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h20",
+   "section": "C",
+   "q": "How many high-level risks belong on the charter?",
+   "answer": "The three that could kill it",
+   "wrong": [
+    "Every risk in the register",
+    "None; risks go in the plan",
+    "At least ten"
+   ],
+   "why": "The charter lists the top three risks.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h21",
+   "section": "C",
+   "q": "Internal Audit has high power but low interest in your project. Which strategy applies?",
+   "answer": "Keep satisfied",
+   "wrong": [
+    "Manage closely",
+    "Keep informed",
+    "Monitor"
+   ],
+   "why": "High power, low interest = keep satisfied.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h22",
+   "section": "C",
+   "q": "Branch staff and pilot customers have low power but high interest. Which strategy applies?",
+   "answer": "Keep informed",
+   "wrong": [
+    "Keep satisfied",
+    "Manage closely",
+    "Monitor"
+   ],
+   "why": "Low power, high interest = keep informed.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h23",
+   "section": "C",
+   "q": "Why does the slide say to put Information Security and Compliance in 'manage closely' from the start?",
+   "answer": "They can stop a launch on the last day",
+   "wrong": [
+    "They fund the project",
+    "They write the requirements",
+    "They own the benefits"
+   ],
+   "why": "They are the 'quiet veto' and can stop a launch on the final day.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h24",
+   "section": "C",
+   "q": "A stakeholder is discovered in month four. According to the slides, this becomes:",
+   "answer": "A change request",
+   "wrong": [
+    "A lesson learned",
+    "An operation",
+    "A dependency"
+   ],
+   "why": "A stakeholder discovered in month four is a change request; map in week one.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h25",
+   "section": "D",
+   "q": "PERT estimate: optimistic 4 weeks, most likely 7 weeks, pessimistic 16 weeks. What is the estimate?",
+   "answer": "8 weeks",
+   "wrong": [
+    "7 weeks",
+    "9 weeks",
+    "9.5 weeks"
+   ],
+   "why": "(4 + 4×7 + 16) ÷ 6 = 48 ÷ 6 = 8 weeks.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h26",
+   "section": "D",
+   "q": "PERT estimate: O = 10 days, M = 13 days, P = 22 days. What is the estimate?",
+   "answer": "14 days",
+   "wrong": [
+    "13 days",
+    "15 days",
+    "15.7 days"
+   ],
+   "why": "(10 + 52 + 22) ÷ 6 = 84 ÷ 6 = 14 days.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h27",
+   "section": "D",
+   "q": "Signage costs N180,000 per branch for 25 branches. What is the parametric estimate, and why is the technique suitable?",
+   "answer": "N4.5m; the unit work is genuinely repeatable",
+   "wrong": [
+    "N4.5m; it is the most accurate technique for any project",
+    "N7.2m; it adds a 60% buffer",
+    "N180,000; parametric ignores quantity"
+   ],
+   "why": "180,000 × 25 = N4.5m. Parametric is accurate where unit work is repeatable.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h28",
+   "section": "D",
+   "q": "Which estimating technique is the only defensible basis for a baseline?",
+   "answer": "Bottom-up",
+   "wrong": [
+    "Analogous",
+    "Parametric",
+    "Top-down guess from the sponsor"
+   ],
+   "why": "Bottom-up is slowest, most accurate and the defensible basis for a baseline.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h29",
+   "section": "D",
+   "q": "The security review has float in the plan. What does that mean?",
+   "answer": "It can slip a little without delaying the project",
+   "wrong": [
+    "It is on the critical path",
+    "It has already finished",
+    "It has no dependencies at all"
+   ],
+   "why": "Float is slack on non-critical tasks. It holds 'until it finds something'.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h30",
+   "section": "D",
+   "q": "In a RACI row for 'Approve go-live', two people are marked A. What is wrong?",
+   "answer": "There must be exactly one A per row",
+   "wrong": [
+    "There must be at least two Rs",
+    "C and I must be the same person",
+    "Nothing; shared accountability is good practice"
+   ],
+   "why": "Accountable owns the outcome; only one A per row.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h31",
+   "section": "D",
+   "q": "The team drops a feature that depends on an untested integration so the risk cannot occur. Which risk response is this?",
+   "answer": "Avoid",
+   "wrong": [
+    "Transfer",
+    "Mitigate",
+    "Accept"
+   ],
+   "why": "Avoid = change the plan so the risk cannot occur.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h32",
+   "section": "D",
+   "q": "Moving the security review from month five to month two reduces the impact of late findings. Which response is this?",
+   "answer": "Mitigate",
+   "wrong": [
+    "Avoid",
+    "Transfer",
+    "Accept"
+   ],
+   "why": "Mitigate = reduce probability or impact.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h33",
+   "section": "D",
+   "q": "A risk has probability 4 and impact 5. What is its score, and how does it compare with the maximum?",
+   "answer": "20, close to the maximum of 25",
+   "wrong": [
+    "9, about a third of the maximum",
+    "20, which exceeds the maximum",
+    "45, the maximum"
+   ],
+   "why": "Score = probability × impact = 20, out of a maximum of 25.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h34",
+   "section": "D",
+   "q": "How often should the steering committee get a formal update, and in what form?",
+   "answer": "Monthly, a one-page status report and a 20-minute meeting",
+   "wrong": [
+    "Daily stand-ups",
+    "Weekly 15-minute calls",
+    "Only at go-live"
+   ],
+   "why": "Communication plan: steering committee monthly, one-pager plus 20 minutes.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h35",
+   "section": "E",
+   "q": "Budget N100m. Planned value at month 5 = N50m, earned value = N40m, actual cost = N55m. Which statement is correct?",
+   "answer": "Behind schedule and over budget",
+   "wrong": [
+    "Ahead of schedule and under budget",
+    "Behind schedule but under budget",
+    "On schedule and on budget"
+   ],
+   "why": "SPI = 40/50 = 0.8 (behind). CPI = 40/55 ≈ 0.73 (over budget).",
+   "level": 3
+  },
+  {
+   "id": "pm2-h36",
+   "section": "E",
+   "q": "EV = N60m, PV = N50m, AC = N75m. What are SPI and CPI?",
+   "answer": "SPI 1.2, CPI 0.8",
+   "wrong": [
+    "SPI 0.83, CPI 1.25",
+    "SPI 1.2, CPI 1.25",
+    "SPI 0.8, CPI 0.8"
+   ],
+   "why": "SPI = 60/50 = 1.2 (ahead). CPI = 60/75 = 0.8 (over budget).",
+   "level": 3
+  },
+  {
+   "id": "pm2-h37",
+   "section": "E",
+   "q": "A project has a specific issue and a specific recovery plan, but needs no sponsor decision. What RAG status is honest?",
+   "answer": "Amber",
+   "wrong": [
+    "Green",
+    "Red",
+    "Blue"
+   ],
+   "why": "Amber = at risk, with a named issue and a named recovery plan.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h38",
+   "section": "E",
+   "q": "Case: a migration reported green for 11 months; 4.2% of balances do not reconcile and training has not started. What is this an example of?",
+   "answer": "A watermelon project",
+   "wrong": [
+    "A healthy project with minor issues",
+    "An Agile project",
+    "A benefit realisation success"
+   ],
+   "why": "Green outside, red inside: a watermelon project. The honest status is red.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h39",
+   "section": "E",
+   "q": "The vendor missed the API deadline by three weeks. Where should this be logged?",
+   "answer": "The issue log",
+   "wrong": [
+    "The risk register",
+    "The dependency log",
+    "The lessons-learned log only"
+   ],
+   "why": "It has already happened, so it is an issue with an owner and target date.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h40",
+   "section": "E",
+   "q": "Which change request can the project manager approve alone?",
+   "answer": "A small change within agreed tolerance",
+   "wrong": [
+    "A change that moves the go-live date",
+    "A change that adds budget",
+    "A change that alters the benefits"
+   ],
+   "why": "PM decides small changes within tolerance. Budget, date or benefit changes go to the sponsor or steering committee.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h41",
+   "section": "E",
+   "q": "Which is NOT one of the four escalation triggers?",
+   "answer": "The team would prefer someone else decided",
+   "wrong": [
+    "Beyond your authority",
+    "Stuck after two attempts",
+    "Material risk emerging"
+   ],
+   "why": "The four: beyond authority, beyond tolerance, stuck after two attempts, material risk.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h42",
+   "section": "F",
+   "q": "Case: 512 agents went live early and under budget, but new accounts reached 63,000 of 180,000 and branch traffic is unchanged. What is the best verdict?",
+   "answer": "Outputs were delivered but outcomes were not, so benefits failed",
+   "wrong": [
+    "A clear success because it was early and under budget",
+    "A failure of execution only",
+    "Impossible to judge; benefits are not the PM's concern"
+   ],
+   "why": "Outputs are not outcomes. Success is the benefit realised, and no baseline was measured.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h43",
+   "section": "F",
+   "q": "When should benefits be measured against the baseline?",
+   "answer": "6 to 12 months after go-live",
+   "wrong": [
+    "On go-live day",
+    "Before the business case",
+    "Only at the 3-month review"
+   ],
+   "why": "PIR at +3 months; benefits measured +6 to 12 months; owned by the business.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h44",
+   "section": "F",
+   "q": "Which is a common reason lessons-learned sessions fail?",
+   "answer": "The most senior person speaks first and sets the 'acceptable' story",
+   "wrong": [
+    "They are held within two weeks",
+    "The whole team is invited",
+    "Actions are assigned to named people"
+   ],
+   "why": "Seniors speaking first, blame, late scheduling and unread documents make it fail.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h45",
+   "section": "F",
+   "q": "Which closure activity includes returning unused budget and confirming capitalisation with Finance?",
+   "answer": "Close the finances",
+   "wrong": [
+    "Close contracts",
+    "Release the team",
+    "Archive and learn"
+   ],
+   "why": "Close the finances: final cost vs budget, remaining budget returned, capitalisation confirmed.",
+   "level": 3
+  },
+  {
+   "id": "pm2-h46",
+   "section": "F",
+   "q": "A trainee with no project experience wants a first certification. Which fits best?",
+   "answer": "CAPM",
+   "wrong": [
+    "PMP",
+    "PMP and PRINCE2 Practitioner together",
+    "None until five years' experience"
+   ],
+   "why": "CAPM is designed for little or no experience. PMP needs documented experience.",
+   "level": 3
   }
  ],
  "keypoints": [

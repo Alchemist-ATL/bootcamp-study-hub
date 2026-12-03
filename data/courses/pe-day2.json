@@ -1693,7 +1693,8 @@
     "Working longer hours than colleagues",
     "Avoiding all difficult tasks"
    ],
-   "why": "Slide definition. It is not about doing more."
+   "why": "Slide definition. It is not about doing more.",
+   "level": 2
   },
   {
    "id": "pe2-002",
@@ -1705,7 +1706,8 @@
     "Doing things the right way",
     "Doing things for the right reasons"
    ],
-   "why": "It is about doing the right things, in the right way, for the right reasons."
+   "why": "It is about doing the right things, in the right way, for the right reasons.",
+   "level": 3
   },
   {
    "id": "pe2-003",
@@ -1717,7 +1719,8 @@
     "A new job title",
     "A salary increase"
    ],
-   "why": "Course at a glance: take-away."
+   "why": "Course at a glance: take-away.",
+   "level": 2
   },
   {
    "id": "pe2-004",
@@ -1729,7 +1732,8 @@
     "Eight",
     "Ten"
    ],
-   "why": "Six modules plus a personal action planning session."
+   "why": "Six modules plus a personal action planning session.",
+   "level": 2
   },
   {
    "id": "pe2-005",
@@ -1741,7 +1745,8 @@
     "Five years' experience",
     "A management role"
    ],
-   "why": "Course at a glance: prerequisites none."
+   "why": "Course at a glance: prerequisites none.",
+   "level": 1
   },
   {
    "id": "pe2-006",
@@ -1753,7 +1758,8 @@
     "4 hours",
     "8 hours"
    ],
-   "why": "Six short sessions of about 90 minutes."
+   "why": "Six short sessions of about 90 minutes.",
+   "level": 1
   },
   {
    "id": "pe2-007",
@@ -1765,7 +1771,8 @@
     "A practical habit to try straight away",
     "A short workplace illustration"
    ],
-   "why": "How to read this material table."
+   "why": "How to read this material table.",
+   "level": 1
   },
   {
    "id": "pe2-008",
@@ -1777,7 +1784,8 @@
     "A short workplace illustration",
     "A practical habit to try"
    ],
-   "why": "How to read this material table."
+   "why": "How to read this material table.",
+   "level": 1
   },
   {
    "id": "pe2-009",
@@ -1789,7 +1797,8 @@
     "...doing more things",
     "...doing things alone"
    ],
-   "why": "Key line of Module 1."
+   "why": "Key line of Module 1.",
+   "level": 1
   },
   {
    "id": "pe2-010",
@@ -1801,7 +1810,8 @@
     "Busy all day",
     "Reacts to requests"
    ],
-   "why": "Efficient vs effective table."
+   "why": "Efficient vs effective table.",
+   "level": 2
   },
   {
    "id": "pe2-011",
@@ -1813,7 +1823,8 @@
     "Plans and sets direction",
     "Produces valuable results"
    ],
-   "why": "Efficient vs effective table."
+   "why": "Efficient vs effective table.",
+   "level": 1
   },
   {
    "id": "pe2-012",
@@ -1825,7 +1836,8 @@
     "How many emails did I send?",
     "How busy was I?"
    ],
-   "why": "Being busy is not the same as being productive."
+   "why": "Being busy is not the same as being productive.",
+   "level": 1
   },
   {
    "id": "pe2-013",
@@ -1837,7 +1849,8 @@
     "Things you avoid",
     "Things that only managers have"
    ],
-   "why": "Slide 1.2 definition."
+   "why": "Slide 1.2 definition.",
+   "level": 1
   },
   {
    "id": "pe2-014",
@@ -1849,7 +1862,8 @@
     "Your job description",
     "Your manager's goals"
    ],
-   "why": "Slide 1.2 definition."
+   "why": "Slide 1.2 definition.",
+   "level": 1
   },
   {
    "id": "pe2-015",
@@ -1861,7 +1875,8 @@
     "Ten",
     "Twenty"
    ],
-   "why": "Choose your top five."
+   "why": "Choose your top five.",
+   "level": 1
   },
   {
    "id": "pe2-016",
@@ -1873,7 +1888,8 @@
     "Is done late at night",
     "Is given at short notice"
    ],
-   "why": "Draining when it conflicts with values; energising when it uses strengths."
+   "why": "Draining when it conflicts with values; energising when it uses strengths.",
+   "level": 1
   },
   {
    "id": "pe2-017",
@@ -1885,7 +1901,8 @@
     "What you dislike",
     "What your parents chose"
    ],
-   "why": "Slide 1.2 prompt."
+   "why": "Slide 1.2 prompt.",
+   "level": 1
   },
   {
    "id": "pe2-018",
@@ -1897,7 +1914,8 @@
     "Ten",
     "Everyone in the company"
    ],
-   "why": "Ask three colleagues and look for patterns."
+   "why": "Ask three colleagues and look for patterns.",
+   "level": 2
   },
   {
    "id": "pe2-019",
@@ -1909,7 +1927,8 @@
     "Project risk",
     "Stress signals"
    ],
-   "why": "Glossary definition."
+   "why": "Glossary definition.",
+   "level": 1
   },
   {
    "id": "pe2-020",
@@ -1921,7 +1940,8 @@
     "Blind spot",
     "Unknown"
    ],
-   "why": "Open = yes/yes."
+   "why": "Open = yes/yes.",
+   "level": 2
   },
   {
    "id": "pe2-021",
@@ -1933,7 +1953,8 @@
     "Known to everyone",
     "Unknown to everyone"
    ],
-   "why": "Knowledge check M1 Q2."
+   "why": "Knowledge check M1 Q2.",
+   "level": 1
   },
   {
    "id": "pe2-022",
@@ -1945,7 +1966,8 @@
     "Blind spot",
     "Unknown"
    ],
-   "why": "Hidden = yes/no."
+   "why": "Hidden = yes/no.",
+   "level": 3
   },
   {
    "id": "pe2-023",
@@ -1957,7 +1979,8 @@
     "Hidden",
     "Blind spot"
    ],
-   "why": "Unknown = no/no."
+   "why": "Unknown = no/no.",
+   "level": 1
   },
   {
    "id": "pe2-024",
@@ -1969,7 +1992,8 @@
     "Avoiding criticism",
     "Keeping secrets"
    ],
-   "why": "This improves trust and teamwork."
+   "why": "This improves trust and teamwork.",
+   "level": 1
   },
   {
    "id": "pe2-025",
@@ -1981,7 +2005,8 @@
     "A hidden area",
     "An unknown area"
    ],
-   "why": "Worked example in Module 1."
+   "why": "Worked example in Module 1.",
+   "level": 2
   },
   {
    "id": "pe2-026",
@@ -1993,7 +2018,8 @@
     "Avoiding criticism",
     "Comparing yourself to others"
    ],
-   "why": "Knowledge check M1 Q3."
+   "why": "Knowledge check M1 Q3.",
+   "level": 2
   },
   {
    "id": "pe2-027",
@@ -2005,7 +2031,8 @@
     "Future conditional",
     "Any tense"
    ],
-   "why": "A picture of the future you want, written in the present tense."
+   "why": "A picture of the future you want, written in the present tense.",
+   "level": 1
   },
   {
    "id": "pe2-028",
@@ -2017,7 +2044,8 @@
     "Thirty years",
     "One day"
    ],
-   "why": "Imagine your life and work three years from now."
+   "why": "Imagine your life and work three years from now.",
+   "level": 1
   },
   {
    "id": "pe2-029",
@@ -2029,7 +2057,8 @@
     "Two pages",
     "50 sentences"
    ],
-   "why": "Slide 1.4."
+   "why": "Slide 1.4.",
+   "level": 1
   },
   {
    "id": "pe2-030",
@@ -2041,7 +2070,8 @@
     "It is illegal",
     "It is too personal"
    ],
-   "why": "Write what you want, not what you think you should want."
+   "why": "Write what you want, not what you think you should want.",
+   "level": 1
   },
   {
    "id": "pe2-031",
@@ -2053,7 +2083,8 @@
     "Chosen by your manager",
     "A set of money targets only"
    ],
-   "why": "Knowledge check M1 Q4."
+   "why": "Knowledge check M1 Q4.",
+   "level": 1
   },
   {
    "id": "pe2-032",
@@ -2065,7 +2096,8 @@
     "Manageable",
     "Meaningful"
    ],
-   "why": "Has a number or evidence."
+   "why": "Has a number or evidence.",
+   "level": 1
   },
   {
    "id": "pe2-033",
@@ -2077,7 +2109,8 @@
     "Ambitious",
     "Agreed"
    ],
-   "why": "Challenging but realistic."
+   "why": "Challenging but realistic.",
+   "level": 1
   },
   {
    "id": "pe2-034",
@@ -2089,7 +2122,8 @@
     "Reviewed",
     "Rewarding"
    ],
-   "why": "Linked to your vision and role. (Careful: not 'Realistic'.)"
+   "why": "Linked to your vision and role. (Careful: not 'Realistic'.)",
+   "level": 1
   },
   {
    "id": "pe2-035",
@@ -2101,7 +2135,8 @@
     "Relevant",
     "Achievable"
    ],
-   "why": "Has a deadline."
+   "why": "Has a deadline.",
+   "level": 1
   },
   {
    "id": "pe2-036",
@@ -2113,7 +2148,8 @@
     "Time-bound",
     "Specific"
    ],
-   "why": "Linked to vision and role."
+   "why": "Linked to vision and role.",
+   "level": 2
   },
   {
    "id": "pe2-037",
@@ -2125,7 +2161,8 @@
     "Work harder",
     "Improve communication"
    ],
-   "why": "Knowledge check M2 Q1."
+   "why": "Knowledge check M2 Q1.",
+   "level": 1
   },
   {
    "id": "pe2-038",
@@ -2137,7 +2174,8 @@
     "Try to be a good speaker",
     "Read about presentations"
    ],
-   "why": "Module 2 worked example."
+   "why": "Module 2 worked example.",
+   "level": 2
   },
   {
    "id": "pe2-039",
@@ -2149,7 +2187,8 @@
     "1 day",
     "10 years"
    ],
-   "why": "Slide 2.2."
+   "why": "Slide 2.2.",
+   "level": 2
   },
   {
    "id": "pe2-040",
@@ -2161,7 +2200,8 @@
     "10 to 15",
     "50"
    ],
-   "why": "Slide 2.2."
+   "why": "Slide 2.2.",
+   "level": 1
   },
   {
    "id": "pe2-041",
@@ -2173,7 +2213,8 @@
     "Ten",
     "None"
    ],
-   "why": "Too many goals means none gets enough attention."
+   "why": "Too many goals means none gets enough attention.",
+   "level": 1
   },
   {
    "id": "pe2-042",
@@ -2185,7 +2226,8 @@
     "Questions",
     "Complaints"
    ],
-   "why": "Tip on slide 2.2."
+   "why": "Tip on slide 2.2.",
+   "level": 1
   },
   {
    "id": "pe2-043",
@@ -2197,7 +2239,8 @@
     "Can be ignored",
     "Is always important"
    ],
-   "why": "Slide 2.3."
+   "why": "Slide 2.3.",
+   "level": 1
   },
   {
    "id": "pe2-044",
@@ -2209,7 +2252,8 @@
     "Is loud",
     "Comes from a manager"
    ],
-   "why": "Slide 2.3."
+   "why": "Slide 2.3.",
+   "level": 1
   },
   {
    "id": "pe2-045",
@@ -2221,7 +2265,8 @@
     "Delegated",
     "Eliminated"
    ],
-   "why": "Do now."
+   "why": "Do now.",
+   "level": 1
   },
   {
    "id": "pe2-046",
@@ -2233,7 +2278,8 @@
     "Urgent but not important",
     "Neither"
    ],
-   "why": "Knowledge check M2 Q2."
+   "why": "Knowledge check M2 Q2.",
+   "level": 1
   },
   {
    "id": "pe2-047",
@@ -2245,7 +2291,8 @@
     "Quadrant 3",
     "Quadrant 4"
    ],
-   "why": "Schedule. This is where growth happens."
+   "why": "Schedule. This is where growth happens.",
+   "level": 1
   },
   {
    "id": "pe2-048",
@@ -2257,7 +2304,8 @@
     "Ignored completely",
     "Scheduled for later"
    ],
-   "why": "Knowledge check M2 Q3."
+   "why": "Knowledge check M2 Q3.",
+   "level": 1
   },
   {
    "id": "pe2-049",
@@ -2269,7 +2317,8 @@
     "Scheduled",
     "Delegated"
    ],
-   "why": "Quadrant 4."
+   "why": "Quadrant 4.",
+   "level": 1
   },
   {
    "id": "pe2-050",
@@ -2281,7 +2330,8 @@
     "A crisis at the counter",
     "Scrolling social media"
    ],
-   "why": "Q2 work: planning, learning, relationships, prevention."
+   "why": "Q2 work: planning, learning, relationships, prevention.",
+   "level": 1
   },
   {
    "id": "pe2-051",
@@ -2293,7 +2343,8 @@
     "It is urgent",
     "Managers demand it"
    ],
-   "why": "Key idea on slide 2.3."
+   "why": "Key idea on slide 2.3.",
+   "level": 1
   },
   {
    "id": "pe2-052",
@@ -2305,7 +2356,8 @@
     "...a mistake",
     "...free"
    ],
-   "why": "Slide 2.4."
+   "why": "Slide 2.4.",
+   "level": 1
   },
   {
    "id": "pe2-053",
@@ -2317,7 +2369,8 @@
     "Stay silent",
     "Give a long apology"
    ],
-   "why": "Knowledge check M2 Q4."
+   "why": "Knowledge check M2 Q4.",
+   "level": 1
   },
   {
    "id": "pe2-054",
@@ -2329,7 +2382,8 @@
     "Explain the trade-off",
     "Offer an alternative"
    ],
-   "why": "Be brief and kind. Do not over-apologise."
+   "why": "Be brief and kind. Do not over-apologise.",
+   "level": 3
   },
   {
    "id": "pe2-055",
@@ -2341,7 +2395,8 @@
     "Better work-life balance",
     "Fewer emails"
    ],
-   "why": "Warning on slide 2.4."
+   "why": "Warning on slide 2.4.",
+   "level": 1
   },
   {
    "id": "pe2-056",
@@ -2353,7 +2408,8 @@
     "4 hours",
     "1 day"
    ],
-   "why": "Slide 3.1."
+   "why": "Slide 3.1.",
+   "level": 1
   },
   {
    "id": "pe2-057",
@@ -2365,7 +2421,8 @@
     "6 months",
     "1 year"
    ],
-   "why": "Slide 3.1."
+   "why": "Slide 3.1.",
+   "level": 1
   },
   {
    "id": "pe2-058",
@@ -2377,7 +2434,8 @@
     "Exactly know",
     "Never think about"
    ],
-   "why": "Slide 3.1."
+   "why": "Slide 3.1.",
+   "level": 1
   },
   {
    "id": "pe2-059",
@@ -2389,7 +2447,8 @@
     "How can I work longer?",
     "How many meetings can I add?"
    ],
-   "why": "Slide 3.1."
+   "why": "Slide 3.1.",
+   "level": 1
   },
   {
    "id": "pe2-060",
@@ -2401,7 +2460,8 @@
     "To impress your manager",
     "To fill a form"
    ],
-   "why": "Tip: do the audit honestly."
+   "why": "Tip: do the audit honestly.",
+   "level": 1
   },
   {
    "id": "pe2-061",
@@ -2413,7 +2473,8 @@
     "Working without breaks",
     "Making a long to-do list"
    ],
-   "why": "Knowledge check M3 Q1."
+   "why": "Knowledge check M3 Q1.",
+   "level": 1
   },
   {
    "id": "pe2-062",
@@ -2425,7 +2486,8 @@
     "Doubles your salary",
     "Removes the need to plan"
    ],
-   "why": "Slide 3.2."
+   "why": "Slide 3.2.",
+   "level": 1
   },
   {
    "id": "pe2-063",
@@ -2437,7 +2499,8 @@
     "About 50%",
     "None"
    ],
-   "why": "Weekly planning step 4."
+   "why": "Weekly planning step 4.",
+   "level": 1
   },
   {
    "id": "pe2-064",
@@ -2449,7 +2512,8 @@
     "Last hour of the day",
     "Free time after email"
    ],
-   "why": "Weekly planning step 3."
+   "why": "Weekly planning step 3.",
+   "level": 1
   },
   {
    "id": "pe2-065",
@@ -2461,7 +2525,8 @@
     "Whenever time is left",
     "After email"
    ],
-   "why": "Knowledge check M3 Q4."
+   "why": "Knowledge check M3 Q4.",
+   "level": 1
   },
   {
    "id": "pe2-066",
@@ -2473,7 +2538,8 @@
     "16:00 to 17:00",
     "20:00 to 22:00"
    ],
-   "why": "Module 3 worked example."
+   "why": "Module 3 worked example.",
+   "level": 2
   },
   {
    "id": "pe2-067",
@@ -2485,7 +2551,8 @@
     "08:30 only",
     "Never"
    ],
-   "why": "Module 3 worked example."
+   "why": "Module 3 worked example.",
+   "level": 1
   },
   {
    "id": "pe2-068",
@@ -2497,7 +2564,8 @@
     "Random breaks",
     "Email every five minutes"
    ],
-   "why": "Longer break after four rounds."
+   "why": "Longer break after four rounds.",
+   "level": 1
   },
   {
    "id": "pe2-069",
@@ -2509,7 +2577,8 @@
     "Ten",
     "Twenty"
    ],
-   "why": "Slide 3.3."
+   "why": "Slide 3.3.",
+   "level": 1
   },
   {
    "id": "pe2-070",
@@ -2521,7 +2590,8 @@
     "Clearing tiny tasks",
     "Long meetings"
    ],
-   "why": "Focus techniques table."
+   "why": "Focus techniques table.",
+   "level": 2
   },
   {
    "id": "pe2-071",
@@ -2533,7 +2603,8 @@
     "8 hours",
     "2 minutes"
    ],
-   "why": "Focus techniques table."
+   "why": "Focus techniques table.",
+   "level": 1
   },
   {
    "id": "pe2-072",
@@ -2545,7 +2616,8 @@
     "Answering calls",
     "Procrastination"
    ],
-   "why": "Focus techniques table."
+   "why": "Focus techniques table.",
+   "level": 2
   },
   {
    "id": "pe2-073",
@@ -2557,7 +2629,8 @@
     "Reply to email within two minutes",
     "Speak for only two minutes"
    ],
-   "why": "Best for clearing small tasks."
+   "why": "Best for clearing small tasks.",
+   "level": 1
   },
   {
    "id": "pe2-074",
@@ -2569,7 +2642,8 @@
     "Take a long lunch",
     "Delegate everything"
    ],
-   "why": "Best for procrastination."
+   "why": "Best for procrastination.",
+   "level": 1
   },
   {
    "id": "pe2-075",
@@ -2581,7 +2655,8 @@
     "A key productivity skill",
     "Deep work"
    ],
-   "why": "Key idea on slide 3.3."
+   "why": "Key idea on slide 3.3.",
+   "level": 1
   },
   {
    "id": "pe2-076",
@@ -2593,7 +2668,8 @@
     "It is only harmful for managers",
     "It is not harmful"
    ],
-   "why": "Knowledge check M3 Q3."
+   "why": "Knowledge check M3 Q3.",
+   "level": 1
   },
   {
    "id": "pe2-077",
@@ -2605,7 +2681,8 @@
     "Reply within one minute",
     "Never read it"
    ],
-   "why": "Slide 3.4."
+   "why": "Slide 3.4.",
+   "level": 1
   },
   {
    "id": "pe2-078",
@@ -2617,7 +2694,8 @@
     "No subject line",
     "Copying everyone"
    ],
-   "why": "Slide 3.4."
+   "why": "Slide 3.4.",
+   "level": 1
   },
   {
    "id": "pe2-079",
@@ -2629,7 +2707,8 @@
     "Reduces interruptions",
     "Is required by the course"
    ],
-   "why": "Warning on slide 3.4."
+   "why": "Warning on slide 3.4.",
+   "level": 1
   },
   {
    "id": "pe2-080",
@@ -2641,7 +2720,8 @@
     "Attended twice",
     "Recorded"
    ],
-   "why": "Slide 3.4."
+   "why": "Slide 3.4.",
+   "level": 1
   },
   {
    "id": "pe2-081",
@@ -2653,7 +2733,8 @@
     "A goal for next year",
     "A rule set by a manager"
    ],
-   "why": "Slide 4.1."
+   "why": "Slide 4.1.",
+   "level": 1
   },
   {
    "id": "pe2-082",
@@ -2665,7 +2746,8 @@
     "Think, feel, do",
     "Start, middle, end"
    ],
-   "why": "Knowledge check M4 Q1."
+   "why": "Knowledge check M4 Q1.",
+   "level": 1
   },
   {
    "id": "pe2-083",
@@ -2677,7 +2759,8 @@
     "The benefit you feel",
     "The deadline"
    ],
-   "why": "Habit loop table."
+   "why": "Habit loop table.",
+   "level": 1
   },
   {
    "id": "pe2-084",
@@ -2689,7 +2772,8 @@
     "Reward",
     "Value"
    ],
-   "why": "Habit loop table."
+   "why": "Habit loop table.",
+   "level": 1
   },
   {
    "id": "pe2-085",
@@ -2701,7 +2785,8 @@
     "Routine",
     "Blind spot"
    ],
-   "why": "Habit loop table."
+   "why": "Habit loop table.",
+   "level": 1
   },
   {
    "id": "pe2-086",
@@ -2713,7 +2798,8 @@
     "Rewards",
     "Small routines"
    ],
-   "why": "You need a clear cue, a small routine and an immediate reward."
+   "why": "You need a clear cue, a small routine and an immediate reward.",
+   "level": 2
   },
   {
    "id": "pe2-087",
@@ -2725,7 +2811,8 @@
     "A whole day",
     "A big change at once"
    ],
-   "why": "Start tiny."
+   "why": "Start tiny.",
+   "level": 1
   },
   {
    "id": "pe2-088",
@@ -2737,7 +2824,8 @@
     "Deep work",
     "Reframing"
    ],
-   "why": "Slide 4.2."
+   "why": "Slide 4.2.",
+   "level": 2
   },
   {
    "id": "pe2-089",
@@ -2749,7 +2837,8 @@
     "Before bed, I will worry",
     "When my boss asks, I will act"
    ],
-   "why": "Tip on slide 4.2."
+   "why": "Tip on slide 4.2.",
+   "level": 1
   },
   {
    "id": "pe2-090",
@@ -2761,7 +2850,8 @@
     "Miss on weekends only",
     "Track once a year"
    ],
-   "why": "Celebrate small wins; do not miss twice in a row."
+   "why": "Celebrate small wins; do not miss twice in a row.",
+   "level": 1
   },
   {
    "id": "pe2-091",
@@ -2773,7 +2863,8 @@
     "Wait for motivation",
     "Rely on willpower"
    ],
-   "why": "Knowledge check M4 Q2."
+   "why": "Knowledge check M4 Q2.",
+   "level": 1
   },
   {
    "id": "pe2-092",
@@ -2785,7 +2876,8 @@
     "Ignore it",
     "Do it more"
    ],
-   "why": "Knowledge check M4 Q3."
+   "why": "Knowledge check M4 Q3.",
+   "level": 1
   },
   {
    "id": "pe2-093",
@@ -2797,7 +2889,8 @@
     "Deep work",
     "Time auditing"
    ],
-   "why": "Slide 4.3."
+   "why": "Slide 4.3.",
+   "level": 1
   },
   {
    "id": "pe2-094",
@@ -2809,7 +2902,8 @@
     "Ignore",
     "Hide"
    ],
-   "why": "Add friction to the bad habit; remove friction from the good one."
+   "why": "Add friction to the bad habit; remove friction from the good one.",
+   "level": 2
   },
   {
    "id": "pe2-095",
@@ -2821,7 +2915,8 @@
     "Wait for motivation",
     "Punish yourself for slips"
    ],
-   "why": "Warning on slide 4.3."
+   "why": "Warning on slide 4.3.",
+   "level": 2
   },
   {
    "id": "pe2-096",
@@ -2833,7 +2928,8 @@
     "Emotional",
     "Purpose"
    ],
-   "why": "The four: physical, mental, emotional, purpose."
+   "why": "The four: physical, mental, emotional, purpose.",
+   "level": 3
   },
   {
    "id": "pe2-097",
@@ -2845,7 +2941,8 @@
     "Emotional",
     "Purpose"
    ],
-   "why": "Energy table."
+   "why": "Energy table.",
+   "level": 2
   },
   {
    "id": "pe2-098",
@@ -2857,7 +2954,8 @@
     "Mental",
     "Emotional"
    ],
-   "why": "Energy table."
+   "why": "Energy table.",
+   "level": 2
   },
   {
    "id": "pe2-099",
@@ -2869,7 +2967,8 @@
     "Purpose",
     "Mental"
    ],
-   "why": "Energy table."
+   "why": "Energy table.",
+   "level": 1
   },
   {
    "id": "pe2-100",
@@ -2881,7 +2980,8 @@
     "Before lunch",
     "Midnight"
    ],
-   "why": "Module 4 worked example."
+   "why": "Module 4 worked example.",
+   "level": 2
   },
   {
    "id": "pe2-101",
@@ -2893,7 +2993,8 @@
     "Avoiding rest",
     "Drinking more coffee"
    ],
-   "why": "Knowledge check M4 Q4."
+   "why": "Knowledge check M4 Q4.",
+   "level": 1
   },
   {
    "id": "pe2-102",
@@ -2905,7 +3006,8 @@
     "Take notes",
     "Fall asleep"
    ],
-   "why": "Slide 5.1."
+   "why": "Slide 5.1.",
+   "level": 1
   },
   {
    "id": "pe2-103",
@@ -2917,7 +3019,8 @@
     "Interrupting to help",
     "Giving advice at once"
    ],
-   "why": "Knowledge check M5 Q1."
+   "why": "Knowledge check M5 Q1.",
+   "level": 1
   },
   {
    "id": "pe2-104",
@@ -2929,7 +3032,8 @@
     "Aggressive communication",
     "Eat the frog"
    ],
-   "why": "Slide 5.1."
+   "why": "Slide 5.1.",
+   "level": 1
   },
   {
    "id": "pe2-105",
@@ -2941,7 +3045,8 @@
     "Is it done?",
     "Are you okay, yes or no?"
    ],
-   "why": "Open questions cannot be answered yes/no."
+   "why": "Open questions cannot be answered yes/no.",
+   "level": 1
   },
   {
    "id": "pe2-106",
@@ -2953,7 +3058,8 @@
     "30%",
     "100%"
    ],
-   "why": "Listen 70%, speak 30%."
+   "why": "Listen 70%, speak 30%.",
+   "level": 2
   },
   {
    "id": "pe2-107",
@@ -2965,7 +3071,8 @@
     "Only the speaker's mistakes",
     "Only your phone"
    ],
-   "why": "Slide 5.1."
+   "why": "Slide 5.1.",
+   "level": 1
   },
   {
    "id": "pe2-108",
@@ -2977,7 +3084,8 @@
     "Assertive",
     "Active"
    ],
-   "why": "Result: resentment, needs unmet."
+   "why": "Result: resentment, needs unmet.",
+   "level": 1
   },
   {
    "id": "pe2-109",
@@ -2989,7 +3097,8 @@
     "Assertive",
     "Reflective"
    ],
-   "why": "Result: fear, damaged relationships."
+   "why": "Result: fear, damaged relationships.",
+   "level": 2
   },
   {
    "id": "pe2-110",
@@ -3001,7 +3110,8 @@
     "Fear",
     "Silence"
    ],
-   "why": "Communication styles table."
+   "why": "Communication styles table.",
+   "level": 1
   },
   {
    "id": "pe2-111",
@@ -3013,7 +3123,8 @@
     "Blaming",
     "Sarcasm"
    ],
-   "why": "Knowledge check M5 Q2."
+   "why": "Knowledge check M5 Q2.",
+   "level": 1
   },
   {
    "id": "pe2-112",
@@ -3025,7 +3136,8 @@
     "Aggressive",
     "Avoidant"
    ],
-   "why": "Module 5 worked example."
+   "why": "Module 5 worked example.",
+   "level": 2
   },
   {
    "id": "pe2-113",
@@ -3037,7 +3149,8 @@
     "Speak, Block, Insist",
     "Start, Build, Improve"
    ],
-   "why": "Knowledge check M5 Q3."
+   "why": "Knowledge check M5 Q3.",
+   "level": 1
   },
   {
    "id": "pe2-114",
@@ -3049,7 +3162,8 @@
     "Behaviour",
     "Intent"
    ],
-   "why": "SBI example table."
+   "why": "SBI example table.",
+   "level": 1
   },
   {
    "id": "pe2-115",
@@ -3061,7 +3175,8 @@
     "Impact",
     "Belief"
    ],
-   "why": "SBI example table."
+   "why": "SBI example table.",
+   "level": 1
   },
   {
    "id": "pe2-116",
@@ -3073,7 +3188,8 @@
     "Rumours",
     "Old mistakes from years ago"
    ],
-   "why": "Give feedback soon, in private, about behaviour."
+   "why": "Give feedback soon, in private, about behaviour.",
+   "level": 1
   },
   {
    "id": "pe2-117",
@@ -3085,7 +3201,8 @@
     "On social media",
     "By anonymous note"
    ],
-   "why": "Slide 5.3 (cont.)."
+   "why": "Slide 5.3 (cont.).",
+   "level": 1
   },
   {
    "id": "pe2-118",
@@ -3097,7 +3214,8 @@
     "Ignore it",
     "Defend yourself"
    ],
-   "why": "Decide afterwards what to act on."
+   "why": "Decide afterwards what to act on.",
+   "level": 1
   },
   {
    "id": "pe2-119",
@@ -3109,7 +3227,8 @@
     "Criticism to avoid",
     "Only for poor performers"
    ],
-   "why": "People who seek feedback improve faster."
+   "why": "People who seek feedback improve faster.",
+   "level": 1
   },
   {
    "id": "pe2-120",
@@ -3121,7 +3240,8 @@
     "Positions only",
     "Avoiding the person"
    ],
-   "why": "Knowledge check M5 Q4."
+   "why": "Knowledge check M5 Q4.",
+   "level": 1
   },
   {
    "id": "pe2-121",
@@ -3133,7 +3253,8 @@
     "Avoid the issue",
     "Win at all costs"
    ],
-   "why": "Slide 5.4."
+   "why": "Slide 5.4.",
+   "level": 1
   },
   {
    "id": "pe2-122",
@@ -3145,7 +3266,8 @@
     "Silence",
     "A complaint to HR"
    ],
-   "why": "Slide 5.4."
+   "why": "Slide 5.4.",
+   "level": 1
   },
   {
    "id": "pe2-123",
@@ -3157,7 +3279,8 @@
     "Is always best",
     "Improves trust"
    ],
-   "why": "Warning on slide 5.4."
+   "why": "Warning on slide 5.4.",
+   "level": 1
   },
   {
    "id": "pe2-124",
@@ -3169,7 +3292,8 @@
     "Judge, jury, witness",
     "Leader, follower, coach"
    ],
-   "why": "Rotate after 8 minutes."
+   "why": "Rotate after 8 minutes.",
+   "level": 1
   },
   {
    "id": "pe2-125",
@@ -3181,7 +3305,8 @@
     "Is never felt",
     "Must be avoided completely"
    ],
-   "why": "Too much, for too long, harms health."
+   "why": "Too much, for too long, harms health.",
+   "level": 1
   },
   {
    "id": "pe2-126",
@@ -3193,7 +3318,8 @@
     "Irritability",
     "Procrastination"
    ],
-   "why": "Body: headaches, tiredness, poor sleep, tension."
+   "why": "Body: headaches, tiredness, poor sleep, tension.",
+   "level": 1
   },
   {
    "id": "pe2-127",
@@ -3205,7 +3331,8 @@
     "Thoughts",
     "Feelings"
    ],
-   "why": "Stress signals table."
+   "why": "Stress signals table.",
+   "level": 2
   },
   {
    "id": "pe2-128",
@@ -3217,7 +3344,8 @@
     "Feelings",
     "Behaviour"
    ],
-   "why": "Stress signals table."
+   "why": "Stress signals table.",
+   "level": 2
   },
   {
    "id": "pe2-129",
@@ -3229,7 +3357,8 @@
     "Ignore the feeling",
     "Blame others"
    ],
-   "why": "Knowledge check M6 Q1."
+   "why": "Knowledge check M6 Q1.",
+   "level": 1
   },
   {
    "id": "pe2-130",
@@ -3241,7 +3370,8 @@
     "Hold your breath for a minute",
     "Breathe fast for five minutes"
    ],
-   "why": "Slide 6.2."
+   "why": "Slide 6.2.",
+   "level": 1
   },
   {
    "id": "pe2-131",
@@ -3253,7 +3383,8 @@
     "To list other people's mistakes",
     "Only on weekends"
    ],
-   "why": "Tip on slide 6.2."
+   "why": "Tip on slide 6.2.",
+   "level": 1
   },
   {
    "id": "pe2-132",
@@ -3265,7 +3396,8 @@
     "Avoiding all problems",
     "Working without rest"
    ],
-   "why": "Slide 6.3."
+   "why": "Slide 6.3.",
+   "level": 1
   },
   {
    "id": "pe2-133",
@@ -3277,7 +3409,8 @@
     "Only by managers",
     "Only after retirement"
    ],
-   "why": "Slide 6.3: it can be developed."
+   "why": "Slide 6.3: it can be developed.",
+   "level": 1
   },
   {
    "id": "pe2-134",
@@ -3289,7 +3422,8 @@
     "Avoiding the problem",
     "Changing jobs"
    ],
-   "why": "Knowledge check M6 Q2."
+   "why": "Knowledge check M6 Q2.",
+   "level": 1
   },
   {
    "id": "pe2-135",
@@ -3301,7 +3435,8 @@
     "Someone else caused this",
     "I should quit"
    ],
-   "why": "Reframing table."
+   "why": "Reframing table.",
+   "level": 1
   },
   {
    "id": "pe2-136",
@@ -3313,7 +3448,8 @@
     "Perfection is the only option",
     "I will blame others"
    ],
-   "why": "Reframing table."
+   "why": "Reframing table.",
+   "level": 1
   },
   {
    "id": "pe2-137",
@@ -3325,7 +3461,8 @@
     "...control everyone",
     "...ignore setbacks"
    ],
-   "why": "Key idea on slide 6.3."
+   "why": "Key idea on slide 6.3.",
+   "level": 1
   },
   {
    "id": "pe2-138",
@@ -3337,7 +3474,8 @@
     "Waiting for training",
     "Reading only"
    ],
-   "why": "Small regular sessions beat long rare ones."
+   "why": "Small regular sessions beat long rare ones.",
+   "level": 1
   },
   {
    "id": "pe2-139",
@@ -3349,7 +3487,8 @@
     "Others",
     "Books only"
    ],
-   "why": "70 doing, 20 others, 10 courses."
+   "why": "70 doing, 20 others, 10 courses.",
+   "level": 2
   },
   {
    "id": "pe2-140",
@@ -3361,7 +3500,8 @@
     "Others",
     "Sleeping"
    ],
-   "why": "A little from courses."
+   "why": "A little from courses.",
+   "level": 2
   },
   {
    "id": "pe2-141",
@@ -3373,7 +3513,8 @@
     "Waiting for training",
     "Reading only"
    ],
-   "why": "Knowledge check M6 Q3."
+   "why": "Knowledge check M6 Q3.",
+   "level": 2
   },
   {
    "id": "pe2-142",
@@ -3385,7 +3526,8 @@
     "Hide it",
     "Work harder"
    ],
-   "why": "Knowledge check M6 Q4."
+   "why": "Knowledge check M6 Q4.",
+   "level": 1
   },
   {
    "id": "pe2-143",
@@ -3397,7 +3539,8 @@
     "Every five years",
     "Only when sick"
    ],
-   "why": "Review it monthly."
+   "why": "Review it monthly.",
+   "level": 2
   },
   {
    "id": "pe2-144",
@@ -3409,7 +3552,8 @@
     "Second habit established",
     "Next 90-day plan written"
    ],
-   "why": "30-60-90 table."
+   "why": "30-60-90 table.",
+   "level": 1
   },
   {
    "id": "pe2-145",
@@ -3421,7 +3565,8 @@
     "First milestone completed",
     "One feedback conversation held"
    ],
-   "why": "30-60-90 table."
+   "why": "30-60-90 table.",
+   "level": 1
   },
   {
    "id": "pe2-146",
@@ -3433,7 +3578,8 @@
     "Relationships",
     "Resilience"
    ],
-   "why": "Plan sections table."
+   "why": "Plan sections table.",
+   "level": 2
   },
   {
    "id": "pe2-147",
@@ -3445,7 +3591,8 @@
     "The central point",
     "A quiz"
    ],
-   "why": "How to read this material."
+   "why": "How to read this material.",
+   "level": 1
   },
   {
    "id": "pe2-148",
@@ -3457,7 +3604,8 @@
     "The answer key",
     "A long theory"
    ],
-   "why": "How to read this material."
+   "why": "How to read this material.",
+   "level": 1
   },
   {
    "id": "pe2-149",
@@ -3469,7 +3617,8 @@
     "Assertive",
     "Resilient"
    ],
-   "why": "Efficient vs effective table."
+   "why": "Efficient vs effective table.",
+   "level": 1
   },
   {
    "id": "pe2-150",
@@ -3481,7 +3630,8 @@
     "Passive",
     "Busy"
    ],
-   "why": "Efficient vs effective table."
+   "why": "Efficient vs effective table.",
+   "level": 1
   },
   {
    "id": "pe2-151",
@@ -3493,7 +3643,8 @@
     "Has a deadline",
     "Is planned"
    ],
-   "why": "Slide 1.2."
+   "why": "Slide 1.2.",
+   "level": 1
   },
   {
    "id": "pe2-152",
@@ -3505,7 +3656,8 @@
     "Excel",
     "Salary scale"
    ],
-   "why": "Integrity, growth, family, service, security, creativity."
+   "why": "Integrity, growth, family, service, security, creativity.",
+   "level": 1
   },
   {
    "id": "pe2-153",
@@ -3517,7 +3669,8 @@
     "Who is your sponsor?",
     "What is your SPI?"
    ],
-   "why": "Slide 1.2."
+   "why": "Slide 1.2.",
+   "level": 1
   },
   {
    "id": "pe2-154",
@@ -3529,7 +3682,8 @@
     "Avoid feedback",
     "Copy colleagues"
    ],
-   "why": "Slide 1.4."
+   "why": "Slide 1.4.",
+   "level": 1
   },
   {
    "id": "pe2-155",
@@ -3541,7 +3695,8 @@
     "In a locked drawer",
     "Only in your head"
    ],
-   "why": "Slide 1.4."
+   "why": "Slide 1.4.",
+   "level": 1
   },
   {
    "id": "pe2-156",
@@ -3553,7 +3708,8 @@
     "Use SBI",
     "Eat the frog"
    ],
-   "why": "Module 1 takeaways."
+   "why": "Module 1 takeaways.",
+   "level": 1
   },
   {
    "id": "pe2-157",
@@ -3565,7 +3721,8 @@
     "Strategic",
     "Smart"
    ],
-   "why": "Clear and precise."
+   "why": "Clear and precise.",
+   "level": 1
   },
   {
    "id": "pe2-158",
@@ -3577,7 +3734,8 @@
     "Specific",
     "Time-bound"
    ],
-   "why": "SMART table."
+   "why": "SMART table.",
+   "level": 2
   },
   {
    "id": "pe2-159",
@@ -3589,7 +3747,8 @@
     "Achievable",
     "Specific"
    ],
-   "why": "SMART table."
+   "why": "SMART table.",
+   "level": 1
   },
   {
    "id": "pe2-160",
@@ -3601,7 +3760,8 @@
     "A new vision",
     "Your salary"
    ],
-   "why": "Slide 2.2."
+   "why": "Slide 2.2.",
+   "level": 1
   },
   {
    "id": "pe2-161",
@@ -3613,7 +3773,8 @@
     "Never",
     "Every five years"
    ],
-   "why": "Review progress weekly and adjust."
+   "why": "Review progress weekly and adjust.",
+   "level": 1
   },
   {
    "id": "pe2-162",
@@ -3625,7 +3786,8 @@
     "Planning",
     "Learning"
    ],
-   "why": "Slide 2.3."
+   "why": "Slide 2.3.",
+   "level": 1
   },
   {
    "id": "pe2-163",
@@ -3637,7 +3799,8 @@
     "Quadrant 3",
     "Quadrant 4"
    ],
-   "why": "Planning, learning, relationships, prevention."
+   "why": "Planning, learning, relationships, prevention.",
+   "level": 1
   },
   {
    "id": "pe2-164",
@@ -3649,7 +3812,8 @@
     "Ten",
     "Fifty"
    ],
-   "why": "Activity 2 steps."
+   "why": "Activity 2 steps.",
+   "level": 2
   },
   {
    "id": "pe2-165",
@@ -3661,7 +3825,8 @@
     "Explain the trade-off",
     "Apologise"
    ],
-   "why": "Slide 2.4."
+   "why": "Slide 2.4.",
+   "level": 2
   },
   {
    "id": "pe2-166",
@@ -3673,7 +3838,8 @@
     "Pausing",
     "Over-apologising"
    ],
-   "why": "Slide 2.4."
+   "why": "Slide 2.4.",
+   "level": 2
   },
   {
    "id": "pe2-167",
@@ -3685,7 +3851,8 @@
     "Breathe 4 in, 6 out",
     "Do a time audit"
    ],
-   "why": "Module 2 takeaways."
+   "why": "Module 2 takeaways.",
+   "level": 1
   },
   {
    "id": "pe2-168",
@@ -3697,7 +3864,8 @@
     "Salary",
     "Vision"
    ],
-   "why": "Tags: important work, meetings, email, admin, breaks, interruptions."
+   "why": "Tags: important work, meetings, email, admin, breaks, interruptions.",
+   "level": 1
   },
   {
    "id": "pe2-169",
@@ -3709,7 +3877,8 @@
     "Check email",
     "Block breaks"
    ],
-   "why": "Weekly planning steps."
+   "why": "Weekly planning steps.",
+   "level": 1
   },
   {
    "id": "pe2-170",
@@ -3721,7 +3890,8 @@
     "Add buffer",
     "Eat the frog"
    ],
-   "why": "Weekly planning steps."
+   "why": "Weekly planning steps.",
+   "level": 1
   },
   {
    "id": "pe2-171",
@@ -3733,7 +3903,8 @@
     "Deep work",
     "Batching"
    ],
-   "why": "Focus techniques table."
+   "why": "Focus techniques table.",
+   "level": 2
   },
   {
    "id": "pe2-172",
@@ -3745,7 +3916,8 @@
     "Pomodoro",
     "Eat the frog"
    ],
-   "why": "Focus techniques table."
+   "why": "Focus techniques table.",
+   "level": 2
   },
   {
    "id": "pe2-173",
@@ -3757,7 +3929,8 @@
     "Instant replies",
     "More notifications"
    ],
-   "why": "Slide 3.4."
+   "why": "Slide 3.4.",
+   "level": 2
   },
   {
    "id": "pe2-174",
@@ -3769,7 +3942,8 @@
     "Ten",
     "One per hour"
    ],
-   "why": "Activity 3 steps."
+   "why": "Activity 3 steps.",
+   "level": 1
   },
   {
    "id": "pe2-175",
@@ -3781,7 +3955,8 @@
     "Use SBI",
     "Reframe setbacks"
    ],
-   "why": "Module 3 takeaways."
+   "why": "Module 3 takeaways.",
+   "level": 1
   },
   {
    "id": "pe2-176",
@@ -3793,7 +3968,8 @@
     "Reward",
     "Vision"
    ],
-   "why": "Habit loop table."
+   "why": "Habit loop table.",
+   "level": 1
   },
   {
    "id": "pe2-177",
@@ -3805,7 +3981,8 @@
     "Removing the reward",
     "Increasing willpower"
    ],
-   "why": "Slide 4.2."
+   "why": "Slide 4.2.",
+   "level": 1
   },
   {
    "id": "pe2-178",
@@ -3817,7 +3994,8 @@
     "Never",
     "Only when you miss"
    ],
-   "why": "Slide 4.2."
+   "why": "Slide 4.2.",
+   "level": 1
   },
   {
    "id": "pe2-179",
@@ -3829,7 +4007,8 @@
     "Builds a new habit",
     "Is deep work"
    ],
-   "why": "Slide 4.3."
+   "why": "Slide 4.3.",
+   "level": 1
   },
   {
    "id": "pe2-180",
@@ -3841,7 +4020,8 @@
     "A punishment",
     "More cues"
    ],
-   "why": "Slide 4.3."
+   "why": "Slide 4.3.",
+   "level": 1
   },
   {
    "id": "pe2-181",
@@ -3853,7 +4033,8 @@
     "Skipping meals",
     "More notifications"
    ],
-   "why": "Energy table."
+   "why": "Energy table.",
+   "level": 1
   },
   {
    "id": "pe2-182",
@@ -3865,7 +4046,8 @@
     "Batch email",
     "Write SMART goals"
    ],
-   "why": "Module 4 takeaways."
+   "why": "Module 4 takeaways.",
+   "level": 1
   },
   {
    "id": "pe2-183",
@@ -3877,7 +4059,8 @@
     "Checking your phone",
     "Giving advice"
    ],
-   "why": "Slide 5.1."
+   "why": "Slide 5.1.",
+   "level": 1
   },
   {
    "id": "pe2-184",
@@ -3889,7 +4072,8 @@
     "Fear in others",
     "Better outcomes"
    ],
-   "why": "Styles table."
+   "why": "Styles table.",
+   "level": 1
   },
   {
    "id": "pe2-185",
@@ -3901,7 +4085,8 @@
     "Resentment only in yourself",
     "Better outcomes"
    ],
-   "why": "Styles table."
+   "why": "Styles table.",
+   "level": 1
   },
   {
    "id": "pe2-186",
@@ -3913,7 +4098,8 @@
     "Impact",
     "Belief"
    ],
-   "why": "SBI example."
+   "why": "SBI example.",
+   "level": 1
   },
   {
    "id": "pe2-187",
@@ -3925,7 +4111,8 @@
     "Reject it",
     "Argue"
    ],
-   "why": "Slide 5.3."
+   "why": "Slide 5.3.",
+   "level": 1
   },
   {
    "id": "pe2-188",
@@ -3937,7 +4124,8 @@
     "Leave forever",
     "Win quickly"
    ],
-   "why": "Slide 5.4."
+   "why": "Slide 5.4.",
+   "level": 1
   },
   {
    "id": "pe2-189",
@@ -3949,7 +4137,8 @@
     "Ask open questions",
     "Listen"
    ],
-   "why": "Listener paraphrases and asks two open questions without advice."
+   "why": "Listener paraphrases and asks two open questions without advice.",
+   "level": 3
   },
   {
    "id": "pe2-190",
@@ -3961,7 +4150,8 @@
     "Batch email",
     "Learn 20 minutes a day"
    ],
-   "why": "Module 5 takeaways."
+   "why": "Module 5 takeaways.",
+   "level": 1
   },
   {
    "id": "pe2-191",
@@ -3973,7 +4163,8 @@
     "Nothing",
     "Only your computer"
    ],
-   "why": "Slide 6.1."
+   "why": "Slide 6.1.",
+   "level": 1
   },
   {
    "id": "pe2-192",
@@ -3985,7 +4176,8 @@
     "Behaviour",
     "Thoughts"
    ],
-   "why": "Stress signals table."
+   "why": "Stress signals table.",
+   "level": 1
   },
   {
    "id": "pe2-193",
@@ -3997,7 +4189,8 @@
     "Body",
     "Thoughts"
    ],
-   "why": "Stress signals table."
+   "why": "Stress signals table.",
+   "level": 1
   },
   {
    "id": "pe2-194",
@@ -4009,7 +4202,8 @@
     "Connect",
     "Breathe"
    ],
-   "why": "Stress techniques."
+   "why": "Stress techniques.",
+   "level": 1
   },
   {
    "id": "pe2-195",
@@ -4021,7 +4215,8 @@
     "Move",
     "Breathe"
    ],
-   "why": "Stress techniques."
+   "why": "Stress techniques.",
+   "level": 1
   },
   {
    "id": "pe2-196",
@@ -4033,7 +4228,8 @@
     "It was someone else's fault",
     "Nothing happened"
    ],
-   "why": "Reframing table."
+   "why": "Reframing table.",
+   "level": 1
   },
   {
    "id": "pe2-197",
@@ -4045,7 +4241,8 @@
     "Courses",
     "Sleep"
    ],
-   "why": "70 doing, 20 others, 10 courses."
+   "why": "70 doing, 20 others, 10 courses.",
+   "level": 2
   },
   {
    "id": "pe2-198",
@@ -4057,7 +4254,8 @@
     "Stop practising",
     "Only read"
    ],
-   "why": "Slide 6.4."
+   "why": "Slide 6.4.",
+   "level": 1
   },
   {
    "id": "pe2-199",
@@ -4069,7 +4267,8 @@
     "Next 90-day plan written",
     "Vision written"
    ],
-   "why": "30-60-90 table."
+   "why": "30-60-90 table.",
+   "level": 1
   },
   {
    "id": "pe2-200",
@@ -4081,7 +4280,567 @@
     "Habits",
     "Resilience"
    ],
-   "why": "Plan sections table."
+   "why": "Plan sections table.",
+   "level": 2
+  },
+  {
+   "id": "pe2-h01",
+   "section": "A",
+   "q": "Tunde finishes 40 tasks a week quickly, but none move his main goals forward. He is:",
+   "answer": "Efficient but not effective",
+   "wrong": [
+    "Effective but not efficient",
+    "Both efficient and effective",
+    "Neither, because he is busy"
+   ],
+   "why": "Efficiency is doing things right; effectiveness is doing the right things.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h02",
+   "section": "A",
+   "q": "A manager thinks her instructions are clear, but her team finds them vague. In the Johari Window this sits in:",
+   "answer": "Blind spot",
+   "wrong": [
+    "Open area",
+    "Hidden area",
+    "Unknown area"
+   ],
+   "why": "Known to others, not to you = blind spot.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h03",
+   "section": "A",
+   "q": "You have a fear of public speaking that you have never told colleagues. Which Johari area is this?",
+   "answer": "Hidden",
+   "wrong": [
+    "Blind spot",
+    "Open",
+    "Unknown"
+   ],
+   "why": "Known to you, not to others = hidden.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h04",
+   "section": "A",
+   "q": "Which action moves something from the hidden area into the open area?",
+   "answer": "Sharing it with others (openness)",
+   "wrong": [
+    "Asking others for feedback",
+    "Avoiding the topic",
+    "Working harder"
+   ],
+   "why": "Disclosure shrinks the hidden area. Feedback shrinks the blind spot.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h05",
+   "section": "A",
+   "q": "Which vision statement best meets the course guidance?",
+   "answer": "In three years I lead a small analytics team, coach two juniors and present to clients with confidence.",
+   "wrong": [
+    "I will try to get promoted at some point.",
+    "My manager wants me to become a team lead.",
+    "Make more money next year."
+   ],
+   "why": "Present tense, about three years ahead, personal and linked to values.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h06",
+   "section": "A",
+   "q": "Work feels draining when it ____ and energising when it ____.",
+   "answer": "conflicts with your values; uses your strengths",
+   "wrong": [
+    "uses your strengths; conflicts with your values",
+    "is urgent; is important",
+    "is planned; is unplanned"
+   ],
+   "why": "That is the exact contrast on the strengths and values slide.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h07",
+   "section": "A",
+   "q": "How many sentences should a personal vision have?",
+   "answer": "5 to 8",
+   "wrong": [
+    "1 to 2",
+    "10 to 15",
+    "As many as needed"
+   ],
+   "why": "Write it in 5 to 8 sentences and keep it visible.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h08",
+   "section": "B",
+   "q": "Which goal is SMART?",
+   "answer": "Cut my report turnaround from 5 days to 3 days by 30 June",
+   "wrong": [
+    "Become a better communicator this year",
+    "Improve reports as much as possible",
+    "Work harder on presentations"
+   ],
+   "why": "Specific, measurable (5→3 days) and time-bound (30 June).",
+   "level": 3
+  },
+  {
+   "id": "pe2-h09",
+   "section": "B",
+   "q": "In the goal 'Deliver one 10-minute presentation to the team each month for 6 months', which SMART element does 'each month for 6 months' satisfy?",
+   "answer": "Time-bound",
+   "wrong": [
+    "Specific",
+    "Relevant",
+    "Achievable"
+   ],
+   "why": "It sets the timeframe. '10-minute presentation to the team' makes it specific.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h10",
+   "section": "B",
+   "q": "A colleague has nine active goals. What does the course advise?",
+   "answer": "Limit to about three major goals",
+   "wrong": [
+    "Keep all nine and work longer",
+    "Add milestones to all nine",
+    "Drop goals until only one is left"
+   ],
+   "why": "Too many goals means none gets enough attention; about three.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h11",
+   "section": "B",
+   "q": "Preparing next quarter's training plan has no deadline but builds your skills. Which quadrant?",
+   "answer": "Quadrant 2: schedule it",
+   "wrong": [
+    "Quadrant 1: do now",
+    "Quadrant 3: delegate",
+    "Quadrant 4: eliminate"
+   ],
+   "why": "Important, not urgent = Quadrant 2, where growth happens.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h12",
+   "section": "B",
+   "q": "A colleague asks you to urgently reformat a slide that does not affect your goals. Which quadrant and action?",
+   "answer": "Quadrant 3: delegate or limit",
+   "wrong": [
+    "Quadrant 1: do now",
+    "Quadrant 2: schedule",
+    "Quadrant 4: always ignore"
+   ],
+   "why": "Urgent but not important = delegate or limit.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h13",
+   "section": "B",
+   "q": "A system outage is stopping customer payments right now. Which quadrant?",
+   "answer": "Quadrant 1: do now",
+   "wrong": [
+    "Quadrant 2: schedule",
+    "Quadrant 3: delegate",
+    "Quadrant 4: eliminate"
+   ],
+   "why": "Urgent and important = do now.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h14",
+   "section": "B",
+   "q": "Your manager asks you to take on a new report. Which reply best follows 'saying no well'?",
+   "answer": "I can do it, but the client analysis would slip to Friday. Which matters more?",
+   "wrong": [
+    "Sure, no problem (and stay late all week)",
+    "Sorry, I'm very sorry, I really can't, I'm so sorry",
+    "That's not my job."
+   ],
+   "why": "Explain the trade-off and offer an alternative. Be brief and kind; do not over-apologise.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h15",
+   "section": "B",
+   "q": "What is the right order for turning a goal into action?",
+   "answer": "90-day outcome → milestones → next physical action → calendar → weekly review",
+   "wrong": [
+    "Calendar → outcome → milestones → review",
+    "Milestones → vision → calendar → action",
+    "Weekly review → outcome → action → milestones"
+   ],
+   "why": "Start with the outcome, break into 3–5 milestones, then next actions in the calendar.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h16",
+   "section": "C",
+   "q": "Your time audit shows 9 hours a week in meetings without agendas. Which response fits the course?",
+   "answer": "Decline meetings that have no agenda or purpose",
+   "wrong": [
+    "Attend all of them but multitask",
+    "Stop recording your time",
+    "Move the meetings to your peak energy hours"
+   ],
+   "why": "Keep meetings short with a purpose and agenda; decline those without one.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h17",
+   "section": "C",
+   "q": "In weekly time blocking, roughly how much buffer should you add for surprises?",
+   "answer": "About 20%",
+   "wrong": [
+    "None",
+    "About 5%",
+    "About 50%"
+   ],
+   "why": "Add buffer time of about 20%.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h18",
+   "section": "C",
+   "q": "You must write a complex policy paper. Which technique fits best?",
+   "answer": "Deep work: 60 to 120 minutes with no notifications",
+   "wrong": [
+    "The two-minute rule",
+    "Checking email every five minutes",
+    "Pomodoro of 5 minutes on, 25 off"
+   ],
+   "why": "Deep work suits complex thinking and writing.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h19",
+   "section": "C",
+   "q": "You keep avoiding a dull task you need to start. Which technique is suggested?",
+   "answer": "Pomodoro: 25 minutes focus, 5 minutes break",
+   "wrong": [
+    "Deep work for four hours",
+    "Multitasking with email",
+    "Leave it to the end of the day"
+   ],
+   "why": "Pomodoro is best for starting tasks you avoid.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h20",
+   "section": "C",
+   "q": "After four Pomodoro rounds you should:",
+   "answer": "Take a longer break",
+   "wrong": [
+    "Stop for the day",
+    "Skip breaks to keep momentum",
+    "Check all messages"
+   ],
+   "why": "Longer break after four rounds.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h21",
+   "section": "C",
+   "q": "Which statement about multitasking is correct?",
+   "answer": "It is rapid task switching that lowers quality and takes more time",
+   "wrong": [
+    "It doubles output for skilled people",
+    "It is harmful only for managers",
+    "It is the best way to handle email"
+   ],
+   "why": "Multitasking is rapid task switching: lower quality, more time.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h22",
+   "section": "C",
+   "q": "What is a likely side effect of replying to every message instantly?",
+   "answer": "Others learn to expect instant replies",
+   "wrong": [
+    "Fewer emails arrive",
+    "Deep work becomes easier",
+    "Meetings get shorter"
+   ],
+   "why": "Constant responding trains others to expect instant replies.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h23",
+   "section": "C",
+   "q": "In a time audit, activities should be recorded in blocks of:",
+   "answer": "30 minutes for 3 to 5 days",
+   "wrong": [
+    "5 minutes for one day",
+    "2 hours for a month",
+    "One block per day"
+   ],
+   "why": "Record in 30-minute blocks for 3 to 5 days.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h24",
+   "section": "D",
+   "q": "'After I pour my coffee, I will review my priorities.' In the habit loop, pouring coffee is the:",
+   "answer": "Cue",
+   "wrong": [
+    "Routine",
+    "Reward",
+    "Friction"
+   ],
+   "why": "The existing habit acts as the cue (anchor) for the new routine.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h25",
+   "section": "D",
+   "q": "Feeling of control after writing your day plan is which part of the habit loop?",
+   "answer": "Reward",
+   "wrong": [
+    "Cue",
+    "Routine",
+    "Trigger"
+   ],
+   "why": "Reward = the benefit you feel.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h26",
+   "section": "D",
+   "q": "You missed your new habit yesterday. What does the course advise?",
+   "answer": "Do not miss twice in a row",
+   "wrong": [
+    "Start again next month",
+    "Double the habit today as punishment",
+    "Give up; it did not stick"
+   ],
+   "why": "Celebrate small wins; never miss twice.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h27",
+   "section": "D",
+   "q": "You check social media whenever you feel bored at your desk. What is the best first step?",
+   "answer": "Identify the cue and remove or hide it",
+   "wrong": [
+    "Rely on willpower",
+    "Punish yourself",
+    "Check it more to get bored of it"
+   ],
+   "why": "Find the cue, remove it, replace the routine, add friction.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h28",
+   "section": "D",
+   "q": "Putting your phone in another room is an example of:",
+   "answer": "Adding friction to a bad habit",
+   "wrong": [
+    "Removing friction from a bad habit",
+    "Rewarding a good habit",
+    "A cue for a new habit"
+   ],
+   "why": "Add friction to the bad habit; remove friction from the good one.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h29",
+   "section": "D",
+   "q": "Connecting your work to your values and vision renews which energy?",
+   "answer": "Purpose",
+   "wrong": [
+    "Physical",
+    "Mental",
+    "Emotional"
+   ],
+   "why": "Purpose energy comes from linking work to values and vision.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h30",
+   "section": "D",
+   "q": "Your best thinking happens before lunch. How should you plan?",
+   "answer": "Schedule deep work in the morning and move admin to the afternoon dip",
+   "wrong": [
+    "Do email all morning",
+    "Hold meetings in the morning",
+    "Spread deep work across the evening"
+   ],
+   "why": "Match demanding work to peak energy.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h31",
+   "section": "E",
+   "q": "In a difficult conversation, roughly how much should you listen?",
+   "answer": "About 70%",
+   "wrong": [
+    "About 30%",
+    "About 50%",
+    "100%; never speak"
+   ],
+   "why": "Aim to listen for about 70%.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h32",
+   "section": "E",
+   "q": "'So what you are saying is the deadline worries you because of the audit?' is an example of:",
+   "answer": "Paraphrasing",
+   "wrong": [
+    "Interrupting",
+    "Giving advice",
+    "Aggressive communication"
+   ],
+   "why": "Paraphrasing shows understanding.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h33",
+   "section": "E",
+   "q": "'I can finish by Thursday. If you need it Tuesday, we must drop another task.' This style is:",
+   "answer": "Assertive",
+   "wrong": [
+    "Passive",
+    "Aggressive",
+    "Passive-aggressive"
+   ],
+   "why": "Clear, honest and respectful about needs and limits.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h34",
+   "section": "E",
+   "q": "Someone always agrees, then complains later that their needs are ignored. Which style and result?",
+   "answer": "Passive, leading to resentment",
+   "wrong": [
+    "Aggressive, leading to fear",
+    "Assertive, leading to trust",
+    "Passive, leading to trust"
+   ],
+   "why": "Passive avoids saying what you need and leads to resentment.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h35",
+   "section": "E",
+   "q": "In SBI feedback, '...and the client stopped sharing ideas' is the:",
+   "answer": "Impact",
+   "wrong": [
+    "Situation",
+    "Behaviour",
+    "Intent"
+   ],
+   "why": "Impact = the effect of the behaviour.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h36",
+   "section": "E",
+   "q": "Which feedback follows the course guidance?",
+   "answer": "Soon, in private, about the behaviour",
+   "wrong": [
+    "Later, in public, about the personality",
+    "In the annual review only, in writing",
+    "Immediately, in front of the client"
+   ],
+   "why": "Give feedback soon, in private and about behaviour, not personality.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h37",
+   "section": "E",
+   "q": "Two colleagues both want the meeting room. Focusing on 'why' each needs it is focusing on:",
+   "answer": "Interests rather than positions",
+   "wrong": [
+    "Positions rather than interests",
+    "Winning the argument",
+    "Avoiding the conflict"
+   ],
+   "why": "Interests allow options that meet both needs.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h38",
+   "section": "F",
+   "q": "Working longer hours but achieving less is a stress signal in which area?",
+   "answer": "Behaviour",
+   "wrong": [
+    "Body",
+    "Thoughts",
+    "Feelings"
+   ],
+   "why": "Behaviour signals: procrastination, withdrawing, longer hours with less result.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h39",
+   "section": "F",
+   "q": "The breathing technique taught is:",
+   "answer": "In for 4 counts, out for 6, for two minutes",
+   "wrong": [
+    "In for 6, out for 4, for ten minutes",
+    "Hold for 10 seconds",
+    "Fast breathing for one minute"
+   ],
+   "why": "Slow breathing: in 4, out 6, for two minutes.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h40",
+   "section": "F",
+   "q": "'This is a disaster' reframed according to the course becomes:",
+   "answer": "This is difficult. What is the next small step?",
+   "wrong": [
+    "This is fine, nothing happened.",
+    "Someone else caused this.",
+    "I must be perfect next time."
+   ],
+   "why": "Reframing chooses a more useful interpretation, not pretending.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h41",
+   "section": "F",
+   "q": "Under the 70-20-10 idea, where does most learning come from?",
+   "answer": "Doing the work",
+   "wrong": [
+    "Formal courses",
+    "Reading books",
+    "Others' opinions only"
+   ],
+   "why": "70% doing, 20% from others, 10% from courses.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h42",
+   "section": "F",
+   "q": "Which learning plan best fits the course?",
+   "answer": "20 minutes a day of practice, applied at work and reviewed monthly",
+   "wrong": [
+    "One long course a year",
+    "Waiting for the company to send you on training",
+    "Reading only, with no practice"
+   ],
+   "why": "Small regular sessions beat a long session once a month.",
+   "level": 3
+  },
+  {
+   "id": "pe2-h43",
+   "section": "F",
+   "q": "What are the 30-day commitments in the Personal Effectiveness Plan?",
+   "answer": "Weekly planning habit in place and first goal milestone completed",
+   "wrong": [
+    "Goals reviewed with manager and next plan written",
+    "Second habit established and one feedback conversation held",
+    "Promotion achieved"
+   ],
+   "why": "30 days: weekly planning + first milestone. 60: second habit + feedback. 90: review + next plan.",
+   "level": 3
   }
  ],
  "keypoints": [

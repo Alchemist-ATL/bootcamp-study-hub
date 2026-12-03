@@ -1,0 +1,1136 @@
+{
+"groups": [
+{
+"title": "Welcome and objectives",
+"from": 1,
+"to": 4,
+"section": null
+},
+{
+"title": "Module 1 · Foundations",
+"from": 5,
+"to": 11,
+"section": "A"
+},
+{
+"title": "Module 1 · Lifecycle, approaches and roles",
+"from": 12,
+"to": 17,
+"section": "B"
+},
+{
+"title": "Module 2 · Initiation",
+"from": 18,
+"to": 25,
+"section": "C"
+},
+{
+"title": "Module 3 · Planning",
+"from": 26,
+"to": 34,
+"section": "D"
+},
+{
+"title": "Module 4 · Execution, monitoring and control",
+"from": 35,
+"to": 41,
+"section": "E"
+},
+{
+"title": "Module 5 · Closure and benefits",
+"from": 42,
+"to": 47,
+"section": "F"
+},
+{
+"title": "Module 6 · Tools and banking guardrails",
+"from": 48,
+"to": 54,
+"section": "F"
+}
+],
+"slides": [
+{
+"n": 1,
+"img": "slides/pm-day2/001.jpg",
+"title": "PROJECT MANAGEMENT",
+"text": []
+},
+{
+"n": 2,
+"img": "slides/pm-day2/002.jpg",
+"title": "WELCOME",
+"text": [
+"How today will work",
+"Learn by doing",
+"Bank scenarios only",
+"No wrong answers",
+"Every module ends with an activity. Roughly 50% of the day is hands-on team work.",
+"All three case studies are drawn from real banking programs (apps, core migration, agency banking).",
+"Half-formed ideas are welcome. The room learns from attempts, not from silence.",
+"Table teams",
+"Phones on silent",
+"Park it",
+"You will work in groups when needed.",
+"NOTE: you will be scored.",
+"We have breaks between the class. Calls and emails can wait until then.",
+"Off-topic but good questions go on the Parking Lot flip chart. We clear it before training ends."
+]
+},
+{
+"n": 3,
+"img": "slides/pm-day2/003.jpg",
+"title": "ICEBREAKER",
+"text": [
+"What I Planned, What Went Wrong",
+"SET-UP",
+"HOW IT RUNS",
+"Everyone needs a pen and the index card on their table.",
+"On your card, write one thing you have planned or organised, and one thing that went wrong with it.",
+"In the class, some persons share both in under a minute (no polishing, the honest version).",
+"DEBRIEF QUESTIONS",
+"The class picks the one \"went wrong\" story that felt most familiar to everyone.",
+"How many of the things people described were actually projects?",
+"What made some stories believable and others not?",
+"Notice how often \"I organised X\" already means you have managed a project.",
+"Facilitator captures every \"thing planned\" on the flip chart which will be reused later.",
+"One volunteer per table shares their table's chosen story with the whole room."
+]
+},
+{
+"n": 4,
+"img": "slides/pm-day2/004.jpg",
+"title": "LEARNING OBJECTIVES",
+"text": [
+"By the end of today, you will be able to:",
+"Define a project",
+"Navigate the lifecycle",
+"Initiate properly",
+"Distinguish project work from routine bank operations, and explain why the difference changes how you manage it.",
+"Describe the five process groups and the key deliverable that closes each one.",
+"Write a business case and a one-page project charter, and map stakeholders on a power/interest grid.",
+"Plan with structure",
+"Execute and control",
+"Close and learn",
+"Build a work breakdown structure, a milestone schedule, a RACI matrix and a risk register.",
+"Run a status meeting, report RAG status, manage change requests and escalate issues correctly.",
+"Complete handover, confirm benefits realisation and run an honest lessons-learned session."
+]
+},
+{
+"n": 5,
+"img": "slides/pm-day2/005.jpg",
+"title": "Module 1",
+"text": [
+"Foundations",
+"What a project actually is, why organizations run so many of them, and who does what."
+]
+},
+{
+"n": 6,
+"img": "slides/pm-day2/006.jpg",
+"title": "DEFINITION",
+"text": [
+"PROJECT",
+"A temporary, organized effort undertaken to create a specific and unique result; such as a product, service, or change."
+]
+},
+{
+"n": 7,
+"img": "slides/pm-day2/007.jpg",
+"title": "DEFINITION",
+"text": [
+"CHARACTERISTICS",
+"Specific objective",
+"Defined beginning and the end",
+"Unique output",
+"Resources",
+"Scope",
+"Constraints",
+"Planning and coordination"
+]
+},
+{
+"n": 8,
+"img": "slides/pm-day2/008.jpg",
+"title": "DEFINITION",
+"text": [
+"OPERATIONS",
+"Ongoing, repetitive activities that an organization performs to keep the business running and deliver its products or services."
+]
+},
+{
+"n": 9,
+"img": "slides/pm-day2/009.jpg",
+"title": "DEFINITION",
+"text": [
+"PROJECT",
+"OPERATIONS",
+"Has a defined start and a defined end",
+"Produces a unique output — something that did not exist before",
+"Funded from a capital or change budget",
+"Staffed by a team pulled together temporarily",
+"Success measured against scope, time, cost and benefit",
+"Ongoing and repetitive — no planned end date",
+"Produces the same output again and again",
+"Funded from the operating budget",
+"Staffed by a permanent team in a fixed structure",
+"Success measured against service levels and efficiency",
+"In a bank: launching a USSD service · migrating the core banking system · opening 40 branches · implementing IFRS 9 reporting · rolling out a new credit scoring engine",
+"In a bank: clearing cheques · onboarding customers at the counter · running month-end close · answering the contact centre · daily reconciliation"
+]
+},
+{
+"n": 10,
+"img": "slides/pm-day2/010.jpg",
+"title": "THE BUSINESS CASE FOR PROJECT MANAGEMENT",
+"text": [
+"Why financial organizations care whether you can do this",
+"Change is constant",
+"The money is real",
+"Regulators are watching",
+"Customers notice",
+"A mid-sized bank typically runs 40–80 concurrent change initiatives: regulatory, digital, cost and risk.",
+"Technology and change spend is often 8–12% of operating cost. Poorly run projects burn it with no benefit.",
+"Deadlines from the central bank are not negotiable. A missed compliance date can mean sanctions or licence conditions.",
+"A botched migration means failed transactions, trending complaints and reputational damage within hours.",
+"~70%",
+"of change initiatives fail to fully deliver their intended benefits",
+"1 in 6",
+"large IT projects overruns cost by more than 100%",
+"≈ 2×",
+"the delivery success rate for organisations with mature PM practice"
+]
+},
+{
+"n": 11,
+"img": "slides/pm-day2/011.jpg",
+"title": "THE CORE TRADE-OFF",
+"text": [
+"The triple constraint — you cannot fix all three",
+"SCOPE",
+"→",
+"Pull one lever, another moves",
+"The sponsor adds two features at no extra cost and no extra time. Something will break — usually quality, usually silently.",
+"Name the fixed constraint early",
+"QUALITY",
+"For a regulatory deadline, time is fixed and scope must flex. For a fixed-price vendor build, cost is fixed. Say which one out loud in the charter.",
+"sits in the middle — it is",
+"what you sacrifice first",
+"Risk and resources are the fourth and fifth",
+"Modern practice adds risk appetite and resource availability. In a bank, the scarce resource is rarely money — it is the three people who understand the core system.",
+"TIME",
+"COST"
+]
+},
+{
+"n": 12,
+"img": "slides/pm-day2/012.jpg",
+"title": "THE LIFECYCLE",
+"text": [
+"Five process groups, five exit deliverables",
+"Initiating",
+"Planning",
+"Executing",
+"Monitoring",
+"& Controlling",
+"Closing",
+"Is this worth doing?",
+"How will we do it?",
+"Do the work",
+"Are we on track?",
+"Hand over and learn",
+"Approved charter",
+"Baselined plan",
+"Deliverables built",
+"Status + change log",
+"Sign-off + lessons",
+"Monitoring and Controlling is not a phase — it runs across all the others",
+"From the day the charter is signed to the day the project closes, you are comparing actuals against the plan and correcting. Trainees often treat it as a reporting chore. It is the job."
+]
+},
+{
+"n": 13,
+"img": "slides/pm-day2/013.jpg",
+"title": "DELIVERY APPROACHES",
+"text": [
+"Waterfall, Agile or Hybrid",
+"(Choose by risk, not by fashion)",
+"Waterfall / Predictive",
+"Agile / Adaptive",
+"Hybrid",
+"Sequential phases, scope fixed up front, heavy documentation, formal change control.",
+"Best for: core banking migration, regulatory reporting builds, branch construction; anywhere requirements are known and the cost of rework is enormous.",
+"Watch out: late discovery of a wrong assumption is very expensive.",
+"Short iterations, working output every 2–4 weeks, requirements evolve, close user involvement.",
+"Best for: mobile and internet banking features, customer journey redesign, internal digital tools; anywhere feedback beats forecasting.",
+"Watch out: without discipline it becomes an excuse for no plan and no budget control.",
+"Plan-driven governance at programme level, iterative delivery inside the workstreams.",
+"Best for: most real bank programmes. The steering committee gets stage gates and a budget; the build team gets sprints.",
+"Watch out: you must be explicit about which decisions are locked and which stay open."
+]
+},
+{
+"n": 14,
+"img": "slides/pm-day2/014.jpg",
+"title": "DEFINITION",
+"text": [
+"Project Governance",
+"The framework of rules, roles, responsibilities, processes, and decision-making structures used to direct, control, and oversee a project."
+]
+},
+{
+"n": 15,
+"img": "slides/pm-day2/015.jpg",
+"title": "WHO DOES WHAT",
+"text": [
+"Project governance in a bank",
+"Steering Committee",
+"Sponsor",
+"Project Manager",
+"Business Analyst",
+"Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly.",
+"One accountable executive who owns the business case and the benefits. If you cannot name your sponsor, you do not have a project.",
+"Plans, coordinates, reports, manages risk and change. Accountable for delivery, rarely has line authority over the team.",
+"Elicits and documents requirements, models processes, supports user acceptance testing.",
+"Product / Process Owner",
+"Technical Lead & Team",
+"Risk & Compliance",
+"PMO",
+"The business voice. Prioritises, signs off requirements, owns the process after go-live.",
+"Builds, configures and tests. In banks, often a mix of internal IT and a vendor team.",
+"Reviews for regulatory, operational and information-security implications. Engage them at initiation, not at UAT.",
+"Sets the standards, maintains the portfolio view, challenges your numbers and collects the reports.",
+"Golden rule: accountability sits with one named person per role. \"The team\" is not accountable for anything."
+]
+},
+{
+"n": 16,
+"img": "slides/pm-day2/016.jpg",
+"title": "ACTIVITY 1",
+"text": [
+"Project or Operation?",
+"SET-UP",
+"HOW IT RUNS",
+"Each table gets an envelope with 12 cards describing bank activities. One flip chart page split into two columns.",
+"Sort all 12 cards into PROJECT or OPERATION.",
+"For any card you argue about, put it on the line between the columns and write why.",
+"DEBRIEF QUESTIONS",
+"Which cards split the room, and what made them ambiguous?",
+"What changes in how you manage something once you call it a project?",
+"Who in the bank decides which label something gets?",
+"Nominate a spokesperson to defend two of your decisions in 30 seconds each.",
+"Facilitator reveals the intended answers — including the three deliberately ambiguous cards.",
+"Score: 1 point per correct card, 2 bonus points for a well-argued disagreement."
+]
+},
+{
+"n": 17,
+"img": "slides/pm-day2/017.jpg",
+"title": "ACTIVITY 1 – CARD SET",
+"text": [
+"The twelve cards (Revealed)",
+"Migrating 2.1m customer records to a new core banking platform",
+"Project",
+"Daily reconciliation of NIBSS instant payment settlement",
+"Operation",
+"Opening 25 new branches across three states this year",
+"Monthly production of the regulatory returns pack",
+"Building a chatbot for the customer contact centre",
+"Processing loan applications at the branch counter",
+"Implementing a new anti-money-laundering screening tool",
+"Restocking ATMs across the Lagos network",
+"Rebranding all signage after a merger",
+"The annual internal audit (contested)",
+"Both — repeated, but scoped and time-boxed each year",
+"Continuous improvement of the account opening journey (contested)",
+"Both — a stream of small projects inside an operation",
+"Responding to a new central bank circular (contested)",
+"Depends — assess as operation, implement as project"
+]
+},
+{
+"n": 18,
+"img": "slides/pm-day2/018.jpg",
+"title": "Module 2",
+"text": [
+"Initiation",
+"Turning a vague idea into a funded, governed project with a named owner."
+]
+},
+{
+"n": 19,
+"img": "slides/pm-day2/019.jpg",
+"title": "The business case answers: should we do this at all?",
+"text": [
+"Problem or opportunity",
+"Options considered",
+"Costs",
+"What is broken or available? State it in numbers: 38% of account openings abandoned at the document upload step.",
+"Always include \"do nothing\". Then at least two real alternatives — build, buy, or partner.",
+"One-off build cost plus the run cost for three years. Licenses, infrastructure, people, training, vendor support.",
+"Benefits",
+"Risks and assumptions",
+"Recommendation",
+"Financial: revenue up, cost down, loss avoided. Non-financial: compliance, risk reduction, customer experience.",
+"What must be true for this to work? Name the assumptions you are least confident about.",
+"A clear ask: approve N___ million, this sponsor, this timeline, these gates.",
+"Common measures you will be asked for: Payback period · Net present value (NPV) · Internal rate of return (IRR) · Cost-to-income impact"
+]
+},
+{
+"n": 20,
+"img": "slides/pm-day2/020.jpg",
+"title": "DEFINITION",
+"text": [
+"PROJECT CHARTER",
+"A formal document that officially authorizes the existence of a project and gives the project manager the authority to use organizational resources to carry out the project."
+]
+},
+{
+"n": 21,
+"img": "slides/pm-day2/021.jpg",
+"title": "The project charter",
+"text": [
+"(One page that authorizes everything)",
+"Project name & sponsor",
+"Who is accountable, in one name",
+"Milestones",
+"Five to eight dated checkpoints, no more",
+"Business need",
+"Two sentences, linked to the business case",
+"Budget",
+"Approved amount and funding source",
+"Objectives (SMART)",
+"Specific, measurable, achievable, relevant, time-bound",
+"Team & governance",
+"PM, core team, steering committee, meeting cadence",
+"Scope — in",
+"What this project will deliver",
+"Assumptions & constraints",
+"What you are taking on trust; what boxes you in",
+"Scope — out",
+"Explicitly what it will not. This line saves you later",
+"High-level risks",
+"The three that could kill it",
+"Key deliverables",
+"The tangible outputs",
+"Success criteria",
+"How we will know, measurably, that it worked",
+"If it does not fit on one page, you have written a plan, not a charter."
+]
+},
+{
+"n": 22,
+"img": "slides/pm-day2/022.jpg",
+"title": "Slide 22",
+"text": []
+},
+{
+"n": 23,
+"img": "slides/pm-day2/023.jpg",
+"title": "Stakeholder mapping — power vs interest",
+"text": [
+"↑ HIGHER POWER",
+"KEEP SATISFIED",
+"MANAGE CLOSELY",
+"→",
+"Map before you plan",
+"High power, low interest",
+"Risk & Compliance, Internal Audit, CFO",
+"High power, high interest",
+"Sponsor, Steering Committee, Head of Ops",
+"Do this in week one. A stakeholder discovered in month four is a change request.",
+"Positions change",
+"Re-map at each stage gate. A supporter who loses a budget fight becomes a blocker.",
+"MONITOR",
+"KEEP INFORMED",
+"Find the quiet veto",
+"Low power, low interest",
+"Other departments, future users",
+"Low power, high interest",
+"Branch staff, contact centre, pilot customers",
+"In banks, Information Security and Compliance can stop a launch on the last day. Put them in \"manage closely\" from the start.",
+"One size does not fit all",
+"The sponsor gets a 10-minute call. The steering committee gets a one-page report. Branch staff get a poster and a WhatsApp broadcast.",
+"HIGHER INTEREST →"
+]
+},
+{
+"n": 24,
+"img": "slides/pm-day2/024.jpg",
+"title": "CASE STUDY A",
+"text": [
+"Project X — relaunching the mobile banking app",
+"A composite scenario. All names and figures are illustrative.",
+"The situation",
+"The proposal",
+"The complications",
+"The bank's mobile app is rated 2.4 stars. 61% of reviews mention failed transfers and slow login. Two competitors launched redesigned apps last quarter. Digital transactions are flat while the market grew 24%.",
+"The Head of Digital wants a full rebuild in nine months, with biometric login, instant account opening and bill payments. Estimated cost: N1.4bn including a vendor front-end team.",
+"The core banking system is already scheduled for an upgrade in month six. The security team has not been consulted. The sponsor is \"the Executive Committee\". There is no named benefit owner.",
+"YOUR TASK — DISCUSS",
+"What is missing before this can be approved as a project? Name three specific gaps.",
+"Who should the sponsor be, and why does \"the Executive Committee\" not work?",
+"Write one SMART objective for this project. Then name what is explicitly out of scope.",
+"Which two stakeholders would you move into \"manage closely\" immediately?"
+]
+},
+{
+"n": 25,
+"img": "slides/pm-day2/025.jpg",
+"title": "ACTIVITY 2",
+"text": [
+"The Charter Sprint",
+"SET-UP",
+"HOW IT RUNS",
+"Each team gets the blank one-page charter template and the Project X brief. Flip chart and markers.",
+"Working from the Case Study A brief, complete every section of the charter.",
+"You must invent reasonable figures where the brief is silent — and mark them as assumptions.",
+"DEBRIEF QUESTIONS",
+"Each team pitches their charter to the \"steering committee\" (the facilitator and one volunteer per table).",
+"Which section was hardest to complete, and what does that tell you?",
+"How many teams wrote a measurable success criterion rather than a vague one?",
+"What happened to your scope when you were forced to name what is out?",
+"The committee asks one hard question per team. Typical: \"what did you leave out of scope and who will be angry about it?\"",
+"Teams score each other on clarity of objective, honesty of assumptions and quality of the out-of-scope line."
+]
+},
+{
+"n": 26,
+"img": "slides/pm-day2/026.jpg",
+"title": "Module 3",
+"text": [
+"Planning",
+"Scope, schedule, cost, people and risk — the five plans that keep you out of trouble."
+]
+},
+{
+"n": 27,
+"img": "slides/pm-day2/027.jpg",
+"title": "SCOPE",
+"text": [
+"The work breakdown structure",
+"(Decompose until you can estimate)",
+"1.0 Mobile App Relaunch",
+"1.1 Discovery",
+"& Design",
+"1.2 Build",
+"1.3 Integration",
+"1.4 Testing",
+"1.5 Launch &",
+"Adoption",
+"User research",
+"Front-end build",
+"Core banking API",
+"Unit testing",
+"Pilot 500 users",
+"Journey maps",
+"API layer",
+"Payment switch",
+"Security testing",
+"App store release",
+"UI design",
+"Biometric module",
+"BVN validation",
+"UAT with branches",
+"Staff training",
+"Design sign-off",
+"Code review",
+"SMS/OTP gateway",
+"Performance test",
+"Comms campaign"
+]
+},
+{
+"n": 28,
+"img": "slides/pm-day2/028.jpg",
+"title": "SCHEDULE",
+"text": [
+"From work packages to a dated plan",
+"M1",
+"M2",
+"M3",
+"M4",
+"M5",
+"M6",
+"M7",
+"M8",
+"M9",
+"Discovery & design",
+"Front-end build",
+"API & integration",
+"Security review",
+"System & UAT testing",
+"Pilot (500 users)",
+"Launch & adoption",
+"Design",
+"signed off",
+"Build",
+"complete",
+"Go",
+"live",
+"Dependencies",
+"Critical path",
+"Float",
+"Buffer, not padding",
+"Finish-to-start is the default: testing cannot start until build ends. Map them before you fix dates.",
+"The longest chain of dependent tasks. Any slip on it slips the whole project. Know yours by heart.",
+"Slack on non-critical tasks. Security review has float here — until it finds something.",
+"Hold contingency openly at project level. Padding hidden inside every task gets consumed silently."
+]
+},
+{
+"n": 29,
+"img": "slides/pm-day2/029.jpg",
+"title": "ESTIMATING",
+"text": [
+"Four techniques, and the honest truth about all of them",
+"Analogous",
+"Parametric",
+"Bottom-up",
+"Three-point (PERT)",
+"Compare to a similar past project. Fast, cheap, low accuracy. \"The last app build took 11 months, so assume 11.\"",
+"Use a rate per unit. \"N180,000 per branch for signage × 25 branches.\" Accurate where the unit work is genuinely repeatable.",
+"Estimate every work package in the WBS and sum. Slowest, most accurate, and the only defensible basis for a baseline.",
+"(Optimistic + 4×Most likely + Pessimistic) ÷ 6. Forces people to state their uncertainty instead of hiding it.",
+"Estimates are ranges, not promises",
+"What trainees forget to cost",
+"Early estimates can be off by ±50%. Say so.",
+"Refine at each stage gate as uncertainty falls.",
+"Never let a rough figure become the baseline by accident — that is how careers end.",
+"Internal staff time — it is not free",
+"Training, change management and comms",
+"Three years of licence and support run-cost",
+"Contingency (typically 10–15% of the estimate)"
+]
+},
+{
+"n": 30,
+"img": "slides/pm-day2/030.jpg",
+"title": "PATTERNS",
+"text": [
+"Why projects fail — and what the successful ones do",
+"THE USUAL CAUSES OF FAILURE",
+"WHAT THE GOOD ONES DO",
+"Unclear or shifting objectives",
+"One named, visible, engaged sponsor",
+"No engaged sponsor",
+"Written scope with an explicit out-of-scope list",
+"Unrealistic timeline set before any estimating",
+"Estimates built bottom-up and openly ranged",
+"Requirements never properly defined",
+"Stakeholders mapped and re-mapped at each gate",
+"Stakeholders discovered late",
+"Risks reviewed weekly and actually closed",
+"Risks logged but never managed",
+"Honest status, escalated early with a recommendation",
+"Status reported optimistically",
+"Change controlled, assessed and re-baselined",
+"Change accepted without impact assessment",
+"Users involved from design, not from UAT",
+"No user adoption plan",
+"Operations ready before go-live, not after",
+"Benefits never measured",
+"Benefits owned by the business and measured"
+]
+},
+{
+"n": 31,
+"img": "slides/pm-day2/031.jpg",
+"title": "PEOPLE",
+"text": [
+"The RACI matrix — one A per row, always",
+"Sponsor",
+"Project",
+"Manager",
+"Business",
+"Analyst",
+"Tech Lead",
+"Risk &",
+"Compliance",
+"Branch Ops",
+"Approve business case",
+"A",
+"R",
+"C",
+"I",
+"Write requirements",
+"Design solution",
+"Security assessment",
+"User acceptance testing",
+"Approve go-live",
+"Post-launch support",
+"Responsible — does the work",
+"Accountable — owns the outcome, only one per row",
+"Consulted — two-way input before the decision",
+"Informed — told after the decision"
+]
+},
+{
+"n": 32,
+"img": "slides/pm-day2/032.jpg",
+"title": "RISK",
+"text": [
+"Identify, assess, respond, monitor",
+"Very high",
+"A",
+"Avoid",
+"T",
+"Transfer",
+"High",
+"Change the plan so the risk cannot occur. Drop the feature that needs the untested integration.",
+"Move the impact to someone else — vendor penalty clauses, insurance, fixed-price contracts.",
+"PROBABILITY",
+"Medium",
+"Low",
+"M",
+"Mitigate",
+"Accept",
+"Reduce probability or impact. Run the security review in month two instead of month five.",
+"Consciously live with it, with a contingency reserve and a named trigger for action.",
+"Very low",
+"Typical bank project risks:",
+"regulatory deadline change · vendor underperformance · core system downtime window denied · key person leaves · data migration quality · cyber and fraud exposure · user adoption failure",
+"IMPACT"
+]
+},
+{
+"n": 33,
+"img": "slides/pm-day2/033.jpg",
+"title": "COMMUNICATION",
+"text": [
+"The plan nobody writes and everybody needs",
+"AUDIENCE",
+"FREQUENCY",
+"CHANNEL",
+"CONTENT",
+"Steering Committee",
+"Monthly",
+"One-page status report + 20-min meeting",
+"Decisions, escalations, budget",
+"Sponsor",
+"Weekly",
+"15-minute call or walk-in",
+"Risks, blockers, anything about to go red",
+"Project team",
+"Daily / weekly",
+"Stand-up 15 min; weekly working session",
+"Progress, impediments, next actions",
+"Risk & Compliance",
+"At each gate",
+"Formal review pack",
+"Regulatory and control implications",
+"Branch & operations staff",
+"Fortnightly",
+"Email brief, intranet post, team huddle",
+"What is changing and when it affects them",
+"Whole bank",
+"At milestones",
+"Town hall, internal newsletter",
+"Why this matters, what to expect",
+"Rule of thumb: you will over-communicate long before anyone complains that you did."
+]
+},
+{
+"n": 34,
+"img": "slides/pm-day2/034.jpg",
+"title": "ACTIVITY 3",
+"text": [
+"The Planning Lab",
+"HOW IT RUNS",
+"SET-UP",
+"Teams continue with Project Kudi. Each team gets flip chart paper, sticky notes in three colours and markers.",
+"Build a WBS to level 3 on sticky notes — one work package per note. 12 minutes.",
+"Identify your top 6 risks on a different colour. Score each for probability and impact, and pick a response. 10 minutes.",
+"DEBRIEF QUESTIONS",
+"How many teams missed data migration, training or security testing?",
+"What did the gallery walk reveal that your own team could not see?",
+"How confident are you in your milestone dates — and what would make you more confident?",
+"Draw a milestone line with 5 dated checkpoints and mark what you believe is your critical path. 8 minutes.",
+"Gallery walk: every team leaves one person at their chart and the rest tour the room for 5 minutes.",
+"Each visitor leaves one sticky note on another team's chart naming a risk or work package they missed."
+]
+},
+{
+"n": 35,
+"img": "slides/pm-day2/035.jpg",
+"title": "Module 4",
+"text": [
+"Execution",
+"Where plans meet reality, and where the project manager earns the title."
+]
+},
+{
+"n": 36,
+"img": "slides/pm-day2/036.jpg",
+"title": "EXECUTION",
+"text": [
+"What a project manager actually does all day",
+"Remove blockers",
+"Keep the plan honest",
+"Run useful meetings",
+"Most of your value is unblocking other people. Chase the approval, book the environment, get the vendor on the phone.",
+"Update actuals against the baseline. A plan that has not changed in eight weeks is not being used.",
+"Agenda in advance, decisions recorded, actions with names and dates, minutes out within 24 hours.",
+"Manage by walking around",
+"Protect the team",
+"Tell the truth early",
+"The status report tells you what people are willing to write down. The corridor tells you what is actually happening.",
+"Absorb political pressure rather than passing it down. A panicked team delivers worse, not faster.",
+"Bad news does not improve with age. The sponsor can help you in week three; in week eleven they can only be angry."
+]
+},
+{
+"n": 37,
+"img": "slides/pm-day2/037.jpg",
+"title": "MONITORING & CONTROL",
+"text": [
+"Status reporting that people actually read",
+"RAG STATUS — USE IT HONESTLY",
+"EARNED VALUE — TWO NUMBERS WORTH KNOWING",
+"GREEN",
+"SPI",
+"Schedule Performance Index",
+"On track. Will deliver to scope, time and cost with no help needed.",
+"Earned Value ÷ Planned Value",
+"AMBER",
+"Below 1.0 = behind schedule",
+"At risk. There is a specific issue and a specific recovery plan. Name both.",
+"CPI",
+"Cost Performance Index",
+"RED",
+"Earned Value ÷ Actual Cost",
+"Off track. Cannot recover without a decision from the sponsor or steering committee.",
+"Below 1.0 = over budget",
+"The watermelon project",
+"Worked example",
+"Green on the outside, red on the inside. It happens when reporting green is rewarded and reporting amber is punished. If your project has been green for six months and then goes red overnight, it was never green — and everybody around the table knew.",
+"Budget N100m. At month 5 you planned to be 50% done (PV = N50m). You are actually 40% done (EV = N40m) and have spent N55m (AC).",
+"SPI = 40/50 = 0.80 → 20% behind schedule",
+"CPI = 40/55 = 0.73 → spending N1.37 for every N1 of value"
+]
+},
+{
+"n": 38,
+"img": "slides/pm-day2/038.jpg",
+"title": "CHANGE CONTROL",
+"text": [
+"Scope creep is not caused by change",
+"(It is caused by unmanaged change)",
+"Request",
+"raised",
+"Impact",
+"assessed",
+"Decision",
+"made",
+"Baseline",
+"updated",
+"Everyone",
+"informed",
+"Anyone can raise a change",
+"Assess before you decide",
+"And they should. A written request beats a hallway agreement every single time. Log it with a number, a date and a requester.",
+"What does it cost, how long does it add, what risk does it introduce, what else must be dropped? No impact assessment, no decision.",
+"Decide at the right level",
+"Re-baseline formally",
+"Small changes: the PM, within tolerance. Anything touching budget, date or benefit: the sponsor or steering committee.",
+"An approved change means the plan, the budget and the schedule are all updated. Otherwise you are reporting against a fiction."
+]
+},
+{
+"n": 39,
+"img": "slides/pm-day2/039.jpg",
+"title": "ISSUES AND ESCALATION",
+"text": [
+"A risk that happened is an issue",
+"(Treat it differently)",
+"RISK",
+"ISSUE",
+"DEPENDENCY",
+"Might happen. Lives in the risk register. Has a probability, an impact and a response plan. Reviewed weekly.",
+"\"The vendor may not deliver the API on time.\"",
+"Has happened. Lives in the issue log. Has an owner, a target resolution date and a status. Reviewed daily if critical.",
+"\"The vendor missed the API deadline by three weeks.\"",
+"Something outside your control that you need. Lives in the dependency log with a named external owner.",
+"\"We need the core upgrade team's test environment in March.\"",
+"WHEN TO ESCALATE — THE FOUR TRIGGERS",
+"Beyond your authority",
+"Beyond your tolerance",
+"Stuck after two attempts",
+"Material risk emerging",
+"Needs a budget, a policy exception or a decision you cannot make.",
+"Will breach the agreed time, cost or scope tolerance.",
+"You have tried twice to resolve it at your level and failed.",
+"Regulatory, reputational, security or customer impact is now credible."
+]
+},
+{
+"n": 40,
+"img": "slides/pm-day2/040.jpg",
+"title": "CASE STUDY B",
+"text": [
+"Project Horizon — the core banking migration",
+"Month 14 of an 18-month programme. You are the newly assigned project manager.",
+"What you inherited",
+"What you found in week one",
+"The pressure",
+"The programme has been reported GREEN for eleven consecutive months. The budget shows 78% spent. The plan says testing is 60% complete. Go-live is scheduled for the last weekend of next quarter.",
+"Data migration has failed three dry runs — 4.2% of account balances do not reconcile. The vendor has replaced its lead architect twice. Branch staff training has not started. The rollback plan is a two-page document from month three.",
+"The go-live date was announced to the board and to the regulator. The sponsor asks you to \"keep it green until we have something concrete\". Two of your best analysts have resigned.",
+"YOUR TASK — DISCUSS",
+"What status do you report at the next steering committee, and how do you justify it?",
+"What are your top three actions in the first ten days?",
+"Is the go-live date still credible? If not, what do you propose instead — and to whom, first?",
+"How do you respond to the sponsor's request to keep reporting green?"
+]
+},
+{
+"n": 41,
+"img": "slides/pm-day2/041.jpg",
+"title": "ACTIVITY 4",
+"text": [
+"The Steering Committee Simulation",
+"SET-UP",
+"HOW IT RUNS",
+"Project Horizon. Assign roles per table: Project Manager, Sponsor, Head of Operations, Risk & Compliance, Vendor Account Manager. Role cards provided.",
+"Read your role card privately. Each card contains a hidden objective the others do not know. 4 minutes.",
+"The Project Manager opens the meeting and presents a status. 3 minutes, uninterrupted.",
+"DEBRIEF QUESTIONS",
+"Open floor. The committee questions, challenges and pushes. 10 minutes. Stay in role.",
+"Project Managers — what was the hardest question, and did you answer it honestly?",
+"Sponsors — did the PM give you what you needed to decide, or just a problem?",
+"Observers — at what moment did the meeting become productive, or stop being productive?",
+"The meeting must end with a documented decision on the go-live date and three named actions with owners.",
+"Rotate: a second table runs the same meeting with a different PM while the room observes."
+]
+},
+{
+"n": 42,
+"img": "slides/pm-day2/042.jpg",
+"title": "Module 5",
+"text": [
+"Closure & Benefits",
+"The phase everyone skips, and the reason half of all benefits are never realized."
+]
+},
+{
+"n": 43,
+"img": "slides/pm-day2/043.jpg",
+"title": "CLOSING PROPERLY",
+"text": [
+"A project is not finished when the work stops",
+"Confirm deliverables",
+"Hand over to operations",
+"Close contracts",
+"Every deliverable in the charter is complete and formally accepted by the named owner in written terms.",
+"Support model agreed, runbooks written, service levels defined, the operations team trained and willing to accept it.",
+"Vendor obligations met, final invoices settled, warranty and support terms confirmed, retentions released.",
+"Release the team",
+"Close the finances",
+"Archive and learn",
+"People returned to their units, performance feedback given, contributions recognised publicly.",
+"Final cost against budget reported, remaining budget returned, capitalisation treatment confirmed with Finance.",
+"Documents stored where the next project can find them, lessons learned captured and shared with the PMO."
+]
+},
+{
+"n": 44,
+"img": "slides/pm-day2/044.jpg",
+"title": "BENEFITS REALISATION",
+"text": [
+"Go-live is not success. Benefit is success.",
+"Business case",
+"Go-live",
+"+3 months",
+"+6 to 12 months",
+"Ongoing",
+"Benefits defined,",
+"owner named",
+"Capability",
+"delivered",
+"Post-implementation",
+"review",
+"Benefits measured",
+"against baseline",
+"Owned by the",
+"business, not the PM",
+"Financial benefits",
+"Operational benefits",
+"Customer & risk benefits",
+"Revenue growth, cost reduction, loss avoidance. Measurable in the general ledger — and therefore the easiest to argue about and the hardest to fake.",
+"Cycle time, straight-through processing rate, error rate, staff hours released. Baseline these BEFORE you change anything.",
+"NPS, complaint volume, app rating, adoption rate, audit findings closed, control gaps remediated."
+]
+},
+{
+"n": 45,
+"img": "slides/pm-day2/045.jpg",
+"title": "LESSONS LEARNED",
+"text": [
+"The session that only works if it is safe",
+"HOW TO RUN IT",
+"WHY IT USUALLY FAILS",
+"Hold it within two weeks of closure, while memory is fresh",
+"Invite the whole team — including the people who left",
+"Open with the prime directive: everyone did the best they could with what they knew at the time",
+"Four questions: what went well · what did not · what surprised us · what would we do differently",
+"Capture actions, not just observations. An unassigned lesson is a lesson unlearned",
+"Send the output to the PMO so the next project inherits it",
+"It is scheduled after everyone has moved to the next project",
+"The most senior person speaks first and sets the acceptable version of events",
+"It becomes a blame allocation exercise, so people stop being honest",
+"The document is written, filed and never read by anyone again",
+"The same lesson appears in five consecutive project reports and nothing changes"
+]
+},
+{
+"n": 46,
+"img": "slides/pm-day2/046.jpg",
+"title": "CASE STUDY C",
+"text": [
+"Project Reach",
+"(Agency banking rollout)",
+"The project closed six months ago. You have been asked to review it.",
+"What was promised",
+"What was delivered",
+"What the numbers show now",
+"500 agent locations live in twelve months. Business case projected 180,000 new low-value accounts, a 22% reduction in branch counter traffic and N2.1bn in additional deposit balances by month 18.",
+"512 agents onboarded and live — two weeks early and 4% under budget. The project was declared a success, the team was commended, and the project manager was promoted.",
+"41% of agents have processed fewer than ten transactions. New accounts: 63,000. Branch traffic is unchanged. Agent attrition is 28%. Nobody measured the baseline for counter traffic before launch.",
+"YOUR TASK — DISCUSS",
+"Was this project a success? Defend your answer.",
+"Where exactly did the failure occur — in initiation, planning, execution or closure?",
+"What single thing, done differently, would most likely have changed the outcome?",
+"Who should have been accountable for the benefits, and what should they have been doing in months 1–18?"
+]
+},
+{
+"n": 47,
+"img": "slides/pm-day2/047.jpg",
+"title": "PATTERNS",
+"text": [
+"Why projects fail & what the successful ones do",
+"THE USUAL CAUSES OF FAILURE",
+"WHAT THE GOOD ONES DO",
+"Unclear or shifting objectives",
+"One named, visible, engaged sponsor",
+"No engaged sponsor",
+"Written scope with an explicit out-of-scope list",
+"Unrealistic timeline set before any estimating",
+"Estimates built bottom-up and openly ranged",
+"Requirements never properly defined",
+"Stakeholders mapped and re-mapped at each gate",
+"Stakeholders discovered late",
+"Risks reviewed weekly and actually closed",
+"Risks logged but never managed",
+"Honest status, escalated early with a recommendation",
+"Status reported optimistically",
+"Change controlled, assessed and re-baselined",
+"Change accepted without impact assessment",
+"Users involved from design, not from UAT",
+"No user adoption plan",
+"Operations ready before go-live, not after",
+"Benefits never measured",
+"Benefits owned by the business and measured"
+]
+},
+{
+"n": 48,
+"img": "slides/pm-day2/048.jpg",
+"title": "Module 6",
+"text": [
+"Tools, Compliance & Mindset",
+"The practical kit, the regulatory guardrails, and the habits that make you trusted."
+]
+},
+{
+"n": 49,
+"img": "slides/pm-day2/049.jpg",
+"title": "THE TOOLKIT",
+"text": [
+"Use the simplest tool that does the job",
+"Excel / Google Sheets",
+"Microsoft Project / Primavera",
+"Jira / Azure DevOps",
+"Risk registers, issue logs, RACI, simple trackers, budget actuals. Still the most-used project tool in banking, and often the right one.",
+"Dependency-heavy, critical-path schedules for large programmes. Powerful, and easy to over-engineer.",
+"Backlogs, sprints, defect tracking. Standard for software delivery teams and vendor-managed builds.",
+"Trello / Asana / Monday",
+"SharePoint / Confluence",
+"PowerPoint & a one-pager",
+"Lightweight task boards for small projects and workstreams. Fast to adopt, weak on dependencies and cost.",
+"Single source of truth for documents and decisions. The cure for version confusion.",
+"Your most important tool. If you cannot explain the status on one page, you do not understand it yet."
+]
+},
+{
+"n": 50,
+"img": "slides/pm-day2/050.jpg",
+"title": "BANKING GUARDRAILS",
+"text": [
+"What makes project management in a bank different",
+"Regulatory approval",
+"Information security & data",
+"Operational risk & change management",
+"Some changes require notification to or approval from the central bank before launch. Build the lead time into your schedule from day one — it is not a formality you can compress.",
+"Security assessment, penetration testing and data-protection review are gates, not tasks. Engage InfoSec at initiation. A failed security review in the final month will stop your go-live.",
+"Change advisory board approval, defined change windows, rollback plans and post-implementation verification. You do not deploy to production on a whim.",
+"Audit trail",
+"Vendor and third-party risk",
+"Business continuity",
+"Decisions, approvals and sign-offs must be documented and retrievable. Assume an auditor will read your project file two years from now — because one will.",
+"Due diligence, contracting, SLAs and exit plans. Procurement lead times in banks are long. Start them earlier than feels necessary.",
+"What happens to customers if this fails at 09:00 on a Monday? If you cannot answer that, you are not ready to go live."
+]
+},
+{
+"n": 51,
+"img": "slides/pm-day2/051.jpg",
+"title": "The takeaways",
+"text": [
+"A project is temporary and unique",
+"and it needs governance that routine operations do not",
+"No named sponsor, no project",
+"accountability sits with one person, never with a committee",
+"Plan the work, then work the plan",
+"and update the plan honestly when reality disagrees with it",
+"Bad news early is a gift",
+"bad news late is a problem you now own alone",
+"Outputs are not outcomes",
+"success is the benefit realised, not the deliverable shipped"
+]
+},
+{
+"n": 52,
+"img": "slides/pm-day2/052.jpg",
+"title": "Where to take this next",
+"text": [
+"CAPM",
+"PMP",
+"PRINCE2 Foundation",
+"Certified Associate in Project Management (PMI). Designed for people with little or no project experience. The right first certification for a trainee.",
+"Project Management Professional (PMI). The global standard, but requires documented project experience. Target it in two to three years.",
+"Process- and governance-heavy, widely recognised, strong fit for regulated environments. Foundation needs no prior experience.",
+"Scrum & Agile",
+"Read",
+"Do",
+"Professional Scrum Master (Scrum.org) or Certified ScrumMaster (Scrum Alliance) if you are heading toward digital product teams.",
+"The PMBOK Guide (reference, not bedtime reading) · \"Making Things Happen\", Scott Berkun · \"The Lean Startup\", Eric Ries · your own bank's project methodology document.",
+"Ask your line manager to put you on a project as a coordinator or analyst. Nothing on this list matters as much as one real project."
+]
+},
+{
+"n": 53,
+"img": "slides/pm-day2/053.jpg",
+"title": "THANK YOU",
+"text": []
+},
+{
+"n": 54,
+"img": "slides/pm-day2/054.jpg",
+"title": "Slide 54",
+"text": []
+}
+]
+}

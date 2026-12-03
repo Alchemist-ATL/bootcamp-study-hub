@@ -1,0 +1,1394 @@
+{
+"groups": [
+{
+"title": "About this programme",
+"from": 1,
+"to": 7,
+"section": null
+},
+{
+"title": "Module 1 · Self-awareness and personal vision",
+"from": 8,
+"to": 23,
+"section": "A"
+},
+{
+"title": "Module 2 · Goals and priorities",
+"from": 24,
+"to": 39,
+"section": "B"
+},
+{
+"title": "Module 3 · Time management and productivity",
+"from": 40,
+"to": 54,
+"section": "C"
+},
+{
+"title": "Module 4 · Habits, energy and self-discipline",
+"from": 55,
+"to": 69,
+"section": "D"
+},
+{
+"title": "Module 5 · Communication and relationships",
+"from": 70,
+"to": 85,
+"section": "E"
+},
+{
+"title": "Module 6 · Resilience, stress and growth",
+"from": 86,
+"to": 101,
+"section": "F"
+},
+{
+"title": "Action plan, quick reference and glossary",
+"from": 102,
+"to": 107,
+"section": null
+}
+],
+"slides": [
+{
+"n": 1,
+"img": "slides/pe-day2/001.jpg",
+"title": "Personal Effectiveness",
+"text": [
+"Habits, Focus and Impact at Work",
+"Prepared by Gates Consulting · 6 Modules + Personal Action Plan"
+]
+},
+{
+"n": 2,
+"img": "slides/pe-day2/002.jpg",
+"title": "Personal effectiveness is the ability to achieve the results that matter, consistently, using your time, energy, relationships and skills well. It is not about doing more. It is about doing the right things, in the right way, for the right reasons.",
+"text": [
+"This programme gives participants practical tools they can apply the next working day. Each module combines short concepts, a worked example, an individual or group activity and a knowledge check. Participants leave with a written Personal Effectiveness Plan."
+]
+},
+{
+"n": 3,
+"img": "slides/pe-day2/003.jpg",
+"title": "Course at a glance",
+"text": [
+"Item | Detail",
+"Audience | Professionals at any level who want to improve their results, focus and working relationships",
+"Format | Interactive workshop: concepts, discussion, individual exercises and group activities",
+"Modules | Six modules plus a personal action planning session",
+"Suggested pacing | Two days (three modules per day), or six short sessions of about 90 minutes. Adjust to your programme",
+"Prerequisites | None",
+"Take-away | A completed Personal Effectiveness Plan with 30, 60 and 90 day commitments"
+]
+},
+{
+"n": 4,
+"img": "slides/pe-day2/004.jpg",
+"title": "What you will be able to do",
+"text": [
+"Know yourself",
+"Understand strengths, values, blind spots and how others experience you.",
+"Set direction",
+"Write clear, motivating goals and choose priorities deliberately.",
+"Manage time and focus",
+"Plan the week, protect deep work and handle interruptions.",
+"Build habits and energy",
+"Make good routines automatic and manage energy, not only hours.",
+"Communicate and influence",
+"Listen well, speak assertively and give and receive feedback.",
+"Stay resilient and keep growing",
+"Manage stress, bounce back from setbacks and keep learning."
+]
+},
+{
+"n": 5,
+"img": "slides/pe-day2/005.jpg",
+"title": "Programme outline",
+"text": [
+"No. | Module | Title | Main topics",
+"1 | Module 1 | Self-Awareness and Personal Vision | Strengths, values, blind spots, vision",
+"2 | Module 2 | Goals and Priorities | SMART goals, milestones, Eisenhower matrix",
+"3 | Module 3 | Time Management and Productivity | Weekly planning, time blocking, deep work",
+"4 | Module 4 | Habits, Energy and Self-Discipline | Habit loops, routines, energy management",
+"5 | Module 5 | Communication and Relationships | Listening, assertiveness, feedback",
+"6 | Module 6 | Resilience, Stress and Growth | Stress response, reframing, learning plan"
+]
+},
+{
+"n": 6,
+"img": "slides/pe-day2/006.jpg",
+"title": "Typical session flow",
+"text": [
+"Time | Activity",
+"09:00 | Welcome, objectives and check-in",
+"09:30 | Module concepts and discussion",
+"10:30 | Break",
+"10:45 | Individual exercise or group activity",
+"11:45 | Knowledge check and takeaways",
+"12:15 | Plan update: add your commitments"
+]
+},
+{
+"n": 7,
+"img": "slides/pe-day2/007.jpg",
+"title": "How to read this material",
+"text": [
+"Box | Meaning",
+"Key idea | The central point to remember",
+"Tip | A practical habit you can try straight away",
+"Warning | A common trap that reduces effectiveness",
+"Example | A short workplace illustration"
+]
+},
+{
+"n": 8,
+"img": "slides/pe-day2/008.jpg",
+"title": "Self-Awareness and Personal Vision",
+"text": [
+"MODULE 1",
+"You cannot manage what you do not understand. Start with an honest picture of yourself and a vision worth working towards."
+]
+},
+{
+"n": 9,
+"img": "slides/pe-day2/009.jpg",
+"title": "Learning objectives",
+"text": [
+"By the end of this module you will be able to:",
+"1 Describe your strengths, values and typical working style",
+"2 Identify at least two blind spots and how to address them",
+"3 Use the Johari Window to seek useful feedback",
+"4 Write a one-page personal vision statement"
+]
+},
+{
+"n": 10,
+"img": "slides/pe-day2/010.jpg",
+"title": "1.1 What personal effectiveness means",
+"text": [
+"Effectiveness is about results that matter, not activity. An effective person is clear about purpose, spends time on high-value work, builds good relationships and keeps learning.",
+"Efficiency is doing things right. Effectiveness is doing the right things."
+]
+},
+{
+"n": 11,
+"img": "slides/pe-day2/011.jpg",
+"title": "1.1 What personal effectiveness means",
+"text": [
+"Efficient | Effective",
+"Does tasks quickly | Chooses the tasks that matter",
+"Busy all day | Produces valuable results",
+"Reacts to requests | Plans and sets direction",
+"Measures hours worked | Measures outcomes achieved",
+"KEY IDEA: Being busy is not the same as being productive. Ask every week: what results did I create, not how many hours did I work?"
+]
+},
+{
+"n": 12,
+"img": "slides/pe-day2/012.jpg",
+"title": "1.2 Strengths, values and style",
+"text": [
+"Strengths are things you do well and enjoy. Values are what matters most to you.",
+"Work feels draining when it conflicts with your values and energising when it uses your strengths.",
+"Strengths: what do colleagues ask you for help with? What tasks make time pass quickly?",
+"Values: examples are integrity, growth, family, service, security, creativity. Choose your top five.",
+"Style: do you prefer detail or big picture, working alone or with others, planning or improvising?",
+"Development areas: skills that would make the biggest difference if improved.",
+"TIP: Ask three colleagues, 'What is one thing I do well and one thing I could do better?' Look for patterns across the answers."
+]
+},
+{
+"n": 13,
+"img": "slides/pe-day2/013.jpg",
+"title": "1.3 The Johari Window",
+"text": [
+"The Johari Window describes four areas of self-knowledge. Feedback and openness make the open area larger, which improves trust and teamwork."
+]
+},
+{
+"n": 14,
+"img": "slides/pe-day2/014.jpg",
+"title": "1.3 The Johari Window",
+"text": [
+"Area | Known to me | Known to others",
+"Open | Yes | Yes",
+"Blind spot | No | Yes",
+"Hidden | Yes | No",
+"Unknown | No | No",
+"EXAMPLE: A manager believes she is clear in meetings, but her team says her instructions are vague. This is a blind spot. Regular feedback moves it into the open area."
+]
+},
+{
+"n": 15,
+"img": "slides/pe-day2/015.jpg",
+"title": "1.4 Writing your personal vision",
+"text": [
+"A vision is a picture of the future you want, written in the present tense.",
+"It gives goals a purpose, so you can say no to distractions.",
+"Imagine your life and work three years from now if things went well.",
+"Describe your role, your skills, your relationships and your daily routine.",
+"Link the vision to your top values.",
+"Write it in 5 to 8 sentences and keep it where you will see it.",
+"WARNING: A vision borrowed from other people's expectations will not motivate you. Write what you want, not what you think you should want."
+]
+},
+{
+"n": 16,
+"img": "slides/pe-day2/016.jpg",
+"title": "Activity 1: Personal Profile and Vision",
+"text": [
+"Work individually for 25 minutes, then share one insight with a partner.",
+"This activity forms Part 1 of your Personal Effectiveness Plan."
+]
+},
+{
+"n": 17,
+"img": "slides/pe-day2/017.jpg",
+"title": "Activity 1: Steps",
+"text": [
+"List five strengths and give one recent example of each.",
+"Choose your top five values and rank them.",
+"Write one blind spot you suspect and one question to ask a colleague about it.",
+"Draft your three-year vision in 5 to 8 sentences.",
+"Share one insight with a partner and note one thing you learned from their feedback.",
+"KEY IDEA: Expected outcome: A one-page profile with strengths, values, a blind spot and a draft vision."
+]
+},
+{
+"n": 18,
+"img": "slides/pe-day2/018.jpg",
+"title": "Knowledge check · Question 1",
+"text": [
+"What is the main difference between efficiency and effectiveness?",
+"Efficiency is about people, effectiveness is about tasks",
+"Effectiveness means doing the right things, efficiency means doing things right",
+"A",
+"B",
+"They mean the same",
+"Effectiveness is only for managers",
+"C",
+"D"
+]
+},
+{
+"n": 19,
+"img": "slides/pe-day2/019.jpg",
+"title": "Knowledge check · Question 2",
+"text": [
+"In the Johari Window, a blind spot is something that is:",
+"Known to you and to others",
+"Known to you but not to others",
+"A",
+"B",
+"Known to others but not to you",
+"Unknown to everyone",
+"C",
+"D"
+]
+},
+{
+"n": 20,
+"img": "slides/pe-day2/020.jpg",
+"title": "Knowledge check · Question 3",
+"text": [
+"Which action best reduces your blind spots?",
+"Asking trusted colleagues for specific feedback",
+"Working harder",
+"A",
+"B",
+"Avoiding criticism",
+"Comparing yourself to others",
+"C",
+"D"
+]
+},
+{
+"n": 21,
+"img": "slides/pe-day2/021.jpg",
+"title": "Knowledge check · Question 4",
+"text": [
+"A good personal vision is:",
+"A list of tasks for this week",
+"Chosen by your manager",
+"A",
+"B",
+"A set of money targets only",
+"A positive picture of your future linked to your values",
+"C",
+"D"
+]
+},
+{
+"n": 22,
+"img": "slides/pe-day2/022.jpg",
+"title": "Knowledge check: answers",
+"text": [
+"Q | Answer | Explanation",
+"1 | B | Effectiveness is about choosing the right outcomes. Efficiency is about doing tasks well and quickly.",
+"2 | C | Others can see it but you cannot.",
+"3 | A | Honest feedback from others reveals what you cannot see yourself.",
+"4 | D | It is personal, positive, in the present tense and linked to your values."
+]
+},
+{
+"n": 23,
+"img": "slides/pe-day2/023.jpg",
+"title": "Key takeaways",
+"text": [
+"Effectiveness means results that matter, not busyness.",
+"Know your strengths and values, and use them deliberately.",
+"Ask for feedback to uncover blind spots.",
+"A written vision gives direction to every goal."
+]
+},
+{
+"n": 24,
+"img": "slides/pe-day2/024.jpg",
+"title": "Goals and Priorities",
+"text": [
+"MODULE 2",
+"Turn your vision into clear goals, then choose what deserves your time and what does not."
+]
+},
+{
+"n": 25,
+"img": "slides/pe-day2/025.jpg",
+"title": "Learning objectives",
+"text": [
+"By the end of this module you will be able to:",
+"1 Write goals using the SMART criteria",
+"2 Break a goal into milestones and weekly actions",
+"3 Sort tasks using the Eisenhower matrix",
+"4 Say no to low-value requests politely"
+]
+},
+{
+"n": 26,
+"img": "slides/pe-day2/026.jpg",
+"title": "2.1 SMART goals",
+"text": [
+"Vague goals produce vague results. SMART goals are clear enough that anyone can tell whether you achieved them."
+]
+},
+{
+"n": 27,
+"img": "slides/pe-day2/027.jpg",
+"title": "2.1 SMART goals",
+"text": [
+"Letter | Meaning | Question to ask",
+"Specific | Clear and precise | What exactly will I achieve?",
+"Measurable | Has a number or evidence | How will I know it is done?",
+"Achievable | Challenging but realistic | Do I have the resources and skills?",
+"Relevant | Linked to your vision and role | Why does this matter?",
+"Time-bound | Has a deadline | By when?",
+"EXAMPLE: Weak: 'Get better at presentations.' SMART: 'Deliver three team presentations by 31 March and score at least 4 out of 5 on audience feedback.'"
+]
+},
+{
+"n": 28,
+"img": "slides/pe-day2/028.jpg",
+"title": "2.2 From goal to action",
+"text": [
+"Start with the outcome you want in 90 days.",
+"Divide it into 3 to 5 milestones.",
+"Under each milestone list the next physical action.",
+"Put the first actions into your calendar this week.",
+"Review progress weekly and adjust.",
+"TIP: Write goals as 'I will' statements. Limit yourself to three major goals at one time. Too many goals means none gets enough attention."
+]
+},
+{
+"n": 29,
+"img": "slides/pe-day2/029.jpg",
+"title": "2.3 The Eisenhower matrix",
+"text": [
+"Urgent tasks demand attention now. Important tasks contribute to your goals.",
+"Most people spend too long on urgent tasks and too little on important ones."
+]
+},
+{
+"n": 30,
+"img": "slides/pe-day2/030.jpg",
+"title": "2.3 The Eisenhower matrix",
+"text": [
+"Quadrant | Type | Action",
+"1 | Urgent and important | Do now",
+"2 | Important, not urgent | Schedule. This is where growth happens",
+"3 | Urgent, not important | Delegate or limit",
+"4 | Neither | Eliminate",
+"KEY IDEA: Quadrant 2 work (planning, learning, relationships, prevention) is what stops crises. Protect time for it first."
+]
+},
+{
+"n": 31,
+"img": "slides/pe-day2/031.jpg",
+"title": "2.4 Saying no well",
+"text": [
+"Every yes is a no to something else. Saying no politely protects your priorities and your reputation.",
+"Pause: 'Let me check my priorities and come back to you.'",
+"Explain the trade-off: 'I can do this, but then X will be delayed. Which matters more?'",
+"Offer an alternative: a later date, a smaller version, or another person.",
+"Be brief and kind. Do not over-apologise.",
+"WARNING: Agreeing to everything to be liked leads to missed deadlines, which damages trust more than an honest no."
+]
+},
+{
+"n": 32,
+"img": "slides/pe-day2/032.jpg",
+"title": "Activity 2: Goals and Priority Sort",
+"text": [
+"Use your vision from Activity 1. Work individually for 30 minutes, then compare goals with a partner."
+]
+},
+{
+"n": 33,
+"img": "slides/pe-day2/033.jpg",
+"title": "Activity 2: Steps",
+"text": [
+"Write three goals for the next 90 days using the SMART criteria.",
+"Break the first goal into milestones and next actions.",
+"List everything on your current to-do list and place each item in an Eisenhower quadrant.",
+"Choose two Quadrant 2 activities and schedule them in your diary this week.",
+"Write one polite 'no' you need to say this week.",
+"KEY IDEA: Expected outcome: Three SMART goals, a sorted task list and two protected Quadrant 2 slots."
+]
+},
+{
+"n": 34,
+"img": "slides/pe-day2/034.jpg",
+"title": "Knowledge check · Question 1",
+"text": [
+"Which is a SMART goal?",
+"Be a better leader",
+"Reduce my team's report turnaround from 5 days to 3 days by 30 June",
+"A",
+"B",
+"Work harder",
+"Improve communication",
+"C",
+"D"
+]
+},
+{
+"n": 35,
+"img": "slides/pe-day2/035.jpg",
+"title": "Knowledge check · Question 2",
+"text": [
+"Quadrant 2 of the Eisenhower matrix contains tasks that are:",
+"Important but not urgent",
+"Urgent and important",
+"A",
+"B",
+"Urgent but not important",
+"Neither",
+"C",
+"D"
+]
+},
+{
+"n": 36,
+"img": "slides/pe-day2/036.jpg",
+"title": "Knowledge check · Question 3",
+"text": [
+"What should you do with urgent but unimportant tasks?",
+"Do them first",
+"Ignore all of them",
+"A",
+"B",
+"Delegate or limit them",
+"Schedule them for later",
+"C",
+"D"
+]
+},
+{
+"n": 37,
+"img": "slides/pe-day2/037.jpg",
+"title": "Knowledge check · Question 4",
+"text": [
+"A helpful way to decline a request is to:",
+"Say yes and hope",
+"Stay silent",
+"A",
+"B",
+"Give a long apology",
+"Explain the trade-off and offer an alternative",
+"C",
+"D"
+]
+},
+{
+"n": 38,
+"img": "slides/pe-day2/038.jpg",
+"title": "Knowledge check: answers",
+"text": [
+"Q | Answer | Explanation",
+"1 | B | It is specific, measurable and has a deadline.",
+"2 | A | Important but not urgent: planning, learning, prevention.",
+"3 | C | Delegate or limit them so they do not crowd out important work.",
+"4 | D | Explaining the trade-off and offering an alternative keeps the relationship."
+]
+},
+{
+"n": 39,
+"img": "slides/pe-day2/039.jpg",
+"title": "Key takeaways",
+"text": [
+"Write goals that are specific, measurable and time-bound.",
+"Limit active goals to about three.",
+"Protect important, not-urgent work.",
+"A polite no protects your priorities."
+]
+},
+{
+"n": 40,
+"img": "slides/pe-day2/040.jpg",
+"title": "Time Management and Productivity",
+"text": [
+"MODULE 3",
+"Plan your week, protect deep work and control interruptions so your calendar reflects your priorities."
+]
+},
+{
+"n": 41,
+"img": "slides/pe-day2/041.jpg",
+"title": "Learning objectives",
+"text": [
+"By the end of this module you will be able to:",
+"1 Audit where your time actually goes",
+"2 Plan a week using time blocking",
+"3 Use focus techniques such as Pomodoro and deep work",
+"4 Reduce interruptions and email overload"
+]
+},
+{
+"n": 42,
+"img": "slides/pe-day2/042.jpg",
+"title": "3.1 Where does the time go?",
+"text": [
+"Most people overestimate how much time they spend on important work.",
+"A simple time audit for one week shows the truth.",
+"Record your activities in 30-minute blocks for 3 to 5 days.",
+"Tag each block: important work, meetings, email and messages, admin, breaks, interruptions.",
+"Count the hours in each tag.",
+"Ask: what can I stop, delegate, shorten or batch?",
+"TIP: Do the audit honestly. The goal is information, not blame."
+]
+},
+{
+"n": 43,
+"img": "slides/pe-day2/043.jpg",
+"title": "3.2 Weekly planning and time blocking",
+"text": [
+"Time blocking means assigning tasks to specific times in your calendar instead of working from an open-ended list.",
+"It makes trade-offs visible."
+]
+},
+{
+"n": 44,
+"img": "slides/pe-day2/044.jpg",
+"title": "3.2 Weekly planning and time blocking",
+"text": [
+"Step | Action",
+"1 | Review goals and commitments for the week",
+"2 | Block fixed meetings and deadlines",
+"3 | Schedule your top three priorities in your best energy hours",
+"4 | Add buffer time (about 20%) for surprises",
+"5 | Block time for email, admin and breaks",
+"EXAMPLE: Block 08:30 to 10:30 each morning for the most important task, with notifications off. Handle email at 12:00 and 16:00."
+]
+},
+{
+"n": 45,
+"img": "slides/pe-day2/045.jpg",
+"title": "3.3 Focus techniques",
+"text": [
+"Technique | How it works | Best for",
+"Pomodoro | 25 minutes focused work, 5 minutes break, longer break after four rounds | Starting tasks you avoid",
+"Deep work | Long uninterrupted block (60 to 120 minutes) with no notifications | Complex thinking and writing",
+"Two-minute rule | If it takes under two minutes, do it now | Clearing small tasks",
+"Eat the frog | Do the hardest task first | Procrastination",
+"KEY IDEA: Multitasking is really rapid task switching. It lowers quality and increases time taken. Do one thing at a time."
+]
+},
+{
+"n": 46,
+"img": "slides/pe-day2/046.jpg",
+"title": "3.4 Managing interruptions and email",
+"text": [
+"Turn off non-essential notifications.",
+"Check email at set times, not continuously.",
+"Use clear subject lines and ask one question per email.",
+"Agree 'quiet hours' with your team and tell people how to reach you for emergencies.",
+"Keep meetings short with a purpose and an agenda; decline those without one.",
+"WARNING: Constantly responding to messages trains others to expect instant replies. Set expectations early."
+]
+},
+{
+"n": 47,
+"img": "slides/pe-day2/047.jpg",
+"title": "Activity 3: Design Your Ideal Week",
+"text": [
+"Individual work for 30 minutes using a blank weekly calendar or your own diary."
+]
+},
+{
+"n": 48,
+"img": "slides/pe-day2/048.jpg",
+"title": "Activity 3: Steps",
+"text": [
+"Estimate how you spend an average week, then compare with your time audit if you have one.",
+"Block your fixed commitments.",
+"Schedule two deep work blocks and your top three priorities.",
+"Add two email or message check times and buffer time.",
+"Identify one interruption to remove and how you will do it.",
+"Share your plan with a partner and agree one accountability check.",
+"KEY IDEA: Expected outcome: A time-blocked week, one interruption plan and an accountability partner."
+]
+},
+{
+"n": 49,
+"img": "slides/pe-day2/049.jpg",
+"title": "Knowledge check · Question 1",
+"text": [
+"What is time blocking?",
+"Scheduling tasks in specific calendar slots",
+"Blocking colleagues from calling",
+"A",
+"B",
+"Working without breaks",
+"Making a long to-do list",
+"C",
+"D"
+]
+},
+{
+"n": 50,
+"img": "slides/pe-day2/050.jpg",
+"title": "Knowledge check · Question 2",
+"text": [
+"The Pomodoro technique uses:",
+"One 8-hour block",
+"Random breaks",
+"A",
+"B",
+"25 minutes of focus followed by a short break",
+"Email every five minutes",
+"C",
+"D"
+]
+},
+{
+"n": 51,
+"img": "slides/pe-day2/051.jpg",
+"title": "Knowledge check · Question 3",
+"text": [
+"Why is multitasking harmful?",
+"It makes work enjoyable",
+"Switching between tasks lowers quality and speed",
+"A",
+"B",
+"It is only harmful for managers",
+"It is not harmful",
+"C",
+"D"
+]
+},
+{
+"n": 52,
+"img": "slides/pe-day2/052.jpg",
+"title": "Knowledge check · Question 4",
+"text": [
+"When should you schedule your most important work?",
+"At the end of the day",
+"Whenever time is left",
+"A",
+"B",
+"After email",
+"During your peak energy hours",
+"C",
+"D"
+]
+},
+{
+"n": 53,
+"img": "slides/pe-day2/053.jpg",
+"title": "Knowledge check: answers",
+"text": [
+"Q | Answer | Explanation",
+"1 | A | Assigning tasks to specific calendar slots.",
+"2 | C | Short focused sprints with breaks.",
+"3 | B | Task switching costs time and increases errors.",
+"4 | D | Use your peak energy hours for demanding tasks."
+]
+},
+{
+"n": 54,
+"img": "slides/pe-day2/054.jpg",
+"title": "Key takeaways",
+"text": [
+"Audit your time to see the real picture.",
+"Time block priorities before the week fills up.",
+"Protect deep work from interruptions.",
+"Batch email and messages."
+]
+},
+{
+"n": 55,
+"img": "slides/pe-day2/055.jpg",
+"title": "Habits, Energy and Self-Discipline",
+"text": [
+"MODULE 4",
+"Results come from what you do repeatedly. Learn to build good habits and to manage your energy, not just your time."
+]
+},
+{
+"n": 56,
+"img": "slides/pe-day2/056.jpg",
+"title": "Learning objectives",
+"text": [
+"By the end of this module you will be able to:",
+"1 Explain the habit loop",
+"2 Design a new habit using small steps",
+"3 Break a bad habit by changing cues and rewards",
+"4 Manage physical, mental and emotional energy"
+]
+},
+{
+"n": 57,
+"img": "slides/pe-day2/057.jpg",
+"title": "4.1 How habits work",
+"text": [
+"A habit is a behaviour repeated until it becomes automatic. Habits follow a loop of cue, routine and reward."
+]
+},
+{
+"n": 58,
+"img": "slides/pe-day2/058.jpg",
+"title": "4.1 How habits work",
+"text": [
+"Part | Meaning | Example",
+"Cue | Trigger that starts the habit | Opening your laptop at 08:30",
+"Routine | The behaviour | Write the day plan",
+"Reward | The benefit you feel | Sense of control and progress",
+"KEY IDEA: You rarely need more motivation. You need a clear cue, a small routine and an immediate reward."
+]
+},
+{
+"n": 59,
+"img": "slides/pe-day2/059.jpg",
+"title": "4.2 Building a new habit",
+"text": [
+"Start tiny: 5 minutes, not 60.",
+"Anchor it to an existing habit: 'After I pour my coffee, I will review my priorities.'",
+"Make it easy: prepare what you need the night before.",
+"Track it: mark each day on a calendar.",
+"Celebrate small wins. Do not miss twice in a row.",
+"TIP: Use the format: 'After [existing habit], I will [new habit] in [place].'"
+]
+},
+{
+"n": 60,
+"img": "slides/pe-day2/060.jpg",
+"title": "4.3 Breaking a bad habit",
+"text": [
+"Identify the cue, for example boredom, stress or a notification.",
+"Remove or hide the cue: phone in another room, social apps off the home screen.",
+"Replace the routine with a better one that delivers a similar reward.",
+"Add friction to the bad habit and remove friction from the good one.",
+"Tell someone and review weekly.",
+"WARNING: Relying on willpower alone often fails. Change the environment first."
+]
+},
+{
+"n": 61,
+"img": "slides/pe-day2/061.jpg",
+"title": "4.4 Managing your energy",
+"text": [
+"Energy | Ways to renew",
+"Physical | Sleep, movement, water, regular meals, breaks",
+"Mental | Focus on one task, remove distractions, learn something new",
+"Emotional | Appreciation, positive relationships, time for things you enjoy",
+"Purpose | Connect work to your values and vision",
+"EXAMPLE: If your best thinking happens before lunch, schedule deep work then and move routine admin to the afternoon dip."
+]
+},
+{
+"n": 62,
+"img": "slides/pe-day2/062.jpg",
+"title": "Activity 4: Habit Design",
+"text": [
+"Choose one habit that supports your 90-day goal. Work individually for 20 minutes, then share with a partner."
+]
+},
+{
+"n": 63,
+"img": "slides/pe-day2/063.jpg",
+"title": "Activity 4: Steps",
+"text": [
+"Choose one habit to start and one habit to reduce.",
+"Define the cue, tiny routine and reward for the new habit.",
+"Write your 'After I..., I will...' statement.",
+"List two changes to your environment that make it easier.",
+"Create a simple 14-day tracker and agree a check-in date with your partner.",
+"KEY IDEA: Expected outcome: One habit plan with cue, routine, reward, environment changes and a tracker."
+]
+},
+{
+"n": 64,
+"img": "slides/pe-day2/064.jpg",
+"title": "Knowledge check · Question 1",
+"text": [
+"The three parts of the habit loop are:",
+"Goal, plan, action",
+"Cue, routine, reward",
+"A",
+"B",
+"Think, feel, do",
+"Start, middle, end",
+"C",
+"D"
+]
+},
+{
+"n": 65,
+"img": "slides/pe-day2/065.jpg",
+"title": "Knowledge check · Question 2",
+"text": [
+"A good way to start a new habit is to:",
+"Start very small and anchor it to an existing habit",
+"Make a big change at once",
+"A",
+"B",
+"Wait for motivation",
+"Rely on willpower",
+"C",
+"D"
+]
+},
+{
+"n": 66,
+"img": "slides/pe-day2/066.jpg",
+"title": "Knowledge check · Question 3",
+"text": [
+"To break a bad habit, first:",
+"Punish yourself",
+"Ignore it",
+"A",
+"B",
+"Identify the cue and change the environment",
+"Do it more",
+"C",
+"D"
+]
+},
+{
+"n": 67,
+"img": "slides/pe-day2/067.jpg",
+"title": "Knowledge check · Question 4",
+"text": [
+"Energy management means:",
+"Working longer hours",
+"Avoiding rest",
+"A",
+"B",
+"Drinking more coffee",
+"Renewing physical, mental, emotional and purpose energy",
+"C",
+"D"
+]
+},
+{
+"n": 68,
+"img": "slides/pe-day2/068.jpg",
+"title": "Knowledge check: answers",
+"text": [
+"Q | Answer | Explanation",
+"1 | B | Cue, routine and reward.",
+"2 | A | Small, easy actions are more likely to stick.",
+"3 | C | Understand and change the cue and environment.",
+"4 | D | Effectiveness depends on energy as well as time."
+]
+},
+{
+"n": 69,
+"img": "slides/pe-day2/069.jpg",
+"title": "Key takeaways",
+"text": [
+"Habits follow cue, routine and reward.",
+"Start small and anchor to existing habits.",
+"Change the environment rather than rely on willpower.",
+"Manage energy as carefully as time."
+]
+},
+{
+"n": 70,
+"img": "slides/pe-day2/070.jpg",
+"title": "Communication and Relationships",
+"text": [
+"MODULE 5",
+"Your results depend on other people. Learn to listen, speak clearly and handle feedback and conflict well."
+]
+},
+{
+"n": 71,
+"img": "slides/pe-day2/071.jpg",
+"title": "Learning objectives",
+"text": [
+"By the end of this module you will be able to:",
+"1 Practise active listening",
+"2 Express yourself assertively",
+"3 Give and receive feedback using a simple model",
+"4 Handle disagreement constructively"
+]
+},
+{
+"n": 72,
+"img": "slides/pe-day2/072.jpg",
+"title": "5.1 Active listening",
+"text": [
+"Most people listen to reply, not to understand. Active listening shows respect and improves accuracy.",
+"Give full attention: put the phone away and face the speaker.",
+"Do not interrupt. Let the person finish.",
+"Paraphrase: 'So what you are saying is...'",
+"Ask open questions: 'What happened next?' 'What would help?'",
+"Notice feelings as well as facts.",
+"TIP: Aim to listen for 70% of a difficult conversation and speak for 30%."
+]
+},
+{
+"n": 73,
+"img": "slides/pe-day2/073.jpg",
+"title": "5.2 Assertive communication",
+"text": [
+"Style | Behaviour | Result",
+"Passive | Avoids saying what you need | Resentment, needs unmet",
+"Aggressive | Wins at the other person's expense | Fear, damaged relationships",
+"Assertive | Clear, respectful, honest about needs and limits | Trust and better outcomes",
+"EXAMPLE: 'I understand the deadline is tight. I can finish the analysis by Thursday. If you need it Tuesday, we need to remove another task.'"
+]
+},
+{
+"n": 74,
+"img": "slides/pe-day2/074.jpg",
+"title": "5.3 Giving and receiving feedback",
+"text": [
+"The SBI model keeps feedback specific and fair: Situation, Behaviour, Impact."
+]
+},
+{
+"n": 75,
+"img": "slides/pe-day2/075.jpg",
+"title": "5.3 Giving and receiving feedback",
+"text": [
+"Step | Example",
+"Situation | In yesterday's client meeting...",
+"Behaviour | ...you interrupted the client twice...",
+"Impact | ...and the client stopped sharing ideas."
+]
+},
+{
+"n": 76,
+"img": "slides/pe-day2/076.jpg",
+"title": "5.3 Giving and receiving feedback (cont.)",
+"text": [
+"Give feedback soon, in private and about behaviour, not personality.",
+"Receive feedback by listening, thanking and asking questions before responding.",
+"Decide afterwards what to act on.",
+"KEY IDEA: Feedback is information, not judgment. People who seek feedback improve faster."
+]
+},
+{
+"n": 77,
+"img": "slides/pe-day2/077.jpg",
+"title": "5.4 Handling conflict",
+"text": [
+"Stay calm. Take a short pause if emotions are high.",
+"Separate the person from the problem.",
+"Seek to understand their interests, not only their position.",
+"Look for options that meet both needs.",
+"Agree actions and a follow-up date.",
+"WARNING: Avoiding conflict does not remove it. Small issues grow when they are not addressed early."
+]
+},
+{
+"n": 78,
+"img": "slides/pe-day2/078.jpg",
+"title": "Activity 5: Communication Practice",
+"text": [
+"Work in groups of three: speaker, listener and observer. Rotate roles after 8 minutes."
+]
+},
+{
+"n": 79,
+"img": "slides/pe-day2/079.jpg",
+"title": "Activity 5: Steps",
+"text": [
+"Speaker describes a real work challenge for 3 minutes.",
+"Listener paraphrases and asks two open questions without giving advice.",
+"Observer notes what helped the conversation.",
+"Repeat with an assertive request: speaker practises a clear request or a polite no.",
+"Practise one SBI feedback message and receive feedback from the group.",
+"KEY IDEA: Expected outcome: Practised listening, one assertive statement and one SBI message ready to use at work."
+]
+},
+{
+"n": 80,
+"img": "slides/pe-day2/080.jpg",
+"title": "Knowledge check · Question 1",
+"text": [
+"Active listening includes:",
+"Preparing your reply while the other talks",
+"Interrupting to help",
+"A",
+"B",
+"Giving advice at once",
+"Paraphrasing and asking open questions",
+"C",
+"D"
+]
+},
+{
+"n": 81,
+"img": "slides/pe-day2/081.jpg",
+"title": "Knowledge check · Question 2",
+"text": [
+"An assertive response is:",
+"Silent agreement",
+"Honest, clear and respectful",
+"A",
+"B",
+"Blaming",
+"Sarcasm",
+"C",
+"D"
+]
+},
+{
+"n": 82,
+"img": "slides/pe-day2/082.jpg",
+"title": "Knowledge check · Question 3",
+"text": [
+"SBI stands for:",
+"Situation, Behaviour, Impact",
+"Skill, Belief, Intent",
+"A",
+"B",
+"Speak, Block, Insist",
+"Start, Build, Improve",
+"C",
+"D"
+]
+},
+{
+"n": 83,
+"img": "slides/pe-day2/083.jpg",
+"title": "Knowledge check · Question 4",
+"text": [
+"In a disagreement you should focus on:",
+"Winning",
+"Positions only",
+"A",
+"B",
+"Interests and shared outcomes",
+"Avoiding the person",
+"C",
+"D"
+]
+},
+{
+"n": 84,
+"img": "slides/pe-day2/084.jpg",
+"title": "Knowledge check: answers",
+"text": [
+"Q | Answer | Explanation",
+"1 | D | Paraphrasing and open questions show understanding.",
+"2 | B | Clear and respectful about both needs.",
+"3 | A | Situation, Behaviour, Impact.",
+"4 | C | Interests allow solutions that meet both needs."
+]
+},
+{
+"n": 85,
+"img": "slides/pe-day2/085.jpg",
+"title": "Key takeaways",
+"text": [
+"Listen to understand, not to reply.",
+"Be assertive: clear, honest and respectful.",
+"Use SBI for specific feedback.",
+"Address conflict early and focus on interests."
+]
+},
+{
+"n": 86,
+"img": "slides/pe-day2/086.jpg",
+"title": "Resilience, Stress and Growth",
+"text": [
+"MODULE 6",
+"Pressure and setbacks are part of work. Learn to manage stress, recover quickly and keep growing."
+]
+},
+{
+"n": 87,
+"img": "slides/pe-day2/087.jpg",
+"title": "Learning objectives",
+"text": [
+"By the end of this module you will be able to:",
+"1 Recognise stress signals in yourself",
+"2 Use practical techniques to manage stress",
+"3 Reframe setbacks and learn from them",
+"4 Create a simple continuous learning plan"
+]
+},
+{
+"n": 88,
+"img": "slides/pe-day2/088.jpg",
+"title": "6.1 Understanding stress",
+"text": [
+"Some pressure improves performance. Too much, for too long, harms health, judgement and relationships.",
+"Knowing your early warning signs lets you act sooner."
+]
+},
+{
+"n": 89,
+"img": "slides/pe-day2/089.jpg",
+"title": "6.1 Understanding stress",
+"text": [
+"Area | Common signals",
+"Body | Headaches, tiredness, poor sleep, tension",
+"Thoughts | Racing thoughts, difficulty concentrating, negativity",
+"Feelings | Irritability, anxiety, feeling overwhelmed",
+"Behaviour | Procrastination, withdrawing, working longer hours with less result",
+"WARNING: If stress is severe or lasts for weeks, talk to a trusted person, your manager, or a qualified health professional. This programme is not medical advice."
+]
+},
+{
+"n": 90,
+"img": "slides/pe-day2/090.jpg",
+"title": "6.2 Techniques to manage stress",
+"text": [
+"Control what you can: list worries and circle those you can influence, then act on one.",
+"Breathe: slow breathing for two minutes (in for 4 counts, out for 6).",
+"Move: a short walk or stretch resets the mind.",
+"Plan: break big tasks into small steps.",
+"Connect: talk to a friend or colleague.",
+"Protect sleep and take real breaks.",
+"TIP: Use a 'worry list' at the end of the day to clear your head before you sleep."
+]
+},
+{
+"n": 91,
+"img": "slides/pe-day2/091.jpg",
+"title": "6.3 Resilience and reframing",
+"text": [
+"Resilience is the ability to recover from difficulty and keep going.",
+"It can be developed. A key skill is reframing: choosing a more useful way to interpret an event."
+]
+},
+{
+"n": 92,
+"img": "slides/pe-day2/092.jpg",
+"title": "6.3 Resilience and reframing",
+"text": [
+"Unhelpful thought | Reframe",
+"I failed, I am useless | This did not work. What can I learn and change?",
+"This is a disaster | This is difficult. What is the next small step?",
+"I must be perfect | I will do my best and improve with feedback",
+"KEY IDEA: You cannot always control events, but you can choose your response."
+]
+},
+{
+"n": 93,
+"img": "slides/pe-day2/093.jpg",
+"title": "6.4 Continuous learning",
+"text": [
+"Pick one skill that supports your goals.",
+"Learn in small regular sessions: 20 minutes a day beats a long session once a month.",
+"Use the 70-20-10 idea: most learning comes from doing, some from others, a little from courses.",
+"Apply, reflect and review each month.",
+"Find a mentor and be a mentor.",
+"EXAMPLE: Choose a skill such as presenting. Read for 20 minutes, practise in a team meeting, ask for feedback, repeat monthly."
+]
+},
+{
+"n": 94,
+"img": "slides/pe-day2/094.jpg",
+"title": "Activity 6: Resilience and Learning Plan",
+"text": [
+"Individual work for 25 minutes, then pair discussion."
+]
+},
+{
+"n": 95,
+"img": "slides/pe-day2/095.jpg",
+"title": "Activity 6: Steps",
+"text": [
+"List your three most common stress signals and two early actions for each.",
+"Choose one recent setback and write it again as a learning statement.",
+"Select one skill to develop in the next 90 days.",
+"Plan three learning activities and put the first one in your diary.",
+"Identify a mentor or learning partner and write how you will approach them.",
+"KEY IDEA: Expected outcome: A stress response toolkit and a 90-day learning plan."
+]
+},
+{
+"n": 96,
+"img": "slides/pe-day2/096.jpg",
+"title": "Knowledge check · Question 1",
+"text": [
+"A helpful first step when you feel overwhelmed is to:",
+"List worries and identify what you can control",
+"Work longer without breaks",
+"A",
+"B",
+"Ignore the feeling",
+"Blame others",
+"C",
+"D"
+]
+},
+{
+"n": 97,
+"img": "slides/pe-day2/097.jpg",
+"title": "Knowledge check · Question 2",
+"text": [
+"Reframing means:",
+"Pretending nothing happened",
+"Avoiding the problem",
+"A",
+"B",
+"Choosing a more useful interpretation",
+"Changing jobs",
+"C",
+"D"
+]
+},
+{
+"n": 98,
+"img": "slides/pe-day2/098.jpg",
+"title": "Knowledge check · Question 3",
+"text": [
+"Which approach supports continuous learning best?",
+"One long course a year",
+"Short regular practice applied at work",
+"A",
+"B",
+"Waiting for training",
+"Reading only",
+"C",
+"D"
+]
+},
+{
+"n": 99,
+"img": "slides/pe-day2/099.jpg",
+"title": "Knowledge check · Question 4",
+"text": [
+"If stress lasts for weeks and affects health, you should:",
+"Wait it out",
+"Hide it",
+"A",
+"B",
+"Work harder",
+"Seek support from a trusted person or a qualified professional",
+"C",
+"D"
+]
+},
+{
+"n": 100,
+"img": "slides/pe-day2/100.jpg",
+"title": "Knowledge check: answers",
+"text": [
+"Q | Answer | Explanation",
+"1 | A | Separating what you can control gives you something to act on.",
+"2 | C | Choosing a more useful interpretation of an event.",
+"3 | B | Small, regular, applied practice builds skill.",
+"4 | D | Seek support from a trusted person or professional."
+]
+},
+{
+"n": 101,
+"img": "slides/pe-day2/101.jpg",
+"title": "Key takeaways",
+"text": [
+"Know your stress signals and act early.",
+"Control what you can and take small steps.",
+"Reframe setbacks as learning.",
+"Learn a little, regularly, and apply it."
+]
+},
+{
+"n": 102,
+"img": "slides/pe-day2/102.jpg",
+"title": "Your Personal Effectiveness Plan",
+"text": [
+"Bring together the six activities into a single plan. Complete it during the final session and share one commitment with a partner.",
+"Review it monthly."
+]
+},
+{
+"n": 103,
+"img": "slides/pe-day2/103.jpg",
+"title": "Plan sections to complete",
+"text": [
+"Section | What to write",
+"Vision | Paste your three-year vision statement",
+"Goals | Three SMART goals for the next 90 days",
+"Priorities | Your Quadrant 2 activities and weekly time blocks",
+"Habits | One habit to build and one to reduce, with cue and reward",
+"Relationships | One conversation, feedback or assertive request to complete",
+"Resilience | Stress toolkit and one learning activity"
+]
+},
+{
+"n": 104,
+"img": "slides/pe-day2/104.jpg",
+"title": "30-60-90 day commitments",
+"text": [
+"When | Commitment",
+"30 days | Weekly planning habit in place; first goal milestone completed",
+"60 days | Second habit established; one feedback conversation held",
+"90 days | Goals reviewed with manager or mentor; next 90-day plan written"
+]
+},
+{
+"n": 105,
+"img": "slides/pe-day2/105.jpg",
+"title": "Tools at a glance",
+"text": [
+"Tool | Use",
+"Weekly review | Review goals, plan top three priorities, schedule deep work",
+"Eisenhower matrix | Sort tasks: do, schedule, delegate, eliminate",
+"SMART | Specific, Measurable, Achievable, Relevant, Time-bound",
+"Habit formula | After [habit], I will [new habit]",
+"SBI feedback | Situation, Behaviour, Impact",
+"Reframe | What can I learn? What is the next small step?"
+]
+},
+{
+"n": 106,
+"img": "slides/pe-day2/106.jpg",
+"title": "Term | Definition",
+"text": [
+"Assertiveness | Expressing needs and opinions clearly and respectfully",
+"Deep work | Focused work without distraction on cognitively demanding tasks",
+"Eisenhower matrix | Tool for sorting tasks by urgency and importance",
+"Habit loop | Cue, routine and reward",
+"Johari Window | Model of self-awareness and feedback",
+"Resilience | Ability to recover from setbacks and keep going",
+"SBI | Situation, Behaviour, Impact feedback model",
+"SMART goal | Specific, Measurable, Achievable, Relevant, Time-bound",
+"Time blocking | Assigning tasks to specific times in the calendar"
+]
+},
+{
+"n": 107,
+"img": "slides/pe-day2/107.jpg",
+"title": "Thank you",
+"text": [
+"Questions, discussion and your next steps"
+]
+}
+]
+}

@@ -13,8 +13,9 @@
       "file": "data/courses/pm-day2.json",
       "counts": {
         "flashcards": 107,
-        "questions": 200
-      }
+        "questions": 246
+      },
+      "slides": "data/slides/pm-day2.json"
     },
     {
       "id": "pe-day2",
@@ -27,8 +28,9 @@
       "file": "data/courses/pe-day2.json",
       "counts": {
         "flashcards": 84,
-        "questions": 200
-      }
+        "questions": 243
+      },
+      "slides": "data/slides/pe-day2.json"
     }
   ]
 }

@@ -8,7 +8,12 @@ A study website for the Union Tech Bootcamp. Each course has:
 - **Two modes**: Practice (answer and explanation straight away) or Timed exam (36 seconds a question, question map, flags, results at the end)
 - **Resume**: an unfinished quiz or exam, including the time left, survives closing the tab
 - **Mistakes list** that keeps every wrong answer until you get it right
-- **Worked examples**, a **cheat sheet** and the **full notes**
+- **Lecture slides**: the original decks as images, by chapter, with the slide text as lecture notes (`slides/<course-id>/`, `data/slides/<course-id>.json`)
+- **Summary**: the complete written notes, with dotted key terms you can tap or hover for the meaning
+- **Glossary** of key terms, plus **acronyms grouped by topic** (`acronymGroups` in `data/guide.json`)
+- **Difficulty levels**: every question has `level` 1 (easy), 2 (medium) or 3 (hard). The quiz builder can filter by level or run **Adaptive**, which gets harder after two right in a row
+- **Match game**: race the clock to pair terms with meanings
+- **Worked examples** and a **cheat sheet**
 
 Plus a dashboard with a "next up" suggestion and a daily streak, a study plan that ticks itself off, exam tips and acronyms, search across everything, and dark mode. All progress is saved in your browser (localStorage key `utb-progress-v1`), so use the same browser and device to keep it.
 
