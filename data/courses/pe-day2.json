@@ -3434,6 +3434,729 @@
     "Resilience"
    ],
    "why": "Plan sections table."
+  },
+  {
+   "id": "pe2-147",
+   "section": "A",
+   "q": "An 'Example' box in the material shows:",
+   "answer": "A short workplace illustration",
+   "wrong": [
+    "A common trap",
+    "The central point",
+    "A quiz"
+   ],
+   "why": "How to read this material."
+  },
+  {
+   "id": "pe2-148",
+   "section": "A",
+   "q": "A 'Tip' box shows:",
+   "answer": "A practical habit you can try straight away",
+   "wrong": [
+    "A warning",
+    "The answer key",
+    "A long theory"
+   ],
+   "why": "How to read this material."
+  },
+  {
+   "id": "pe2-149",
+   "section": "A",
+   "q": "'Reacts to requests' describes someone who is:",
+   "answer": "Efficient but not necessarily effective",
+   "wrong": [
+    "Effective",
+    "Assertive",
+    "Resilient"
+   ],
+   "why": "Efficient vs effective table."
+  },
+  {
+   "id": "pe2-150",
+   "section": "A",
+   "q": "'Plans and sets direction' describes someone who is:",
+   "answer": "Effective",
+   "wrong": [
+    "Efficient only",
+    "Passive",
+    "Busy"
+   ],
+   "why": "Efficient vs effective table."
+  },
+  {
+   "id": "pe2-151",
+   "section": "A",
+   "q": "Work feels draining when it:",
+   "answer": "Conflicts with your values",
+   "wrong": [
+    "Uses your strengths",
+    "Has a deadline",
+    "Is planned"
+   ],
+   "why": "Slide 1.2."
+  },
+  {
+   "id": "pe2-152",
+   "section": "A",
+   "q": "Which is listed as an example of a value?",
+   "answer": "Integrity",
+   "wrong": [
+    "Speed typing",
+    "Excel",
+    "Salary scale"
+   ],
+   "why": "Integrity, growth, family, service, security, creativity."
+  },
+  {
+   "id": "pe2-153",
+   "section": "A",
+   "q": "Which question helps identify your working style?",
+   "answer": "Do you prefer detail or big picture?",
+   "wrong": [
+    "What is your salary?",
+    "Who is your sponsor?",
+    "What is your SPI?"
+   ],
+   "why": "Slide 1.2."
+  },
+  {
+   "id": "pe2-154",
+   "section": "A",
+   "q": "A vision gives goals a purpose so you can:",
+   "answer": "Say no to distractions",
+   "wrong": [
+    "Work longer hours",
+    "Avoid feedback",
+    "Copy colleagues"
+   ],
+   "why": "Slide 1.4."
+  },
+  {
+   "id": "pe2-155",
+   "section": "A",
+   "q": "Your personal vision should be kept:",
+   "answer": "Where you will see it",
+   "wrong": [
+    "Secret forever",
+    "In a locked drawer",
+    "Only in your head"
+   ],
+   "why": "Slide 1.4."
+  },
+  {
+   "id": "pe2-156",
+   "section": "A",
+   "q": "Which takeaway belongs to Module 1?",
+   "answer": "Ask for feedback to uncover blind spots",
+   "wrong": [
+    "Batch email",
+    "Use SBI",
+    "Eat the frog"
+   ],
+   "why": "Module 1 takeaways."
+  },
+  {
+   "id": "pe2-157",
+   "section": "B",
+   "q": "The 'S' in SMART stands for:",
+   "answer": "Specific",
+   "wrong": [
+    "Simple",
+    "Strategic",
+    "Smart"
+   ],
+   "why": "Clear and precise."
+  },
+  {
+   "id": "pe2-158",
+   "section": "B",
+   "q": "'Do I have the resources and skills?' tests whether a goal is:",
+   "answer": "Achievable",
+   "wrong": [
+    "Relevant",
+    "Specific",
+    "Time-bound"
+   ],
+   "why": "SMART table."
+  },
+  {
+   "id": "pe2-159",
+   "section": "B",
+   "q": "'How will I know it is done?' tests whether a goal is:",
+   "answer": "Measurable",
+   "wrong": [
+    "Relevant",
+    "Achievable",
+    "Specific"
+   ],
+   "why": "SMART table."
+  },
+  {
+   "id": "pe2-160",
+   "section": "B",
+   "q": "Under each milestone you should list:",
+   "answer": "The next physical action",
+   "wrong": [
+    "Ten goals",
+    "A new vision",
+    "Your salary"
+   ],
+   "why": "Slide 2.2."
+  },
+  {
+   "id": "pe2-161",
+   "section": "B",
+   "q": "How often should you review goal progress?",
+   "answer": "Weekly",
+   "wrong": [
+    "Yearly",
+    "Never",
+    "Every five years"
+   ],
+   "why": "Review progress weekly and adjust."
+  },
+  {
+   "id": "pe2-162",
+   "section": "B",
+   "q": "Most people spend too long on:",
+   "answer": "Urgent tasks",
+   "wrong": [
+    "Important tasks",
+    "Planning",
+    "Learning"
+   ],
+   "why": "Slide 2.3."
+  },
+  {
+   "id": "pe2-163",
+   "section": "B",
+   "q": "Prevention work belongs in which quadrant?",
+   "answer": "Quadrant 2",
+   "wrong": [
+    "Quadrant 1",
+    "Quadrant 3",
+    "Quadrant 4"
+   ],
+   "why": "Planning, learning, relationships, prevention."
+  },
+  {
+   "id": "pe2-164",
+   "section": "B",
+   "q": "In Activity 2, how many Quadrant 2 activities do you schedule?",
+   "answer": "Two",
+   "wrong": [
+    "Zero",
+    "Ten",
+    "Fifty"
+   ],
+   "why": "Activity 2 steps."
+  },
+  {
+   "id": "pe2-165",
+   "section": "B",
+   "q": "'Let me check my priorities and come back to you' is which step of saying no?",
+   "answer": "Pause",
+   "wrong": [
+    "Offer an alternative",
+    "Explain the trade-off",
+    "Apologise"
+   ],
+   "why": "Slide 2.4."
+  },
+  {
+   "id": "pe2-166",
+   "section": "B",
+   "q": "Offering 'a later date, a smaller version, or another person' is:",
+   "answer": "Offering an alternative",
+   "wrong": [
+    "Being passive",
+    "Pausing",
+    "Over-apologising"
+   ],
+   "why": "Slide 2.4."
+  },
+  {
+   "id": "pe2-167",
+   "section": "B",
+   "q": "Which takeaway belongs to Module 2?",
+   "answer": "Limit active goals to about three",
+   "wrong": [
+    "Use SBI",
+    "Breathe 4 in, 6 out",
+    "Do a time audit"
+   ],
+   "why": "Module 2 takeaways."
+  },
+  {
+   "id": "pe2-168",
+   "section": "C",
+   "q": "Which tag is used in a time audit?",
+   "answer": "Interruptions",
+   "wrong": [
+    "Holidays abroad",
+    "Salary",
+    "Vision"
+   ],
+   "why": "Tags: important work, meetings, email, admin, breaks, interruptions."
+  },
+  {
+   "id": "pe2-169",
+   "section": "C",
+   "q": "The first step of weekly planning is:",
+   "answer": "Review goals and commitments for the week",
+   "wrong": [
+    "Add buffer time",
+    "Check email",
+    "Block breaks"
+   ],
+   "why": "Weekly planning steps."
+  },
+  {
+   "id": "pe2-170",
+   "section": "C",
+   "q": "The second step of weekly planning is:",
+   "answer": "Block fixed meetings and deadlines",
+   "wrong": [
+    "Review goals",
+    "Add buffer",
+    "Eat the frog"
+   ],
+   "why": "Weekly planning steps."
+  },
+  {
+   "id": "pe2-171",
+   "section": "C",
+   "q": "Which technique is best for procrastination?",
+   "answer": "Eat the frog",
+   "wrong": [
+    "Two-minute rule",
+    "Deep work",
+    "Batching"
+   ],
+   "why": "Focus techniques table."
+  },
+  {
+   "id": "pe2-172",
+   "section": "C",
+   "q": "Which technique is best for clearing small tasks?",
+   "answer": "Two-minute rule",
+   "wrong": [
+    "Deep work",
+    "Pomodoro",
+    "Eat the frog"
+   ],
+   "why": "Focus techniques table."
+  },
+  {
+   "id": "pe2-173",
+   "section": "C",
+   "q": "What should you agree with your team to reduce interruptions?",
+   "answer": "Quiet hours",
+   "wrong": [
+    "Longer meetings",
+    "Instant replies",
+    "More notifications"
+   ],
+   "why": "Slide 3.4."
+  },
+  {
+   "id": "pe2-174",
+   "section": "C",
+   "q": "In Activity 3, how many deep work blocks do you schedule?",
+   "answer": "Two",
+   "wrong": [
+    "None",
+    "Ten",
+    "One per hour"
+   ],
+   "why": "Activity 3 steps."
+  },
+  {
+   "id": "pe2-175",
+   "section": "C",
+   "q": "Which takeaway belongs to Module 3?",
+   "answer": "Batch email and messages",
+   "wrong": [
+    "Start tiny",
+    "Use SBI",
+    "Reframe setbacks"
+   ],
+   "why": "Module 3 takeaways."
+  },
+  {
+   "id": "pe2-176",
+   "section": "D",
+   "q": "'Write the day plan' in the habit example is the:",
+   "answer": "Routine",
+   "wrong": [
+    "Cue",
+    "Reward",
+    "Vision"
+   ],
+   "why": "Habit loop table."
+  },
+  {
+   "id": "pe2-177",
+   "section": "D",
+   "q": "'Prepare what you need the night before' helps by:",
+   "answer": "Making the habit easy",
+   "wrong": [
+    "Adding friction",
+    "Removing the reward",
+    "Increasing willpower"
+   ],
+   "why": "Slide 4.2."
+  },
+  {
+   "id": "pe2-178",
+   "section": "D",
+   "q": "To make a habit stick you should track it:",
+   "answer": "On a calendar, day by day",
+   "wrong": [
+    "Once a year",
+    "Never",
+    "Only when you miss"
+   ],
+   "why": "Slide 4.2."
+  },
+  {
+   "id": "pe2-179",
+   "section": "D",
+   "q": "Turning social apps off your home screen:",
+   "answer": "Removes or hides a cue",
+   "wrong": [
+    "Adds a reward",
+    "Builds a new habit",
+    "Is deep work"
+   ],
+   "why": "Slide 4.3."
+  },
+  {
+   "id": "pe2-180",
+   "section": "D",
+   "q": "Replacing a bad routine should give:",
+   "answer": "A similar reward",
+   "wrong": [
+    "No reward",
+    "A punishment",
+    "More cues"
+   ],
+   "why": "Slide 4.3."
+  },
+  {
+   "id": "pe2-181",
+   "section": "D",
+   "q": "Which renews mental energy?",
+   "answer": "Focusing on one task",
+   "wrong": [
+    "Multitasking",
+    "Skipping meals",
+    "More notifications"
+   ],
+   "why": "Energy table."
+  },
+  {
+   "id": "pe2-182",
+   "section": "D",
+   "q": "Which takeaway belongs to Module 4?",
+   "answer": "Manage energy as carefully as time",
+   "wrong": [
+    "Listen to understand",
+    "Batch email",
+    "Write SMART goals"
+   ],
+   "why": "Module 4 takeaways."
+  },
+  {
+   "id": "pe2-183",
+   "section": "E",
+   "q": "Active listening starts with:",
+   "answer": "Giving full attention",
+   "wrong": [
+    "Preparing your answer",
+    "Checking your phone",
+    "Giving advice"
+   ],
+   "why": "Slide 5.1."
+  },
+  {
+   "id": "pe2-184",
+   "section": "E",
+   "q": "The passive style leads to:",
+   "answer": "Resentment and unmet needs",
+   "wrong": [
+    "Trust",
+    "Fear in others",
+    "Better outcomes"
+   ],
+   "why": "Styles table."
+  },
+  {
+   "id": "pe2-185",
+   "section": "E",
+   "q": "The aggressive style leads to:",
+   "answer": "Fear and damaged relationships",
+   "wrong": [
+    "Trust",
+    "Resentment only in yourself",
+    "Better outcomes"
+   ],
+   "why": "Styles table."
+  },
+  {
+   "id": "pe2-186",
+   "section": "E",
+   "q": "In SBI, 'In yesterday's client meeting...' is the:",
+   "answer": "Situation",
+   "wrong": [
+    "Behaviour",
+    "Impact",
+    "Belief"
+   ],
+   "why": "SBI example."
+  },
+  {
+   "id": "pe2-187",
+   "section": "E",
+   "q": "After receiving feedback you should:",
+   "answer": "Decide afterwards what to act on",
+   "wrong": [
+    "Act on all of it instantly",
+    "Reject it",
+    "Argue"
+   ],
+   "why": "Slide 5.3."
+  },
+  {
+   "id": "pe2-188",
+   "section": "E",
+   "q": "When emotions are high in a conflict you should:",
+   "answer": "Take a short pause",
+   "wrong": [
+    "Shout",
+    "Leave forever",
+    "Win quickly"
+   ],
+   "why": "Slide 5.4."
+  },
+  {
+   "id": "pe2-189",
+   "section": "E",
+   "q": "In Activity 5, the listener must NOT:",
+   "answer": "Give advice",
+   "wrong": [
+    "Paraphrase",
+    "Ask open questions",
+    "Listen"
+   ],
+   "why": "Listener paraphrases and asks two open questions without advice."
+  },
+  {
+   "id": "pe2-190",
+   "section": "E",
+   "q": "Which takeaway belongs to Module 5?",
+   "answer": "Address conflict early and focus on interests",
+   "wrong": [
+    "Start tiny",
+    "Batch email",
+    "Learn 20 minutes a day"
+   ],
+   "why": "Module 5 takeaways."
+  },
+  {
+   "id": "pe2-191",
+   "section": "F",
+   "q": "Too much stress for too long harms:",
+   "answer": "Health, judgement and relationships",
+   "wrong": [
+    "Only your salary",
+    "Nothing",
+    "Only your computer"
+   ],
+   "why": "Slide 6.1."
+  },
+  {
+   "id": "pe2-192",
+   "section": "F",
+   "q": "Irritability and anxiety are signals in which area?",
+   "answer": "Feelings",
+   "wrong": [
+    "Body",
+    "Behaviour",
+    "Thoughts"
+   ],
+   "why": "Stress signals table."
+  },
+  {
+   "id": "pe2-193",
+   "section": "F",
+   "q": "Working longer hours with less result is a signal in:",
+   "answer": "Behaviour",
+   "wrong": [
+    "Feelings",
+    "Body",
+    "Thoughts"
+   ],
+   "why": "Stress signals table."
+  },
+  {
+   "id": "pe2-194",
+   "section": "F",
+   "q": "'Break big tasks into small steps' is the technique:",
+   "answer": "Plan",
+   "wrong": [
+    "Move",
+    "Connect",
+    "Breathe"
+   ],
+   "why": "Stress techniques."
+  },
+  {
+   "id": "pe2-195",
+   "section": "F",
+   "q": "'Talk to a friend or colleague' is the technique:",
+   "answer": "Connect",
+   "wrong": [
+    "Plan",
+    "Move",
+    "Breathe"
+   ],
+   "why": "Stress techniques."
+  },
+  {
+   "id": "pe2-196",
+   "section": "F",
+   "q": "The reframe of 'I failed, I am useless' is:",
+   "answer": "This did not work. What can I learn and change?",
+   "wrong": [
+    "I should give up",
+    "It was someone else's fault",
+    "Nothing happened"
+   ],
+   "why": "Reframing table."
+  },
+  {
+   "id": "pe2-197",
+   "section": "F",
+   "q": "In 70-20-10, the 20% comes from:",
+   "answer": "Others",
+   "wrong": [
+    "Doing",
+    "Courses",
+    "Sleep"
+   ],
+   "why": "70 doing, 20 others, 10 courses."
+  },
+  {
+   "id": "pe2-198",
+   "section": "F",
+   "q": "For continuous learning, you should find a mentor and:",
+   "answer": "Be a mentor",
+   "wrong": [
+    "Avoid feedback",
+    "Stop practising",
+    "Only read"
+   ],
+   "why": "Slide 6.4."
+  },
+  {
+   "id": "pe2-199",
+   "section": "F",
+   "q": "The 60-day commitment in the plan is:",
+   "answer": "Second habit established and one feedback conversation held",
+   "wrong": [
+    "Weekly planning habit in place",
+    "Next 90-day plan written",
+    "Vision written"
+   ],
+   "why": "30-60-90 table."
+  },
+  {
+   "id": "pe2-200",
+   "section": "F",
+   "q": "Which plan section holds your Quadrant 2 activities and weekly time blocks?",
+   "answer": "Priorities",
+   "wrong": [
+    "Vision",
+    "Habits",
+    "Resilience"
+   ],
+   "why": "Plan sections table."
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "Self-awareness & vision",
+   "remember": "Effective = right things. Efficient = things right.",
+   "points": [
+    "**Personal effectiveness:** achieving results that matter, consistently, using time, energy, relationships and skills well.",
+    "**Efficiency** is doing things right; **effectiveness** is doing the right things. Busy ≠ productive.",
+    "**Strengths** = what you do well and enjoy. **Values** = what matters most; choose your **top five**.",
+    "**Johari Window:** Open (known to all) · **Blind spot (others know, you don't)** · Hidden (you know, others don't) · Unknown.",
+    "Feedback and openness grow the Open area. Ask **three colleagues** for feedback.",
+    "**Vision:** present tense, **3 years** ahead, **5–8 sentences**, linked to your values. Not borrowed from others."
+   ]
+  },
+  {
+   "title": "Goals & priorities",
+   "remember": "Protect Quadrant 2: important, not urgent.",
+   "points": [
+    "**SMART:** Specific, Measurable, Achievable, **Relevant**, Time-bound.",
+    "Goal → action: 90-day outcome → **3–5 milestones** → next physical action → calendar → weekly review.",
+    "Keep about **three** major goals. Write them as 'I will' statements.",
+    "Eisenhower: **Q1 do now · Q2 schedule (growth) · Q3 delegate/limit · Q4 eliminate**.",
+    "Q2 = planning, learning, relationships, prevention. It stops crises.",
+    "Saying no: **pause, explain the trade-off, offer an alternative, be brief and kind**. Every yes is a no to something else."
+   ]
+  },
+  {
+   "title": "Time & productivity",
+   "remember": "Time-block your top three in your best energy hours.",
+   "points": [
+    "Time audit: **30-minute blocks for 3–5 days**; then stop, delegate, shorten or batch.",
+    "**Time blocking** = assigning tasks to specific calendar times. It makes trade-offs visible.",
+    "Weekly plan: review goals, block fixed items, top 3 in **best energy hours**, **~20% buffer**, block email/admin/breaks.",
+    "**Pomodoro** 25/5, long break after 4 · **Deep work** 60–120 min · **Two-minute rule** · **Eat the frog** (hardest first).",
+    "**Multitasking is rapid task switching**: lower quality, more time.",
+    "Check email at **set times**; agree **quiet hours**; decline meetings without an agenda."
+   ]
+  },
+  {
+   "title": "Habits & energy",
+   "remember": "Cue, routine, reward. Change the environment, not your willpower.",
+   "points": [
+    "A **habit** is behaviour repeated until automatic. Loop: **Cue → Routine → Reward**.",
+    "You rarely need more motivation; you need a clear cue, a small routine and an immediate reward.",
+    "New habit: **start tiny (5 min)**, anchor it, make it easy, track it, **never miss twice**.",
+    "Formula: **After [existing habit], I will [new habit] in [place].**",
+    "Bad habit: find and remove the cue, replace the routine, **add friction**. Willpower alone often fails.",
+    "Four energies: **Physical, Mental, Emotional, Purpose**."
+   ]
+  },
+  {
+   "title": "Communication & relationships",
+   "remember": "Listen to understand. Be assertive. Use SBI.",
+   "points": [
+    "Active listening: full attention, don't interrupt, **paraphrase**, ask **open questions**, notice feelings. Listen **70%**.",
+    "**Passive** → resentment · **Aggressive** → fear · **Assertive** (clear, honest, respectful) → trust.",
+    "**SBI feedback:** Situation, Behaviour, Impact. Give it soon, in private, about behaviour not personality.",
+    "Receive feedback: listen, thank, ask questions; decide later. Feedback is **information, not judgment**.",
+    "Conflict: stay calm, separate person from problem, focus on **interests not positions**, options for both, agree actions.",
+    "Avoiding conflict doesn't remove it; small issues grow."
+   ]
+  },
+  {
+   "title": "Resilience, stress & growth",
+   "remember": "You can't control events, but you can choose your response.",
+   "points": [
+    "Some pressure helps; too much for too long harms health, judgement and relationships.",
+    "Stress signals in four areas: **Body, Thoughts, Feelings, Behaviour**.",
+    "Tools: control what you can, **breathe 4 in / 6 out**, move, plan, connect, protect sleep. Use a **worry list**.",
+    "**Resilience** = recovering and keeping going; it can be developed. **Reframing** = a more useful interpretation.",
+    "Learning: **20 minutes a day**; **70-20-10** (doing / others / courses); find a mentor and be one.",
+    "Lasting, severe stress: seek a trusted person or **qualified professional**.",
+    "Plan review **monthly**; 30/60/90-day commitments."
+   ]
   }
  ]
 }

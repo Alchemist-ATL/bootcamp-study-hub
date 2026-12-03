@@ -2,14 +2,15 @@
 
 A study website for the Union Tech Bootcamp. Each course has:
 
-- **Summary notes** with a "mark as read" tracker
-- **Flip flashcards** with Known / Still learning piles and shuffle
-- **Practice questions** by section, with instant feedback and explanations
-- **Timed mock exams** (100, 50 or 25 questions) with a question map, flags and a full review
+- **Key points**: the few lines per module worth remembering, with a "mark as done" tracker (full notes are one tab away)
+- **Flashcards both ways**: term first or meaning first, with New / Learning / Known piles, shuffle, and keyboard shortcuts (space, 1, 2, arrows)
+- **Quiz builder**: pick 1 to 200 questions, the sections, and whether to draw from all, untried or wrong ones. Questions are drawn at random and the options are shuffled
+- **Two modes**: Practice (answer and explanation straight away) or Timed exam (36 seconds a question, question map, flags, results at the end)
+- **Resume**: an unfinished quiz or exam, including the time left, survives closing the tab
 - **Mistakes list** that keeps every wrong answer until you get it right
-- **Worked examples** and a **cheat sheet**
+- **Worked examples**, a **cheat sheet** and the **full notes**
 
-Plus a dashboard with progress rings and a daily streak, a study plan that ticks itself off, exam tips and acronyms, search across everything, and dark mode. Progress is saved in your browser (localStorage).
+Plus a dashboard with a "next up" suggestion and a daily streak, a study plan that ticks itself off, exam tips and acronyms, search across everything, and dark mode. All progress is saved in your browser (localStorage key `utb-progress-v1`), so use the same browser and device to keep it.
 
 It is a plain static site (HTML, CSS, JavaScript and JSON). No build step and no dependencies.
 
@@ -36,6 +37,8 @@ python3 -m http.server 8000
 3. Commit and push. Courses are grouped on the dashboard by their `day`.
 
 ### Content format
+
+`keypoints` is a list of modules: `{"title": "Planning", "remember": "one-line takeaway", "points": ["...", "..."]}`. Keep it to six or so modules, in the same order as `sections`, so "Quiz me on this" opens the right section.
 
 `notes`, `examples` and `cheatsheet` are lists of blocks. Use `**double asterisks**` for bold.
 
