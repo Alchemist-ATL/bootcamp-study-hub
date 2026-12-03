@@ -72,7 +72,7 @@
     search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
     rocket: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3c3.5 0 6.5 1 7 1.5.5.5 1.5 3.5 1.5 7l-8 8-6.5-6.5z" fill="currentColor" transform="translate(-2 -1)"/><circle cx="15" cy="9" r="2" fill="#fff"/><path d="M6 14l-3 4 3 .5.5 3 4-3" fill="currentColor" opacity=".5"/></svg>'
   };
-  /* "Penny", an original guide character: a round study buddy with a mortarboard. */
+  /* "Winner", the guide character: a round study buddy with a mortarboard. */
   function mascot(mood, cls) {
     var mouth = mood === 'sad' ? '<path d="M50 80q10-7 20 0" stroke="#1e2340" stroke-width="4" fill="none" stroke-linecap="round"/>'
       : mood === 'wow' ? '<ellipse cx="60" cy="80" rx="7" ry="8" fill="#1e2340"/><ellipse cx="60" cy="83" rx="4" ry="3" fill="#ff7a8a"/>'
