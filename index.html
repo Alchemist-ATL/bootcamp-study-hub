@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Study Hub</title>
   <meta name="description" content="Key points, flashcards, practice quizzes and timed exams for the Union Tech Bootcamp." />
-  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#151311" media="(prefers-color-scheme: dark)" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231c1917'/><text x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' font-style='italic' fill='%23f6f3ec'>S</text></svg>" />
+  <meta name="theme-color" content="#fff8ef" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#14152b" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%236c4cf5'/><path d='M9 11l7-4 7 4-7 4z' fill='%23ffc531'/><circle cx='16' cy='20' r='6' fill='%23fff'/><circle cx='14' cy='19.5' r='1.2' fill='%231e2340'/><circle cx='18' cy='19.5' r='1.2' fill='%231e2340'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script>
     try { var t = localStorage.getItem('utb-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
@@ -20,12 +20,13 @@
   <a class="skip" href="#app">Skip to content</a>
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="#/" class="wordmark" aria-label="Study Hub home">Study<em>Hub</em></a>
+      <a href="#/" class="wordmark" aria-label="Study Hub home"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#6c4cf5"/><circle cx="20" cy="24" r="10" fill="#fff"/><circle cx="16.5" cy="23" r="2" fill="#1e2340"/><circle cx="23.5" cy="23" r="2" fill="#1e2340"/><path d="M16.5 27.5q3.5 2.5 7 0" stroke="#1e2340" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M9 12l11-5 11 5-11 5z" fill="#ffc531"/><path d="M29 12v6" stroke="#ffc531" stroke-width="2" stroke-linecap="round"/></svg><span>Study<em>Hub</em></span></a>
       <nav class="topnav" aria-label="Main">
         <a href="#/" data-nav="home">Dashboard</a>
         <a href="#/plan" data-nav="plan">Study plan</a>
         <a href="#/tips" data-nav="tips">Exam tips</a>
       </nav>
+      <div class="hud" id="hud"></div>
       <form class="search" id="searchForm" role="search">
         <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
         <input id="searchInput" type="search" placeholder="Search" autocomplete="off" aria-label="Search notes, flashcards and questions" />
@@ -41,12 +42,13 @@
   <main id="app" class="container" tabindex="-1"><p class="loading">Loading…</p></main>
 
   <nav class="bottomnav" aria-label="Mobile">
-    <a href="#/" data-nav="home">Home</a>
-    <a href="#/plan" data-nav="plan">Plan</a>
-    <a href="#/tips" data-nav="tips">Tips</a>
-    <a href="#/search" data-nav="search">Search</a>
+    <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" fill="currentColor" opacity=".9"/></svg>Home</a>
+    <a href="#/plan" data-nav="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3" fill="currentColor" opacity=".25"/><path d="M8 9l2 2 4-4M8 16h8" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Plan</a>
+    <a href="#/tips" data-nav="tips"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" fill="currentColor" opacity=".9"/></svg>Tips</a>
+    <a href="#/search" data-nav="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>Search</a>
   </nav>
 
+  <canvas id="confetti" aria-hidden="true"></canvas>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
 </body>

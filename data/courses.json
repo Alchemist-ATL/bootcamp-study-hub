@@ -1,34 +1,34 @@
 {
- "title": "Union Tech Bootcamp",
- "student": "Harold",
- "courses": [
-  {
-   "id": "pm-day2",
-   "day": 2,
-   "title": "Project Management",
-   "short": "PM",
-   "subtitle": "Running projects in a bank, from business case to benefits.",
-   "facilitator": "Gbenga Aladejebi",
-   "color": "#1d4ed8",
-   "file": "data/courses/pm-day2.json",
-   "counts": {
-    "flashcards": 107,
-    "questions": 200
-   }
-  },
-  {
-   "id": "pe-day2",
-   "day": 2,
-   "title": "Personal Effectiveness",
-   "short": "PE",
-   "subtitle": "Habits, focus and impact at work.",
-   "facilitator": "Gates Consulting",
-   "color": "#b45309",
-   "file": "data/courses/pe-day2.json",
-   "counts": {
-    "flashcards": 84,
-    "questions": 200
-   }
-  }
- ]
+  "title": "Union Tech Bootcamp",
+  "student": "Harold",
+  "courses": [
+    {
+      "id": "pm-day2",
+      "day": 2,
+      "title": "Project Management",
+      "short": "PM",
+      "subtitle": "Running projects in a bank, from business case to benefits.",
+      "facilitator": "Gbenga Aladejebi",
+      "color": "#4f6bff",
+      "file": "data/courses/pm-day2.json",
+      "counts": {
+        "flashcards": 107,
+        "questions": 200
+      }
+    },
+    {
+      "id": "pe-day2",
+      "day": 2,
+      "title": "Personal Effectiveness",
+      "short": "PE",
+      "subtitle": "Habits, focus and impact at work.",
+      "facilitator": "Gates Consulting",
+      "color": "#ff7043",
+      "file": "data/courses/pe-day2.json",
+      "counts": {
+        "flashcards": 84,
+        "questions": 200
+      }
+    }
+  ]
 }
