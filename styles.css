@@ -754,3 +754,17 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .tt-lab.sup { margin-left: 10px; }
 .tt-dot { color: var(--muted); }
 .topnav a { white-space: nowrap; }
+
+/* ---------- Dashboard: week / day grouping ---------- */
+.dayfilter { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.dayfilter .gsel { min-width: 0; max-width: 100%; }
+.weekhead { display: flex; align-items: baseline; gap: 10px; margin: 28px 0 -8px; padding-bottom: 8px; border-bottom: 2px dashed var(--line); }
+.weekhead span { font-family: var(--display); font-weight: 700; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; color: var(--brand); }
+.weekhead small { color: var(--muted); font-weight: 700; }
+.dayblock .daydate { font-size: .95rem; font-weight: 700; margin-left: 6px; font-family: inherit; }
+.tt-date em { font-style: normal; font-size: .66rem; font-weight: 800; letter-spacing: .04em; color: var(--brand); margin-top: 2px; }
+.today .tt-date em { color: #fff; }
+#ttw { flex: 0 0 auto; }
+@media (max-width: 560px) { .dayfilter .gsel { width: 100%; } #ttw { width: 100%; } }
+.dayfilter .gsel, #ttw { display: block; width: auto; }
+@media (max-width: 560px) { .dayfilter .gsel, #ttw { width: 100%; } }
