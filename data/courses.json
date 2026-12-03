@@ -1,0 +1,36 @@
+{
+ "title": "Union Tech Bootcamp",
+ "student": "Harold",
+ "courses": [
+  {
+   "id": "pm-day2",
+   "day": 2,
+   "title": "Project Management",
+   "short": "PM",
+   "subtitle": "Six modules on running projects in a bank: lifecycle, initiation, planning, execution, closure and tools.",
+   "facilitator": "Gbenga Aladejebi",
+   "color": "#2563eb",
+   "icon": "📊",
+   "file": "data/courses/pm-day2.json",
+   "counts": {
+    "flashcards": 107,
+    "questions": 142
+   }
+  },
+  {
+   "id": "pe-day2",
+   "day": 2,
+   "title": "Personal Effectiveness",
+   "short": "PE",
+   "subtitle": "Habits, focus and impact at work: self-awareness, goals, time, habits, communication and resilience.",
+   "facilitator": "Gates Consulting",
+   "color": "#0d9488",
+   "icon": "🎯",
+   "file": "data/courses/pe-day2.json",
+   "counts": {
+    "flashcards": 84,
+    "questions": 146
+   }
+  }
+ ]
+}

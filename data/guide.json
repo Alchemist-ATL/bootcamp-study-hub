@@ -1,0 +1,238 @@
+{
+ "acronyms": [
+  {
+   "term": "PM / PMO",
+   "meaning": "Project Manager / Project Management Office"
+  },
+  {
+   "term": "WBS",
+   "meaning": "Work Breakdown Structure"
+  },
+  {
+   "term": "RACI",
+   "meaning": "Responsible, Accountable, Consulted, Informed"
+  },
+  {
+   "term": "RAG",
+   "meaning": "Red, Amber, Green"
+  },
+  {
+   "term": "PV / EV / AC",
+   "meaning": "Planned Value / Earned Value / Actual Cost"
+  },
+  {
+   "term": "SPI / CPI",
+   "meaning": "Schedule / Cost Performance Index"
+  },
+  {
+   "term": "PERT",
+   "meaning": "Program Evaluation and Review Technique (three-point estimate)"
+  },
+  {
+   "term": "NPV / IRR",
+   "meaning": "Net Present Value / Internal Rate of Return"
+  },
+  {
+   "term": "UAT",
+   "meaning": "User Acceptance Testing"
+  },
+  {
+   "term": "CAB",
+   "meaning": "Change Advisory Board"
+  },
+  {
+   "term": "SLA",
+   "meaning": "Service Level Agreement"
+  },
+  {
+   "term": "PIR",
+   "meaning": "Post-Implementation Review"
+  },
+  {
+   "term": "BVN",
+   "meaning": "Bank Verification Number"
+  },
+  {
+   "term": "USSD",
+   "meaning": "Unstructured Supplementary Service Data (short-code banking)"
+  },
+  {
+   "term": "NIBSS",
+   "meaning": "Nigeria Inter-Bank Settlement System"
+  },
+  {
+   "term": "IFRS 9",
+   "meaning": "International Financial Reporting Standard 9"
+  },
+  {
+   "term": "NPS",
+   "meaning": "Net Promoter Score"
+  },
+  {
+   "term": "CAPM / PMP",
+   "meaning": "Certified Associate in PM / Project Management Professional (both PMI)"
+  },
+  {
+   "term": "PMI / PMBOK",
+   "meaning": "Project Management Institute / PM Body of Knowledge"
+  },
+  {
+   "term": "PRINCE2",
+   "meaning": "PRojects IN Controlled Environments"
+  },
+  {
+   "term": "SMART",
+   "meaning": "Specific, Measurable, Achievable, Relevant, Time-bound"
+  },
+  {
+   "term": "SBI",
+   "meaning": "Situation, Behaviour, Impact"
+  },
+  {
+   "term": "Q1-Q4",
+   "meaning": "Eisenhower quadrants: Do, Schedule, Delegate, Eliminate"
+  },
+  {
+   "term": "70-20-10",
+   "meaning": "Learning from doing / others / courses"
+  }
+ ],
+ "tips": [
+  {
+   "type": "h2",
+   "text": "How to answer objective questions"
+  },
+  {
+   "type": "n",
+   "items": [
+    "**Read the last line first.** Know exactly what is being asked (definition, example, NOT, best, first) before reading options.",
+    "**Watch for NOT / EXCEPT / FIRST / BEST.** Circle these words. Most careless mistakes come from missing them.",
+    "**Predict the answer before looking at options.** Then find the option that matches your prediction.",
+    "**Eliminate.** Cross out options that are clearly wrong. With two left, pick the one that uses the slide wording.",
+    "**Slide wording wins.** The exam is set from the slides. If an option repeats a slide phrase (e.g. \"one A per row\", \"doing the right things\"), it is usually right.",
+    "**Extreme words are usually wrong:** always, never, only, everyone, all. Exception: rules the course states as absolute (\"one A per row, always\"; \"never falsify a status\").",
+    "**The 'honest' answer is the course answer.** In PM, report amber/red honestly, escalate early with a recommendation, tell the sponsor first. In PE, be assertive, seek feedback, change the environment.",
+    "**Do the maths on paper.** For SPI/CPI write EV on top every time. For PERT multiply M by 4 then divide by 6.",
+    "**Don't leave blanks** unless the exam has negative marking. Ask the facilitator if wrong answers cost marks.",
+    "**Change an answer only with a clear reason.** Your first well-reasoned choice is usually right."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common traps"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Trap",
+    "Correct thinking"
+   ],
+   "rows": [
+    [
+     "SMART 'R' = Realistic",
+     "In this course R = **Relevant**. A = Achievable already covers realistic."
+    ],
+    [
+     "SPI = EV / AC",
+     "No. **SPI = EV / PV**. CPI = EV / AC."
+    ],
+    [
+     "Monitoring & Controlling is a phase after Executing",
+     "No. It **runs across all** process groups."
+    ],
+    [
+     "The team / committee is accountable",
+     "No. **One named person**."
+    ],
+    [
+     "Engage Risk & Compliance at UAT",
+     "No. **At initiation.**"
+    ],
+    [
+     "Go-live = success",
+     "No. **Benefit = success.** Outputs are not outcomes."
+    ],
+    [
+     "PM owns benefits",
+     "No. **The business** owns benefits."
+    ],
+    [
+     "Blind spot = known to me, not others",
+     "No. That is **Hidden**. Blind spot = known to **others**, not me."
+    ],
+    [
+     "Q1 = where growth happens",
+     "No. **Q2** (important, not urgent)."
+    ],
+    [
+     "Multitasking = productivity",
+     "No. It is **rapid task switching**; it lowers quality."
+    ],
+    [
+     "Willpower breaks bad habits",
+     "No. **Change the environment / cue first.**"
+    ],
+    [
+     "Assertive = aggressive",
+     "No. Assertive is **clear, honest and respectful**."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A simple study plan"
+  },
+  {
+   "type": "table",
+   "header": [
+    "When",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Day 1",
+     "Read both Summary Notes once, slowly. Highlight anything new."
+    ],
+    [
+     "Day 2",
+     "Flashcards: cover the right column and test yourself. Mark the ones you miss; repeat only those."
+    ],
+    [
+     "Day 3",
+     "Worked Examples: redo the SPI/CPI, PERT and parametric sums by hand. Do the 24 knowledge-check questions."
+    ],
+    [
+     "Day 4",
+     "Sit the 100 PM questions in 60 minutes without notes. Mark it. Read explanations for every wrong one."
+    ],
+    [
+     "Day 5",
+     "Sit the 100 PE questions the same way. Then the bonus questions."
+    ],
+    [
+     "Night before",
+     "Cheat sheet only, plus your missed flashcards. Sleep well (Module 4: physical energy)."
+    ],
+    [
+     "Exam morning",
+     "Read the Common traps table above. Breathe in for 4, out for 6 (Module 6) before you start."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Doing well in the bootcamp (not just the exam)"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Participate in every activity.** The PM slides say \"you will be scored\" in group work, and roughly 50% of the day is hands-on.",
+    "**Half-formed ideas are welcome.** Speak up; the room learns from attempts, not silence.",
+    "**Use the Parking Lot** for good off-topic questions.",
+    "**Make the PM's life easier:** clean actions, clean minutes, early warnings. This is the fastest way to be noticed.",
+    "**Write your Personal Effectiveness Plan for real.** Use time blocking and the two-minute rule on your own study week.",
+    "**Next step after the bootcamp:** CAPM is the recommended first certification; PRINCE2 Foundation suits regulated banks."
+   ]
+  }
+ ]
+}

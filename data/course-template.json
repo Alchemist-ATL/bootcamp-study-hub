@@ -1,0 +1,17 @@
+{
+ "id": "new-course-day3",
+ "sections": { "A": "First section name", "B": "Second section name" },
+ "notes": [
+  { "type": "p", "text": "Short intro to the course." },
+  { "type": "h1", "text": "Module 1: Title" },
+  { "type": "p", "text": "A **bold** key word." },
+  { "type": "b", "items": ["Point one", "Point two"] },
+  { "type": "key", "text": "The central idea to remember." }
+ ],
+ "flashcards": [ { "term": "Term", "meaning": "Quick meaning." } ],
+ "examples": [ { "type": "h1", "text": "Example 1" }, { "type": "ex", "text": "Worked example text." } ],
+ "cheatsheet": [ { "type": "h2", "text": "Must-know lists" }, { "type": "table", "header": ["Topic", "Remember it as"], "rows": [["X", "Y"]] } ],
+ "questions": [
+  { "id": "nc3-001", "section": "A", "q": "Question text?", "answer": "Correct option", "wrong": ["Wrong 1", "Wrong 2", "Wrong 3"], "why": "Why it is correct." }
+ ]
+}
