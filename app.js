@@ -508,7 +508,7 @@
       '<section class="section"><div class="section-head"><h2 class="h2">By section</h2><span class="small muted">' + (s.answered ? 'Overall accuracy ' + s.acc + '%' : 'No answers yet') + '</span></div>' + rows + '</section>' +
       '<section class="section"><div class="section-head"><h2 class="h2">Recent quizzes</h2></div>' +
       (ex.length ? '<table class="table"><thead><tr><th>Date</th><th>Type</th><th class="num">Score</th><th class="num">Time</th></tr></thead><tbody>' + ex.map(function (e) {
-        return '<tr><td>' + esc(new Date(e.date).toLocaleDateString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })) + '</td><td>' + (e.mode === 'exam' ? 'Timed exam' : 'Practice') + ' · ' + e.total + ' Qs</td><td class="num">' + pct(e.score, e.total) + '%</td><td class="num">' + clock(e.secs || 0) + '</td></tr>';
+        return '<tr><td>' + esc(new Date(e.date).toLocaleDateString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })) + '</td><td>' + (e.mode === 'exam' ? 'Exam' : 'Practice') + (e.timed || (e.timed == null && e.mode === 'exam') ? ' · timed' : '') + ' · ' + e.total + ' Qs</td><td class="num">' + pct(e.score, e.total) + '%</td><td class="num">' + clock(e.secs || 0) + '</td></tr>';
       }).join('') + '</tbody></table>' : '<p class="muted">Nothing yet. <a class="link" href="#/course/' + c.id + '/quiz">Build your first quiz</a>.</p>') + '</section>' +
       '<p class="footer"><button class="btn btn-quiet btn-sm" id="reset">Reset progress for this course</button></p>';
     $('#reset').onclick = function () {
@@ -615,10 +615,11 @@
     var a = S.answers[qid] = S.answers[qid] || { c: 0, w: 0 };
     if (ok) { a.c++; delete S.mistakes[qid]; } else { a.w++; S.mistakes[qid] = 1; }
   }
-  function makeSession(c, list, mode) {
+  function makeSession(c, list, mode, tm) {
+    tm = tm || { kind: 'off' };
     return {
-      mode: mode, pos: 0, flags: {}, started: Date.now(),
-      left: mode === 'exam' ? Math.max(60, Math.round(list.length * 36)) : null,
+      mode: mode, pos: 0, flags: {}, started: Date.now(), tm: tm,
+      left: tm.kind === 'total' ? tm.sec : null, qLeft: tm.kind === 'per' ? tm.sec : null,
       items: list.map(function (q) { return { id: q.id, opts: shuffle([q.answer].concat(q.wrong)), picked: null }; })
     };
   }
@@ -639,9 +640,10 @@
     if (S.session[c.id] && !query.get('new')) return resumePrompt(c, el, query);
     var ss = secStats(c);
     var pre = query.get('section');
-    var st = { mode: query.get('mode') === 'exam' ? 'exam' : 'practice', pool: 'all', n: query.get('mode') === 'exam' ? 100 : 20, diff: query.get('diff') || 'all' };
+    var st = { tm: query.get('mode') === 'exam' ? 'total' : (S.prefs.tm || 'off'), per: S.prefs.per || 45, tot: 'auto', mode: query.get('mode') === 'exam' ? 'exam' : 'practice', pool: 'all', n: query.get('mode') === 'exam' ? 100 : 20, diff: query.get('diff') || 'all' };
     el.innerHTML = '<div class="builder"><div>' +
-      '<div class="field"><span class="eyebrow">Mode</span><div class="seg wide" id="mode"><button data-m="practice">Practice<small>See answers as you go</small></button><button data-m="exam">Timed exam<small>Results at the end</small></button></div></div>' +
+      '<div class="field"><span class="eyebrow">Mode</span><div class="seg wide" id="mode"><button data-m="practice">Practice<small>See answers as you go</small></button><button data-m="exam">Exam<small>Results at the end</small></button></div></div>' +
+      '<div class="field"><span class="eyebrow">Timer</span><div class="seg" id="tmr"><button data-t="off">No timer</button><button data-t="per">Time per question</button><button data-t="total">Total time</button></div><div id="tmOpts" style="margin-top:12px"></div></div>' +
       '<div class="field"><span class="eyebrow">How many questions</span><div class="how-many"><div class="stepper"><button type="button" data-step="-5" aria-label="Five fewer">−</button><input id="n" type="number" inputmode="numeric" min="1" aria-label="Number of questions"><button type="button" data-step="5" aria-label="Five more">+</button></div>' +
       '<div class="chips" id="chips">' + [10, 20, 50, 100, 200].map(function (n) { return '<button class="chip" data-n="' + n + '">' + n + '</button>'; }).join('') + '<button class="chip" data-n="all">All</button></div></div>' +
       '<input type="range" id="range" min="1" style="margin-top:16px" aria-label="Number of questions"></div>' +
@@ -653,6 +655,8 @@
       '<aside class="summary-card">' + mascot('happy', 'sm') + '<span class="eyebrow">Your quiz</span><div class="big num" id="sumN"></div><ul class="summary-list"><li><span>Mode</span><b id="sumM"></b></li><li><span>Time</span><b id="sumT"></b></li><li><span>Available</span><b id="sumA"></b></li><li><span>Order</span><b>Random, options shuffled</b></li></ul>' +
       '<button class="btn btn-ink btn-lg" style="width:100%" id="go">Start ' + ARROW + '</button><p class="small muted" style="margin:12px 0 0">Your place is saved. Leave any time and come back to it.</p></aside></div>';
 
+    function totSec(n) { return st.tot === 'auto' ? Math.max(60, n * 36) : st.tot * 60; }
+    function tmObj(n) { return st.tm === 'per' ? { kind: 'per', sec: st.per } : st.tm === 'total' ? { kind: 'total', sec: totSec(n) } : { kind: 'off' }; }
     function pool() {
       var secs = $$('input[name=sec]:checked', el).map(function (i) { return i.value; });
       return c.questions.filter(function (q) { return secs.indexOf(q.section) >= 0 && (st.pool === 'all' || (st.pool === 'new' && !S.answers[q.id]) || (st.pool === 'wrong' && S.mistakes[q.id])) && (st.diff === 'all' || st.diff === 'adapt' || lvOf(q) === +st.diff); });
@@ -667,8 +671,12 @@
       $('#diffHelp').textContent = st.diff === 'adapt' ? 'Starts at ' + LV[startLevel(c)] + ' (based on your accuracy). Two right in a row and the questions get harder; a miss eases off.' : st.diff === 'all' ? cnt[1] + ' easy, ' + cnt[2] + ' medium and ' + cnt[3] + ' hard questions. Hard ones are scenarios and calculations, like the real exam.' : LV[st.diff] + ' questions only. Hard ones earn double XP.';
       $$('#chips .chip').forEach(function (b) { var v = b.getAttribute('data-n'); b.classList.toggle('on', v === 'all' ? n === max && max > 0 : +v === n); b.disabled = v !== 'all' && +v > max; });
       $('#sumN').textContent = max ? n + (n === 1 ? ' question' : ' questions') : 'No questions';
-      $('#sumM').textContent = (st.mode === 'exam' ? 'Timed exam' : 'Practice') + (st.diff === 'all' ? '' : ' · ' + (st.diff === 'adapt' ? 'Adaptive' : LV[st.diff]));
-      $('#sumT').textContent = st.mode === 'exam' ? clock(Math.max(60, n * 36)).replace(/^0/, '') + ' min' : 'No limit';
+      $('#sumM').textContent = (st.mode === 'exam' ? 'Exam' : 'Practice') + (st.diff === 'all' ? '' : ' · ' + (st.diff === 'adapt' ? 'Adaptive' : LV[st.diff]));
+      $$('#tmr button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-t') === st.tm); });
+      $('#tmOpts').innerHTML = st.tm === 'per' ? '<div class="chips">' + [15, 30, 45, 60, 90].map(function (v) { return '<button class="chip' + (st.per === v ? ' on' : '') + '" data-ps="' + v + '">' + v + 's</button>'; }).join('') + '</div><p class="small muted" style="margin:8px 0 0;font-weight:700">Each question gets its own countdown. If it runs out, the question counts as wrong.</p>'
+        : st.tm === 'total' ? '<div class="chips"><button class="chip' + (st.tot === 'auto' ? ' on' : '') + '" data-tt="auto">Exam pace</button>' + [5, 10, 15, 20, 30, 45, 60, 90].map(function (v) { return '<button class="chip' + (st.tot === v ? ' on' : '') + '" data-tt="' + v + '">' + v + ' min</button>'; }).join('') + '</div><p class="small muted" style="margin:8px 0 0;font-weight:700">Exam pace gives 36 seconds a question. When time is up, the quiz ends.</p>'
+        : '<p class="small muted" style="margin:0;font-weight:700">Take as long as you like.</p>';
+      $('#sumT').textContent = st.tm === 'per' ? st.per + 's per question' : st.tm === 'total' ? Math.round(totSec(n) / 60) + ' min total' : 'No timer';
       $('#sumA').textContent = max + ' in pool';
       $('#go').disabled = !max;
     }
@@ -676,6 +684,9 @@
       var t = e.target, b;
       if ((b = t.closest('[data-m]'))) { st.mode = b.getAttribute('data-m'); if (st.mode === 'exam' && st.n < 50) st.n = 100; if (st.mode === 'exam' && st.diff === 'adapt') st.diff = 'all'; }
       else if ((b = t.closest('[data-p]'))) st.pool = b.getAttribute('data-p');
+      else if ((b = t.closest('[data-t]'))) { st.tm = b.getAttribute('data-t'); S.prefs.tm = st.tm; save(); }
+      else if ((b = t.closest('[data-ps]'))) { st.per = +b.getAttribute('data-ps'); S.prefs.per = st.per; save(); }
+      else if ((b = t.closest('[data-tt]'))) { var tv = b.getAttribute('data-tt'); st.tot = tv === 'auto' ? 'auto' : +tv; }
       else if ((b = t.closest('[data-d]'))) { st.diff = b.getAttribute('data-d'); if (st.diff === 'adapt' && st.mode === 'exam') { st.mode = 'practice'; toast('Adaptive works in Practice mode'); } }
       else if ((b = t.closest('[data-n]'))) { var v = b.getAttribute('data-n'); st.n = v === 'all' ? 9999 : +v; }
       else if ((b = t.closest('[data-step]'))) st.n = Math.max(1, Math.min(pool().length, Math.min(st.n, pool().length) + +b.getAttribute('data-step')));
@@ -684,10 +695,10 @@
         var list = shuffle(pool()).slice(0, Math.min(st.n, pool().length));
         if (!list.length) return;
         if (st.diff === 'adapt') {
-          var se0 = makeSession(c, [], 'practice'), Qm = qById(c);
+          var se0 = makeSession(c, [], 'practice', tmObj(list.length)), Qm = qById(c);
           se0.adaptive = { pool: shuffle(pool()).map(function (q) { return q.id; }), lvl: startLevel(c), streak: 0, target: list.length };
           adaptNext(se0, Qm); S.session[c.id] = se0;
-        } else S.session[c.id] = makeSession(c, list, st.mode);
+        } else S.session[c.id] = makeSession(c, list, st.mode, tmObj(list.length));
         save(); studied();
         return run(c, el);
       } else return;
@@ -701,7 +712,7 @@
   }
   function resumePrompt(c, el, query) {
     var se = S.session[c.id], done = se.items.filter(function (i) { return i.picked != null; }).length;
-    el.innerHTML = '<div class="qwrap"><div class="resume"><div><div class="eyebrow">Unfinished ' + (se.mode === 'exam' ? 'timed exam' : 'practice quiz') + '</div><div>' + done + ' of ' + (se.adaptive ? se.adaptive.target : se.items.length) + ' answered' + (se.mode === 'exam' ? ' · ' + clock(se.left) + ' left' : '') + '</div></div>' +
+    el.innerHTML = '<div class="qwrap"><div class="resume"><div><div class="eyebrow">Unfinished ' + (se.mode === 'exam' ? 'exam' : 'practice quiz') + '</div><div>' + done + ' of ' + (se.adaptive ? se.adaptive.target : se.items.length) + ' answered' + (se.left != null ? ' · ' + clock(se.left) + ' left' : '') + '</div></div>' +
       '<div class="row"><button class="btn" id="discard">Discard</button><button class="btn btn-ink" id="resume">Resume ' + ARROW + '</button></div></div></div>';
     app.onclick = function (e) {
       if (e.target.closest('#resume')) run(c, el);
@@ -712,9 +723,13 @@
   function run(c, el) {
     var se = S.session[c.id], Q = qById(c);
     se.items = se.items.filter(function (i) { return Q[i.id]; });
+    if (!se.tm) se.tm = se.mode === 'exam' ? { kind: 'total', sec: se.left || 0 } : { kind: 'off' };
+    var TK = se.tm.kind, timed = TK !== 'off';
     var exam = se.mode === 'exam', timer = null, last = Date.now(), finished = false, combo = 0, earned = 0;
     document.body.classList.add('quiz-on');
     function cur() { return se.items[se.pos]; }
+    function it0() { return se.items[se.pos]; }
+    function resetQ() { if (TK === 'per') se.qLeft = se.tm.sec; }
     function total() { return se.adaptive ? se.adaptive.target : se.items.length; }
     function isLast() { return se.pos === total() - 1 || (se.adaptive && se.pos === se.items.length - 1 && !se.adaptive.pool.length); }
     function correctIdx(it) { return it.opts.indexOf(Q[it.id].answer); }
@@ -723,7 +738,7 @@
     function persist() { if (!finished) { S.session[c.id] = se; save(); } }
     function draw() {
       var it = cur(), q = Q[it.id], ci = correctIdx(it), shown = !exam && it.picked != null;
-      var bar = '<div class="qbar">' + (exam ? '<span class="timer" id="timer">' + clock(se.left) + '</span>' : '<span class="num" style="color:var(--good)">' + score() + ' correct</span>' + (combo >= 2 ? '<span class="combo hot">' + IC.flame + combo + ' in a row</span>' : '')) +
+      var bar = '<div class="qbar">' + (timed ? '<span class="timer" id="timer">' + clock(TK === 'per' ? se.qLeft : se.left) + '</span>' : '') + (exam ? '' : '<span class="num" style="color:var(--good)">' + score() + ' correct</span>' + (combo >= 2 ? '<span class="combo hot">' + IC.flame + combo + ' in a row</span>' : '')) +
         (se.adaptive ? '<span class="lvl-badge l' + se.adaptive.lvl + '">' + LV[se.adaptive.lvl] + ' level</span>' : '') + '<span class="small muted num">' + answered() + ' / ' + total() + ' answered</span><span class="spacer"></span>' +
         (exam ? '<button class="btn btn-sm" id="flag">' + (se.flags[se.pos] ? 'Flagged' : 'Flag') + '</button><button class="btn btn-sm btn-ink" id="submit">Submit</button>' : '<button class="btn btn-sm btn-quiet" id="quit">End quiz</button>') +
         '<div style="flex-basis:100%">' + meter(pct(answered(), total()), 'ink') + '</div></div>';
@@ -743,14 +758,15 @@
     }
     var PRAISE = ['Nice!', 'Correct!', 'Great job!', 'Spot on!', 'You got it!', 'Brilliant!'];
     function fb(ok, ci, q) {
-      var last = isLast();
+      var last = isLast(), late = it0().picked === -1;
       return '<div class="fb ' + (ok ? 'ok' : 'no') + '" role="status"><div class="fb-inner"><span class="badge">' + (ok ? IC.check : IC.x) + '</span>' +
-        '<div class="msg"><b>' + (ok ? PRAISE[se.pos % PRAISE.length] : 'Correct answer: ' + 'ABCD'[ci]) + '</b><p>' + (ok ? '' : '<strong>' + rich(q.answer) + '.</strong> ') + gloss(rich(q.why), {}) + '</p></div>' +
+        '<div class="msg"><b>' + (ok ? PRAISE[se.pos % PRAISE.length] : (late ? 'Time\u2019s up! ' : '') + 'Correct answer: ' + 'ABCD'[ci]) + '</b><p>' + (ok ? '' : '<strong>' + rich(q.answer) + '.</strong> ') + gloss(rich(q.why), {}) + '</p></div>' +
         '<button class="btn btn-lg ' + (ok ? 'btn-good' : 'btn-bad') + '" id="' + (last ? 'finish' : 'next') + '">' + (last ? 'See results' : 'Continue') + '</button></div></div>';
     }
     function pick(i) {
       var it = cur();
       if (!exam && it.picked != null) return;
+      if (i < 0 && exam) return;
       it.picked = i;
       var ok = i === correctIdx(it);
       var up = 0;
@@ -764,15 +780,14 @@
       if (up === 1) toast('Levelling up: ' + LV[se.adaptive.lvl] + ' questions next');
       if (!exam && ok) { var gain = [0, 10, 15, 20][lvOf(Q[it.id])] + (combo >= 3 ? 5 : 0); earned += gain; addXP(gain, $('.opt.right')); if (combo === 5 || combo === 10) { confetti(60); toast(combo + ' in a row!'); } }
     }
-    function move(d) { var n = se.pos + d; if (se.adaptive && d > 0 && n >= se.items.length && se.items.length < total() && cur().picked != null) adaptNext(se, Q); if (n < 0 || n >= se.items.length) return; if (!exam && d > 0 && cur().picked == null) return; se.pos = n; persist(); draw(); window.scrollTo(0, 0); }
+    function move(d) { var n = se.pos + d; if (se.adaptive && d > 0 && n >= se.items.length && se.items.length < total() && cur().picked != null) adaptNext(se, Q); if (n < 0 || n >= se.items.length) return; if (!exam && d > 0 && cur().picked == null) return; se.pos = n; resetQ(); persist(); draw(); window.scrollTo(0, 0); }
     function finish(force) {
       if (finished) return;
       if (exam && !force) { var un = se.items.length - answered(); if (!confirm(un ? un + ' unanswered. Submit anyway?' : 'Submit your exam?')) return; }
       finished = true; if (timer) clearInterval(timer);
       if (exam) se.items.forEach(function (it) { if (it.picked != null) record(it.id, it.picked === correctIdx(it)); else S.mistakes[it.id] = 1; });
       var sc = score(), secs = Math.round((Date.now() - se.started) / 1000);
-      if (exam) secs = Math.round(se.items.length * 36 - se.left);
-      (S.exams[c.id] = S.exams[c.id] || []).push({ date: Date.now(), score: sc, total: se.items.length, secs: Math.max(0, secs), mode: se.mode });
+      (S.exams[c.id] = S.exams[c.id] || []).push({ date: Date.now(), score: sc, total: se.items.length, secs: Math.max(0, secs), mode: se.mode, timed: timed });
       var items = se.items; delete S.session[c.id]; save(); studied();
       var bonus = exam ? sc * 10 : 0; if (pct(sc, items.length) >= 85 && items.length >= 10) bonus += 50;
       earned += bonus; if (bonus) addXP(bonus);
@@ -782,7 +797,7 @@
     app.onclick = function (e) {
       var t = e.target, b;
       if ((b = t.closest('[data-o]'))) return pick(+b.getAttribute('data-o'));
-      if ((b = t.closest('[data-go]'))) { se.pos = +b.getAttribute('data-go'); persist(); return draw(); }
+      if ((b = t.closest('[data-go]'))) { se.pos = +b.getAttribute('data-go'); resetQ(); persist(); return draw(); }
       if (t.closest('#next')) return move(1);
       if (t.closest('#prev')) return move(-1);
       if (t.closest('#flag')) { se.flags[se.pos] = !se.flags[se.pos]; persist(); return draw(); }
@@ -798,15 +813,27 @@
       else if (e.key === 'ArrowLeft') move(-1);
     }
     document.addEventListener('keydown', key);
-    if (exam) {
-      timer = setInterval(function () {
-        var now = Date.now(); se.left -= (now - last) / 1000; last = now;
-        var t = $('#timer'); if (t) { t.textContent = clock(se.left); t.classList.toggle('low', se.left < 300); }
-        if (Math.round(se.left) % 5 === 0) persist();
-        if (se.left <= 0) { se.left = 0; toast('Time is up'); finish(true); }
-      }, 1000);
+    function tick() {
+      var now = Date.now(), dt = (now - last) / 1000; last = now;
+      if (finished) return;
+      if (TK === 'total') {
+        se.left -= dt;
+        var t = $('#timer'); if (t) { t.textContent = clock(se.left); t.classList.toggle('low', se.left < Math.min(300, se.tm.sec * .15)); }
+        if (se.left <= 0) { se.left = 0; toast('Time is up'); return finish(true); }
+      } else if (TK === 'per') {
+        if (!exam && cur().picked != null) return;
+        se.qLeft -= dt;
+        var t2 = $('#timer'); if (t2) { t2.textContent = clock(se.qLeft); t2.classList.toggle('low', se.qLeft <= 5); }
+        if (se.qLeft <= 0) {
+          se.qLeft = 0;
+          if (exam) { if (isLast()) { toast('Time is up'); return finish(true); } se.pos++; resetQ(); persist(); draw(); }
+          else pick(-1);
+        }
+      }
+      if (Math.round(now / 1000) % 5 === 0) persist();
     }
-    function onHide() { if (exam && !finished) { var now = Date.now(); se.left -= (now - last) / 1000; last = now; persist(); } }
+    if (timed) timer = setInterval(tick, 250);
+    function onHide() { if (timed && !finished) { tick(); persist(); } }
     document.addEventListener('visibilitychange', onHide);
     cleanup = function () { document.body.classList.remove('quiz-on'); onHide(); if (timer) clearInterval(timer); document.removeEventListener('keydown', key); document.removeEventListener('visibilitychange', onHide); };
     draw();
@@ -829,7 +856,7 @@
     return items.map(function (it, n) {
       var q = Q[it.id], ok = it.picked === it.opts.indexOf(q.answer);
       return '<div class="ritem ' + (ok ? 'ok' : 'no') + '"><span class="n">' + pad(n + 1) + '</span><div><div class="q">' + rich(q.q) + '</div>' +
-        '<div class="a">' + (ok ? '<span style="color:var(--good)">✓</span> ' + rich(q.answer) : (it.picked == null ? '<span class="muted">Skipped.</span> ' : '<s class="muted">' + rich(it.opts[it.picked]) + '</s> → ') + '<strong>' + rich(q.answer) + '</strong>') + '</div>' +
+        '<div class="a">' + (ok ? '<span style="color:var(--good)">✓</span> ' + rich(q.answer) : (it.picked == null ? '<span class="muted">Skipped.</span> ' : it.picked === -1 ? '<span class="muted">Time ran out.</span> ' : '<s class="muted">' + rich(it.opts[it.picked]) + '</s> → ') + '<strong>' + rich(q.answer) + '</strong>') + '</div>' +
         '<div class="w">' + rich(q.why) + '</div></div></div>';
     }).join('');
   }

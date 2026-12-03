@@ -5,7 +5,8 @@ A study website for the Union Tech Bootcamp. Each course has:
 - **Key points**: the few lines per module worth remembering, with a "mark as done" tracker (full notes are one tab away)
 - **Flashcards both ways**: term first or meaning first, with New / Learning / Known piles, shuffle, and keyboard shortcuts (space, 1, 2, arrows)
 - **Quiz builder**: pick 1 to 200 questions, the sections, and whether to draw from all, untried or wrong ones. Questions are drawn at random and the options are shuffled
-- **Two modes**: Practice (answer and explanation straight away) or Timed exam (36 seconds a question, question map, flags, results at the end)
+- **Two modes**: Practice (answer and explanation straight away) or Exam (question map, flags, results at the end)
+- **Timer on or off** for any mode: a countdown per question (15 to 90 seconds) or a total time (exam pace of 36 seconds a question, or 5 to 90 minutes)
 - **Resume**: an unfinished quiz or exam, including the time left, survives closing the tab
 - **Mistakes list** that keeps every wrong answer until you get it right
 - **Lecture slides**: the original decks as images, by chapter, with the slide text as lecture notes (`slides/<course-id>/`, `data/slides/<course-id>.json`)
