@@ -31,6 +31,36 @@
         "questions": 243
       },
       "slides": "data/slides/pe-day2.json"
+    },
+    {
+      "id": "btl-day3",
+      "day": 3,
+      "title": "Bank Technology Landscape",
+      "short": "BTL",
+      "subtitle": "The systems, channels and platforms that power a modern bank: 16 concepts from core to cloud.",
+      "facilitator": "Leonard Emelieze",
+      "color": "#0f9d8a",
+      "file": "data/courses/btl-day3.json",
+      "counts": {
+        "flashcards": 70,
+        "questions": 297
+      },
+      "slides": "data/slides/btl-day3.json"
+    },
+    {
+      "id": "grc-day3",
+      "day": 3,
+      "title": "Technology Governance, Risk & Compliance",
+      "short": "GRC",
+      "subtitle": "How a bank keeps technology well-managed, well-protected and lawful.",
+      "facilitator": "Abimbolu Olufemi",
+      "color": "#d6334a",
+      "file": "data/courses/grc-day3.json",
+      "counts": {
+        "flashcards": 66,
+        "questions": 241
+      },
+      "slides": "data/slides/grc-day3.json"
     }
   ]
 }

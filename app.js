@@ -95,6 +95,14 @@
       '<path d="M96 25v16" stroke="#ffc531" stroke-width="3" stroke-linecap="round"/><circle cx="96" cy="44" r="4.5" fill="#ffc531"/></svg>';
   }
   function art(c) {
+    if (/grc/i.test(c.id)) return '<svg class="art" viewBox="0 0 140 120" aria-hidden="true">' +
+      '<circle cx="70" cy="60" r="48" fill="#fff" opacity=".16"/><path d="M70 14l38 14v28c0 26-16 44-38 52-22-8-38-26-38-52V28z" fill="#fff" opacity=".95"/>' +
+      '<path d="M70 24l28 10v22c0 20-12 34-28 40z" fill="#ffd0d6"/><path d="M54 60l11 11 21-23" stroke="#1e2340" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+      '<path d="M16 28l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffe58a"/><circle cx="124" cy="96" r="5" fill="#fff" opacity=".6"/></svg>';
+    if (/btl|bank-tech/i.test(c.id)) return '<svg class="art" viewBox="0 0 140 120" aria-hidden="true">' +
+      '<circle cx="70" cy="60" r="48" fill="#fff" opacity=".16"/><rect x="34" y="22" width="72" height="20" rx="6" fill="#fff"/><rect x="34" y="48" width="72" height="20" rx="6" fill="#fff"/><rect x="34" y="74" width="72" height="20" rx="6" fill="#fff"/>' +
+      '<circle cx="92" cy="32" r="3.5" fill="#1fb76b"/><circle cx="92" cy="58" r="3.5" fill="#ffc531"/><circle cx="92" cy="84" r="3.5" fill="#1fb76b"/><rect x="42" y="29" width="28" height="6" rx="3" fill="#1e2340" opacity=".25"/><rect x="42" y="55" width="22" height="6" rx="3" fill="#1e2340" opacity=".25"/><rect x="42" y="81" width="30" height="6" rx="3" fill="#1e2340" opacity=".25"/>' +
+      '<path d="M70 94v12M50 106h40" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M16 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffe58a"/></svg>';
     if (/pe|effect/i.test(c.id)) return '<svg class="art" viewBox="0 0 140 120" aria-hidden="true">' +
       '<circle cx="70" cy="62" r="46" fill="#fff" opacity=".18"/><circle cx="70" cy="62" r="34" fill="#fff" opacity=".28"/><circle cx="70" cy="62" r="21" fill="#fff" opacity=".55"/><circle cx="70" cy="62" r="9" fill="#fff"/>' +
       '<path d="M70 62l44-38" stroke="#1e2340" stroke-width="4" stroke-linecap="round"/><path d="M114 24l-2 12 10-6z" fill="#ffc531"/><path d="M106 20l10 2-2 10z" fill="#ffc531"/>' +

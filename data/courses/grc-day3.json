@@ -1,0 +1,4234 @@
+{
+ "id": "grc-day3",
+ "day": 3,
+ "title": "Technology Governance, Risk & Compliance",
+ "short": "GRC",
+ "subtitle": "How a bank keeps technology well-managed, well-protected and lawful.",
+ "facilitator": "Abimbolu Olufemi",
+ "color": "#d6334a",
+ "icon": "🛡️",
+ "sections": {
+  "A": "What Tech GRC is",
+  "B": "Governance: who decides?",
+  "C": "Risk: what can go wrong?",
+  "D": "Compliance: are we following the rules?",
+  "E": "How the three work together and GRC frameworks",
+  "F": "Why GRC matters, careers and challenges"
+ },
+ "notes": [
+  {
+   "type": "p",
+   "text": "These notes follow the Day 3 Technology Governance, Risk and Compliance slides (Digital Fortress bootcamp, facilitators Abimbolu Olufemi and Munachi Umeh). The deck is short, so every slide point is here. Sections marked **Beyond the slides** add standard background so you understand the terms fully; the slide content is what the exam is most likely to test."
+  },
+  {
+   "type": "h1",
+   "text": "1. What Tech GRC is"
+  },
+  {
+   "type": "p",
+   "text": "**Technology Governance, Risk and Compliance (Tech GRC)** is how an organisation makes sure its technology is used **correctly, safely and legally**. Technology is powerful, but without control it can cause **data leaks, fraud, system failure or legal trouble**. **Tech GRC is the control system.**"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Part",
+    "Question it answers",
+    "In one word"
+   ],
+   "rows": [
+    [
+     "Governance",
+     "**Who decides?**",
+     "Well-managed"
+    ],
+    [
+     "Risk",
+     "**What can go wrong?**",
+     "Well-protected"
+    ],
+    [
+     "Compliance",
+     "**Are we following the rules?**",
+     "Lawful"
+    ]
+   ]
+  },
+  {
+   "type": "key",
+   "text": "One sentence to remember: Tech GRC makes sure technology is **well-managed** (Governance), **well-protected** (Risk) and **lawful** (Compliance)."
+  },
+  {
+   "type": "h1",
+   "text": "2. Governance: who decides?"
+  },
+  {
+   "type": "p",
+   "text": "Governance is about **leadership, decisions and accountability** for technology. It answers: **Who is in charge of IT? What are the rules? How do we know IT is helping the business?**"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Element",
+    "Slide example"
+   ],
+   "rows": [
+    [
+     "IT strategy",
+     "Does the company buy new software because it is **needed**, or just because it is **trendy**?"
+    ],
+    [
+     "Roles",
+     "Who can **approve access to customer data**? The IT Manager, the CEO, or anyone?"
+    ],
+    [
+     "Policies",
+     "**Password** policy, **acceptable use** policy, **data backup** policy"
+    ],
+    [
+     "Oversight",
+     "The **Board of Directors** checking that IT money is not wasted"
+    ]
+   ]
+  },
+  {
+   "type": "warn",
+   "text": "Without governance, **everyone does what they want** with technology."
+  },
+  {
+   "type": "h2",
+   "text": "Beyond the slides: governance terms"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Policy, standard, procedure:** a policy states the rule and intent; a standard sets specific requirements; a procedure gives the steps.",
+    "**Three lines model:** (1) business and IT managers own risk; (2) risk and compliance functions oversee; (3) internal audit gives independent assurance.",
+    "**Segregation of duties** and **least privilege**: nobody controls a whole process alone, and people get only the access they need.",
+    "Typical bodies and roles: the **board**, an **IT steering committee**, the **CISO**."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "3. Risk: what can go wrong?"
+  },
+  {
+   "type": "p",
+   "text": "Risk is about **identifying, assessing and reducing threats** to technology. It answers: **What can go wrong? How bad will it be? What will we do to prevent it?**"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Risk type",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Cybersecurity risk",
+     "A hacker steals customer data"
+    ],
+    [
+     "Operational risk",
+     "A server crashes and the business stops"
+    ],
+    [
+     "Data risk",
+     "Staff lose a laptop with private data"
+    ],
+    [
+     "Third-party risk",
+     "A vendor you use gets hacked"
+    ],
+    [
+     "Compliance risk",
+     "You are fined for breaking data law"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The risk process"
+  },
+  {
+   "type": "n",
+   "items": [
+    "**Identify:** list all risks.",
+    "**Assess:** how likely? how serious? Rate **High, Medium or Low**.",
+    "**Treat:** **avoid** it, **reduce** it, **transfer** it (insurance), or **accept** it.",
+    "**Monitor:** keep checking whether new risks appear."
+   ]
+  },
+  {
+   "type": "ex",
+   "text": "A bank knows **phishing** is a high risk, so it **trains staff** and **installs email filters** to reduce it."
+  },
+  {
+   "type": "h2",
+   "text": "Beyond the slides: risk terms"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Risk score = likelihood × impact**, often on 1–5 scales (maximum 25).",
+    "**Inherent risk** is before controls; **residual risk** is what remains after.",
+    "**Risk appetite** is how much risk the board will accept; the **risk register** lists each risk with its rating, owner and treatment.",
+    "Controls can be **preventive** (MFA), **detective** (reviewing audit logs) or **corrective** (restoring backups).",
+    "**Key Risk Indicators (KRIs)** warn when a risk is rising, which feeds the Monitor step."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "4. Compliance: are we following the rules?"
+  },
+  {
+   "type": "p",
+   "text": "Compliance is about following **laws, regulations and internal policies**. It answers: **Are we obeying the law? Are we following industry standards?**"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Rule or body",
+    "What the slide says"
+   ],
+   "rows": [
+    [
+     "NDPA 2023",
+     "Nigeria Data Protection Act: protect personal data and get consent before collecting it"
+    ],
+    [
+     "NDPC",
+     "Nigeria Data Protection Commission: the regulator that can fine you"
+    ],
+    [
+     "CBN guidelines",
+     "Require banks to have cybersecurity frameworks"
+    ],
+    [
+     "ISO 27001",
+     "International standard for information security"
+    ],
+    [
+     "PCI DSS",
+     "Standard for companies that handle card payments"
+    ]
+   ]
+  },
+  {
+   "type": "warn",
+   "text": "If a company collects customer data **without consent** and **leaks** it, it has **failed compliance**. It can be **fined** and **lose trust**."
+  },
+  {
+   "type": "h2",
+   "text": "Beyond the slides: data protection terms"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Personal data** identifies a living person; the **data subject** is that person.",
+    "A **data controller** decides why and how data is processed; a **data processor** acts on its behalf.",
+    "Valid **consent** is freely given, specific, informed and clear. **Data minimisation**: collect only what you need.",
+    "Under the NDPA, a breach should generally be reported to the NDPC within **72 hours**. Data controllers of major importance face fines up to the higher of **N10 million or 2% of annual gross revenue** (others: N2 million or 2%).",
+    "**PCI DSS** has **12 requirements**. **ISO 27001** certifies an **ISMS** after an independent audit."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "5. How the three work together"
+  },
+  {
+   "type": "table",
+   "header": [
+    "If you have only…",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Governance",
+     "Good plans, but **no one checks risks**"
+    ],
+    [
+     "Risk",
+     "You know the dangers, but **no one makes decisions**"
+    ],
+    [
+     "Compliance",
+     "You follow rules, but you **may still be unsafe**"
+    ],
+    [
+     "All three (GRC)",
+     "You **decide well, protect yourself and obey the law**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Example: a hospital in Lagos"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Part",
+    "What happens"
+   ],
+   "rows": [
+    [
+     "Governance",
+     "The hospital board creates a policy: **only doctors can access patient records**"
+    ],
+    [
+     "Risk",
+     "IT identifies a risk: **nurses share passwords**. They assess it as **HIGH**"
+    ],
+    [
+     "Compliance",
+     "They must comply with the **NDPA**, so they install **access control and audit logs** to prove compliance"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Popular GRC frameworks"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Framework",
+    "Used for"
+   ],
+   "rows": [
+    [
+     "COBIT",
+     "IT governance, from ISACA, used to align IT with business goals"
+    ],
+    [
+     "ISO 27001",
+     "Information security management"
+    ],
+    [
+     "NIST Cybersecurity Framework",
+     "Identifying and managing cyber risks, from the USA"
+    ],
+    [
+     "ITIL",
+     "IT service management"
+    ]
+   ]
+  },
+  {
+   "type": "tip",
+   "text": "Companies do **not** need to use all frameworks. They **pick one that fits their size**."
+  },
+  {
+   "type": "h2",
+   "text": "Beyond the slides: NIST CSF 2.0"
+  },
+  {
+   "type": "p",
+   "text": "Version 2.0 (2024) has six functions: **Govern, Identify, Protect, Detect, Respond, Recover**. Govern was added in 2.0."
+  },
+  {
+   "type": "h1",
+   "text": "6. Why Tech GRC matters, careers and challenges"
+  },
+  {
+   "type": "n",
+   "items": [
+    "**Prevents data breaches:** stops hackers and insider leaks.",
+    "**Saves money:** cheaper to prevent a breach than to pay fines and lose customers.",
+    "**Builds trust:** customers trust companies that protect their data.",
+    "**Helps decision making:** leaders know where to invest IT money.",
+    "**Keeps you legal:** avoids fines from the NDPC, CBN and others.",
+    "**Supports digital forensics:** logs and evidence are available when an incident is investigated."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Careers (a fast-growing field in Nigeria)"
+  },
+  {
+   "type": "b",
+   "items": [
+    "GRC Analyst",
+    "IT Auditor",
+    "Compliance Officer",
+    "Risk Manager",
+    "Information Security Officer",
+    "**Data Protection Officer (DPO)**, now required by the NDPA for many organisations"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Challenges"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Many Nigerian companies see GRC as **just paperwork**, not protection.",
+    "**Lack of skilled** GRC professionals.",
+    "**High cost of tools.**",
+    "**Staff resistance**: people don't like following strict rules.",
+    "**Technology changes faster than laws.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lab"
+  },
+  {
+   "type": "p",
+   "text": "The session ends with a **risk analysis lab** on a real-life, practical example. See the Worked examples tab for a full practice run."
+  }
+ ],
+ "flashcards": [
+  {
+   "term": "Tech GRC",
+   "meaning": "Technology Governance, Risk and Compliance: the control system that keeps technology correct, safe and legal."
+  },
+  {
+   "term": "Governance",
+   "meaning": "Leadership, decisions and accountability for technology. Asks: who decides?"
+  },
+  {
+   "term": "Risk",
+   "meaning": "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?"
+  },
+  {
+   "term": "Compliance",
+   "meaning": "Following laws, regulations and internal policies. Asks: are we following the rules?"
+  },
+  {
+   "term": "IT strategy",
+   "meaning": "Buying and building technology because the business needs it, not because it is trendy."
+  },
+  {
+   "term": "Roles (governance)",
+   "meaning": "Who is allowed to decide or approve, e.g. who can approve access to customer data."
+  },
+  {
+   "term": "Policy",
+   "meaning": "A written rule everyone must follow, e.g. password, acceptable use or backup policy."
+  },
+  {
+   "term": "Oversight",
+   "meaning": "Senior leaders, such as the board, checking that IT money and effort are not wasted."
+  },
+  {
+   "term": "Acceptable use policy",
+   "meaning": "Rules on what staff may and may not do with company technology."
+  },
+  {
+   "term": "Cybersecurity risk",
+   "meaning": "Example: a hacker steals customer data."
+  },
+  {
+   "term": "Operational risk",
+   "meaning": "Example: a server crashes and the business stops."
+  },
+  {
+   "term": "Data risk",
+   "meaning": "Example: staff lose a laptop with private data."
+  },
+  {
+   "term": "Third-party risk",
+   "meaning": "Example: a vendor you use gets hacked."
+  },
+  {
+   "term": "Compliance risk",
+   "meaning": "Example: you are fined for breaking data law."
+  },
+  {
+   "term": "Identify (risk)",
+   "meaning": "List all risks."
+  },
+  {
+   "term": "Assess (risk)",
+   "meaning": "How likely? How serious? Rate High, Medium or Low."
+  },
+  {
+   "term": "Treat (risk)",
+   "meaning": "Avoid, reduce, transfer (insurance) or accept."
+  },
+  {
+   "term": "Monitor (risk)",
+   "meaning": "Keep checking whether new risks appear."
+  },
+  {
+   "term": "Avoid",
+   "meaning": "Stop the activity that creates the risk."
+  },
+  {
+   "term": "Reduce",
+   "meaning": "Add controls to lower likelihood or impact, e.g. training and email filters for phishing."
+  },
+  {
+   "term": "Transfer",
+   "meaning": "Move the financial impact to someone else, e.g. insurance."
+  },
+  {
+   "term": "Accept",
+   "meaning": "Knowingly live with a risk, usually because it is low or costly to fix."
+  },
+  {
+   "term": "NDPA 2023",
+   "meaning": "Nigeria Data Protection Act: protect personal data and get consent before collecting it."
+  },
+  {
+   "term": "NDPC",
+   "meaning": "Nigeria Data Protection Commission: the regulator that can fine you."
+  },
+  {
+   "term": "CBN guidelines",
+   "meaning": "Central Bank of Nigeria rules: banks must have cybersecurity frameworks."
+  },
+  {
+   "term": "ISO 27001",
+   "meaning": "International standard for information security management."
+  },
+  {
+   "term": "PCI DSS",
+   "meaning": "Payment Card Industry Data Security Standard, for anyone handling card payments."
+  },
+  {
+   "term": "COBIT",
+   "meaning": "IT governance framework from ISACA, used to align IT with business goals."
+  },
+  {
+   "term": "NIST Cybersecurity Framework",
+   "meaning": "US framework for identifying and managing cyber risks."
+  },
+  {
+   "term": "ITIL",
+   "meaning": "Framework for IT service management."
+  },
+  {
+   "term": "ISACA",
+   "meaning": "Professional body behind COBIT."
+  },
+  {
+   "term": "GRC (all three)",
+   "meaning": "You decide well, protect yourself and obey the law."
+  },
+  {
+   "term": "Only governance",
+   "meaning": "Good plans, but no one checks risks."
+  },
+  {
+   "term": "Only risk",
+   "meaning": "You know the dangers, but no one makes decisions."
+  },
+  {
+   "term": "Only compliance",
+   "meaning": "You follow rules, but you may still be unsafe."
+  },
+  {
+   "term": "Audit log",
+   "meaning": "A record of who accessed what and when. Proves compliance and supports investigations."
+  },
+  {
+   "term": "Access control",
+   "meaning": "Technology that limits who can see or change data, e.g. only doctors see patient records."
+  },
+  {
+   "term": "Digital forensics",
+   "meaning": "Investigating incidents using logs and evidence that GRC makes sure are kept."
+  },
+  {
+   "term": "DPO",
+   "meaning": "Data Protection Officer. Now required by the NDPA for many organisations."
+  },
+  {
+   "term": "GRC Analyst",
+   "meaning": "Maintains risk registers, policies and control checks."
+  },
+  {
+   "term": "IT Auditor",
+   "meaning": "Independently tests whether IT controls work."
+  },
+  {
+   "term": "Compliance Officer",
+   "meaning": "Makes sure the organisation follows laws and regulations."
+  },
+  {
+   "term": "Risk Manager",
+   "meaning": "Leads identifying, assessing and treating risks."
+  },
+  {
+   "term": "Information Security Officer",
+   "meaning": "Leads protection of information and systems."
+  },
+  {
+   "term": "Phishing",
+   "meaning": "Fake messages that trick people into giving away data or clicking malware."
+  },
+  {
+   "term": "Consent",
+   "meaning": "Freely given, specific, informed agreement to collect personal data."
+  },
+  {
+   "term": "Personal data",
+   "meaning": "Information that identifies a living person (name, phone, BVN, address)."
+  },
+  {
+   "term": "Data controller",
+   "meaning": "Decides why and how personal data is processed."
+  },
+  {
+   "term": "Data processor",
+   "meaning": "Processes personal data on a controller's behalf."
+  },
+  {
+   "term": "Breach notification",
+   "meaning": "Telling the regulator about a personal data breach, within 72 hours under the NDPA."
+  },
+  {
+   "term": "Inherent risk",
+   "meaning": "Risk before controls."
+  },
+  {
+   "term": "Residual risk",
+   "meaning": "Risk left after controls."
+  },
+  {
+   "term": "Risk appetite",
+   "meaning": "How much risk the organisation is willing to accept to meet its goals."
+  },
+  {
+   "term": "Risk register",
+   "meaning": "List of risks with rating, owner and treatment."
+  },
+  {
+   "term": "Risk score",
+   "meaning": "Likelihood × impact, e.g. 4 × 5 = 20 out of 25."
+  },
+  {
+   "term": "Preventive control",
+   "meaning": "Stops an incident before it happens (e.g. MFA)."
+  },
+  {
+   "term": "Detective control",
+   "meaning": "Finds an incident (e.g. reviewing audit logs)."
+  },
+  {
+   "term": "Corrective control",
+   "meaning": "Fixes and recovers (e.g. restoring backups)."
+  },
+  {
+   "term": "Three lines model",
+   "meaning": "1st: management owns risk. 2nd: risk and compliance oversee. 3rd: internal audit assures."
+  },
+  {
+   "term": "Segregation of duties",
+   "meaning": "Splitting tasks so no one person controls a whole process, reducing fraud."
+  },
+  {
+   "term": "Least privilege",
+   "meaning": "Give people only the access their job needs."
+  },
+  {
+   "term": "MFA",
+   "meaning": "Multi-Factor Authentication: password plus something you have or are."
+  },
+  {
+   "term": "ISMS",
+   "meaning": "Information Security Management System, the core of ISO 27001."
+  },
+  {
+   "term": "NIST CSF 2.0 functions",
+   "meaning": "Govern, Identify, Protect, Detect, Respond, Recover."
+  },
+  {
+   "term": "DPIA",
+   "meaning": "Data Protection Impact Assessment, done before high-risk processing."
+  },
+  {
+   "term": "Data minimisation",
+   "meaning": "Collect only the personal data you need."
+  }
+ ],
+ "examples": [
+  {
+   "type": "p",
+   "text": "The slide examples, plus a full practice risk analysis like the one in the lab."
+  },
+  {
+   "type": "h1",
+   "text": "1. Phishing at a bank (slide 4)"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Step",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Identify",
+     "Phishing emails trick staff into giving away passwords"
+    ],
+    [
+     "Assess",
+     "Likely: High. Serious: High. Rating: **High**"
+    ],
+    [
+     "Treat",
+     "**Reduce**: train staff, install email filters (plus MFA)"
+    ],
+    [
+     "Monitor",
+     "Track phishing test click rates and reported emails"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "2. The Lagos hospital (slide 6)"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Part",
+    "What they did",
+    "Why it matters"
+   ],
+   "rows": [
+    [
+     "Governance",
+     "Policy: only doctors can access patient records",
+     "Someone decided the rule"
+    ],
+    [
+     "Risk",
+     "Found that nurses share passwords; rated HIGH",
+     "The rule can be bypassed"
+    ],
+    [
+     "Compliance",
+     "NDPA, so access control and audit logs",
+     "They can prove who saw what"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "3. Lab: risk analysis practice"
+  },
+  {
+   "type": "p",
+   "text": "Scenario: a mid-size Nigerian bank launches a mobile loan app built by a vendor and hosted in the cloud."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Risk",
+    "Type",
+    "Likelihood (1–5)",
+    "Impact (1–5)",
+    "Score",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "Hacker steals loan applicants' BVNs",
+     "Cybersecurity",
+     "3",
+     "5",
+     "15",
+     "Reduce: encryption, MFA, penetration test"
+    ],
+    [
+     "Vendor's systems are breached",
+     "Third-party",
+     "3",
+     "4",
+     "12",
+     "Reduce and transfer: security review, contract clauses, cyber insurance"
+    ],
+    [
+     "App collects contact lists without consent",
+     "Compliance",
+     "4",
+     "5",
+     "20",
+     "Avoid: remove the feature; DPIA before launch"
+    ],
+    [
+     "Cloud region outage on salary day",
+     "Operational",
+     "2",
+     "4",
+     "8",
+     "Reduce: second region, tested DR"
+    ],
+    [
+     "Officer loses unencrypted laptop with loan data",
+     "Data",
+     "2",
+     "4",
+     "8",
+     "Reduce: disk encryption, remote wipe"
+    ]
+   ]
+  },
+  {
+   "type": "key",
+   "text": "Highest first: the consent problem (20) is both a compliance risk and a trust risk under the NDPA. Fix it before launch."
+  }
+ ],
+ "cheatsheet": [
+  {
+   "type": "h2",
+   "text": "Tech GRC: one page"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Part",
+    "Question",
+    "Key items"
+   ],
+   "rows": [
+    [
+     "Governance",
+     "Who decides?",
+     "IT strategy · roles · policies (password, acceptable use, backup) · board oversight"
+    ],
+    [
+     "Risk",
+     "What can go wrong?",
+     "Identify → Assess (H/M/L) → Treat (avoid, reduce, transfer, accept) → Monitor"
+    ],
+    [
+     "Compliance",
+     "Are we following the rules?",
+     "NDPA 2023 (consent) · NDPC (fines) · CBN (cyber frameworks) · ISO 27001 · PCI DSS"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Remember",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "5 risk types",
+     "Cyber (hacker) · Operational (server crash) · Data (lost laptop) · Third-party (vendor hacked) · Compliance (fined)"
+    ],
+    [
+     "Only one part",
+     "Only G: no risk checks · Only R: no decisions · Only C: may still be unsafe"
+    ],
+    [
+     "Frameworks",
+     "COBIT (ISACA, IT governance) · ISO 27001 (info security) · NIST CSF (cyber risk, USA) · ITIL (service mgmt). Pick one that fits"
+    ],
+    [
+     "6 benefits",
+     "Prevent breaches · save money · trust · decisions · legal · forensics"
+    ],
+    [
+     "Careers",
+     "GRC Analyst · IT Auditor · Compliance Officer · Risk Manager · InfoSec Officer · DPO"
+    ],
+    [
+     "Challenges",
+     "Seen as paperwork · skills gap · costly tools · staff resistance · tech faster than law"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "grc3-001",
+   "section": "A",
+   "q": "Tech GRC stands for:",
+   "answer": "Technology Governance, Risk and Compliance",
+   "wrong": [
+    "Technology Growth, Revenue and Customers",
+    "Technical Guidelines, Rules and Controls",
+    "Total Governance and Regulatory Control"
+   ],
+   "why": "Slide 1.",
+   "level": 1
+  },
+  {
+   "id": "grc3-002",
+   "section": "A",
+   "q": "Tech GRC makes sure technology is used:",
+   "answer": "Correctly, safely and legally",
+   "wrong": [
+    "Cheaply, quickly and quietly",
+    "Only by IT staff",
+    "Only at night"
+   ],
+   "why": "Slide 1: correctly, safely, and legally.",
+   "level": 1
+  },
+  {
+   "id": "grc3-003",
+   "section": "A",
+   "q": "According to slide 1, Tech GRC is:",
+   "answer": "The control system for technology",
+   "wrong": [
+    "A type of computer",
+    "A marketing plan",
+    "A programming language"
+   ],
+   "why": "'Tech GRC is the control system.'",
+   "level": 1
+  },
+  {
+   "id": "grc3-004",
+   "section": "A",
+   "q": "Without control, slide 1 says technology can cause:",
+   "answer": "Data leaks, fraud, system failure or legal trouble",
+   "wrong": [
+    "Only slower apps",
+    "Higher profits",
+    "Better customer service"
+   ],
+   "why": "Slide 1.",
+   "level": 2
+  },
+  {
+   "id": "grc3-005",
+   "section": "A",
+   "q": "What are the three parts of GRC?",
+   "answer": "Governance, Risk, Compliance",
+   "wrong": [
+    "Growth, Revenue, Customers",
+    "Goals, Results, Controls",
+    "Guidance, Rules, Checks"
+   ],
+   "why": "Slide 2.",
+   "level": 1
+  },
+  {
+   "id": "grc3-006",
+   "section": "A",
+   "q": "Which question does Governance answer?",
+   "answer": "Who decides?",
+   "wrong": [
+    "What can go wrong?",
+    "Are we following the rules?",
+    "How fast is the network?"
+   ],
+   "why": "Slide 3 heading.",
+   "level": 1
+  },
+  {
+   "id": "grc3-007",
+   "section": "A",
+   "q": "Which question does Risk answer?",
+   "answer": "What can go wrong?",
+   "wrong": [
+    "Who decides?",
+    "Are we following the rules?",
+    "Who is the customer?"
+   ],
+   "why": "Slide 4 heading.",
+   "level": 1
+  },
+  {
+   "id": "grc3-008",
+   "section": "A",
+   "q": "Which question does Compliance answer?",
+   "answer": "Are we following the rules?",
+   "wrong": [
+    "Who decides?",
+    "What can go wrong?",
+    "What should we sell?"
+   ],
+   "why": "Slide 5 heading.",
+   "level": 1
+  },
+  {
+   "id": "grc3-009",
+   "section": "A",
+   "q": "The one-sentence summary of Tech GRC is making sure technology is:",
+   "answer": "Well-managed, well-protected and lawful",
+   "wrong": [
+    "Cheap, fast and new",
+    "Popular, modern and colourful",
+    "Outsourced, automated and hidden"
+   ],
+   "why": "Slide 11: well-managed (Governance), well-protected (Risk), lawful (Compliance).",
+   "level": 2
+  },
+  {
+   "id": "grc3-010",
+   "section": "A",
+   "q": "In the one-sentence summary, 'well-protected' maps to:",
+   "answer": "Risk",
+   "wrong": [
+    "Governance",
+    "Compliance",
+    "Marketing"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "grc3-011",
+   "section": "A",
+   "q": "In the one-sentence summary, 'lawful' maps to:",
+   "answer": "Compliance",
+   "wrong": [
+    "Governance",
+    "Risk",
+    "Operations"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "grc3-012",
+   "section": "A",
+   "q": "In the one-sentence summary, 'well-managed' maps to:",
+   "answer": "Governance",
+   "wrong": [
+    "Risk",
+    "Compliance",
+    "Audit"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "grc3-013",
+   "section": "A",
+   "q": "Which statement best captures why GRC is called a control system?",
+   "answer": "It sets direction, manages threats and proves rules are followed, so powerful technology stays safe",
+   "wrong": [
+    "It switches computers on and off",
+    "It controls staff salaries",
+    "It replaces the IT department"
+   ],
+   "why": "Slide 1: technology is powerful, but without control it causes harm.",
+   "level": 3
+  },
+  {
+   "id": "grc3-014",
+   "section": "A",
+   "q": "A bank buys excellent security tools but nobody owns decisions and no one checks the law. Which parts of GRC are missing?",
+   "answer": "Governance and Compliance",
+   "wrong": [
+    "Risk only",
+    "None",
+    "Compliance only"
+   ],
+   "why": "Tools address risk; decisions are governance; obeying the law is compliance.",
+   "level": 3
+  },
+  {
+   "id": "grc3-015",
+   "section": "B",
+   "q": "Governance is about:",
+   "answer": "Leadership, decisions and accountability for technology",
+   "wrong": [
+    "Identifying threats only",
+    "Paying fines",
+    "Writing code"
+   ],
+   "why": "Slide 3.",
+   "level": 1
+  },
+  {
+   "id": "grc3-016",
+   "section": "B",
+   "q": "Which three questions does governance answer?",
+   "answer": "Who is in charge of IT? What are the rules? How do we know IT helps the business?",
+   "wrong": [
+    "What can go wrong? How bad? What will we do?",
+    "Are we obeying the law? Are we following standards?",
+    "Who are our customers? What do they buy?"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "grc3-017",
+   "section": "B",
+   "q": "Which is a governance example from the slide?",
+   "answer": "IT strategy: buying software because it is needed, not because it is trendy",
+   "wrong": [
+    "A hacker stealing data",
+    "A fine from the NDPC",
+    "A server crash"
+   ],
+   "why": "Slide 3 examples: IT strategy, roles, policies, oversight.",
+   "level": 1
+  },
+  {
+   "id": "grc3-018",
+   "section": "B",
+   "q": "'Who can approve access to customer data?' is a governance question about:",
+   "answer": "Roles",
+   "wrong": [
+    "Oversight",
+    "IT strategy",
+    "Risk treatment"
+   ],
+   "why": "Slide 3: Roles.",
+   "level": 2
+  },
+  {
+   "id": "grc3-019",
+   "section": "B",
+   "q": "Password policy, acceptable use policy and data backup policy are examples of:",
+   "answer": "Policies",
+   "wrong": [
+    "Risk types",
+    "Frameworks",
+    "Careers"
+   ],
+   "why": "Slide 3: Policies.",
+   "level": 1
+  },
+  {
+   "id": "grc3-020",
+   "section": "B",
+   "q": "The Board of Directors checking that IT money is not wasted is an example of:",
+   "answer": "Oversight",
+   "wrong": [
+    "Compliance risk",
+    "IT strategy",
+    "Incident response"
+   ],
+   "why": "Slide 3: Oversight.",
+   "level": 2
+  },
+  {
+   "id": "grc3-021",
+   "section": "B",
+   "q": "Slide 3 says that without governance:",
+   "answer": "Everyone does what they want with technology",
+   "wrong": [
+    "Hackers cannot attack",
+    "Fines double",
+    "Technology stops working"
+   ],
+   "why": "Slide 3.",
+   "level": 1
+  },
+  {
+   "id": "grc3-022",
+   "section": "B",
+   "q": "A company buys an AI tool because competitors have one, with no business need. Which governance element failed?",
+   "answer": "IT strategy",
+   "wrong": [
+    "Oversight",
+    "Policies",
+    "Compliance"
+   ],
+   "why": "Slide 3: does the company buy software because it is needed, or just because it is trendy?",
+   "level": 2
+  },
+  {
+   "id": "grc3-023",
+   "section": "B",
+   "q": "An acceptable use policy tells staff:",
+   "answer": "What they may and may not do with company technology",
+   "wrong": [
+    "How much they earn",
+    "How to hack systems",
+    "Which vendor to hire"
+   ],
+   "why": "One of the policies named on slide 3.",
+   "level": 2
+  },
+  {
+   "id": "grc3-024",
+   "section": "B",
+   "q": "A data backup policy is an example of governance because it:",
+   "answer": "Sets a rule everyone must follow",
+   "wrong": [
+    "Is a type of hacker",
+    "Is a fine",
+    "Is a career"
+   ],
+   "why": "Policies are governance: what are the rules?",
+   "level": 2
+  },
+  {
+   "id": "grc3-025",
+   "section": "B",
+   "q": "Any staff member can grant themselves access to customer data. Which governance element is weakest?",
+   "answer": "Roles: no defined approver for access",
+   "wrong": [
+    "IT strategy",
+    "Oversight by customers",
+    "PCI DSS"
+   ],
+   "why": "Slide 3: who can approve access, the IT manager, the CEO, or anyone?",
+   "level": 3
+  },
+  {
+   "id": "grc3-026",
+   "section": "B",
+   "q": "The IT budget doubles but the board never reviews what it bought. Which governance element is missing?",
+   "answer": "Oversight",
+   "wrong": [
+    "Roles",
+    "Policies",
+    "Risk treatment"
+   ],
+   "why": "Oversight: the board checks IT money is not wasted.",
+   "level": 3
+  },
+  {
+   "id": "grc3-027",
+   "section": "B",
+   "q": "A policy differs from a procedure because a policy:",
+   "answer": "States the rule and intent; a procedure gives the step-by-step how",
+   "wrong": [
+    "Is optional",
+    "Is written by customers",
+    "Only applies to hardware"
+   ],
+   "why": "Policy = what and why; standard = specific requirement; procedure = steps. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-028",
+   "section": "B",
+   "q": "An IT steering committee typically:",
+   "answer": "Prioritises and approves major IT investments in line with business goals",
+   "wrong": [
+    "Writes all the code",
+    "Fixes printers",
+    "Replaces the board"
+   ],
+   "why": "A common governance body. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-029",
+   "section": "B",
+   "q": "Accountability in governance means:",
+   "answer": "A named person answers for each technology decision and its result",
+   "wrong": [
+    "Nobody is responsible",
+    "Only vendors are responsible",
+    "Decisions are made by vote of all staff"
+   ],
+   "why": "Leadership, decisions and accountability (slide 3).",
+   "level": 2
+  },
+  {
+   "id": "grc3-030",
+   "section": "B",
+   "q": "In the three lines model, the first line is:",
+   "answer": "Business and IT managers who own and manage risk day to day",
+   "wrong": [
+    "Internal audit",
+    "The regulator",
+    "The customers"
+   ],
+   "why": "Three lines: (1) management owns risk, (2) risk and compliance oversee, (3) internal audit gives independent assurance. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-031",
+   "section": "B",
+   "q": "In the three lines model, internal audit is the:",
+   "answer": "Third line, giving independent assurance",
+   "wrong": [
+    "First line",
+    "Second line",
+    "Fourth line"
+   ],
+   "why": "Third line = independent assurance. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-032",
+   "section": "B",
+   "q": "Risk management and compliance functions usually sit in the:",
+   "answer": "Second line",
+   "wrong": [
+    "First line",
+    "Third line",
+    "Fourth line"
+   ],
+   "why": "Second line: oversight and challenge. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-033",
+   "section": "B",
+   "q": "Why should the person who approves access not be the person who uses it?",
+   "answer": "Segregation of duties reduces fraud and error",
+   "wrong": [
+    "It is faster",
+    "It saves licence fees",
+    "Regulators ban approvals"
+   ],
+   "why": "Segregation of duties is a core governance control. (Background beyond the slides.)",
+   "level": 3
+  },
+  {
+   "id": "grc3-034",
+   "section": "B",
+   "q": "A CISO is:",
+   "answer": "The Chief Information Security Officer, who leads information security",
+   "wrong": [
+    "A type of firewall",
+    "A compliance law",
+    "A risk score"
+   ],
+   "why": "Common senior security role. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-035",
+   "section": "B",
+   "q": "Which is the best sign of good IT governance?",
+   "answer": "IT projects are approved against business goals and reviewed by senior leaders",
+   "wrong": [
+    "Every team buys its own tools",
+    "No written policies",
+    "IT spending is never reported"
+   ],
+   "why": "Governance aligns IT with the business and adds oversight.",
+   "level": 3
+  },
+  {
+   "id": "grc3-036",
+   "section": "B",
+   "q": "Least privilege means:",
+   "answer": "Giving each person only the access they need for their job",
+   "wrong": [
+    "Giving everyone admin rights",
+    "Removing all passwords",
+    "Sharing accounts"
+   ],
+   "why": "A basic access rule that governance sets. (Background beyond the slides.)",
+   "level": 1
+  },
+  {
+   "id": "grc3-037",
+   "section": "C",
+   "q": "Risk is about:",
+   "answer": "Identifying, assessing and reducing threats to technology",
+   "wrong": [
+    "Approving budgets",
+    "Following the law only",
+    "Hiring staff"
+   ],
+   "why": "Slide 4.",
+   "level": 1
+  },
+  {
+   "id": "grc3-038",
+   "section": "C",
+   "q": "Which three questions does risk answer?",
+   "answer": "What can go wrong? How bad will it be? What will we do to prevent it?",
+   "wrong": [
+    "Who decides? What are the rules? Does IT help?",
+    "Are we obeying the law? Are we following standards?",
+    "What is our brand?"
+   ],
+   "why": "Slide 4.",
+   "level": 2
+  },
+  {
+   "id": "grc3-039",
+   "section": "C",
+   "q": "What are the four steps of the risk process?",
+   "answer": "Identify, Assess, Treat, Monitor",
+   "wrong": [
+    "Plan, Do, Check, Act",
+    "Prevent, Detect, Respond, Recover",
+    "Extract, Transform, Load, Report"
+   ],
+   "why": "Slide 4.",
+   "level": 1
+  },
+  {
+   "id": "grc3-040",
+   "section": "C",
+   "q": "In the risk process, 'Identify' means:",
+   "answer": "List all risks",
+   "wrong": [
+    "Pay the fine",
+    "Buy insurance",
+    "Delete the data"
+   ],
+   "why": "Slide 4, step 1.",
+   "level": 1
+  },
+  {
+   "id": "grc3-041",
+   "section": "C",
+   "q": "In the risk process, 'Assess' asks:",
+   "answer": "How likely and how serious? High, Medium or Low",
+   "wrong": [
+    "Who is to blame?",
+    "Which vendor is cheapest?",
+    "What colour is the logo?"
+   ],
+   "why": "Slide 4, step 2.",
+   "level": 1
+  },
+  {
+   "id": "grc3-042",
+   "section": "C",
+   "q": "Which are the four ways to treat a risk?",
+   "answer": "Avoid, reduce, transfer, accept",
+   "wrong": [
+    "Ignore, hide, delay, deny",
+    "Identify, assess, treat, monitor",
+    "Plan, build, test, deploy"
+   ],
+   "why": "Slide 4, step 3.",
+   "level": 1
+  },
+  {
+   "id": "grc3-043",
+   "section": "C",
+   "q": "Buying insurance is an example of which treatment?",
+   "answer": "Transfer",
+   "wrong": [
+    "Avoid",
+    "Reduce",
+    "Accept"
+   ],
+   "why": "Slide 4: transfer it (insurance).",
+   "level": 1
+  },
+  {
+   "id": "grc3-044",
+   "section": "C",
+   "q": "Training staff and installing email filters against phishing is which treatment?",
+   "answer": "Reduce",
+   "wrong": [
+    "Avoid",
+    "Transfer",
+    "Accept"
+   ],
+   "why": "Slide 4 example: the bank reduces the phishing risk.",
+   "level": 2
+  },
+  {
+   "id": "grc3-045",
+   "section": "C",
+   "q": "A bank stops offering a risky service altogether. Which treatment is this?",
+   "answer": "Avoid",
+   "wrong": [
+    "Reduce",
+    "Transfer",
+    "Accept"
+   ],
+   "why": "Avoid = stop the activity that creates the risk.",
+   "level": 2
+  },
+  {
+   "id": "grc3-046",
+   "section": "C",
+   "q": "Management decides a low risk is not worth the cost of fixing and documents that decision. This is:",
+   "answer": "Accept",
+   "wrong": [
+    "Avoid",
+    "Transfer",
+    "Reduce"
+   ],
+   "why": "Accept = live with it, knowingly.",
+   "level": 2
+  },
+  {
+   "id": "grc3-047",
+   "section": "C",
+   "q": "In the risk process, 'Monitor' means:",
+   "answer": "Keep checking whether new risks appear",
+   "wrong": [
+    "Stop reviewing risks",
+    "Only check once a decade",
+    "Delete old risks"
+   ],
+   "why": "Slide 4, step 4.",
+   "level": 1
+  },
+  {
+   "id": "grc3-048",
+   "section": "C",
+   "q": "Slide 4's example: a bank knows phishing is a high risk, so it:",
+   "answer": "Trains staff and installs email filters",
+   "wrong": [
+    "Ignores it",
+    "Shuts the bank",
+    "Buys a new logo"
+   ],
+   "why": "Slide 4 example.",
+   "level": 2
+  },
+  {
+   "id": "grc3-049",
+   "section": "C",
+   "q": "Why is 'Monitor' a step and not an afterthought?",
+   "answer": "Threats and systems change, so yesterday's assessment goes stale",
+   "wrong": [
+    "Regulators like reports",
+    "It is the cheapest step",
+    "It replaces the other steps"
+   ],
+   "why": "Monitor: keep checking if new risks appear.",
+   "level": 3
+  },
+  {
+   "id": "grc3-050",
+   "section": "C",
+   "q": "Which is the correct order for a new cloud project?",
+   "answer": "List the risks, rate likelihood and impact, choose treatments, keep reviewing",
+   "wrong": [
+    "Choose treatments, then list risks",
+    "Monitor first, identify last",
+    "Accept every risk"
+   ],
+   "why": "Identify, assess, treat, monitor.",
+   "level": 3
+  },
+  {
+   "id": "grc3-051",
+   "section": "C",
+   "q": "A common way to score a risk is:",
+   "answer": "Likelihood × impact",
+   "wrong": [
+    "Cost + time",
+    "Staff × hours",
+    "Revenue ÷ customers"
+   ],
+   "why": "Slide 4 asks 'how likely, how serious'. Multiplying them gives a score. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-052",
+   "section": "C",
+   "q": "Likelihood 4 and impact 5 on 1–5 scales give a risk score of:",
+   "answer": "20",
+   "wrong": [
+    "9",
+    "1",
+    "45"
+   ],
+   "why": "4 × 5 = 20 out of 25, a high risk. (Background beyond the slides.)",
+   "level": 3
+  },
+  {
+   "id": "grc3-053",
+   "section": "C",
+   "q": "Inherent risk is:",
+   "answer": "The risk before any controls are applied",
+   "wrong": [
+    "The risk after controls",
+    "A risk you have insured",
+    "A risk that cannot happen"
+   ],
+   "why": "Inherent = raw risk. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-054",
+   "section": "C",
+   "q": "Residual risk is:",
+   "answer": "The risk that remains after controls",
+   "wrong": [
+    "The risk before controls",
+    "Zero risk",
+    "A risk from a vendor only"
+   ],
+   "why": "Residual = what is left after treatment. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-055",
+   "section": "C",
+   "q": "Risk appetite is:",
+   "answer": "The amount of risk an organisation is willing to accept to meet its goals",
+   "wrong": [
+    "The number of hackers",
+    "The budget for lunch",
+    "A type of malware"
+   ],
+   "why": "Set by the board as part of governance. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-056",
+   "section": "C",
+   "q": "A risk register is:",
+   "answer": "A list of risks with their rating, owner and treatment",
+   "wrong": [
+    "A cash register",
+    "A list of customers",
+    "A firewall log"
+   ],
+   "why": "The usual output of identify and assess. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-057",
+   "section": "C",
+   "q": "A preventive control:",
+   "answer": "Stops an incident before it happens, such as MFA",
+   "wrong": [
+    "Spots an incident after it starts",
+    "Repairs damage afterwards",
+    "Pays the fine"
+   ],
+   "why": "Controls: preventive, detective, corrective. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-058",
+   "section": "C",
+   "q": "An audit log reviewed for unusual access is a:",
+   "answer": "Detective control",
+   "wrong": [
+    "Preventive control",
+    "Corrective control",
+    "Risk appetite"
+   ],
+   "why": "Detective controls find incidents. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-059",
+   "section": "C",
+   "q": "Restoring data from backup after ransomware is a:",
+   "answer": "Corrective control",
+   "wrong": [
+    "Preventive control",
+    "Detective control",
+    "Governance policy"
+   ],
+   "why": "Corrective controls fix and recover. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-060",
+   "section": "C",
+   "q": "MFA stands for:",
+   "answer": "Multi-Factor Authentication",
+   "wrong": [
+    "Main Firewall Access",
+    "Managed File Archive",
+    "Multiple Fines Applied"
+   ],
+   "why": "Something you know plus something you have or are. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-061",
+   "section": "C",
+   "q": "A KRI (Key Risk Indicator) is:",
+   "answer": "A measure that warns when a risk is rising, such as failed logins per day",
+   "wrong": [
+    "A type of fine",
+    "A board member",
+    "A backup tape"
+   ],
+   "why": "Used in the Monitor step. (Background beyond the slides.)",
+   "level": 3
+  },
+  {
+   "id": "grc3-062",
+   "section": "C",
+   "q": "Phishing is rated High likelihood, High impact. After training and filters it is Medium/Low. What changed?",
+   "answer": "Residual risk fell because the risk was reduced",
+   "wrong": [
+    "Inherent risk rose",
+    "The risk was transferred",
+    "The risk was avoided"
+   ],
+   "why": "Controls reduce likelihood, lowering residual risk.",
+   "level": 3
+  },
+  {
+   "id": "grc3-063",
+   "section": "C",
+   "q": "A bank moves card processing to a certified provider under a contract with liability clauses. Which treatment, and what remains?",
+   "answer": "Transfer, but the bank still owns third-party risk",
+   "wrong": [
+    "Avoid, no risk remains",
+    "Accept, nothing changes",
+    "Reduce, the vendor is ignored"
+   ],
+   "why": "You can transfer impact, not accountability. Third-party risk is a slide risk type.",
+   "level": 3
+  },
+  {
+   "id": "grc3-064",
+   "section": "C",
+   "q": "Which is a third-party risk control?",
+   "answer": "Assessing a vendor's security before signing and reviewing it yearly",
+   "wrong": [
+    "Buying more laptops",
+    "Changing the logo",
+    "Removing all policies"
+   ],
+   "why": "Third-party risk: a vendor you use gets hacked.",
+   "level": 3
+  },
+  {
+   "id": "grc3-065",
+   "section": "C",
+   "q": "A risk has very low likelihood and the fix costs more than the possible loss. The sensible treatment is usually:",
+   "answer": "Accept, and record the decision",
+   "wrong": [
+    "Avoid at any cost",
+    "Transfer to customers",
+    "Hide it"
+   ],
+   "why": "Treatment should be proportionate.",
+   "level": 3
+  },
+  {
+   "id": "grc3-066",
+   "section": "D",
+   "q": "Compliance is about following:",
+   "answer": "Laws, regulations and internal policies",
+   "wrong": [
+    "Fashion trends",
+    "Competitors",
+    "Only customer wishes"
+   ],
+   "why": "Slide 5.",
+   "level": 1
+  },
+  {
+   "id": "grc3-067",
+   "section": "D",
+   "q": "Which two questions does compliance answer?",
+   "answer": "Are we obeying the law? Are we following industry standards?",
+   "wrong": [
+    "Who decides? What are the rules?",
+    "What can go wrong? How bad?",
+    "Who is the vendor? What does it cost?"
+   ],
+   "why": "Slide 5.",
+   "level": 2
+  },
+  {
+   "id": "grc3-068",
+   "section": "D",
+   "q": "NDPA stands for:",
+   "answer": "Nigeria Data Protection Act",
+   "wrong": [
+    "National Digital Payments Authority",
+    "Nigeria Data Processing Agency",
+    "New Digital Privacy Agreement"
+   ],
+   "why": "Slide 5: Nigeria Data Protection Act (NDPA) 2023.",
+   "level": 1
+  },
+  {
+   "id": "grc3-069",
+   "section": "D",
+   "q": "In which year was the NDPA passed?",
+   "answer": "2023",
+   "wrong": [
+    "2013",
+    "2019",
+    "2025"
+   ],
+   "why": "NDPA 2023.",
+   "level": 1
+  },
+  {
+   "id": "grc3-070",
+   "section": "D",
+   "q": "Under the NDPA you must protect personal data and:",
+   "answer": "Get consent before collecting it",
+   "wrong": [
+    "Sell it to partners",
+    "Publish it online",
+    "Store it forever"
+   ],
+   "why": "Slide 5.",
+   "level": 1
+  },
+  {
+   "id": "grc3-071",
+   "section": "D",
+   "q": "NDPC stands for:",
+   "answer": "Nigeria Data Protection Commission",
+   "wrong": [
+    "National Digital Payments Council",
+    "Nigerian Data Processing Centre",
+    "New Data Privacy Code"
+   ],
+   "why": "Slide 5.",
+   "level": 1
+  },
+  {
+   "id": "grc3-072",
+   "section": "D",
+   "q": "Which body can fine organisations for breaking Nigerian data protection law?",
+   "answer": "NDPC",
+   "wrong": [
+    "NIBSS",
+    "ISACA",
+    "PCI SSC"
+   ],
+   "why": "Slide 5: the regulator that can fine you.",
+   "level": 1
+  },
+  {
+   "id": "grc3-073",
+   "section": "D",
+   "q": "What do CBN guidelines require of banks, according to the slide?",
+   "answer": "Cybersecurity frameworks",
+   "wrong": [
+    "Paper-only records",
+    "No cloud at all",
+    "Free accounts for all"
+   ],
+   "why": "Slide 5.",
+   "level": 2
+  },
+  {
+   "id": "grc3-074",
+   "section": "D",
+   "q": "CBN stands for:",
+   "answer": "Central Bank of Nigeria",
+   "wrong": [
+    "Central Business Network",
+    "Corporate Banking Notice",
+    "Card-Based Network"
+   ],
+   "why": "The banking regulator.",
+   "level": 1
+  },
+  {
+   "id": "grc3-075",
+   "section": "D",
+   "q": "ISO 27001 is the international standard for:",
+   "answer": "Information security management",
+   "wrong": [
+    "Card payments",
+    "IT service management",
+    "Accounting"
+   ],
+   "why": "Slide 5 and slide 7.",
+   "level": 1
+  },
+  {
+   "id": "grc3-076",
+   "section": "D",
+   "q": "PCI DSS applies to companies that:",
+   "answer": "Handle card payments",
+   "wrong": [
+    "Make furniture",
+    "Only use cash",
+    "Run hospitals only"
+   ],
+   "why": "Slide 5.",
+   "level": 1
+  },
+  {
+   "id": "grc3-077",
+   "section": "D",
+   "q": "PCI DSS stands for:",
+   "answer": "Payment Card Industry Data Security Standard",
+   "wrong": [
+    "Personal Computer Internet Data Safety System",
+    "Public Credit Information Disclosure Standard",
+    "Payment Control and Inspection Data Service"
+   ],
+   "why": "Card industry security standard.",
+   "level": 2
+  },
+  {
+   "id": "grc3-078",
+   "section": "D",
+   "q": "Slide 5's failure example: a company collects data without consent and leaks it. The result:",
+   "answer": "It failed compliance, can be fined and loses trust",
+   "wrong": [
+    "Nothing happens",
+    "It passes compliance",
+    "Only IT is affected"
+   ],
+   "why": "Slide 5.",
+   "level": 2
+  },
+  {
+   "id": "grc3-079",
+   "section": "D",
+   "q": "Which pair is a law and a regulator, rather than standards?",
+   "answer": "NDPA and NDPC",
+   "wrong": [
+    "ISO 27001 and PCI DSS",
+    "COBIT and ITIL",
+    "NIST CSF and ISO 27001"
+   ],
+   "why": "Laws are mandatory; ISO and PCI are standards (PCI DSS is contractually required for card handlers).",
+   "level": 3
+  },
+  {
+   "id": "grc3-080",
+   "section": "D",
+   "q": "Personal data is:",
+   "answer": "Information that identifies a living person, such as name, phone or BVN",
+   "wrong": [
+    "Only bank balances",
+    "Only passwords",
+    "Company profit figures"
+   ],
+   "why": "The NDPA protects personal data. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-081",
+   "section": "D",
+   "q": "A data subject is:",
+   "answer": "The person the personal data is about",
+   "wrong": [
+    "The IT manager",
+    "The regulator",
+    "The database"
+   ],
+   "why": "NDPA term. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-082",
+   "section": "D",
+   "q": "A data controller:",
+   "answer": "Decides why and how personal data is processed",
+   "wrong": [
+    "Only stores data for someone else",
+    "Is always a customer",
+    "Is the regulator"
+   ],
+   "why": "Controller decides; processor acts on instructions. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-083",
+   "section": "D",
+   "q": "A data processor:",
+   "answer": "Processes personal data on behalf of a controller",
+   "wrong": [
+    "Decides the purpose",
+    "Fines companies",
+    "Is the data subject"
+   ],
+   "why": "For example a cloud or payroll vendor. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-084",
+   "section": "D",
+   "q": "DPO stands for:",
+   "answer": "Data Protection Officer",
+   "wrong": [
+    "Digital Payments Operator",
+    "Data Processing Order",
+    "Director of Policy and Operations"
+   ],
+   "why": "Slide 9: DPO is now required by NDPA for many organisations.",
+   "level": 1
+  },
+  {
+   "id": "grc3-085",
+   "section": "D",
+   "q": "Under the NDPA, a personal data breach should generally be reported to the NDPC within:",
+   "answer": "72 hours",
+   "wrong": [
+    "7 days",
+    "30 days",
+    "1 year"
+   ],
+   "why": "NDPA breach notification window. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-086",
+   "section": "D",
+   "q": "For a data controller of major importance, the NDPA maximum fine is the higher of:",
+   "answer": "N10 million or 2% of annual gross revenue",
+   "wrong": [
+    "N1,000 or 1% of profit",
+    "N100 million or 10% of revenue",
+    "A warning letter only"
+   ],
+   "why": "Others face the higher of N2 million or 2%. (Background beyond the slides.)",
+   "level": 3
+  },
+  {
+   "id": "grc3-087",
+   "section": "D",
+   "q": "Consent under data protection law should be:",
+   "answer": "Freely given, specific, informed and clear",
+   "wrong": [
+    "Assumed from silence",
+    "Hidden in small print",
+    "Permanent and impossible to withdraw"
+   ],
+   "why": "Valid consent principles. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-088",
+   "section": "D",
+   "q": "Data minimisation means:",
+   "answer": "Collecting only the personal data you actually need",
+   "wrong": [
+    "Deleting all data daily",
+    "Collecting as much as possible",
+    "Storing data in small files"
+   ],
+   "why": "A core data protection principle. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-089",
+   "section": "D",
+   "q": "A DPIA (Data Protection Impact Assessment) is done:",
+   "answer": "Before high-risk processing, to identify and reduce privacy risks",
+   "wrong": [
+    "After a fine",
+    "Only by customers",
+    "Once every ten years"
+   ],
+   "why": "Privacy by design. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-090",
+   "section": "D",
+   "q": "PCI DSS v4.0 is organised into how many high-level requirements?",
+   "answer": "12",
+   "wrong": [
+    "3",
+    "6",
+    "27"
+   ],
+   "why": "PCI DSS has 12 requirements. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-091",
+   "section": "D",
+   "q": "A bank stores full card numbers in plain text on a shared drive. Which standard is it most clearly breaching?",
+   "answer": "PCI DSS",
+   "wrong": [
+    "ITIL",
+    "COBIT",
+    "NIST CSF"
+   ],
+   "why": "PCI DSS protects cardholder data.",
+   "level": 3
+  },
+  {
+   "id": "grc3-092",
+   "section": "D",
+   "q": "An app collects customers' contact lists without asking. Which law is most directly at risk?",
+   "answer": "The NDPA (no consent)",
+   "wrong": [
+    "PCI DSS",
+    "ITIL",
+    "ISO 9001"
+   ],
+   "why": "NDPA: get consent before collecting personal data.",
+   "level": 3
+  },
+  {
+   "id": "grc3-093",
+   "section": "D",
+   "q": "ISO 27001 certification is awarded after:",
+   "answer": "An independent audit of the information security management system (ISMS)",
+   "wrong": [
+    "Paying a fee only",
+    "A staff vote",
+    "A customer survey"
+   ],
+   "why": "ISMS = Information Security Management System. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-094",
+   "section": "D",
+   "q": "ISMS stands for:",
+   "answer": "Information Security Management System",
+   "wrong": [
+    "Internal Systems Monitoring Service",
+    "Integrated Software Management Suite",
+    "IT Service Management Standard"
+   ],
+   "why": "The heart of ISO 27001. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-095",
+   "section": "D",
+   "q": "Why is compliance alone not enough, according to slide 6?",
+   "answer": "You follow rules but you may still be unsafe",
+   "wrong": [
+    "Compliance is illegal",
+    "Compliance costs nothing",
+    "Rules cover every threat"
+   ],
+   "why": "Slide 6: only compliance = obey rules, may still be unsafe.",
+   "level": 3
+  },
+  {
+   "id": "grc3-096",
+   "section": "D",
+   "q": "Which evidence best proves compliance with an access rule?",
+   "answer": "Access control settings plus audit logs",
+   "wrong": [
+    "A verbal promise",
+    "A new logo",
+    "A staff party"
+   ],
+   "why": "Slide 6: the hospital installs access control and audit logs to prove compliance.",
+   "level": 3
+  },
+  {
+   "id": "grc3-097",
+   "section": "D",
+   "q": "The CBN's cybersecurity framework for banks is an example of:",
+   "answer": "A sector regulation",
+   "wrong": [
+    "A risk treatment",
+    "An IT service tool",
+    "A career"
+   ],
+   "why": "CBN guidelines appear on slide 5 as Nigerian compliance examples.",
+   "level": 2
+  },
+  {
+   "id": "grc3-098",
+   "section": "E",
+   "q": "If you have only governance:",
+   "answer": "You have good plans, but no one checks risks",
+   "wrong": [
+    "You know dangers but no one decides",
+    "You follow rules but may be unsafe",
+    "You are fully protected"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "grc3-099",
+   "section": "E",
+   "q": "If you have only risk management:",
+   "answer": "You know the dangers, but no one makes decisions",
+   "wrong": [
+    "You have plans but no risk checks",
+    "You follow rules but may be unsafe",
+    "You decide well and obey the law"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "grc3-100",
+   "section": "E",
+   "q": "If you have only compliance:",
+   "answer": "You follow rules, but you may still be unsafe",
+   "wrong": [
+    "You know dangers but no one decides",
+    "You have plans but no one checks risks",
+    "You are guaranteed safe"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "grc3-101",
+   "section": "E",
+   "q": "With all three (GRC) you:",
+   "answer": "Decide well, protect yourself and obey the law",
+   "wrong": [
+    "Only pass audits",
+    "Only stop hackers",
+    "Only cut costs"
+   ],
+   "why": "Slide 6.",
+   "level": 1
+  },
+  {
+   "id": "grc3-102",
+   "section": "E",
+   "q": "In the Lagos hospital example, governance is:",
+   "answer": "The board's policy that only doctors can access patient records",
+   "wrong": [
+    "Nurses sharing passwords",
+    "Installing audit logs",
+    "The NDPA"
+   ],
+   "why": "Slide 6.",
+   "level": 1
+  },
+  {
+   "id": "grc3-103",
+   "section": "E",
+   "q": "In the hospital example, the risk identified is:",
+   "answer": "Nurses share passwords",
+   "wrong": [
+    "Doctors read records",
+    "The board meets",
+    "The NDPA exists"
+   ],
+   "why": "Slide 6.",
+   "level": 1
+  },
+  {
+   "id": "grc3-104",
+   "section": "E",
+   "q": "How did the hospital's IT team rate the password-sharing risk?",
+   "answer": "High",
+   "wrong": [
+    "Low",
+    "Medium",
+    "Not a risk"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "grc3-105",
+   "section": "E",
+   "q": "In the hospital example, how do they prove NDPA compliance?",
+   "answer": "Install access control and audit logs",
+   "wrong": [
+    "Hold a party",
+    "Delete all records",
+    "Stop using computers"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "grc3-106",
+   "section": "E",
+   "q": "Which framework is from ISACA and aligns IT with business goals?",
+   "answer": "COBIT",
+   "wrong": [
+    "ITIL",
+    "ISO 27001",
+    "PCI DSS"
+   ],
+   "why": "Slide 7.",
+   "level": 1
+  },
+  {
+   "id": "grc3-107",
+   "section": "E",
+   "q": "ITIL is a framework for:",
+   "answer": "IT service management",
+   "wrong": [
+    "Card payments",
+    "Data protection law",
+    "Accounting"
+   ],
+   "why": "Slide 7.",
+   "level": 1
+  },
+  {
+   "id": "grc3-108",
+   "section": "E",
+   "q": "The NIST Cybersecurity Framework comes from:",
+   "answer": "The USA",
+   "wrong": [
+    "Nigeria",
+    "The UK",
+    "The EU"
+   ],
+   "why": "Slide 7.",
+   "level": 1
+  },
+  {
+   "id": "grc3-109",
+   "section": "E",
+   "q": "Which framework would you choose mainly to identify and manage cyber risks?",
+   "answer": "NIST Cybersecurity Framework",
+   "wrong": [
+    "ITIL",
+    "COBIT",
+    "PCI DSS"
+   ],
+   "why": "Slide 7.",
+   "level": 2
+  },
+  {
+   "id": "grc3-110",
+   "section": "E",
+   "q": "Which framework would you choose to run an IT service desk and incident process well?",
+   "answer": "ITIL",
+   "wrong": [
+    "COBIT",
+    "NIST CSF",
+    "NDPA"
+   ],
+   "why": "ITIL = IT service management.",
+   "level": 2
+  },
+  {
+   "id": "grc3-111",
+   "section": "E",
+   "q": "Which framework would you choose to show the board how IT supports business goals?",
+   "answer": "COBIT",
+   "wrong": [
+    "ITIL",
+    "PCI DSS",
+    "NDPA"
+   ],
+   "why": "COBIT = IT governance, aligning IT with business goals.",
+   "level": 2
+  },
+  {
+   "id": "grc3-112",
+   "section": "E",
+   "q": "Do companies need to use every GRC framework?",
+   "answer": "No, they pick one that fits their size",
+   "wrong": [
+    "Yes, all of them by law",
+    "Yes, at least five",
+    "No, frameworks are banned"
+   ],
+   "why": "Slide 7.",
+   "level": 2
+  },
+  {
+   "id": "grc3-113",
+   "section": "E",
+   "q": "COBIT stands for:",
+   "answer": "Control Objectives for Information and Related Technologies",
+   "wrong": [
+    "Central Office for Banking IT",
+    "Cyber Operations and Business IT",
+    "Compliance of Banks in Technology"
+   ],
+   "why": "COBIT acronym. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-114",
+   "section": "E",
+   "q": "ITIL stands for:",
+   "answer": "Information Technology Infrastructure Library",
+   "wrong": [
+    "International Technology Investment Law",
+    "IT Integration Layer",
+    "Internet Traffic Inspection List"
+   ],
+   "why": "ITIL acronym. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-115",
+   "section": "E",
+   "q": "NIST stands for:",
+   "answer": "National Institute of Standards and Technology",
+   "wrong": [
+    "Nigerian Information Security Taskforce",
+    "Network Intrusion Security Tool",
+    "National IT Steering Team"
+   ],
+   "why": "US standards body. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-116",
+   "section": "E",
+   "q": "ISACA is:",
+   "answer": "The professional association behind COBIT and the CISA and CISM certifications",
+   "wrong": [
+    "A Nigerian regulator",
+    "A card scheme",
+    "A hacking group"
+   ],
+   "why": "Slide 7 names ISACA as COBIT's source.",
+   "level": 2
+  },
+  {
+   "id": "grc3-117",
+   "section": "E",
+   "q": "NIST CSF 2.0 has six functions. Which list is correct?",
+   "answer": "Govern, Identify, Protect, Detect, Respond, Recover",
+   "wrong": [
+    "Plan, Do, Check, Act, Report, Close",
+    "Identify, Assess, Treat, Monitor, Audit, Fine",
+    "Avoid, Reduce, Transfer, Accept, Review, Report"
+   ],
+   "why": "CSF 2.0 (2024) added Govern to the original five. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-118",
+   "section": "E",
+   "q": "Which function was added in NIST CSF 2.0?",
+   "answer": "Govern",
+   "wrong": [
+    "Protect",
+    "Detect",
+    "Recover"
+   ],
+   "why": "Released February 2024. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-119",
+   "section": "E",
+   "q": "A bank adds MFA and encryption. Which NIST CSF function is this mainly?",
+   "answer": "Protect",
+   "wrong": [
+    "Identify",
+    "Detect",
+    "Recover"
+   ],
+   "why": "Safeguards = Protect. (Background beyond the slides.)",
+   "level": 3
+  },
+  {
+   "id": "grc3-120",
+   "section": "E",
+   "q": "A bank deploys monitoring that alerts on unusual logins. Which NIST CSF function?",
+   "answer": "Detect",
+   "wrong": [
+    "Protect",
+    "Recover",
+    "Govern"
+   ],
+   "why": "Finding events = Detect. (Background beyond the slides.)",
+   "level": 3
+  },
+  {
+   "id": "grc3-121",
+   "section": "E",
+   "q": "A bank restores systems from backups after an attack. Which NIST CSF function?",
+   "answer": "Recover",
+   "wrong": [
+    "Identify",
+    "Protect",
+    "Detect"
+   ],
+   "why": "Restoring = Recover. (Background beyond the slides.)",
+   "level": 3
+  },
+  {
+   "id": "grc3-122",
+   "section": "E",
+   "q": "A bank lists all its systems and data and who owns them. Which NIST CSF function?",
+   "answer": "Identify",
+   "wrong": [
+    "Respond",
+    "Recover",
+    "Detect"
+   ],
+   "why": "Asset inventory = Identify. (Background beyond the slides.)",
+   "level": 3
+  },
+  {
+   "id": "grc3-123",
+   "section": "E",
+   "q": "The Lagos hospital: which GRC part would have failed if the board never made the 'doctors only' rule?",
+   "answer": "Governance",
+   "wrong": [
+    "Risk",
+    "Compliance",
+    "None"
+   ],
+   "why": "The policy is governance.",
+   "level": 3
+  },
+  {
+   "id": "grc3-124",
+   "section": "E",
+   "q": "A small fintech with 15 staff wants one practical starting framework for cyber risk. Best advice from slide 7?",
+   "answer": "Pick one that fits its size, such as NIST CSF, instead of adopting all",
+   "wrong": [
+    "Adopt all four frameworks at once",
+    "Ignore frameworks",
+    "Only use ITIL for security"
+   ],
+   "why": "Slide 7: companies pick one that fits their size.",
+   "level": 3
+  },
+  {
+   "id": "grc3-125",
+   "section": "E",
+   "q": "A bank has perfect policies and passes every audit, but nobody tracks new threats. Using slide 6, what is the danger?",
+   "answer": "It follows rules but may still be unsafe",
+   "wrong": [
+    "It is fully protected",
+    "It breaks the law",
+    "It has no governance"
+   ],
+   "why": "Compliance and governance without risk management leave blind spots.",
+   "level": 3
+  },
+  {
+   "id": "grc3-126",
+   "section": "E",
+   "q": "ISO 27001:2022 Annex A contains how many controls?",
+   "answer": "93",
+   "wrong": [
+    "12",
+    "114",
+    "6"
+   ],
+   "why": "Grouped into four themes: organisational, people, physical, technological. (Background beyond the slides.)",
+   "level": 2
+  },
+  {
+   "id": "grc3-127",
+   "section": "F",
+   "q": "Which is NOT one of the six reasons Tech GRC is important?",
+   "answer": "It guarantees no attack will ever happen",
+   "wrong": [
+    "Prevents data breaches",
+    "Saves money",
+    "Builds trust"
+   ],
+   "why": "No control guarantees zero attacks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-128",
+   "section": "F",
+   "q": "Why does GRC save money?",
+   "answer": "Preventing a breach is cheaper than paying fines and losing customers",
+   "wrong": [
+    "It removes the IT budget",
+    "It stops all spending",
+    "Regulators pay for it"
+   ],
+   "why": "Slide 8, reason 2.",
+   "level": 2
+  },
+  {
+   "id": "grc3-129",
+   "section": "F",
+   "q": "How does GRC help decision making?",
+   "answer": "Leaders know where to invest IT money",
+   "wrong": [
+    "It decides for leaders",
+    "It hides risks",
+    "It removes the board"
+   ],
+   "why": "Slide 8, reason 4.",
+   "level": 2
+  },
+  {
+   "id": "grc3-130",
+   "section": "F",
+   "q": "'Keeps you legal' means GRC helps avoid fines from:",
+   "answer": "NDPC, CBN and others",
+   "wrong": [
+    "Customers",
+    "Competitors",
+    "Vendors"
+   ],
+   "why": "Slide 8, reason 5.",
+   "level": 2
+  },
+  {
+   "id": "grc3-131",
+   "section": "F",
+   "q": "How does GRC support digital forensics?",
+   "answer": "It ensures logs and evidence are available for investigation",
+   "wrong": [
+    "It deletes evidence",
+    "It hides incidents",
+    "It replaces the police"
+   ],
+   "why": "Slide 8, reason 6.",
+   "level": 2
+  },
+  {
+   "id": "grc3-132",
+   "section": "F",
+   "q": "GRC builds trust because:",
+   "answer": "Customers trust companies that protect their data",
+   "wrong": [
+    "Customers like paperwork",
+    "It lowers prices",
+    "It shortens queues"
+   ],
+   "why": "Slide 8, reason 3.",
+   "level": 2
+  },
+  {
+   "id": "grc3-133",
+   "section": "F",
+   "q": "Which is listed as a Tech GRC career?",
+   "answer": "IT Auditor",
+   "wrong": [
+    "Graphic Designer",
+    "Chef",
+    "Pilot"
+   ],
+   "why": "Slide 9 roles.",
+   "level": 1
+  },
+  {
+   "id": "grc3-134",
+   "section": "F",
+   "q": "Which role is now required by the NDPA for many organisations?",
+   "answer": "Data Protection Officer (DPO)",
+   "wrong": [
+    "Chief Marketing Officer",
+    "Branch Teller",
+    "Graphic Designer"
+   ],
+   "why": "Slide 9.",
+   "level": 1
+  },
+  {
+   "id": "grc3-135",
+   "section": "F",
+   "q": "Which list matches the slide's GRC careers?",
+   "answer": "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, DPO",
+   "wrong": [
+    "Developer, Designer, Tester",
+    "Teller, Cashier, Driver",
+    "Marketer, Sales Rep, Copywriter"
+   ],
+   "why": "Slide 9.",
+   "level": 2
+  },
+  {
+   "id": "grc3-136",
+   "section": "F",
+   "q": "Slide 9 describes Tech GRC in Nigeria as:",
+   "answer": "A fast-growing field",
+   "wrong": [
+    "A dying field",
+    "Illegal",
+    "Only for lawyers"
+   ],
+   "why": "Slide 9.",
+   "level": 2
+  },
+  {
+   "id": "grc3-137",
+   "section": "F",
+   "q": "Which is a challenge listed on slide 10?",
+   "answer": "Many companies see GRC as just paperwork, not protection",
+   "wrong": [
+    "Too many skilled professionals",
+    "Tools are free",
+    "Laws change faster than technology"
+   ],
+   "why": "Slide 10.",
+   "level": 1
+  },
+  {
+   "id": "grc3-138",
+   "section": "F",
+   "q": "Slide 10 says technology changes:",
+   "answer": "Faster than laws",
+   "wrong": [
+    "Slower than laws",
+    "Never",
+    "Only when regulators allow"
+   ],
+   "why": "Slide 10: technology changes faster than laws.",
+   "level": 2
+  },
+  {
+   "id": "grc3-139",
+   "section": "F",
+   "q": "Which is NOT a challenge on slide 10?",
+   "answer": "Too many GRC tools that are free",
+   "wrong": [
+    "Lack of skilled GRC professionals",
+    "High cost of tools",
+    "Staff resistance to strict rules"
+   ],
+   "why": "Slide 10 says tools are costly.",
+   "level": 2
+  },
+  {
+   "id": "grc3-140",
+   "section": "F",
+   "q": "Staff resistance is a GRC challenge because:",
+   "answer": "People don't like following strict rules",
+   "wrong": [
+    "Staff love rules",
+    "Staff write laws",
+    "Staff are regulators"
+   ],
+   "why": "Slide 10.",
+   "level": 2
+  },
+  {
+   "id": "grc3-141",
+   "section": "F",
+   "q": "How would you answer a manager who says GRC is 'just paperwork'?",
+   "answer": "Show it prevents breaches, saves money on fines and keeps logs for investigations",
+   "wrong": [
+    "Agree and stop",
+    "Delete the policies",
+    "Hire more designers"
+   ],
+   "why": "Slide 10 challenge, answered with slide 8 benefits.",
+   "level": 3
+  },
+  {
+   "id": "grc3-142",
+   "section": "F",
+   "q": "Which role mainly checks independently whether IT controls work?",
+   "answer": "IT Auditor",
+   "wrong": [
+    "Risk owner in the business",
+    "Marketing lead",
+    "Software developer"
+   ],
+   "why": "Auditors give independent assurance.",
+   "level": 3
+  },
+  {
+   "id": "grc3-143",
+   "section": "F",
+   "q": "Which role would most likely maintain the risk register?",
+   "answer": "Risk Manager or GRC Analyst",
+   "wrong": [
+    "Receptionist",
+    "Data subject",
+    "Customer"
+   ],
+   "why": "Slide 9 roles.",
+   "level": 3
+  },
+  {
+   "id": "grc3-144",
+   "section": "F",
+   "q": "The session's practical is a lab on:",
+   "answer": "Risk analysis with a real-life example",
+   "wrong": [
+    "Painting",
+    "Coding a game",
+    "Accounting"
+   ],
+   "why": "Slide 12: LAB, risk analysis, real-life and practical example.",
+   "level": 2
+  },
+  {
+   "id": "grc3-145",
+   "section": "F",
+   "q": "In a risk analysis lab you find: weak passwords (likelihood 4, impact 4). What is the score and a fitting treatment?",
+   "answer": "16; reduce it with MFA and a password policy",
+   "wrong": [
+    "2; accept",
+    "8; transfer to customers",
+    "0; ignore"
+   ],
+   "why": "4 × 4 = 16 (high). Reduce with controls.",
+   "level": 3
+  },
+  {
+   "id": "grc3-146",
+   "section": "F",
+   "q": "Which of these is the best evidence to give investigators after an incident?",
+   "answer": "Preserved, time-stamped logs with a chain of custody",
+   "wrong": [
+    "Staff opinions",
+    "A deleted database",
+    "A screenshot from memory"
+   ],
+   "why": "Supports digital forensics (slide 8).",
+   "level": 3
+  },
+  {
+   "id": "grc3-147",
+   "section": "F",
+   "q": "The cost of tools is a challenge. What is a sensible first step for a small firm?",
+   "answer": "Start with policies, an asset list and a simple risk register before buying big tools",
+   "wrong": [
+    "Buy every tool",
+    "Do nothing",
+    "Outsource accountability to a vendor"
+   ],
+   "why": "Governance and risk basics cost little and come first.",
+   "level": 3
+  },
+  {
+   "id": "grc3-g148",
+   "section": "C",
+   "q": "Which risk type does this example show: “A hacker steals customer data”?",
+   "answer": "Cybersecurity risk",
+   "wrong": [
+    "Compliance risk",
+    "Operational risk",
+    "Data risk"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g149",
+   "section": "C",
+   "q": "Which example fits **Cybersecurity risk**?",
+   "answer": "A hacker steals customer data",
+   "wrong": [
+    "Staff lose a laptop with private data",
+    "A vendor you use gets hacked",
+    "You are fined for breaking data law"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g150",
+   "section": "C",
+   "q": "Which risk type does this example show: “A server crashes and the business stops”?",
+   "answer": "Operational risk",
+   "wrong": [
+    "Third-party risk",
+    "Compliance risk",
+    "Data risk"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g151",
+   "section": "C",
+   "q": "Which example fits **Operational risk**?",
+   "answer": "A server crashes and the business stops",
+   "wrong": [
+    "Staff lose a laptop with private data",
+    "You are fined for breaking data law",
+    "A vendor you use gets hacked"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g152",
+   "section": "C",
+   "q": "Which risk type does this example show: “Staff lose a laptop with private data”?",
+   "answer": "Data risk",
+   "wrong": [
+    "Cybersecurity risk",
+    "Operational risk",
+    "Compliance risk"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g153",
+   "section": "C",
+   "q": "Which example fits **Data risk**?",
+   "answer": "Staff lose a laptop with private data",
+   "wrong": [
+    "You are fined for breaking data law",
+    "A server crashes and the business stops",
+    "A hacker steals customer data"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g154",
+   "section": "C",
+   "q": "Which risk type does this example show: “A vendor you use gets hacked”?",
+   "answer": "Third-party risk",
+   "wrong": [
+    "Data risk",
+    "Operational risk",
+    "Cybersecurity risk"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g155",
+   "section": "C",
+   "q": "Which example fits **Third-party risk**?",
+   "answer": "A vendor you use gets hacked",
+   "wrong": [
+    "Staff lose a laptop with private data",
+    "A server crashes and the business stops",
+    "A hacker steals customer data"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g156",
+   "section": "C",
+   "q": "Which risk type does this example show: “You are fined for breaking data law”?",
+   "answer": "Compliance risk",
+   "wrong": [
+    "Operational risk",
+    "Third-party risk",
+    "Data risk"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g157",
+   "section": "C",
+   "q": "Which example fits **Compliance risk**?",
+   "answer": "You are fined for breaking data law",
+   "wrong": [
+    "Staff lose a laptop with private data",
+    "A server crashes and the business stops",
+    "A hacker steals customer data"
+   ],
+   "why": "Slide 4 risk table.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g158",
+   "section": "E",
+   "q": "Which framework is used for: IT governance, from ISACA, used to align IT with business goals?",
+   "answer": "COBIT",
+   "wrong": [
+    "ISO 27001",
+    "ITIL",
+    "NIST Cybersecurity Framework"
+   ],
+   "why": "Slide 7 frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g159",
+   "section": "E",
+   "q": "What is **COBIT** used for?",
+   "answer": "IT governance, from ISACA, used to align IT with business goals",
+   "wrong": [
+    "Identifying and managing cyber risks, from the USA",
+    "Information security management",
+    "IT service management"
+   ],
+   "why": "Slide 7 frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g160",
+   "section": "E",
+   "q": "Which framework is used for: Information security management?",
+   "answer": "ISO 27001",
+   "wrong": [
+    "ITIL",
+    "NIST Cybersecurity Framework",
+    "COBIT"
+   ],
+   "why": "Slide 7 frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g161",
+   "section": "E",
+   "q": "What is **ISO 27001** used for?",
+   "answer": "Information security management",
+   "wrong": [
+    "Identifying and managing cyber risks, from the USA",
+    "IT governance, from ISACA, used to align IT with business goals",
+    "IT service management"
+   ],
+   "why": "Slide 7 frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g162",
+   "section": "E",
+   "q": "Which framework is used for: Identifying and managing cyber risks, from the USA?",
+   "answer": "NIST Cybersecurity Framework",
+   "wrong": [
+    "COBIT",
+    "ITIL",
+    "ISO 27001"
+   ],
+   "why": "Slide 7 frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g163",
+   "section": "E",
+   "q": "What is **NIST Cybersecurity Framework** used for?",
+   "answer": "Identifying and managing cyber risks, from the USA",
+   "wrong": [
+    "IT governance, from ISACA, used to align IT with business goals",
+    "Information security management",
+    "IT service management"
+   ],
+   "why": "Slide 7 frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g164",
+   "section": "E",
+   "q": "Which framework is used for: IT service management?",
+   "answer": "ITIL",
+   "wrong": [
+    "ISO 27001",
+    "NIST Cybersecurity Framework",
+    "COBIT"
+   ],
+   "why": "Slide 7 frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g165",
+   "section": "E",
+   "q": "What is **ITIL** used for?",
+   "answer": "IT service management",
+   "wrong": [
+    "IT governance, from ISACA, used to align IT with business goals",
+    "Information security management",
+    "Identifying and managing cyber risks, from the USA"
+   ],
+   "why": "Slide 7 frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g166",
+   "section": "D",
+   "q": "Which rule or body matches: “Nigeria Data Protection Act: protect personal data and get consent before collecting it”?",
+   "answer": "NDPA 2023",
+   "wrong": [
+    "ISO 27001",
+    "CBN guidelines",
+    "NDPC"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g167",
+   "section": "D",
+   "q": "What does the slide say about **NDPA 2023**?",
+   "answer": "Nigeria Data Protection Act: protect personal data and get consent before collecting it",
+   "wrong": [
+    "Nigeria Data Protection Commission: the regulator that can fine you",
+    "International standard for information security",
+    "Standard for companies that handle card payments"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g168",
+   "section": "D",
+   "q": "Which rule or body matches: “Nigeria Data Protection Commission: the regulator that can fine you”?",
+   "answer": "NDPC",
+   "wrong": [
+    "PCI DSS",
+    "ISO 27001",
+    "NDPA 2023"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g169",
+   "section": "D",
+   "q": "What does the slide say about **NDPC**?",
+   "answer": "Nigeria Data Protection Commission: the regulator that can fine you",
+   "wrong": [
+    "International standard for information security",
+    "Require banks to have cybersecurity frameworks",
+    "Standard for companies that handle card payments"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g170",
+   "section": "D",
+   "q": "Which rule or body matches: “Require banks to have cybersecurity frameworks”?",
+   "answer": "CBN guidelines",
+   "wrong": [
+    "NDPA 2023",
+    "NDPC",
+    "ISO 27001"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g171",
+   "section": "D",
+   "q": "What does the slide say about **CBN guidelines**?",
+   "answer": "Require banks to have cybersecurity frameworks",
+   "wrong": [
+    "International standard for information security",
+    "Standard for companies that handle card payments",
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g172",
+   "section": "D",
+   "q": "Which rule or body matches: “International standard for information security”?",
+   "answer": "ISO 27001",
+   "wrong": [
+    "PCI DSS",
+    "NDPA 2023",
+    "NDPC"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g173",
+   "section": "D",
+   "q": "What does the slide say about **ISO 27001**?",
+   "answer": "International standard for information security",
+   "wrong": [
+    "Nigeria Data Protection Commission: the regulator that can fine you",
+    "Require banks to have cybersecurity frameworks",
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g174",
+   "section": "D",
+   "q": "Which rule or body matches: “Standard for companies that handle card payments”?",
+   "answer": "PCI DSS",
+   "wrong": [
+    "ISO 27001",
+    "NDPC",
+    "CBN guidelines"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-g175",
+   "section": "D",
+   "q": "What does the slide say about **PCI DSS**?",
+   "answer": "Standard for companies that handle card payments",
+   "wrong": [
+    "Require banks to have cybersecurity frameworks",
+    "Nigeria Data Protection Commission: the regulator that can fine you",
+    "International standard for information security"
+   ],
+   "why": "Slide 5 compliance examples.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c001",
+   "section": "A",
+   "q": "Which best describes **Tech GRC**?",
+   "answer": "Technology Governance, Risk and Compliance: the control system that keeps technology correct, safe and legal.",
+   "wrong": [
+    "Leads identifying, assessing and treating risks.",
+    "Leadership, decisions and accountability for technology. Asks: who decides?",
+    "Independently tests whether IT controls work."
+   ],
+   "why": "Tech GRC: Technology Governance, Risk and Compliance: the control system that keeps technology correct, safe and legal.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c002",
+   "section": "B",
+   "q": "Which best describes **Governance**?",
+   "answer": "Leadership, decisions and accountability for technology. Asks: who decides?",
+   "wrong": [
+    "Knowingly live with a risk, usually because it is low or costly to fix.",
+    "Example: a hacker steals customer data.",
+    "Likelihood × impact, e.g. 4 × 5 = 20 out of 25."
+   ],
+   "why": "Governance: Leadership, decisions and accountability for technology. Asks: who decides?",
+   "level": 1
+  },
+  {
+   "id": "grc3-c003",
+   "section": "C",
+   "q": "Which best describes **Risk**?",
+   "answer": "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+   "wrong": [
+    "Makes sure the organisation follows laws and regulations.",
+    "Central Bank of Nigeria rules: banks must have cybersecurity frameworks.",
+    "Move the financial impact to someone else, e.g. insurance."
+   ],
+   "why": "Risk: Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+   "level": 1
+  },
+  {
+   "id": "grc3-c004",
+   "section": "A",
+   "q": "Which best describes **Compliance**?",
+   "answer": "Following laws, regulations and internal policies. Asks: are we following the rules?",
+   "wrong": [
+    "Data Protection Impact Assessment, done before high-risk processing.",
+    "Keep checking whether new risks appear.",
+    "List of risks with rating, owner and treatment."
+   ],
+   "why": "Compliance: Following laws, regulations and internal policies. Asks: are we following the rules?",
+   "level": 1
+  },
+  {
+   "id": "grc3-c005",
+   "section": "B",
+   "q": "Which best describes **IT strategy**?",
+   "answer": "Buying and building technology because the business needs it, not because it is trendy.",
+   "wrong": [
+    "You decide well, protect yourself and obey the law.",
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it.",
+    "Investigating incidents using logs and evidence that GRC makes sure are kept."
+   ],
+   "why": "IT strategy: Buying and building technology because the business needs it, not because it is trendy.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c006",
+   "section": "B",
+   "q": "Which best describes **Roles (governance)**?",
+   "answer": "Who is allowed to decide or approve, e.g. who can approve access to customer data.",
+   "wrong": [
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it.",
+    "Finds an incident (e.g. reviewing audit logs).",
+    "Payment Card Industry Data Security Standard, for anyone handling card payments."
+   ],
+   "why": "Roles (governance): Who is allowed to decide or approve, e.g. who can approve access to customer data.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c007",
+   "section": "B",
+   "q": "Which best describes **Policy**?",
+   "answer": "A written rule everyone must follow, e.g. password, acceptable use or backup policy.",
+   "wrong": [
+    "Govern, Identify, Protect, Detect, Respond, Recover.",
+    "Avoid, reduce, transfer (insurance) or accept.",
+    "Leadership, decisions and accountability for technology. Asks: who decides?"
+   ],
+   "why": "Policy: A written rule everyone must follow, e.g. password, acceptable use or backup policy.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c008",
+   "section": "B",
+   "q": "Which best describes **Oversight**?",
+   "answer": "Senior leaders, such as the board, checking that IT money and effort are not wasted.",
+   "wrong": [
+    "International standard for information security management.",
+    "Knowingly live with a risk, usually because it is low or costly to fix.",
+    "Fake messages that trick people into giving away data or clicking malware."
+   ],
+   "why": "Oversight: Senior leaders, such as the board, checking that IT money and effort are not wasted.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c009",
+   "section": "B",
+   "q": "Which best describes **Acceptable use policy**?",
+   "answer": "Rules on what staff may and may not do with company technology.",
+   "wrong": [
+    "Technology that limits who can see or change data, e.g. only doctors see patient records.",
+    "Makes sure the organisation follows laws and regulations.",
+    "Multi-Factor Authentication: password plus something you have or are."
+   ],
+   "why": "Acceptable use policy: Rules on what staff may and may not do with company technology.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c010",
+   "section": "C",
+   "q": "Which best describes **Cybersecurity risk**?",
+   "answer": "Example: a hacker steals customer data.",
+   "wrong": [
+    "Freely given, specific, informed agreement to collect personal data.",
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it.",
+    "Technology that limits who can see or change data, e.g. only doctors see patient records."
+   ],
+   "why": "Cybersecurity risk: Example: a hacker steals customer data.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c011",
+   "section": "C",
+   "q": "Which best describes **Operational risk**?",
+   "answer": "Example: a server crashes and the business stops.",
+   "wrong": [
+    "Nigeria Data Protection Commission: the regulator that can fine you.",
+    "Example: staff lose a laptop with private data.",
+    "How likely? How serious? Rate High, Medium or Low."
+   ],
+   "why": "Operational risk: Example: a server crashes and the business stops.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c012",
+   "section": "C",
+   "q": "Which best describes **Data risk**?",
+   "answer": "Example: staff lose a laptop with private data.",
+   "wrong": [
+    "Rules on what staff may and may not do with company technology.",
+    "Following laws, regulations and internal policies. Asks: are we following the rules?",
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it."
+   ],
+   "why": "Data risk: Example: staff lose a laptop with private data.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c013",
+   "section": "C",
+   "q": "Which best describes **Third-party risk**?",
+   "answer": "Example: a vendor you use gets hacked.",
+   "wrong": [
+    "Add controls to lower likelihood or impact, e.g. training and email filters for phishing.",
+    "How much risk the organisation is willing to accept to meet its goals.",
+    "Avoid, reduce, transfer (insurance) or accept."
+   ],
+   "why": "Third-party risk: Example: a vendor you use gets hacked.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c014",
+   "section": "C",
+   "q": "Which best describes **Compliance risk**?",
+   "answer": "Example: you are fined for breaking data law.",
+   "wrong": [
+    "Multi-Factor Authentication: password plus something you have or are.",
+    "Payment Card Industry Data Security Standard, for anyone handling card payments.",
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?"
+   ],
+   "why": "Compliance risk: Example: you are fined for breaking data law.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c015",
+   "section": "C",
+   "q": "Which best describes **Identify (risk)**?",
+   "answer": "List all risks.",
+   "wrong": [
+    "Finds an incident (e.g. reviewing audit logs).",
+    "Telling the regulator about a personal data breach, within 72 hours under the NDPA.",
+    "Following laws, regulations and internal policies. Asks: are we following the rules?"
+   ],
+   "why": "Identify (risk): List all risks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c016",
+   "section": "C",
+   "q": "Which best describes **Assess (risk)**?",
+   "answer": "How likely? How serious? Rate High, Medium or Low.",
+   "wrong": [
+    "Decides why and how personal data is processed.",
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+    "1st: management owns risk. 2nd: risk and compliance oversee. 3rd: internal audit assures."
+   ],
+   "why": "Assess (risk): How likely? How serious? Rate High, Medium or Low.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c017",
+   "section": "C",
+   "q": "Which best describes **Treat (risk)**?",
+   "answer": "Avoid, reduce, transfer (insurance) or accept.",
+   "wrong": [
+    "Example: staff lose a laptop with private data.",
+    "International standard for information security management.",
+    "Move the financial impact to someone else, e.g. insurance."
+   ],
+   "why": "Treat (risk): Avoid, reduce, transfer (insurance) or accept.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c018",
+   "section": "C",
+   "q": "Which best describes **Monitor (risk)**?",
+   "answer": "Keep checking whether new risks appear.",
+   "wrong": [
+    "Move the financial impact to someone else, e.g. insurance.",
+    "Data Protection Impact Assessment, done before high-risk processing.",
+    "Investigating incidents using logs and evidence that GRC makes sure are kept."
+   ],
+   "why": "Monitor (risk): Keep checking whether new risks appear.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c019",
+   "section": "C",
+   "q": "Which best describes **Avoid**?",
+   "answer": "Stop the activity that creates the risk.",
+   "wrong": [
+    "Leads identifying, assessing and treating risks.",
+    "Information that identifies a living person (name, phone, BVN, address).",
+    "IT governance framework from ISACA, used to align IT with business goals."
+   ],
+   "why": "Avoid: Stop the activity that creates the risk.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c020",
+   "section": "C",
+   "q": "Which best describes **Reduce**?",
+   "answer": "Add controls to lower likelihood or impact, e.g. training and email filters for phishing.",
+   "wrong": [
+    "Stop the activity that creates the risk.",
+    "IT governance framework from ISACA, used to align IT with business goals.",
+    "Keep checking whether new risks appear."
+   ],
+   "why": "Reduce: Add controls to lower likelihood or impact, e.g. training and email filters for phishing.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c021",
+   "section": "C",
+   "q": "Which best describes **Transfer**?",
+   "answer": "Move the financial impact to someone else, e.g. insurance.",
+   "wrong": [
+    "IT governance framework from ISACA, used to align IT with business goals.",
+    "List all risks.",
+    "Leads identifying, assessing and treating risks."
+   ],
+   "why": "Transfer: Move the financial impact to someone else, e.g. insurance.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c022",
+   "section": "C",
+   "q": "Which best describes **Accept**?",
+   "answer": "Knowingly live with a risk, usually because it is low or costly to fix.",
+   "wrong": [
+    "Good plans, but no one checks risks.",
+    "Keep checking whether new risks appear.",
+    "Who is allowed to decide or approve, e.g. who can approve access to customer data."
+   ],
+   "why": "Accept: Knowingly live with a risk, usually because it is low or costly to fix.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c023",
+   "section": "D",
+   "q": "Which best describes **NDPA 2023**?",
+   "answer": "Nigeria Data Protection Act: protect personal data and get consent before collecting it.",
+   "wrong": [
+    "Example: a vendor you use gets hacked.",
+    "IT governance framework from ISACA, used to align IT with business goals.",
+    "Framework for IT service management."
+   ],
+   "why": "NDPA 2023: Nigeria Data Protection Act: protect personal data and get consent before collecting it.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c024",
+   "section": "D",
+   "q": "Which best describes **NDPC**?",
+   "answer": "Nigeria Data Protection Commission: the regulator that can fine you.",
+   "wrong": [
+    "Risk left after controls.",
+    "Splitting tasks so no one person controls a whole process, reducing fraud.",
+    "Data Protection Impact Assessment, done before high-risk processing."
+   ],
+   "why": "NDPC: Nigeria Data Protection Commission: the regulator that can fine you.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c025",
+   "section": "D",
+   "q": "Which best describes **CBN guidelines**?",
+   "answer": "Central Bank of Nigeria rules: banks must have cybersecurity frameworks.",
+   "wrong": [
+    "Example: a hacker steals customer data.",
+    "Decides why and how personal data is processed.",
+    "You follow rules, but you may still be unsafe."
+   ],
+   "why": "CBN guidelines: Central Bank of Nigeria rules: banks must have cybersecurity frameworks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c026",
+   "section": "D",
+   "q": "Which best describes **ISO 27001**?",
+   "answer": "International standard for information security management.",
+   "wrong": [
+    "Telling the regulator about a personal data breach, within 72 hours under the NDPA.",
+    "Fake messages that trick people into giving away data or clicking malware.",
+    "Collect only the personal data you need."
+   ],
+   "why": "ISO 27001: International standard for information security management.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c027",
+   "section": "D",
+   "q": "Which best describes **PCI DSS**?",
+   "answer": "Payment Card Industry Data Security Standard, for anyone handling card payments.",
+   "wrong": [
+    "Technology Governance, Risk and Compliance: the control system that keeps technology correct, safe and legal.",
+    "Rules on what staff may and may not do with company technology.",
+    "International standard for information security management."
+   ],
+   "why": "PCI DSS: Payment Card Industry Data Security Standard, for anyone handling card payments.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c028",
+   "section": "E",
+   "q": "Which best describes **COBIT**?",
+   "answer": "IT governance framework from ISACA, used to align IT with business goals.",
+   "wrong": [
+    "Freely given, specific, informed agreement to collect personal data.",
+    "Add controls to lower likelihood or impact, e.g. training and email filters for phishing.",
+    "Technology that limits who can see or change data, e.g. only doctors see patient records."
+   ],
+   "why": "COBIT: IT governance framework from ISACA, used to align IT with business goals.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c029",
+   "section": "E",
+   "q": "Which best describes **NIST Cybersecurity Framework**?",
+   "answer": "US framework for identifying and managing cyber risks.",
+   "wrong": [
+    "International standard for information security management.",
+    "Good plans, but no one checks risks.",
+    "Example: you are fined for breaking data law."
+   ],
+   "why": "NIST Cybersecurity Framework: US framework for identifying and managing cyber risks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c030",
+   "section": "E",
+   "q": "Which best describes **ITIL**?",
+   "answer": "Framework for IT service management.",
+   "wrong": [
+    "How likely? How serious? Rate High, Medium or Low.",
+    "Decides why and how personal data is processed.",
+    "List of risks with rating, owner and treatment."
+   ],
+   "why": "ITIL: Framework for IT service management.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c031",
+   "section": "E",
+   "q": "Which best describes **ISACA**?",
+   "answer": "Professional body behind COBIT.",
+   "wrong": [
+    "Keep checking whether new risks appear.",
+    "Senior leaders, such as the board, checking that IT money and effort are not wasted.",
+    "Example: a vendor you use gets hacked."
+   ],
+   "why": "ISACA: Professional body behind COBIT.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c032",
+   "section": "E",
+   "q": "Which best describes **GRC (all three)**?",
+   "answer": "You decide well, protect yourself and obey the law.",
+   "wrong": [
+    "Following laws, regulations and internal policies. Asks: are we following the rules?",
+    "Stops an incident before it happens (e.g. MFA).",
+    "Risk left after controls."
+   ],
+   "why": "GRC (all three): You decide well, protect yourself and obey the law.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c033",
+   "section": "E",
+   "q": "Which best describes **Only governance**?",
+   "answer": "Good plans, but no one checks risks.",
+   "wrong": [
+    "Fake messages that trick people into giving away data or clicking malware.",
+    "You know the dangers, but no one makes decisions.",
+    "Decides why and how personal data is processed."
+   ],
+   "why": "Only governance: Good plans, but no one checks risks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c034",
+   "section": "E",
+   "q": "Which best describes **Only risk**?",
+   "answer": "You know the dangers, but no one makes decisions.",
+   "wrong": [
+    "Telling the regulator about a personal data breach, within 72 hours under the NDPA.",
+    "Freely given, specific, informed agreement to collect personal data.",
+    "US framework for identifying and managing cyber risks."
+   ],
+   "why": "Only risk: You know the dangers, but no one makes decisions.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c035",
+   "section": "E",
+   "q": "Which best describes **Only compliance**?",
+   "answer": "You follow rules, but you may still be unsafe.",
+   "wrong": [
+    "Collect only the personal data you need.",
+    "List all risks.",
+    "Leads protection of information and systems."
+   ],
+   "why": "Only compliance: You follow rules, but you may still be unsafe.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c036",
+   "section": "A",
+   "q": "Which best describes **Audit log**?",
+   "answer": "A record of who accessed what and when. Proves compliance and supports investigations.",
+   "wrong": [
+    "Telling the regulator about a personal data breach, within 72 hours under the NDPA.",
+    "Knowingly live with a risk, usually because it is low or costly to fix.",
+    "Example: a vendor you use gets hacked."
+   ],
+   "why": "Audit log: A record of who accessed what and when. Proves compliance and supports investigations.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c037",
+   "section": "C",
+   "q": "Which best describes **Access control**?",
+   "answer": "Technology that limits who can see or change data, e.g. only doctors see patient records.",
+   "wrong": [
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+    "Independently tests whether IT controls work.",
+    "You know the dangers, but no one makes decisions."
+   ],
+   "why": "Access control: Technology that limits who can see or change data, e.g. only doctors see patient records.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c038",
+   "section": "F",
+   "q": "Which best describes **Digital forensics**?",
+   "answer": "Investigating incidents using logs and evidence that GRC makes sure are kept.",
+   "wrong": [
+    "Following laws, regulations and internal policies. Asks: are we following the rules?",
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it.",
+    "Information Security Management System, the core of ISO 27001."
+   ],
+   "why": "Digital forensics: Investigating incidents using logs and evidence that GRC makes sure are kept.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c039",
+   "section": "F",
+   "q": "Which best describes **DPO**?",
+   "answer": "Data Protection Officer. Now required by the NDPA for many organisations.",
+   "wrong": [
+    "Stops an incident before it happens (e.g. MFA).",
+    "Fixes and recovers (e.g. restoring backups).",
+    "Risk left after controls."
+   ],
+   "why": "DPO: Data Protection Officer. Now required by the NDPA for many organisations.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c040",
+   "section": "F",
+   "q": "Which best describes **GRC Analyst**?",
+   "answer": "Maintains risk registers, policies and control checks.",
+   "wrong": [
+    "A record of who accessed what and when. Proves compliance and supports investigations.",
+    "Data Protection Impact Assessment, done before high-risk processing.",
+    "Example: a server crashes and the business stops."
+   ],
+   "why": "GRC Analyst: Maintains risk registers, policies and control checks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c041",
+   "section": "F",
+   "q": "Which best describes **IT Auditor**?",
+   "answer": "Independently tests whether IT controls work.",
+   "wrong": [
+    "International standard for information security management.",
+    "How much risk the organisation is willing to accept to meet its goals.",
+    "Finds an incident (e.g. reviewing audit logs)."
+   ],
+   "why": "IT Auditor: Independently tests whether IT controls work.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c042",
+   "section": "F",
+   "q": "Which best describes **Compliance Officer**?",
+   "answer": "Makes sure the organisation follows laws and regulations.",
+   "wrong": [
+    "Telling the regulator about a personal data breach, within 72 hours under the NDPA.",
+    "Add controls to lower likelihood or impact, e.g. training and email filters for phishing.",
+    "Processes personal data on a controller's behalf."
+   ],
+   "why": "Compliance Officer: Makes sure the organisation follows laws and regulations.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c043",
+   "section": "F",
+   "q": "Which best describes **Risk Manager**?",
+   "answer": "Leads identifying, assessing and treating risks.",
+   "wrong": [
+    "A written rule everyone must follow, e.g. password, acceptable use or backup policy.",
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it.",
+    "Fake messages that trick people into giving away data or clicking malware."
+   ],
+   "why": "Risk Manager: Leads identifying, assessing and treating risks.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c044",
+   "section": "F",
+   "q": "Which best describes **Information Security Officer**?",
+   "answer": "Leads protection of information and systems.",
+   "wrong": [
+    "Fake messages that trick people into giving away data or clicking malware.",
+    "Telling the regulator about a personal data breach, within 72 hours under the NDPA.",
+    "Makes sure the organisation follows laws and regulations."
+   ],
+   "why": "Information Security Officer: Leads protection of information and systems.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c045",
+   "section": "C",
+   "q": "Which best describes **Phishing**?",
+   "answer": "Fake messages that trick people into giving away data or clicking malware.",
+   "wrong": [
+    "Data Protection Officer. Now required by the NDPA for many organisations.",
+    "How likely? How serious? Rate High, Medium or Low.",
+    "Maintains risk registers, policies and control checks."
+   ],
+   "why": "Phishing: Fake messages that trick people into giving away data or clicking malware.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c046",
+   "section": "D",
+   "q": "Which best describes **Consent**?",
+   "answer": "Freely given, specific, informed agreement to collect personal data.",
+   "wrong": [
+    "Maintains risk registers, policies and control checks.",
+    "Decides why and how personal data is processed.",
+    "Processes personal data on a controller's behalf."
+   ],
+   "why": "Consent: Freely given, specific, informed agreement to collect personal data.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c047",
+   "section": "D",
+   "q": "Which best describes **Personal data**?",
+   "answer": "Information that identifies a living person (name, phone, BVN, address).",
+   "wrong": [
+    "Payment Card Industry Data Security Standard, for anyone handling card payments.",
+    "Nigeria Data Protection Commission: the regulator that can fine you.",
+    "Maintains risk registers, policies and control checks."
+   ],
+   "why": "Personal data: Information that identifies a living person (name, phone, BVN, address).",
+   "level": 1
+  },
+  {
+   "id": "grc3-c048",
+   "section": "D",
+   "q": "Which best describes **Data controller**?",
+   "answer": "Decides why and how personal data is processed.",
+   "wrong": [
+    "Senior leaders, such as the board, checking that IT money and effort are not wasted.",
+    "Risk left after controls.",
+    "US framework for identifying and managing cyber risks."
+   ],
+   "why": "Data controller: Decides why and how personal data is processed.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c049",
+   "section": "D",
+   "q": "Which best describes **Data processor**?",
+   "answer": "Processes personal data on a controller's behalf.",
+   "wrong": [
+    "US framework for identifying and managing cyber risks.",
+    "Example: a server crashes and the business stops.",
+    "Knowingly live with a risk, usually because it is low or costly to fix."
+   ],
+   "why": "Data processor: Processes personal data on a controller's behalf.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c050",
+   "section": "D",
+   "q": "Which best describes **Breach notification**?",
+   "answer": "Telling the regulator about a personal data breach, within 72 hours under the NDPA.",
+   "wrong": [
+    "A record of who accessed what and when. Proves compliance and supports investigations.",
+    "Investigating incidents using logs and evidence that GRC makes sure are kept.",
+    "US framework for identifying and managing cyber risks."
+   ],
+   "why": "Breach notification: Telling the regulator about a personal data breach, within 72 hours under the NDPA.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c051",
+   "section": "C",
+   "q": "Which best describes **Inherent risk**?",
+   "answer": "Risk before controls.",
+   "wrong": [
+    "Move the financial impact to someone else, e.g. insurance.",
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+    "Risk left after controls."
+   ],
+   "why": "Inherent risk: Risk before controls.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c052",
+   "section": "C",
+   "q": "Which best describes **Residual risk**?",
+   "answer": "Risk left after controls.",
+   "wrong": [
+    "Fake messages that trick people into giving away data or clicking malware.",
+    "How much risk the organisation is willing to accept to meet its goals.",
+    "Nigeria Data Protection Commission: the regulator that can fine you."
+   ],
+   "why": "Residual risk: Risk left after controls.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c053",
+   "section": "C",
+   "q": "Which best describes **Risk appetite**?",
+   "answer": "How much risk the organisation is willing to accept to meet its goals.",
+   "wrong": [
+    "Stops an incident before it happens (e.g. MFA).",
+    "Decides why and how personal data is processed.",
+    "Technology Governance, Risk and Compliance: the control system that keeps technology correct, safe and legal."
+   ],
+   "why": "Risk appetite: How much risk the organisation is willing to accept to meet its goals.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c054",
+   "section": "C",
+   "q": "Which best describes **Risk register**?",
+   "answer": "List of risks with rating, owner and treatment.",
+   "wrong": [
+    "Technology Governance, Risk and Compliance: the control system that keeps technology correct, safe and legal.",
+    "1st: management owns risk. 2nd: risk and compliance oversee. 3rd: internal audit assures.",
+    "Keep checking whether new risks appear."
+   ],
+   "why": "Risk register: List of risks with rating, owner and treatment.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c055",
+   "section": "C",
+   "q": "Which best describes **Risk score**?",
+   "answer": "Likelihood × impact, e.g. 4 × 5 = 20 out of 25.",
+   "wrong": [
+    "Information that identifies a living person (name, phone, BVN, address).",
+    "Rules on what staff may and may not do with company technology.",
+    "Payment Card Industry Data Security Standard, for anyone handling card payments."
+   ],
+   "why": "Risk score: Likelihood × impact, e.g. 4 × 5 = 20 out of 25.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c056",
+   "section": "C",
+   "q": "Which best describes **Preventive control**?",
+   "answer": "Stops an incident before it happens (e.g. MFA).",
+   "wrong": [
+    "Nigeria Data Protection Act: protect personal data and get consent before collecting it.",
+    "Fixes and recovers (e.g. restoring backups).",
+    "Independently tests whether IT controls work."
+   ],
+   "why": "Preventive control: Stops an incident before it happens (e.g. MFA).",
+   "level": 1
+  },
+  {
+   "id": "grc3-c057",
+   "section": "C",
+   "q": "Which best describes **Detective control**?",
+   "answer": "Finds an incident (e.g. reviewing audit logs).",
+   "wrong": [
+    "Leadership, decisions and accountability for technology. Asks: who decides?",
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+    "Govern, Identify, Protect, Detect, Respond, Recover."
+   ],
+   "why": "Detective control: Finds an incident (e.g. reviewing audit logs).",
+   "level": 1
+  },
+  {
+   "id": "grc3-c058",
+   "section": "C",
+   "q": "Which best describes **Corrective control**?",
+   "answer": "Fixes and recovers (e.g. restoring backups).",
+   "wrong": [
+    "Leads identifying, assessing and treating risks.",
+    "Good plans, but no one checks risks.",
+    "Keep checking whether new risks appear."
+   ],
+   "why": "Corrective control: Fixes and recovers (e.g. restoring backups).",
+   "level": 1
+  },
+  {
+   "id": "grc3-c059",
+   "section": "B",
+   "q": "Which best describes **Three lines model**?",
+   "answer": "1st: management owns risk. 2nd: risk and compliance oversee. 3rd: internal audit assures.",
+   "wrong": [
+    "You follow rules, but you may still be unsafe.",
+    "Freely given, specific, informed agreement to collect personal data.",
+    "Avoid, reduce, transfer (insurance) or accept."
+   ],
+   "why": "Three lines model: 1st: management owns risk. 2nd: risk and compliance oversee. 3rd: internal audit assures.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c060",
+   "section": "B",
+   "q": "Which best describes **Segregation of duties**?",
+   "answer": "Splitting tasks so no one person controls a whole process, reducing fraud.",
+   "wrong": [
+    "Fixes and recovers (e.g. restoring backups).",
+    "Stops an incident before it happens (e.g. MFA).",
+    "Move the financial impact to someone else, e.g. insurance."
+   ],
+   "why": "Segregation of duties: Splitting tasks so no one person controls a whole process, reducing fraud.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c061",
+   "section": "B",
+   "q": "Which best describes **Least privilege**?",
+   "answer": "Give people only the access their job needs.",
+   "wrong": [
+    "Senior leaders, such as the board, checking that IT money and effort are not wasted.",
+    "Data Protection Impact Assessment, done before high-risk processing.",
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?"
+   ],
+   "why": "Least privilege: Give people only the access their job needs.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c062",
+   "section": "C",
+   "q": "Which best describes **MFA**?",
+   "answer": "Multi-Factor Authentication: password plus something you have or are.",
+   "wrong": [
+    "Good plans, but no one checks risks.",
+    "Avoid, reduce, transfer (insurance) or accept.",
+    "Fake messages that trick people into giving away data or clicking malware."
+   ],
+   "why": "MFA: Multi-Factor Authentication: password plus something you have or are.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c063",
+   "section": "D",
+   "q": "Which best describes **ISMS**?",
+   "answer": "Information Security Management System, the core of ISO 27001.",
+   "wrong": [
+    "Rules on what staff may and may not do with company technology.",
+    "Multi-Factor Authentication: password plus something you have or are.",
+    "Example: a server crashes and the business stops."
+   ],
+   "why": "ISMS: Information Security Management System, the core of ISO 27001.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c064",
+   "section": "E",
+   "q": "Which best describes **NIST CSF 2.0 functions**?",
+   "answer": "Govern, Identify, Protect, Detect, Respond, Recover.",
+   "wrong": [
+    "Following laws, regulations and internal policies. Asks: are we following the rules?",
+    "Payment Card Industry Data Security Standard, for anyone handling card payments.",
+    "How likely? How serious? Rate High, Medium or Low."
+   ],
+   "why": "NIST CSF 2.0 functions: Govern, Identify, Protect, Detect, Respond, Recover.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c065",
+   "section": "D",
+   "q": "Which best describes **DPIA**?",
+   "answer": "Data Protection Impact Assessment, done before high-risk processing.",
+   "wrong": [
+    "Move the financial impact to someone else, e.g. insurance.",
+    "Example: a server crashes and the business stops.",
+    "Example: you are fined for breaking data law."
+   ],
+   "why": "DPIA: Data Protection Impact Assessment, done before high-risk processing.",
+   "level": 1
+  },
+  {
+   "id": "grc3-c066",
+   "section": "D",
+   "q": "Which best describes **Data minimisation**?",
+   "answer": "Collect only the personal data you need.",
+   "wrong": [
+    "Multi-Factor Authentication: password plus something you have or are.",
+    "Example: a vendor you use gets hacked.",
+    "Leads identifying, assessing and treating risks."
+   ],
+   "why": "Data minimisation: Collect only the personal data you need.",
+   "level": 1
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "What Tech GRC is",
+   "remember": "Tech GRC is the control system for technology.",
+   "points": [
+    "**Tech GRC** = Technology Governance, Risk and Compliance.",
+    "It makes sure technology is used **correctly, safely and legally**.",
+    "Without control, technology causes **data leaks, fraud, system failure or legal trouble**.",
+    "Three parts: **Governance** (who decides?), **Risk** (what can go wrong?), **Compliance** (are we following the rules?).",
+    "One sentence: technology is **well-managed** (G), **well-protected** (R) and **lawful** (C)."
+   ]
+  },
+  {
+   "title": "Governance",
+   "remember": "Who decides? Leadership, decisions, accountability.",
+   "points": [
+    "Answers: **who is in charge of IT? what are the rules? is IT helping the business?**",
+    "**IT strategy:** buy software because it is needed, not because it is trendy.",
+    "**Roles:** who can approve access to customer data?",
+    "**Policies:** password, acceptable use, data backup.",
+    "**Oversight:** the board checks IT money is not wasted.",
+    "Without governance, **everyone does what they want** with technology."
+   ]
+  },
+  {
+   "title": "Risk",
+   "remember": "Identify, Assess, Treat, Monitor.",
+   "points": [
+    "Risk = **identifying, assessing and reducing** threats to technology.",
+    "Five types: **cybersecurity** (hacker steals data), **operational** (server crash), **data** (lost laptop), **third-party** (vendor hacked), **compliance** (fined for breaking data law).",
+    "Process: **Identify** (list), **Assess** (likely? serious? H/M/L), **Treat**, **Monitor**.",
+    "Treat: **avoid, reduce, transfer (insurance), accept**.",
+    "Example: phishing is high risk, so the bank **trains staff and installs email filters** (reduce)."
+   ]
+  },
+  {
+   "title": "Compliance",
+   "remember": "Laws, regulations and internal policies.",
+   "points": [
+    "Answers: **are we obeying the law? are we following industry standards?**",
+    "**NDPA 2023:** protect personal data; **get consent** before collecting it.",
+    "**NDPC:** the regulator that **can fine you**.",
+    "**CBN guidelines:** banks must have **cybersecurity frameworks**.",
+    "**ISO 27001:** information security standard. **PCI DSS:** card payment standard.",
+    "Collect without consent and leak it = **failed compliance, fines and lost trust**."
+   ]
+  },
+  {
+   "title": "How they work together and frameworks",
+   "remember": "All three together: decide well, protect yourself, obey the law.",
+   "points": [
+    "Only G: good plans, **no one checks risks**. Only R: know dangers, **no one decides**. Only C: follow rules, **may still be unsafe**.",
+    "**Lagos hospital:** G = only doctors access records; R = nurses share passwords (HIGH); C = NDPA, so **access control and audit logs**.",
+    "**COBIT** (ISACA): IT governance, align IT with business goals.",
+    "**ISO 27001:** information security management. **NIST CSF** (USA): cyber risk. **ITIL:** IT service management.",
+    "Companies **pick one that fits their size**; they do not need them all."
+   ]
+  },
+  {
+   "title": "Why it matters, careers, challenges",
+   "remember": "Prevent, save, trust, decide, stay legal, investigate.",
+   "points": [
+    "Six benefits: **prevents breaches, saves money, builds trust, helps decisions, keeps you legal, supports digital forensics**.",
+    "Careers: **GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, DPO** (now required by NDPA for many).",
+    "Challenges: seen as **paperwork**, **skills gap**, **costly tools**, **staff resistance**, **technology changes faster than laws**.",
+    "Lab: **risk analysis** on a real-life example."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "id": "g1",
+   "module": "Risk",
+   "title": "Name the risk type",
+   "problem": "(a) A vendor you use gets hacked. (b) A server crashes and the business stops. (c) Staff lose a laptop with private data. (d) You are fined for breaking data law. (e) A hacker steals customer data.",
+   "ask": "Name each risk type, then reveal.",
+   "input": null,
+   "steps": [
+    "(a) **Third-party** risk.",
+    "(b) **Operational** risk.",
+    "(c) **Data** risk.",
+    "(d) **Compliance** risk.",
+    "(e) **Cybersecurity** risk."
+   ],
+   "answer": "Third-party · Operational · Data · Compliance · Cybersecurity.",
+   "why": "These five pairs come straight from the slide table. Learn the example with the name."
+  },
+  {
+   "id": "g2",
+   "module": "Risk",
+   "title": "Choose the treatment",
+   "problem": "A bank buys cyber insurance to cover losses from a ransomware attack.",
+   "ask": "Which treatment is this?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "Avoid",
+     "Reduce",
+     "Transfer",
+     "Accept"
+    ],
+    "answer": "Transfer"
+   },
+   "steps": [
+    "Avoid = stop the activity.",
+    "Reduce = add controls.",
+    "**Transfer = move the impact to someone else, e.g. insurance.**",
+    "Accept = live with it."
+   ],
+   "answer": "Transfer.",
+   "why": "The slide's own example of transfer is insurance. The bank still owns the risk and should also reduce it."
+  },
+  {
+   "id": "g3",
+   "module": "Risk",
+   "title": "Score a risk",
+   "problem": "Weak passwords: likelihood 4 out of 5, impact 5 out of 5.",
+   "ask": "What is the risk score (likelihood × impact)?",
+   "input": {
+    "type": "number",
+    "answer": 20,
+    "tol": 0.01
+   },
+   "steps": [
+    "Risk score = likelihood × impact.",
+    "4 × 5 = **20** out of 25.",
+    "That is **High**, so treat it first: **reduce** with MFA and a password policy."
+   ],
+   "answer": "20 out of 25 (High).",
+   "why": "Scoring turns 'how likely? how serious?' into a number you can rank."
+  },
+  {
+   "id": "g4",
+   "module": "Risk",
+   "title": "Put the risk process in order",
+   "problem": "Steps shuffled: Treat, Monitor, Identify, Assess.",
+   "ask": "Write the correct order, then reveal.",
+   "input": null,
+   "steps": [
+    "**Identify**: list all risks.",
+    "**Assess**: how likely, how serious (H/M/L).",
+    "**Treat**: avoid, reduce, transfer or accept.",
+    "**Monitor**: keep checking for new risks."
+   ],
+   "answer": "Identify → Assess → Treat → Monitor.",
+   "why": "You cannot treat what you have not identified and rated."
+  },
+  {
+   "id": "g5",
+   "module": "Governance",
+   "title": "Which governance element?",
+   "problem": "(a) The board reviews IT spending. (b) Only the Head of Operations can approve access to customer data. (c) A password policy. (d) Buying software because the business needs it, not because it is trendy.",
+   "ask": "Name each element, then reveal.",
+   "input": null,
+   "steps": [
+    "(a) **Oversight**.",
+    "(b) **Roles**.",
+    "(c) **Policies**.",
+    "(d) **IT strategy**."
+   ],
+   "answer": "Oversight · Roles · Policies · IT strategy.",
+   "why": "These are the four governance examples on slide 3."
+  },
+  {
+   "id": "g6",
+   "module": "Compliance",
+   "title": "Which rule applies?",
+   "problem": "An online shop stores customers' full card numbers in a spreadsheet.",
+   "ask": "Which standard is most directly breached?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "ITIL",
+     "COBIT",
+     "PCI DSS",
+     "NIST CSF"
+    ],
+    "answer": "PCI DSS"
+   },
+   "steps": [
+    "The data is **card payment** data.",
+    "The standard for anyone handling card payments is **PCI DSS**.",
+    "Personal data rules (NDPA) also apply, but PCI DSS is the card-specific one."
+   ],
+   "answer": "PCI DSS.",
+   "why": "Match the data to the rule: cards → PCI DSS; personal data → NDPA; information security overall → ISO 27001."
+  },
+  {
+   "id": "g7",
+   "module": "Working together",
+   "title": "What goes wrong with only one part?",
+   "problem": "A company passes every audit but nobody checks new threats.",
+   "ask": "Using slide 6, what is the danger?",
+   "input": {
+    "type": "choice",
+    "options": [
+     "No one makes decisions",
+     "They follow rules but may still be unsafe",
+     "Good plans but no risk checks",
+     "They are fully protected"
+    ],
+    "answer": "They follow rules but may still be unsafe"
+   },
+   "steps": [
+    "Passing audits = **compliance**.",
+    "Nobody checking threats = no **risk** management.",
+    "Slide 6: only compliance → you follow rules, but **you may still be unsafe**."
+   ],
+   "answer": "They follow rules but may still be unsafe.",
+   "why": "Compliance is a floor, not a ceiling. GRC needs all three."
+  },
+  {
+   "id": "g8",
+   "module": "Working together",
+   "title": "Map the Lagos hospital",
+   "problem": "A Lagos hospital: the board says only doctors can see patient records; IT finds nurses share passwords (HIGH); the NDPA applies.",
+   "ask": "Name the G, R and C parts and how they prove compliance. Then reveal.",
+   "input": null,
+   "steps": [
+    "**Governance**: the board's policy, only doctors access records.",
+    "**Risk**: nurses share passwords, assessed HIGH.",
+    "**Compliance**: NDPA, proven with **access control and audit logs**."
+   ],
+   "answer": "G = policy · R = password sharing (HIGH) · C = NDPA, access control and audit logs.",
+   "why": "This one example shows all three parts working together."
+  },
+  {
+   "id": "g9",
+   "module": "Frameworks",
+   "title": "Pick the framework",
+   "problem": "(a) Align IT with business goals. (b) Run the IT service desk. (c) Manage cyber risk. (d) Information security management system.",
+   "ask": "Pick COBIT, ITIL, NIST CSF or ISO 27001 for each, then reveal.",
+   "input": null,
+   "steps": [
+    "(a) **COBIT** (from ISACA).",
+    "(b) **ITIL**.",
+    "(c) **NIST CSF** (USA).",
+    "(d) **ISO 27001**."
+   ],
+   "answer": "COBIT · ITIL · NIST CSF · ISO 27001.",
+   "why": "Companies pick the one that fits their size and need."
+  },
+  {
+   "id": "g10",
+   "module": "Lab",
+   "title": "Mini risk analysis",
+   "problem": "A bank's new loan app collects customers' phone contact lists without asking. Likelihood the regulator or customers notice: 4. Impact (fine and trust): 5.",
+   "ask": "What score, risk type and treatment would you give it?",
+   "input": null,
+   "steps": [
+    "Score = 4 × 5 = **20** (High).",
+    "Type: **compliance risk** (and a trust risk) under the **NDPA**: no consent.",
+    "Treatment: **avoid** by removing the feature, or collect only with clear consent after a DPIA.",
+    "Monitor: review new app permissions before every release."
+   ],
+   "answer": "20, compliance risk, avoid (remove the feature or get proper consent).",
+   "why": "Slide 5: collecting data without consent fails compliance and can bring fines from the NDPC."
+  }
+ ]
+}

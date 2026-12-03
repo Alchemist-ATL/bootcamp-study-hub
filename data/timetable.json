@@ -77,7 +77,8 @@
         "Leonard Emelieze",
         "Ibrahim Qomorudeen"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "btl-day3"
       },
       {
        "slot": "PM",
@@ -87,7 +88,8 @@
         "Abimbolu Olufemi",
         "Munachi Umeh"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "grc-day3"
       }
      ]
     },

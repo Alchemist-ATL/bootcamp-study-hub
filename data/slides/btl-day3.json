@@ -1,0 +1,1053 @@
+{
+ "groups": [
+  {
+   "title": "Welcome, plan and roadmap",
+   "from": 1,
+   "to": 3,
+   "section": null
+  },
+  {
+   "title": "Evolution and why technology matters",
+   "from": 4,
+   "to": 8,
+   "section": "A"
+  },
+  {
+   "title": "Core banking system",
+   "from": 9,
+   "to": 13,
+   "section": "B"
+  },
+  {
+   "title": "Part 1 quiz: core banking",
+   "from": 14,
+   "to": 17,
+   "section": "B"
+  },
+  {
+   "title": "Channels, switch, ATM and POS",
+   "from": 18,
+   "to": 22,
+   "section": "C"
+  },
+  {
+   "title": "Data, CRM, middleware, cloud",
+   "from": 23,
+   "to": 29,
+   "section": "D"
+  },
+  {
+   "title": "Security, fraud, RegTech, legacy",
+   "from": 30,
+   "to": 34,
+   "section": "E"
+  },
+  {
+   "title": "Microservices, DR, fintech, modernisation",
+   "from": 35,
+   "to": 39,
+   "section": "F"
+  },
+  {
+   "title": "How it fits together, lab and exercise",
+   "from": 40,
+   "to": 43,
+   "section": "F"
+  },
+  {
+   "title": "Concept quiz and answer key",
+   "from": 44,
+   "to": 59,
+   "section": null
+  },
+  {
+   "title": "Takeaways and close",
+   "from": 60,
+   "to": 61,
+   "section": null
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/btl-day3/001.jpg",
+   "title": "Bank Technology Landscape",
+   "text": [
+    "The systems, channels and platforms that power a modern bank",
+    "Half-day workshop (about 3.8 hours with breaks)",
+    "Trainer's note: TRAINER GUIDE: Bank Technology Landscape Format: Half-day workshop (about 3.8 hours with breaks). WELCOME: Greet the group warmly, share the goal of the session and what they will do, not only hear. By the end learners can explain all 16 concepts in plain words using analogies, and complete the hands-on lab. ICEBREAKER (3 to 5 min): Ask: Name every system you think a mobile transfer touches. Who has the longest list? Take three or four answers and link them to the story. MATERIALS: Whiteboard or flip chart, markers, colour dots, printed card-payment story. PREPARE BEFORE CLASS: Draw an empty map with boxes labelled Channel, Middleware, Core, Switch and Data. Prepare failure cards (core down,…"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/btl-day3/002.jpg",
+   "title": "Today's plan",
+   "text": [
+    "Half-day workshop (about 3.8 hours with breaks)",
+    "09:00-09:15",
+    "Welcome, icebreaker and story",
+    "09:15-09:45",
+    "Part 1: concepts 1 to 4",
+    "09:45-10:15",
+    "Part 2: concepts 5 to 8",
+    "10:15-10:25",
+    "Break",
+    "10:25-10:55",
+    "Part 3: concepts 9 to 12",
+    "10:55-11:25",
+    "Part 4: concepts 13 to 16",
+    "11:25-11:40",
+    "How it fits together and myth vs fact",
+    "11:40-12:20",
+    "Hands-on lab",
+    "12:20-12:35",
+    "Exercise",
+    "12:35-12:45",
+    "Quiz and wrap-up",
+    "Trainer's note: TODAY'S PLAN (2 min) Walk through the timetable. Mention breaks and the practical lab so learners know what to expect. 09:00-09:15 Welcome, icebreaker and story (15 min) - Talk and discuss 09:15-09:45 Part 1: concepts 1 to 4 (30 min) - Teach, activity 09:45-10:15 Part 2: concepts 5 to 8 (30 min) - Teach, activity 10:15-10:25 Break (10 min) 10:25-10:55 Part 3: concepts 9 to 12 (30 min) - Teach, activity 10:55-11:25 Part 4: concepts 13 to 16 (30 min) - Teach, activity 11:25-11:40 How it fits together and myth vs fact (15 min) - Retell and vote 11:40-12:20 Hands-on lab (40 min) - Practical 12:20-12:35 Exercise (15 min) - Practical 12:35-12:45 Quiz and wrap-up (10 min) - Quiz TIP: Times are a gu…"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/btl-day3/003.jpg",
+   "title": "Evolution of Banking Technology",
+   "text": [
+    "Part 1",
+    "30 minutes",
+    "Core Banking System  ·  Digital Channels  ·  Payment Switch  ·  ATM and POS",
+    "Part 2",
+    "30 minutes",
+    "Data Warehouse  ·  CRM  ·  Middleware  ·  Cloud Computing",
+    "Part 3",
+    "30 minutes",
+    "Cybersecurity  ·  Fraud Management  ·  RegTech  ·  Legacy Systems",
+    "Part 4",
+    "30 minutes",
+    "Microservices  ·  Disaster Recovery  ·  Fintech  ·  Core Modernisation",
+    "Trainer's note: ROADMAP (2 min) Four parts of four concepts each. After every part there is a short activity so learners practise straight away. Say: Do not worry about memorising. Use the analogy to remember, and the story to understand."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/btl-day3/004.jpg",
+   "title": "Evolution of Banking Technology",
+   "text": [
+    "Banking began as a manual, paper-based process. For much of the 20th century, ledgers and handwritten records defined operations, which were slow, error-prone, and far removed from today's digital speed",
+    "Mainframes revolutionized processing: by the 1960s and 1970s, batch-processing mainframes enabled large-scale transaction handling, though deposits and balances often didn't update until overnight runs, and many banks still rely on these systems today",
+    "Automated Teller Machines (ATMs) shifted customer expectations. The 1980s saw banking extend beyond branches, with cash available 24/7. ATMs introduced real-time validation and network integration, laying foundations for global accessibility.",
+    "Application Programming Interfaces (APIs) and cloud modernization are the current frontier: open banking and modular architecture allow banks to connect with fintechs, deliver banking-as-a-service, and move toward composable, cloud-native systems fit for future demands."
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/btl-day3/005.jpg",
+   "title": "Why technology matters today?",
+   "text": []
+  },
+  {
+   "n": 6,
+   "img": "slides/btl-day3/006.jpg",
+   "title": "Why technology matters today",
+   "text": [
+    "Customer expectations",
+    "Speed & personalization",
+    "Customer expectations are now set by global technology leaders. In a digital-first world, customers expect banking to match the speed, personalization, and convenience of companies like Amazon, Netflix, or Uber, making seamless technology delivery essential",
+    "Competition",
+    "Fintechs & Big tech",
+    "Competition has expanded well beyond traditional banks. Fintechs and Big Tech firms such as Stripe, Apple, and Google now offer payments and lending, forcing traditional banks to modernize or risk becoming invisible utilities.",
+    "Regulation",
+    "PSD2, GDPR, Basel",
+    "Regulatory and compliance pressures demand modernization. Frameworks like the Payment Services Directive 2 (PSD2), the General Data Protection Regulation (GDPR), and Basel require banks to automate reporting, integrate compliance into workflows, and ensure security at scale.",
+    "Cost Pressure",
+    "Margins & efficiency",
+    "Margins and costs make efficiency non-negotiable. Low interest rates, rising compliance costs, and intense competition mean banks can't rely on manual processes, and technology such as automation, artificial intelligence (AI), and analytics is the only path to sustainable efficiency."
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/btl-day3/007.jpg",
+   "title": "The story",
+   "text": [
+    "Follow a N5,000 transfer from Ife's phone through the bank's systems.",
+    "The Problem",
+    "Ife sends N5,000 to her sister. It looks like one tap, but a dozen systems are about to wake up.",
+    "The Turning Point",
+    "The app authenticates her, middleware routes the call, the core debits her account and the switch reaches the other bank.",
+    "The Outcome",
+    "Fraud checks, ledgers and reports update in seconds, and both women receive an alert.",
+    "Trainer's note: THE STORY (5 min) Setting: Follow a N5,000 transfer from Ife's phone through the bank's systems. Tell it like a short tale, one panel at a time: - The Problem: Ife sends N5,000 to her sister. It looks like one tap, but a dozen systems are about to wake up. - The Turning Point: The app authenticates her, middleware routes the call, the core debits her account and the switch reaches the other bank. - The Outcome: Fraud checks, ledgers and reports update in seconds, and both women receive an alert. PAUSE after The Problem and ask: What would you do? Collect ideas. Then say: every concept today is one piece of the solution. We will keep returning to this story."
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/btl-day3/008.jpg",
+   "title": "Your roadmap",
+   "text": [
+    "Part 1",
+    "30 minutes",
+    "Core Banking System  ·  Digital Channels  ·  Payment Switch  ·  ATM and POS",
+    "Part 2",
+    "30 minutes",
+    "Data Warehouse  ·  CRM  ·  Middleware  ·  Cloud Computing",
+    "Part 3",
+    "30 minutes",
+    "Cybersecurity  ·  Fraud Management  ·  RegTech  ·  Legacy Systems",
+    "Part 4",
+    "30 minutes",
+    "Microservices  ·  Disaster Recovery  ·  Fintech  ·  Core Modernisation"
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/btl-day3/009.jpg",
+   "title": "Core Banking System",
+   "text": [
+    "The central platform that processes accounts, deposits, loans and transactions.",
+    "Holds accounts and balances",
+    "Posts every transaction",
+    "Runs interest, fees and end-of-day",
+    "Like the engine room of a ship.",
+    "The core debits Ife's balance and credits the ledger, recording every entry.",
+    "Trainer's note: CONCEPT 1 OF 16: Core Banking System (about 7 min) SAY (open with the analogy): \"Like the engine room of a ship.\" EXPLAIN: The central platform that processes accounts, deposits, loans and transactions. HOW IT WORKS, point by point: 1. Holds accounts and balances 2. Posts every transaction 3. Runs interest, fees and end-of-day TELL THE STORY: The core debits Ife's balance and credits the ledger, recording every entry. ASK: Where would you meet Core Banking System in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Core Banking System using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the rec…"
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/btl-day3/010.jpg",
+   "title": "Core Banking System",
+   "text": [
+    "The core is the engine room of the bank. It manages customer ledgers, transaction posting, product rules, and integration with the general ledger, ensuring every channel, from Automated Teller Machines (ATMs) to mobile apps, works off a single, accurate source of truth.",
+    "Core banking systems",
+    "Every transaction flows through the core. Whether it's a deposit, withdrawal, or payment, the core validates the transaction, applies debits and credits, checks for errors or fraud, and posts results across accounts in real time.",
+    "Product complexity is handled automatically. The core applies unique pricing, fees, and interest rules for loans, mortgages, cards, and deposits, ensuring consistency across products without requiring manual intervention.",
+    "Regulators rely on the accuracy of the core. Compliance controls, audit trails, and anomaly detection built into the system help banks meet Anti-Money Laundering (AML), Know Your Customer (KYC), and reporting requirements; without a strong core, regulatory trust breaks down",
+    "Like the engine room of a ship.",
+    "Legacy cores are stable but rigid. Many mainframe-based systems built decades ago are reliable but hard to adapt, meaning even small product changes can be risky, expensive, and slow to implement.",
+    "Modern cores are real-time, modular, and Application Programming Interface (API)-driven. They centralize ledgers, integrate with financial reporting, scale via the cloud, and connect easily with fintechs, enabling banks to innovate faster while maintaining resilience."
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/btl-day3/011.jpg",
+   "title": "Legacy vs Modern Core systems",
+   "text": [
+    "The core is the engine room of the bank. It manages customer ledgers, transaction posting, product rules, and integration with the general ledger, ensuring every channel, from Automated Teller Machines (ATMs) to mobile apps, works off a single, accurate source of truth.",
+    "Legacy vs Modern Core Systems",
+    "Legacy cores were designed for stability, not agility. Mainframes built on the Common Business-Oriented Language (COBOL) have powered decades of reliable settlement and reconciliation, but their rigidity and technical debt make them costly to maintain and slow to evolve",
+    "Modern cores enable speed and innovation. Built on microservices, Application Programming Interfaces (APIs), and cloud-native architecture, they allow banks to launch new products in weeks rather than years, scale elastically, and integrate easily with fintech ecosystems.",
+    "The architectures are fundamentally different. Legacy systems are monolithic, one tightly coupled block of code, while modern cores are modular, with independent services for accounts, lending, payments, and reporting that can be upgraded separately.",
+    "Like the engine room of a ship.",
+    "Costs and risks diverge sharply. Legacy cores consume 70% of Information Technology (IT) budgets just to maintain, while modern cores shift to flexible Operating Expenditure (OPEX) models and reduce non-financial risks like outages, compliance failures, and reputational damage",
+    "Core modernization is a strategic imperative. In a world where neobanks and fintechs set the pace, traditional banks can't compete with frozen legacy systems; modern cores define whether a bank is a fast innovator or a laggard."
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/btl-day3/012.jpg",
+   "title": "Core Integration",
+   "text": [
+    "Core Integration is about connecting the different technology systems in a bank, so they function as one coherent whole.",
+    "Core Integration",
+    "Integration makes a bank feel like one institution. It ensures that the core banking system, payments, lending, and Customer Relationship Management (CRM) all work together, so balances and customer information remain consistent across every channel.",
+    "Customers notice integration failures instantly. Mismatched balances between web and mobile apps, or repeated issues across departments, erode trust and create frustration, even when the underlying systems work fine in isolation.",
+    "Core Banking",
+    "Deposits, ledgers, accounts",
+    "Modern integration relies on Application Programming Interfaces (APIs), middleware, and event-driven architecture. These tools allow data to flow instantly and in standardized ways, enabling banks to deliver accurate balances, real-time risk checks, and responsive service.",
+    "Effective integration unlocks personalization and efficiency. A unified customer view means staff can serve customers faster, regulators receive consistent reporting, and banks can cross-sell products based on holistic data.",
+    "Lending",
+    "Mortgages, Loans, credit lines",
+    "Payments",
+    "Cards, transfers, wires",
+    "CRM",
+    "Customer interactions, preferences"
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/btl-day3/013.jpg",
+   "title": "Core Banking Architecture",
+   "text": [
+    "A breakdown of the layered architecture, presentation, middleware, and backend, that banks rely on to deliver secure, scalable, always-on services.",
+    "Core Banking Architecture",
+    "Banking architecture is built in layers to deliver stability and scale. The presentation layer covers customer interfaces, the middleware layer manages security and orchestration, and the backend layer houses the core systems of record, Application Programming Interfaces (APIs), and analytics",
+    "The presentation layer is where the bank meets the customer. Mobile apps, Automated Teller Machines (ATMs), web portals, and even wearables create the digital storefront, while deeper systems ensure real-time accuracy and security",
+    "Firewall",
+    "Preventing unauthorized access to the stack",
+    "Middleware acts as the traffic controller. It manages authentication, integration, and orchestration, ensuring requests flow securely and efficiently between channels and the core.",
+    "The backend is the true heart of banking. Core ledgers, payment engines, risk systems, and Enterprise Resource Planning (ERP) platforms ensure every transaction is recorded, reconciled, and compliant, while analytics and APIs enable insight and innovation.",
+    "Mobile security",
+    "Preventing mobile app from malware",
+    "Orchestration",
+    "It involves rules engines which apply business logic like how payments are routed",
+    "CRM",
+    "Customer interactions, preferences"
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/btl-day3/014.jpg",
+   "title": "Quiz time: questions 1 and 2",
+   "text": [
+    "To guarantee customers higher interest rates",
+    "To process and records deposits, loans and transactions",
+    "To design financial products",
+    "To manage customer loyalty programs",
+    "To handle marketing and advertising",
+    "Which feature distinguishes modern core systems from older batch systems?",
+    "Overnight updates",
+    "Manual accounting balances",
+    "Real time transaction posting",
+    "Paper based reconciliation",
+    "Trainer's note: QUIZ (2 questions, about 4 minutes) HOW TO RUN: Read the question aloud. Learners vote by holding up A, B, C or D. Reveal the answer, then ask one learner to explain why using the analogy."
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/btl-day3/015.jpg",
+   "title": "Quiz time: questions 3 and 4",
+   "text": [
+    "Which statement best describes legacy core systems?",
+    "Modular, API – first and flexible",
+    "Designed for personalization and open banking",
+    "Monolithic batch-based and hard to change",
+    "Cloud- native with real time updates",
+    "What does the “strangler approach” to modernization involve?",
+    "Wrapping legacy cores with APIS and gradually adding new",
+    "Shutting down old systems over night",
+    "Outsourcing all IT operations to vendors",
+    "Replacing the entire core in a single project"
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/btl-day3/016.jpg",
+   "title": "Quiz time: questions 5 and 6",
+   "text": [
+    "What is the main purpose of core integration in banking?",
+    "To reduce number of employees",
+    "To replace legacy systems entirely",
+    "To build new marketing channels",
+    "To ensure different systems work together seamlessly",
+    "Which of the following is a modern approach to integration?",
+    "Batch file exchanges",
+    "API-first architecture",
+    "Manual reconciliation",
+    "Paper based account mapping"
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/btl-day3/017.jpg",
+   "title": "Quiz time: questions 7 and 8",
+   "text": [
+    "Which component serves as the single source of truth in a core banking system?",
+    "Centralized account ledger",
+    "Transaction receipts",
+    "Customer relationship management",
+    "General Ledger",
+    "Which design principle is central to modern banking architecture?",
+    "Cloud-native modular designs with API",
+    "Batch file transfers",
+    "Proprietary closed loops",
+    "Monolithic mainframes"
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/btl-day3/018.jpg",
+   "title": "Digital Channels",
+   "text": [
+    "Mobile, web and USSD touchpoints customers use to bank.",
+    "Mobile, web, USSD and agents",
+    "All share the same core",
+    "Must feel consistent",
+    "Like the shop windows and doors of the bank.",
+    "Ife starts the transfer in the mobile app and never visits a branch.",
+    "Trainer's note: CONCEPT 2 OF 16: Digital Channels (about 7 min) SAY (open with the analogy): \"Like the shop windows and doors of the bank.\" EXPLAIN: Mobile, web and USSD touchpoints customers use to bank. HOW IT WORKS, point by point: 1. Mobile, web, USSD and agents 2. All share the same core 3. Must feel consistent TELL THE STORY: Ife starts the transfer in the mobile app and never visits a branch. ASK: Where would you meet Digital Channels in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Digital Channels using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/btl-day3/019.jpg",
+   "title": "Payment Switch",
+   "text": [
+    "Routes card and transfer transactions between banks and networks.",
+    "Routes transactions between banks",
+    "Applies rules and fees",
+    "Returns approvals",
+    "Like a sorting centre that routes letters to the right town.",
+    "The switch carries the instruction to her sister's bank and returns an approval.",
+    "Trainer's note: CONCEPT 3 OF 16: Payment Switch (about 7 min) SAY (open with the analogy): \"Like a sorting centre that routes letters to the right town.\" EXPLAIN: Routes card and transfer transactions between banks and networks. HOW IT WORKS, point by point: 1. Routes transactions between banks 2. Applies rules and fees 3. Returns approvals TELL THE STORY: The switch carries the instruction to her sister's bank and returns an approval. ASK: Where would you meet Payment Switch in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Payment Switch using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/btl-day3/020.jpg",
+   "title": "Payment Switch",
+   "text": [
+    "It is a system that receives, routes, translates and settles for electronic payment messages between banks, channels and network. It is the traffic controller of electronic payment",
+    "Routes transactions between banks",
+    "Applies rules and fees",
+    "Returns approvals",
+    "Well known example:",
+    "NIBSS (instant payment & central switching infras...)",
+    "Interswitch (verve and quickteller)",
+    "eTranzact",
+    "SWIFT - messaging network for cross border platforms",
+    "Life of a transaction",
+    "Initiation – inserts card with PIN",
+    "Message creation – Atm send an authorization r (ISO8583)",
+    "Validation – check the message format, terminal ID, card n",
+    "Routing: the switch read the BIN identified the issuer",
+    "Issuer Authorization –switches to the issuer core banking",
+    "Response – Bank A responses or declines, approved(00),",
+    "Insufficient funds(51),  incorrect pin(55) .e.t.c",
+    "Return path –the response flows back through the switch to bank B’s atm",
+    "Fulfillment – the Atm dispenses cash and sends confirmation",
+    "Logging – every leg is logged for reconciliation(STAN)",
+    "Clearing and settlement – usually at the end of the day"
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/btl-day3/021.jpg",
+   "title": "ATM and POS",
+   "text": [
+    "Terminals for cash withdrawal and card payment at the point of sale.",
+    "Reads card and PIN",
+    "Connects to the switch",
+    "Needs uptime and fraud checks",
+    "Like cash machines and shop tills at the edge of the network.",
+    "Her sister later withdraws the cash at an ATM connected to the same switch.",
+    "Trainer's note: CONCEPT 4 OF 16: ATM and POS (about 7 min) SAY (open with the analogy): \"Like cash machines and shop tills at the edge of the network.\" EXPLAIN: Terminals for cash withdrawal and card payment at the point of sale. HOW IT WORKS, point by point: 1. Reads card and PIN 2. Connects to the switch 3. Needs uptime and fraud checks TELL THE STORY: Her sister later withdraws the cash at an ATM connected to the same switch. ASK: Where would you meet ATM and POS in your own work or daily life? Take two answers. CHECK: Ask one learner to explain ATM and POS using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/btl-day3/022.jpg",
+   "title": "Part 1 activity",
+   "text": [
+    "which system does the customer see, and which do they never see?",
+    "Time: 5 minutes  |  Recap: Core Banking System, Digital Channels, Payment Switch, ATM and POS",
+    "Trainer's note: PART 1 ACTIVITY (5 min) Activity: Ask: which system does the customer see, and which do they never see? HOW TO RUN: Read the task aloud, give 2 minutes to think or work in pairs, then take 3 or 4 answers. Praise effort, correct gently and link answers back to the analogies. RECAP: Ask the group to name the four concepts of this part (Core Banking System, Digital Channels, Payment Switch, ATM and POS) and give one-line explanations. This is also your chance to see who needs help before the lab."
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/btl-day3/023.jpg",
+   "title": "Data Warehouse",
+   "text": [
+    "A central store of cleaned historical data used for reporting and analysis.",
+    "Collects data from many systems",
+    "Cleaned and structured",
+    "Feeds reports and analytics",
+    "Like an archive room where records are organised for research.",
+    "Overnight, every transfer lands in the warehouse for finance and risk reports.",
+    "Trainer's note: CONCEPT 5 OF 16: Data Warehouse (about 7 min) SAY (open with the analogy): \"Like an archive room where records are organised for research.\" EXPLAIN: A central store of cleaned historical data used for reporting and analysis. HOW IT WORKS, point by point: 1. Collects data from many systems 2. Cleaned and structured 3. Feeds reports and analytics TELL THE STORY: Overnight, every transfer lands in the warehouse for finance and risk reports. ASK: Where would you meet Data Warehouse in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Data Warehouse using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up f…"
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/btl-day3/024.jpg",
+   "title": "Data Warehouse",
+   "text": [
+    "A data warehouse (DW) is a separate, centralized repository built for analysis and reporting (OLAP). It collects data from the core banking system and many other sources, cleans and reshapes it, and stores years of history so the bank can answer questions like",
+    "Step 1: The Core System Finishes Its Day - The core banking system must complete End-of-Day (EOD) processing first: posting interest and charges, rolling the business date, balancing the general ledger. warehouse wait for the day closed before loading",
+    "Step 2: Extraction",
+    "Full extract : copy an entire table",
+    "Incremental extract : copy only rows changes since last loas using a timestamp",
+    "Change data capture : Read the database log and stream each insert/update/delete",
+    "Step 3: staging",
+    "A safe copy to reprocess if something fails",
+    "An audit trail of exactly what was received",
+    "Isolation, so bad data never touches the warehouse directly",
+    "Step 4: Transformation (Cleaning and Shaping)",
+    "Standardize, cleanse(fix nulls, trim junk values), Deduplicate and match, Apply business rules, Derive measures, Convert currencies",
+    "Step 5: Loading into the warehouse",
+    "Cleaned data is written into the warehouse tables",
+    "Fact tables record measurable events or states",
+    "Fact_Transaction: one row per transaction (amount, fee, channel)",
+    "Fact_Account_Balance_Daily: one row per account per day (closing balance)",
+    "Dimension tables describe the context: customer, account, product, branch, date."
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/btl-day3/025.jpg",
+   "title": "CRM",
+   "text": [
+    "Customer Relationship Management software that tracks every customer interaction.",
+    "Customer history in one view",
+    "Tracks service requests",
+    "Supports sales and loyalty",
+    "Like a shopkeeper's notebook about each customer.",
+    "If Ife calls support, the agent sees her recent transfer and history.",
+    "Trainer's note: CONCEPT 6 OF 16: CRM (about 7 min) SAY (open with the analogy): \"Like a shopkeeper's notebook about each customer.\" EXPLAIN: Customer Relationship Management software that tracks every customer interaction. HOW IT WORKS, point by point: 1. Customer history in one view 2. Tracks service requests 3. Supports sales and loyalty TELL THE STORY: If Ife calls support, the agent sees her recent transfer and history. ASK: Where would you meet CRM in your own work or daily life? Take two answers. CHECK: Ask one learner to explain CRM using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/btl-day3/026.jpg",
+   "title": "Middleware",
+   "text": [
+    "Software that connects applications and moves data between them.",
+    "Translates messages between systems",
+    "Queues and routes them",
+    "Reduces tight coupling",
+    "Like interpreters at a conference connecting different languages.",
+    "Middleware turns the app's request into messages the core understands.",
+    "Trainer's note: CONCEPT 7 OF 16: Middleware (about 7 min) SAY (open with the analogy): \"Like interpreters at a conference connecting different languages.\" EXPLAIN: Software that connects applications and moves data between them. HOW IT WORKS, point by point: 1. Translates messages between systems 2. Queues and routes them 3. Reduces tight coupling TELL THE STORY: Middleware turns the app's request into messages the core understands. ASK: Where would you meet Middleware in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Middleware using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/btl-day3/027.jpg",
+   "title": "Middleware",
+   "text": [
+    "Middleware is software that sits between systems and manages how they connect, communicate, and exchange data",
+    "Translates messages between systems",
+    "Queues and routes them",
+    "Reduces tight coupling",
+    "Like interpreters at a conference connecting different languages.",
+    "Middleware turns the app's request into messages the core understands."
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/btl-day3/028.jpg",
+   "title": "Cloud Computing",
+   "text": [
+    "Renting computing, storage and services over the internet on demand.",
+    "On-demand servers",
+    "Scales up and down",
+    "Security is a shared responsibility",
+    "Like renting a flat instead of buying: pay for what you use.",
+    "On salary day, extra servers spin up in the cloud to handle the surge.",
+    "Trainer's note: CONCEPT 8 OF 16: Cloud Computing (about 7 min) SAY (open with the analogy): \"Like renting a flat instead of buying: pay for what you use.\" EXPLAIN: Renting computing, storage and services over the internet on demand. HOW IT WORKS, point by point: 1. On-demand servers 2. Scales up and down 3. Security is a shared responsibility TELL THE STORY: On salary day, extra servers spin up in the cloud to handle the surge. ASK: Where would you meet Cloud Computing in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Cloud Computing using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/btl-day3/029.jpg",
+   "title": "Part 2 activity",
+   "text": [
+    "Ask learners which channels they used this week and what sits behind each.",
+    "Time: 5 minutes  |  Recap: Data Warehouse, CRM, Middleware, Cloud Computing",
+    "Trainer's note: PART 2 ACTIVITY (5 min) Activity: Ask learners which channels they used this week and what sits behind each. HOW TO RUN: Read the task aloud, give 2 minutes to think or work in pairs, then take 3 or 4 answers. Praise effort, correct gently and link answers back to the analogies. RECAP: Ask the group to name the four concepts of this part (Data Warehouse, CRM, Middleware, Cloud Computing) and give one-line explanations. This is also your chance to see who needs help before the lab."
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/btl-day3/030.jpg",
+   "title": "Cybersecurity",
+   "text": [
+    "Protecting systems, networks and data from attack and misuse.",
+    "Prevent, detect, respond",
+    "Layers of protection",
+    "People are part of the defence",
+    "Like locks, alarms and guards for a building.",
+    "Encryption and monitoring protect Ife's transfer from interception.",
+    "Trainer's note: CONCEPT 9 OF 16: Cybersecurity (about 7 min) SAY (open with the analogy): \"Like locks, alarms and guards for a building.\" EXPLAIN: Protecting systems, networks and data from attack and misuse. HOW IT WORKS, point by point: 1. Prevent, detect, respond 2. Layers of protection 3. People are part of the defence TELL THE STORY: Encryption and monitoring protect Ife's transfer from interception. ASK: Where would you meet Cybersecurity in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Cybersecurity using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/btl-day3/031.jpg",
+   "title": "Fraud Management",
+   "text": [
+    "Tools that monitor transactions and block suspicious activity in real time.",
+    "Rules and models score each transaction",
+    "Block or add extra checks",
+    "Learns from new patterns",
+    "Like a security camera that spots suspicious behaviour.",
+    "A rule flags unusual large transfers and pauses them for a check.",
+    "Trainer's note: CONCEPT 10 OF 16: Fraud Management (about 7 min) SAY (open with the analogy): \"Like a security camera that spots suspicious behaviour.\" EXPLAIN: Tools that monitor transactions and block suspicious activity in real time. HOW IT WORKS, point by point: 1. Rules and models score each transaction 2. Block or add extra checks 3. Learns from new patterns TELL THE STORY: A rule flags unusual large transfers and pauses them for a check. ASK: Where would you meet Fraud Management in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Fraud Management using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for th…"
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/btl-day3/032.jpg",
+   "title": "RegTech",
+   "text": [
+    "Technology that automates compliance and regulatory reporting.",
+    "Automates regulatory reports",
+    "Monitors compliance",
+    "Reduces errors and cost",
+    "Like a tax return that fills itself in.",
+    "Reports of large transactions go to the regulator automatically.",
+    "Trainer's note: CONCEPT 11 OF 16: RegTech (about 7 min) SAY (open with the analogy): \"Like a tax return that fills itself in.\" EXPLAIN: Technology that automates compliance and regulatory reporting. HOW IT WORKS, point by point: 1. Automates regulatory reports 2. Monitors compliance 3. Reduces errors and cost TELL THE STORY: Reports of large transactions go to the regulator automatically. ASK: Where would you meet RegTech in your own work or daily life? Take two answers. CHECK: Ask one learner to explain RegTech using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/btl-day3/033.jpg",
+   "title": "Legacy Systems",
+   "text": [
+    "Older platforms that still run critical processes but are hard to change.",
+    "Reliable but rigid",
+    "Hard to integrate",
+    "Replace in stages",
+    "Like an old, sturdy bridge that carries heavy traffic but is hard to widen.",
+    "A 20-year-old core still posts the entries, so new apps wrap it with APIs.",
+    "Trainer's note: CONCEPT 12 OF 16: Legacy Systems (about 7 min) SAY (open with the analogy): \"Like an old, sturdy bridge that carries heavy traffic but is hard to widen.\" EXPLAIN: Older platforms that still run critical processes but are hard to change. HOW IT WORKS, point by point: 1. Reliable but rigid 2. Hard to integrate 3. Replace in stages TELL THE STORY: A 20-year-old core still posts the entries, so new apps wrap it with APIs. ASK: Where would you meet Legacy Systems in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Legacy Systems using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/btl-day3/034.jpg",
+   "title": "Part 3 activity",
+   "text": [
+    "Trace a card swipe from POS to switch to core.",
+    "Time: 5 minutes  |  Recap: Cybersecurity, Fraud Management, RegTech, Legacy Systems",
+    "Trainer's note: PART 3 ACTIVITY (5 min) Activity: Trace a card swipe from POS to switch to core. HOW TO RUN: Read the task aloud, give 2 minutes to think or work in pairs, then take 3 or 4 answers. Praise effort, correct gently and link answers back to the analogies. RECAP: Ask the group to name the four concepts of this part (Cybersecurity, Fraud Management, RegTech, Legacy Systems) and give one-line explanations. This is also your chance to see who needs help before the lab."
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/btl-day3/035.jpg",
+   "title": "Microservices",
+   "text": [
+    "Small independent services that together form a flexible application.",
+    "Each service does one job",
+    "Deployed and scaled independently",
+    "Needs good monitoring",
+    "Like a food court of small stalls instead of one huge kitchen.",
+    "Transfers, notifications and limits run as small services that scale independently.",
+    "Trainer's note: CONCEPT 13 OF 16: Microservices (about 7 min) SAY (open with the analogy): \"Like a food court of small stalls instead of one huge kitchen.\" EXPLAIN: Small independent services that together form a flexible application. HOW IT WORKS, point by point: 1. Each service does one job 2. Deployed and scaled independently 3. Needs good monitoring TELL THE STORY: Transfers, notifications and limits run as small services that scale independently. ASK: Where would you meet Microservices in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Microservices using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for t…"
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/btl-day3/036.jpg",
+   "title": "Disaster Recovery",
+   "text": [
+    "Plans and systems to restore operations after a major outage.",
+    "Backup site and data copies",
+    "Targets for recovery time and data loss",
+    "Practised in regular drills",
+    "Like a spare generator when the power fails.",
+    "If the main data centre fails, systems switch to a backup site within minutes.",
+    "Trainer's note: CONCEPT 14 OF 16: Disaster Recovery (about 7 min) SAY (open with the analogy): \"Like a spare generator when the power fails.\" EXPLAIN: Plans and systems to restore operations after a major outage. HOW IT WORKS, point by point: 1. Backup site and data copies 2. Targets for recovery time and data loss 3. Practised in regular drills TELL THE STORY: If the main data centre fails, systems switch to a backup site within minutes. ASK: Where would you meet Disaster Recovery in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Disaster Recovery using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the re…"
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/btl-day3/037.jpg",
+   "title": "Fintech",
+   "text": [
+    "Technology firms offering innovative financial products and services.",
+    "Focus on one customer problem",
+    "Use APIs and cloud",
+    "Partner with or compete against banks",
+    "Like nimble start-ups opening new shops on the bank's street.",
+    "A fintech wallet connects to the same switch to offer cheaper transfers.",
+    "Trainer's note: CONCEPT 15 OF 16: Fintech (about 7 min) SAY (open with the analogy): \"Like nimble start-ups opening new shops on the bank's street.\" EXPLAIN: Technology firms offering innovative financial products and services. HOW IT WORKS, point by point: 1. Focus on one customer problem 2. Use APIs and cloud 3. Partner with or compete against banks TELL THE STORY: A fintech wallet connects to the same switch to offer cheaper transfers. ASK: Where would you meet Fintech in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Fintech using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/btl-day3/038.jpg",
+   "title": "Core Modernisation",
+   "text": [
+    "Upgrading or replacing legacy cores to become faster and more flexible.",
+    "Replace piece by piece",
+    "Run old and new together",
+    "Migrate data carefully",
+    "Like renovating a house room by room while living in it.",
+    "The bank moves accounts to a new core step by step to avoid disruption.",
+    "Trainer's note: CONCEPT 16 OF 16: Core Modernisation (about 7 min) SAY (open with the analogy): \"Like renovating a house room by room while living in it.\" EXPLAIN: Upgrading or replacing legacy cores to become faster and more flexible. HOW IT WORKS, point by point: 1. Replace piece by piece 2. Run old and new together 3. Migrate data carefully TELL THE STORY: The bank moves accounts to a new core step by step to avoid disruption. ASK: Where would you meet Core Modernisation in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Core Modernisation using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/btl-day3/039.jpg",
+   "title": "Part 4 activity",
+   "text": [
+    "Show a fraud alert example and ask what rule triggered it.",
+    "Time: 5 minutes  |  Recap: Microservices, Disaster Recovery, Fintech, Core Modernisation",
+    "Trainer's note: PART 4 ACTIVITY (5 min) Activity: Show a fraud alert example and ask what rule triggered it. HOW TO RUN: Read the task aloud, give 2 minutes to think or work in pairs, then take 3 or 4 answers. Praise effort, correct gently and link answers back to the analogies. RECAP: Ask the group to name the four concepts of this part (Microservices, Disaster Recovery, Fintech, Core Modernisation) and give one-line explanations. This is also your chance to see who needs help before the lab."
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/btl-day3/040.jpg",
+   "title": "How it all fits together",
+   "text": [
+    "1. Channel",
+    "Customer starts in the app",
+    "2. Middleware",
+    "Request routed securely",
+    "3. Core",
+    "Accounts debited and credited",
+    "4. Switch",
+    "Other bank is reached",
+    "5. Reports",
+    "Data and alerts update",
+    "Trainer's note: HOW IT ALL FITS TOGETHER (10 min) Walk the five steps left to right: Channel (Customer starts in the app), Middleware (Request routed securely), Core (Accounts debited and credited), Switch (Other bank is reached), Reports (Data and alerts update). ACTIVITY: Ask one learner to retell the story using the five steps. Then ask the group which of the 16 concepts belong to each step. Write their answers on the board. This turns vocabulary into one picture."
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/btl-day3/041.jpg",
+   "title": "Myth vs fact",
+   "text": [
+    "MYTH",
+    "The app is the bank",
+    "FACT",
+    "The app is only the front door; the core and many systems do the work.",
+    "MYTH",
+    "Legacy means useless",
+    "FACT",
+    "Legacy cores are reliable, so banks wrap them with APIs before replacing them.",
+    "MYTH",
+    "Cloud is less secure",
+    "FACT",
+    "Well-governed cloud can exceed on-site security through shared responsibility.",
+    "Trainer's note: MYTH VS FACT (10 min) Run it as a vote. Read each myth, ask learners to stand if they agree, then reveal the fact and explain with an analogy. - Myth: The app is the bank Fact: The app is only the front door; the core and many systems do the work. - Myth: Legacy means useless Fact: Legacy cores are reliable, so banks wrap them with APIs before replacing them. - Myth: Cloud is less secure Fact: Well-governed cloud can exceed on-site security through shared responsibility. Follow up: Which myth did you believe before today?"
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/btl-day3/042.jpg",
+   "title": "Hands-on lab: step by step",
+   "text": [
+    "You need: Whiteboard or flip chart, markers, colour dots, printed card-payment story",
+    "Draw the landscape",
+    "Trace the N5,000 transfer",
+    "Add controls",
+    "Inject a failure",
+    "Plan the recovery",
+    "Present in 2 minutes",
+    "Trainer's note: HANDS-ON LAB (40 min) You need: Whiteboard or flip chart, markers, colour dots, printed card-payment story. Before class: Draw an empty map with boxes labelled Channel, Middleware, Core, Switch and Data. Prepare failure cards (core down, fraud spike, data centre outage). HOW TO TEACH A PRACTICAL: Show it (demo once on the projector), do it together (learners copy you), then do it alone (they repeat without help). PROCEDURE: Step 1: Draw the landscape In groups, draw the layers: channels, middleware, core, payment switch, data warehouse, security. Step 2: Trace the N5,000 transfer Follow the transfer from the app to the receiving bank, numbering each system touched. Step 3: Add controls Place…"
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/btl-day3/043.jpg",
+   "title": "Hands-on exercise",
+   "text": [
+    "YOUR CHALLENGE",
+    "Draw every system a card payment touches, from POS to statement.",
+    "Step 1",
+    "List each system in order",
+    "Step 2",
+    "Mark where fraud and security checks happen",
+    "Step 3",
+    "Identify one failure point and its backup",
+    "Trainer's note: EXERCISE (15 min) Challenge: Draw every system a card payment touches, from POS to statement. Steps: List each system in order; Mark where fraud and security checks happen; Identify one failure point and its backup. HOW TO RUN: Pairs work for about half of the time. Two or three pairs present for two minutes each. MARKING GUIDE: Strong answers complete all three steps and explain one decision using a concept from today. Give feedback as: what worked, and what could be even better."
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/btl-day3/044.jpg",
+   "title": "Quiz time: questions 1 and 2",
+   "text": [
+    "Which term matches this description: “Renting computing, storage and services over the internet on demand.”",
+    "Cybersecurity",
+    "Cloud Computing",
+    "Core Modernisation",
+    "Middleware",
+    "Which term matches this description: “Software that connects applications and moves data between them.”",
+    "Middleware",
+    "CRM",
+    "Fraud Management",
+    "Legacy Systems"
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/btl-day3/045.jpg",
+   "title": "Quiz time: questions 3 and 4",
+   "text": [
+    "Which of the following best describes “Core Banking System”?",
+    "Technology that automates compliance and regulatory reporting.",
+    "Renting computing, storage and services over the internet on demand.",
+    "Mobile, web and USSD touchpoints customers use to bank.",
+    "The central platform that processes accounts, deposits, loans and transactions.",
+    "Which term matches this description: “Mobile, web and USSD touchpoints customers use to bank.”",
+    "RegTech",
+    "Digital Channels",
+    "Cloud Computing",
+    "Cybersecurity"
+   ]
+  },
+  {
+   "n": 46,
+   "img": "slides/btl-day3/046.jpg",
+   "title": "Quiz time: questions 5 and 6",
+   "text": [
+    "Which term matches this description: “Routes card and transfer transactions between banks and networks.”",
+    "Core Modernisation",
+    "Core Banking System",
+    "RegTech",
+    "Payment Switch",
+    "Which term matches this description: “Technology firms offering innovative financial products and services.”",
+    "Fintech",
+    "Core Modernisation",
+    "Digital Channels",
+    "Cybersecurity"
+   ]
+  },
+  {
+   "n": 47,
+   "img": "slides/btl-day3/047.jpg",
+   "title": "Quiz time: questions 7 and 8",
+   "text": [
+    "Which term matches this description: “Tools that monitor transactions and block suspicious activity in real time.”",
+    "CRM",
+    "Fraud Management",
+    "Cybersecurity",
+    "Fintech",
+    "Which term matches this description: “Terminals for cash withdrawal and card payment at the point of sale.”",
+    "ATM and POS",
+    "Data Warehouse",
+    "Core Modernisation",
+    "Payment Switch"
+   ]
+  },
+  {
+   "n": 48,
+   "img": "slides/btl-day3/048.jpg",
+   "title": "Quiz time: questions 9 and 10",
+   "text": [
+    "Which of the following best describes “Digital Channels”?",
+    "Protecting systems, networks and data from attack and misuse.",
+    "Technology that automates compliance and regulatory reporting.",
+    "The central platform that processes accounts, deposits, loans and transactions.",
+    "Mobile, web and USSD touchpoints customers use to bank.",
+    "Which of the following best describes “Microservices”?",
+    "A central store of cleaned historical data used for reporting and analysis.",
+    "Technology that automates compliance and regulatory reporting.",
+    "Upgrading or replacing legacy cores to become faster and more flexible.",
+    "Small independent services that together form a flexible application."
+   ]
+  },
+  {
+   "n": 49,
+   "img": "slides/btl-day3/049.jpg",
+   "title": "Quiz time: questions 11 and 12",
+   "text": [
+    "Which of the following best describes “Cybersecurity”?",
+    "Protecting systems, networks and data from attack and misuse.",
+    "Technology firms offering innovative financial products and services.",
+    "Technology that automates compliance and regulatory reporting.",
+    "Routes card and transfer transactions between banks and networks.",
+    "Which of the following best describes “Fraud Management”?",
+    "Tools that monitor transactions and block suspicious activity in real time.",
+    "Customer Relationship Management software that tracks every customer interaction.",
+    "Software that connects applications and moves data between them.",
+    "Technology firms offering innovative financial products and services."
+   ]
+  },
+  {
+   "n": 50,
+   "img": "slides/btl-day3/050.jpg",
+   "title": "Quiz time: questions 13 and 14",
+   "text": [
+    "Which of the following best describes “Payment Switch”?",
+    "A central store of cleaned historical data used for reporting and analysis.",
+    "Protecting systems, networks and data from attack and misuse.",
+    "Technology firms offering innovative financial products and services.",
+    "Routes card and transfer transactions between banks and networks.",
+    "Which term matches this description: “Plans and systems to restore operations after a major outage.”",
+    "Fraud Management",
+    "RegTech",
+    "Fintech",
+    "Disaster Recovery"
+   ]
+  },
+  {
+   "n": 51,
+   "img": "slides/btl-day3/051.jpg",
+   "title": "Quiz time: questions 15 and 16",
+   "text": [
+    "Which of the following best describes “RegTech”?",
+    "Technology firms offering innovative financial products and services.",
+    "Technology that automates compliance and regulatory reporting.",
+    "A central store of cleaned historical data used for reporting and analysis.",
+    "Older platforms that still run critical processes but are hard to change.",
+    "Which of the following best describes “Cloud Computing”?",
+    "Customer Relationship Management software that tracks every customer interaction.",
+    "Renting computing, storage and services over the internet on demand.",
+    "Software that connects applications and moves data between them.",
+    "The central platform that processes accounts, deposits, loans and transactions."
+   ]
+  },
+  {
+   "n": 52,
+   "img": "slides/btl-day3/052.jpg",
+   "title": "Quiz time: questions 17 and 18",
+   "text": [
+    "Which term matches this description: “Protecting systems, networks and data from attack and misuse.”",
+    "RegTech",
+    "Legacy Systems",
+    "Digital Channels",
+    "Cybersecurity",
+    "Which term matches this description: “A central store of cleaned historical data used for reporting and analysis.”",
+    "Core Modernisation",
+    "Data Warehouse",
+    "CRM",
+    "Fraud Management"
+   ]
+  },
+  {
+   "n": 53,
+   "img": "slides/btl-day3/053.jpg",
+   "title": "Quiz time: questions 19 and 20",
+   "text": [
+    "Which of the following best describes “Disaster Recovery”?",
+    "Routes card and transfer transactions between banks and networks.",
+    "Customer Relationship Management software that tracks every customer interaction.",
+    "Renting computing, storage and services over the internet on demand.",
+    "Plans and systems to restore operations after a major outage.",
+    "Which term matches this description: “Upgrading or replacing legacy cores to become faster and more flexible.”",
+    "Middleware",
+    "Fraud Management",
+    "Payment Switch",
+    "Core Modernisation"
+   ]
+  },
+  {
+   "n": 54,
+   "img": "slides/btl-day3/054.jpg",
+   "title": "Quiz time: questions 21 and 22",
+   "text": [
+    "Which of the following best describes “Middleware”?",
+    "Mobile, web and USSD touchpoints customers use to bank.",
+    "Software that connects applications and moves data between them.",
+    "Small independent services that together form a flexible application.",
+    "Terminals for cash withdrawal and card payment at the point of sale.",
+    "Which of the following best describes “CRM”?",
+    "Software that connects applications and moves data between them.",
+    "Customer Relationship Management software that tracks every customer interaction.",
+    "Protecting systems, networks and data from attack and misuse.",
+    "Tools that monitor transactions and block suspicious activity in real time."
+   ]
+  },
+  {
+   "n": 55,
+   "img": "slides/btl-day3/055.jpg",
+   "title": "Quiz time: questions 23 and 24",
+   "text": [
+    "Which of the following best describes “Fintech”?",
+    "Terminals for cash withdrawal and card payment at the point of sale.",
+    "Plans and systems to restore operations after a major outage.",
+    "Small independent services that together form a flexible application.",
+    "Technology firms offering innovative financial products and services.",
+    "Which term matches this description: “Small independent services that together form a flexible application.”",
+    "Microservices",
+    "Cloud Computing",
+    "Data Warehouse",
+    "Core Banking System"
+   ]
+  },
+  {
+   "n": 56,
+   "img": "slides/btl-day3/056.jpg",
+   "title": "Quiz time: questions 25 and 26",
+   "text": [
+    "Which term matches this description: “Older platforms that still run critical processes but are hard to change.”",
+    "Legacy Systems",
+    "Middleware",
+    "ATM and POS",
+    "Core Banking System",
+    "Which term matches this description: “Technology that automates compliance and regulatory reporting.”",
+    "Payment Switch",
+    "ATM and POS",
+    "RegTech",
+    "Fintech"
+   ]
+  },
+  {
+   "n": 57,
+   "img": "slides/btl-day3/057.jpg",
+   "title": "Quiz time: questions 27 and 28",
+   "text": [
+    "Which of the following best describes “ATM and POS”?",
+    "Terminals for cash withdrawal and card payment at the point of sale.",
+    "Technology firms offering innovative financial products and services.",
+    "Older platforms that still run critical processes but are hard to change.",
+    "Customer Relationship Management software that tracks every customer interaction.",
+    "Which of the following best describes “Data Warehouse”?",
+    "Plans and systems to restore operations after a major outage.",
+    "A central store of cleaned historical data used for reporting and analysis.",
+    "The central platform that processes accounts, deposits, loans and transactions.",
+    "Routes card and transfer transactions between banks and networks."
+   ]
+  },
+  {
+   "n": 58,
+   "img": "slides/btl-day3/058.jpg",
+   "title": "Quiz time: questions 29 and 30",
+   "text": [
+    "Which term matches this description: “Customer Relationship Management software that tracks every customer interaction.”",
+    "ATM and POS",
+    "CRM",
+    "Middleware",
+    "Disaster Recovery",
+    "Which of the following best describes “Legacy Systems”?",
+    "Older platforms that still run critical processes but are hard to change.",
+    "Routes card and transfer transactions between banks and networks.",
+    "A central store of cleaned historical data used for reporting and analysis.",
+    "Renting computing, storage and services over the internet on demand."
+   ]
+  },
+  {
+   "n": 59,
+   "img": "slides/btl-day3/059.jpg",
+   "title": "Quiz answer key",
+   "text": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q8",
+    "Q9",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20",
+    "Q21",
+    "Q22",
+    "Q23",
+    "Q24",
+    "Q25",
+    "Q26",
+    "Q27",
+    "Q28",
+    "Q29",
+    "Q30",
+    "Trainer's note: QUIZ ANSWER KEY Show this only after learners have attempted all questions. Use it for self-marking: 27 to 30 excellent, 24 to 26 good, below 24 revisit the concepts they missed. Q1: B. Cloud Computing (concept: Cloud Computing, slide 13) Q2: A. Middleware (concept: Middleware, slide 12) Q3: D. The central platform that processes accounts, deposits, loans and transactions. (concept: Core Banking System, slide 5) Q4: B. Digital Channels (concept: Digital Channels, slide 6) Q5: D. Payment Switch (concept: Payment Switch, slide 7) Q6: A. Fintech (concept: Fintech, slide 22) Q7: B. Fraud Management (concept: Fraud Management, slide 16) Q8: A. ATM and POS (concept: ATM and POS, slide 8) Q9: D. Mo…"
+   ]
+  },
+  {
+   "n": 60,
+   "img": "slides/btl-day3/060.jpg",
+   "title": "Key takeaways",
+   "text": [
+    "Banks run on layered systems, with the core at the centre.",
+    "Integration and data connect channels, risk and compliance.",
+    "Modernising legacy technology is key to speed and resilience.",
+    "Trainer's note: KEY TAKEAWAYS AND QUIZ (10 to 20 min) Read the three takeaways and ask learners to say each in their own words. - Banks run on layered systems, with the core at the centre. - Integration and data connect channels, risk and compliance. - Modernising legacy technology is key to speed and resilience. QUIZ: Read five questions from the 30-question file aloud and let learners answer by show of hands (A, B, C or D). Give the full file as homework. The answer key is on its last page."
+   ]
+  },
+  {
+   "n": 61,
+   "img": "slides/btl-day3/061.jpg",
+   "title": "Thank you  |  Questions?",
+   "text": [
+    "Trainer's note: CLOSE Thank the group. Ask each person for one thing they will try at work this week. Share the slides, the 30-question file and the trainer notes. Collect feedback."
+   ]
+  }
+ ]
+}
