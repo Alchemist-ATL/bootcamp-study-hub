@@ -161,6 +161,7 @@
   var INDEX, GUIDE, C = {};
   function getJSON(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(u + ' (' + r.status + ')'); return r.json(); }); }
   function load() {
+    getJSON('data/timetable.json').then(function (t) { TT = t; }, function () {});
     return Promise.all([getJSON('data/courses.json'), getJSON('data/guide.json')]).then(function (r) {
       INDEX = r[0]; GUIDE = r[1];
       return Promise.all(INDEX.courses.map(function (c) { return getJSON(c.file).then(function (f) { C[c.id] = Object.assign({}, c, f); return c.slides ? getJSON(c.slides).then(function (d) { C[c.id].slideData = d; }, function () {}) : null; }); }));
@@ -406,6 +407,7 @@
     if (path[0] === 'course' && C[path[1]]) return course(C[path[1]], path[2] || 'overview', q);
     if (path[0] === 'plan') return plan();
     if (path[0] === 'tips') return tips();
+    if (path[0] === 'timetable') return timetable(q);
     if (path[0] === 'search') return search(q.get('q') || '');
     view('<div class="empty">' + mascot('sad', 'sm') + '<p class="h2">Page not found</p><a class="link" href="#/">Back to the dashboard</a></div>');
   }
@@ -448,6 +450,7 @@
     html += '<section class="section"><div class="section-head"><h2 class="h2">More ways to study</h2></div><div class="tool-row">' +
       tool('#/plan', 'good', IC.plan, 'Study plan', 'A checklist that ticks itself off as you study.') +
       tool('#/tips', 'gold', IC.bulb, 'Exam tips', 'How to beat objective questions, plus every acronym.') +
+      tool('#/timetable', 'flame', IC.plan, 'Timetable', 'Every bootcamp day with its facilitators. Past days tick off.') +
       tool('#/search', 'brand', IC.search, 'Search', 'Find any term across every course.') +
       '</div></section>' +
       '<p class="footer">Progress saves automatically in this browser' + (saveOk ? '' : ' (storage is blocked here, so it will not be kept)') + '.</p>';
@@ -983,6 +986,84 @@
   }
 
   /* ---------------- Tips ---------------- */
+  /* ---------------- Timetable ---------------- */
+  var TT = null;
+  function lagosToday() { try { return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Lagos', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (e) { var d = new Date(Date.now() + 3600e3); return d.toISOString().slice(0, 10); } }
+  function ttDate(iso, o) { var p = iso.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)).toLocaleDateString('en-GB', Object.assign({ timeZone: 'UTC' }, o)); }
+  function timetable(q) {
+    if (!TT) { view('<div class="empty">' + mascot('sad', 'sm') + '<p class="h2">Timetable not loaded</p><p>Check your connection and refresh.</p></div>'); return; }
+    var today = lagosToday(), all = [], P = S.prefs, filt = P.ttf || 'all', term = '';
+    TT.weeks.forEach(function (w) { w.days.forEach(function (d) { all.push(d); }); });
+    var cls = all.filter(function (d) { return d.kind === 'class'; }), doneN = cls.filter(function (d) { return d.date < today; }).length;
+    var nowWk = (all.filter(function (d) { return d.date <= today && d.week; }).pop() || {}).week || 0, maxWk = Math.max.apply(null, all.map(function (d) { return d.week || 0; }));
+    var next = all.filter(function (d) { return d.date >= today && d.kind !== 'break'; })[0];
+    var test = all.filter(function (d) { return d.date >= today && d.kind === 'test'; })[0];
+    var daysTo = function (iso) { return Math.round((Date.parse(iso) - Date.parse(today)) / 864e5); };
+    var who = {};
+    cls.forEach(function (d) { d.sessions.forEach(function (x) { x.faculty.forEach(function (f) { var o = who[f] = who[f] || { n: 0, next: null, courses: {} }; o.n++; o.courses[x.course] = 1; if (d.date >= today && !o.next) o.next = d.date; }); }); });
+    function people(x) {
+      if (!x.faculty.length && !x.supervisor) return '';
+      return '<div class="tt-ppl">' + (x.faculty.length ? '<span class="tt-lab">Faculty</span>' + x.faculty.map(function (f) { return '<button class="tt-who" data-who="' + esc(f) + '" title="Show all of ' + esc(f) + '’s sessions">' + esc(f) + '</button>'; }).join('<span class="tt-dot">·</span>') : '') + (x.supervisor ? '<span class="tt-lab sup">Supervisor</span><span class="tt-sup">' + esc(x.supervisor) + '</span>' : '') + '</div>';
+    }
+    function sessHTML(x) {
+      var slot = x.slot === 'AM' ? 'Morning' : x.slot === 'PM' ? 'Afternoon' : x.slot;
+      return '<div class="tt-s">' + (slot ? '<span class="tt-slot ' + (x.slot === 'PM' ? 'pm' : 'am') + '">' + esc(slot) + '</span>' : '') +
+        '<div class="tt-c">' + esc(x.course) + (x.link && C[x.link] ? ' <a class="link small" href="#/course/' + x.link + '">Study it here ' + ARROW + '</a>' : '') + '</div>' +
+        (x.topic ? '<div class="tt-t">' + esc(x.topic) + '</div>' : '') + people(x) + '</div>';
+    }
+    function state(iso) { return iso < today ? 'done' : iso === today ? 'today' : 'next'; }
+    function dateBlock(d) { return '<div class="tt-date"><span>' + ttDate(d.date, { weekday: 'short' }) + '</span><b>' + ttDate(d.date, { day: 'numeric' }) + '</b><span>' + ttDate(d.date, { month: 'short' }) + '</span></div>'; }
+    function dayHTML(d) {
+      var st = state(d.date), badge = st === 'done' ? '<span class="tt-badge done">' + IC.check + 'Done</span>' : st === 'today' ? '<span class="tt-badge today">Today</span>' : '';
+      var text = (d.label || '') + ' ' + (d.sessions || []).map(function (x) { return x.course + ' ' + x.topic + ' ' + x.faculty.join(' ') + ' ' + x.supervisor; }).join(' ');
+      var body = d.kind === 'test' ? '<div class="tt-s"><div class="tt-c">' + IC.trophy + ' Weekly test</div><div class="tt-t">Covers this week’s sessions.</div></div>'
+        : d.kind === 'break' ? '<div class="tt-s"><div class="tt-c">' + esc(d.label) + '</div></div>'
+        : (d.label ? '<div class="tt-c" style="margin-bottom:6px">' + esc(d.label) + '</div>' : '') + d.sessions.map(sessHTML).join('');
+      return '<article class="tt-day ' + st + ' k-' + d.kind + '" data-st="' + st + '" data-x="' + esc(text.toLowerCase()) + '" id="d-' + d.date + '">' + dateBlock(d) + '<div class="tt-body">' + badge + body + '</div></article>';
+    }
+    function weekHTML(w) {
+      var d0 = w.days[0].date, d1 = w.days[w.days.length - 1].date, allBreak = w.days.every(function (d) { return d.kind === 'break'; });
+      var title = w.week ? 'Week ' + w.week : allBreak ? w.days[0].label : 'Before week 1';
+      if (!w.week && w.days.some(function (d) { return d.kind === 'class'; })) title = d0 < '2026-12-01' ? 'Orientation week' : title;
+      var wd = w.days.every(function (d) { return d.date < today; });
+      var inner = allBreak ? '<article class="tt-day k-break ' + (d1 < today ? 'done' : '') + '" data-st="' + (d1 < today ? 'done' : 'next') + '" data-x="' + esc(w.days[0].label.toLowerCase()) + '"><div class="tt-body"><div class="tt-s"><div class="tt-c">' + esc(w.days[0].label) + '</div><div class="tt-t">No classes ' + ttDate(d0, { day: 'numeric', month: 'short' }) + ' to ' + ttDate(d1, { day: 'numeric', month: 'short' }) + '.</div></div></div></article>'
+        : w.days.map(dayHTML).join('');
+      return '<section class="tt-week' + (wd ? ' wdone' : '') + '"><div class="tt-wh"><h2 class="h2">' + esc(title) + (wd ? ' <span class="tt-wtick">' + IC.check + '</span>' : '') + '</h2><span class="muted small">' + ttDate(d0, { day: 'numeric', month: 'short' }) + ' – ' + ttDate(d1, { day: 'numeric', month: 'short', year: 'numeric' }) + '</span></div><div class="tt-days">' + inner + '</div></section>';
+    }
+    var hero = next ? '<div class="tt-next ' + (next.date === today ? 'is-today' : '') + '"><div class="eyebrow">' + (next.date === today ? 'Today' : daysTo(next.date) === 1 ? 'Tomorrow' : 'Next up · in ' + daysTo(next.date) + ' days') + ' · ' + ttDate(next.date, { weekday: 'long', day: 'numeric', month: 'long' }) + '</div>' +
+      (next.kind === 'test' ? '<div class="tt-c big">' + IC.trophy + ' Weekly test</div>' : next.sessions.map(sessHTML).join('')) + '</div>' : '<div class="tt-next"><div class="eyebrow">Bootcamp complete</div><div class="tt-c big">Every day is done. Well done!</div></div>';
+    var html = '<div class="eyebrow">Timetable</div><h1 class="display">Cohort 1 <em>calendar</em>.</h1><p class="lede">' + esc(TT.range) + '. Each day ticks itself off once it has passed (Lagos time).</p>' +
+      '<div class="tt-stats">' + stat('good', IC.check, doneN + '/' + cls.length, 'Class days done') + stat('brand', IC.plan, nowWk ? nowWk + '/' + maxWk : '—', 'Current week') + stat('gold', IC.trophy, test ? (daysTo(test.date) === 0 ? 'Today' : daysTo(test.date) + 'd') : '—', 'To next weekly test') + '</div>' +
+      '<div class="tt-bar"><span style="width:' + pct(doneN, cls.length) + '%"></span></div>' + hero +
+      '<div class="tt-tools"><div class="seg" id="ttf">' + [['all', 'All days'], ['next', 'Coming up'], ['done', 'Done']].map(function (f) { return '<button data-f="' + f[0] + '" class="' + (filt === f[0] ? 'on' : '') + '">' + f[1] + '</button>'; }).join('') + '</div>' +
+      '<input class="tt-q" id="ttq" type="search" placeholder="Find a course or facilitator" aria-label="Find a course or facilitator"><button class="btn btn-sm" id="ttToday">Jump to today</button></div>' +
+      '<p class="muted tt-none" hidden>No days match.</p><div id="ttWeeks">' + TT.weeks.map(weekHTML).join('') + '</div>' +
+      '<section class="section"><div class="section-head"><h2 class="h2">Facilitators</h2></div><div class="tt-fac">' + Object.keys(who).sort().map(function (f) { var o = who[f]; return '<button class="tt-f" data-who="' + esc(f) + '"><b>' + esc(f) + '</b><span>' + o.n + ' session' + (o.n > 1 ? 's' : '') + ' · ' + esc(Object.keys(o.courses).slice(0, 2).join(', ')) + (Object.keys(o.courses).length > 2 ? '…' : '') + '</span><span class="tt-fn">' + (o.next ? 'Next: ' + ttDate(o.next, { weekday: 'short', day: 'numeric', month: 'short' }) : 'All sessions done') + '</span></button>'; }).join('') + '</div><p class="small muted" style="margin-top:12px">Supervisor for every session: Olabode.</p></section>';
+    view(html);
+    function apply() {
+      var any = 0;
+      $$('.tt-week').forEach(function (w) {
+        var vis = 0;
+        w.querySelectorAll('.tt-day').forEach(function (d) { var on = (filt === 'all' || (filt === 'done' ? d.getAttribute('data-st') === 'done' : d.getAttribute('data-st') !== 'done')) && (!term || d.getAttribute('data-x').indexOf(term) >= 0); d.hidden = !on; if (on) vis++; });
+        w.hidden = !vis; any += vis;
+      });
+      $('.tt-none').hidden = any > 0;
+    }
+    apply();
+    app.oninput = function (e) { if (e.target.id === 'ttq') { term = e.target.value.trim().toLowerCase(); apply(); } };
+    app.onclick = function (e) {
+      var b = e.target.closest('[data-f]');
+      if (b) { filt = P.ttf = b.getAttribute('data-f'); save(); $$('#ttf button').forEach(function (x) { x.classList.toggle('on', x === b); }); apply(); return; }
+      b = e.target.closest('[data-who]');
+      if (b) { var n = b.getAttribute('data-who'); $('#ttq').value = n; term = n.toLowerCase(); filt = 'all'; $$('#ttf button').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-f') === 'all'); }); apply(); $('.tt-tools').scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+      if (e.target.closest('#ttToday')) {
+        var t = document.getElementById('d-' + today) || $$('.tt-day').filter(function (d) { return d.getAttribute('data-st') !== 'done' && !d.hidden; })[0];
+        if (t) { t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.classList.add('flash'); setTimeout(function () { t.classList.remove('flash'); }, 1400); }
+      }
+    };
+    if (q.get('today')) setTimeout(function () { $('#ttToday').click(); }, 50);
+  }
+
   function tips() {
     view('<div class="eyebrow">Exam tips</div><h1 class="display">How to <em>answer</em>.</h1><p class="lede">Objective questions reward careful reading. These habits and traps come straight from the course material.</p>' +
       '<div class="section">' + docHTML(GUIDE.tips) + '<section class="section"><div class="section-head"><h2 class="h2">Acronyms by topic</h2></div><div class="acro-cols">' +

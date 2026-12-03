@@ -1,0 +1,1220 @@
+{
+ "title": "Union Bank Bootcamp – Cohort 1 Calendar",
+ "range": "1 December 2026 – 24 February 2027",
+ "tz": "Africa/Lagos",
+ "weeks": [
+  {
+   "week": 1,
+   "days": [
+    {
+     "date": "2026-11-30",
+     "week": null,
+     "kind": "class",
+     "label": "Orientation",
+     "sessions": [
+      {
+       "slot": "Session 1",
+       "topic": "",
+       "course": "UBN Vision, Mission & Culture",
+       "faculty": [],
+       "supervisor": ""
+      },
+      {
+       "slot": "Session 2",
+       "topic": "",
+       "course": "Bank Structure and Leadership",
+       "faculty": [],
+       "supervisor": ""
+      },
+      {
+       "slot": "Session 3",
+       "topic": "",
+       "course": "Document Clearance Checks",
+       "faculty": [],
+       "supervisor": ""
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "week": 1,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "",
+       "course": "Project Management",
+       "faculty": [
+        "Aladejebi Gbenga",
+        "Abe Samuel"
+       ],
+       "supervisor": "Olabode",
+       "link": "pm-day2"
+      },
+      {
+       "slot": "PM",
+       "topic": "",
+       "course": "Personal Effectiveness",
+       "faculty": [
+        "Queensley Opara",
+        "Seun Oni"
+       ],
+       "supervisor": "Olabode",
+       "link": "pe-day2"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "week": 1,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "",
+       "course": "Bank Technology Landscape",
+       "faculty": [
+        "Leonard Emelieze",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "",
+       "course": "Technology Governance, Risk & Compliance",
+       "faculty": [
+        "Abimbolu Olufemi",
+        "Munachi Umeh"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "week": 1,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Software Lifecycle and Testing",
+       "course": "Software Engineering Fundamentals",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Finomo Awajiogak"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "week": 1,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "",
+       "course": "Understanding Banking",
+       "faculty": [
+        "Seun Oni",
+        "Leonard Emelieze"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "",
+       "course": "Technology in Modern Banking",
+       "faculty": [
+        "Leonard Emelieze",
+        "Seun Oni"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "week": 1,
+     "kind": "test",
+     "label": "Weekly test"
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "days": [
+    {
+     "date": "2026-12-07",
+     "week": 2,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "SQL Day 1 – Fundamentals",
+       "course": "Database & SQL",
+       "faculty": [
+        "Counsel Ediomoabasi Udoaka",
+        "Abidemi Alao"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "week": 2,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "",
+       "course": "Communication Skills",
+       "faculty": [
+        "Queensley Opara",
+        "Seun Oni"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "",
+       "course": "Emotional Intelligence",
+       "faculty": [
+        "Queensley Opara",
+        "Seun Oni"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "week": 2,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Cloud Computing",
+       "course": "Cloud Fundamentals",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Aladejebi Gbenga"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "week": 2,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Networking I",
+       "course": "Networking Fundamentals",
+       "faculty": [
+        "Yinka Ajayi",
+        "Abe Samuel"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "week": 2,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Networking II - Practical",
+       "course": "Network & Cyber Lab",
+       "faculty": [
+        "Yinka Ajayi",
+        "Abe Samuel"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "week": 2,
+     "kind": "test",
+     "label": "Weekly test"
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "days": [
+    {
+     "date": "2026-12-14",
+     "week": 3,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "Windows OS and Virtualization",
+       "course": "Infrastructure Fundamentals",
+       "faculty": [
+        "Munachi Umeh",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "Linux",
+       "course": "Infrastructure Fundamentals",
+       "faculty": [
+        "Munachi Umeh",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "week": 3,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Python Basics and Problem Solving",
+       "course": "Programming Fundamentals",
+       "faculty": [
+        "Leonard Emelieze",
+        "Finomo Awajiogak"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "week": 3,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "SQL Day 2 – Query Practice",
+       "course": "Database & SQL",
+       "faculty": [
+        "Counsel Ediomoabasi Udoaka",
+        "Abidemi Alao"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "week": 3,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "Threats & Attacks I",
+       "course": "Cybersecurity Fundamentals",
+       "faculty": [
+        "Munachi Umeh",
+        "Abimbolu Olufemi"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "Threats & Attacks II",
+       "course": "Cybersecurity Fundamentals",
+       "faculty": [
+        "Abimbolu Olufemi",
+        "Munachi Umeh"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "week": 3,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Agile / Scrum",
+       "faculty": [
+        "Leonard Emelieze",
+        "Seun Oni"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "week": 3,
+     "kind": "test",
+     "label": "Weekly test"
+    }
+   ]
+  },
+  {
+   "week": null,
+   "days": [
+    {
+     "date": "2026-12-21",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2026-12-22",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2026-12-23",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2026-12-24",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2026-12-25",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2026-12-26",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    }
+   ]
+  },
+  {
+   "week": null,
+   "days": [
+    {
+     "date": "2026-12-28",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2026-12-29",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2026-12-30",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2026-12-31",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2027-01-01",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2027-01-02",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "days": [
+    {
+     "date": "2027-01-04",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2027-01-05",
+     "week": null,
+     "kind": "break",
+     "label": "End-of-year break"
+    },
+    {
+     "date": "2027-01-06",
+     "week": 4,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "Digital Payments & Payment Systems",
+       "course": "Digital Banking Architecture / Digital Financial Services",
+       "faculty": [
+        "Miracle Alozie",
+        "Munachi Umeh"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "Transaction Processing",
+       "course": "Digital Banking Architecture / Digital Financial Services",
+       "faculty": [
+        "Daniel Idu",
+        "Toluwani Bankole"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "week": 4,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "API Fundamentals & Integration",
+       "course": "APIs & Integration",
+       "faculty": [
+        "Leonard Emelieze",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "DevOps & CI/CD Fundamentals",
+       "course": "DevOps",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Aladejebi Gbenga"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-08",
+     "week": 4,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "HTML/CSS",
+       "course": "Front-End Engineering",
+       "faculty": [
+        "Daniel Ekene",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "JavaScript",
+       "course": "Front-End Engineering",
+       "faculty": [
+        "Daniel Ekene",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-09",
+     "week": 4,
+     "kind": "test",
+     "label": "Weekly test"
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "days": [
+    {
+     "date": "2027-01-11",
+     "week": 5,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "APIs & Open Banking",
+       "faculty": [
+        "Leonard Emelieze",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-12",
+     "week": 5,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Windows and Linux Operations",
+       "course": "Infrastructure & Network Operations",
+       "faculty": [
+        "Munachi Umeh",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-13",
+     "week": 5,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Data Architecture",
+       "course": "Data & Analytics",
+       "faculty": [
+        "Daniel Idu",
+        "Counsel Ediomoabasi Udoaka"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-14",
+     "week": 5,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "",
+       "course": "Data Governance",
+       "faculty": [
+        "Daniel Idu",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "Competitive Analysis",
+       "course": "Product Management",
+       "faculty": [
+        "Seun Oni",
+        "Queensley Opara"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-15",
+     "week": null,
+     "kind": "break",
+     "label": "Election break"
+    },
+    {
+     "date": "2027-01-16",
+     "week": null,
+     "kind": "break",
+     "label": "Election break"
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "days": [
+    {
+     "date": "2027-01-18",
+     "week": 6,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": ".NET/Java Application Development",
+       "course": "Application Development",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Leonard Emelieze"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-19",
+     "week": 6,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Network Security",
+       "faculty": [
+        "Yinka Ajayi",
+        "Abe Samuel"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-20",
+     "week": 6,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "",
+       "course": "Identity & Access Management",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Munachi Umeh"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "",
+       "course": "Cloud & Data Security",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Munachi Umeh"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-21",
+     "week": 6,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Application Security",
+       "faculty": [
+        "Munachi Umeh",
+        "Daniel Ekene"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-22",
+     "week": 6,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "React",
+       "course": "Front-End Engineering",
+       "faculty": [
+        "Daniel Ekene",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-23",
+     "week": 6,
+     "kind": "test",
+     "label": "Weekly test"
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "days": [
+    {
+     "date": "2027-01-25",
+     "week": 7,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "Software / Application Management",
+       "course": "Application Support",
+       "faculty": [
+        "Miracle Alozie",
+        "Daniel Ekene"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "Fraud, AML & KYC Case Study",
+       "course": "Governance, Risk & Compliance",
+       "faculty": [
+        "Seun Oni",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-26",
+     "week": 7,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "SOC & Incident Response",
+       "faculty": [
+        "Yinka Ajayi",
+        "Munachi Umeh"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-27",
+     "week": 7,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Flutter",
+       "course": "Front-End Engineering",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Daniel Ekene"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-28",
+     "week": 7,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "CI/CD",
+       "course": "DevOps / SRE",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Aladejebi Gbenga"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-29",
+     "week": 7,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Site Reliability Engineering",
+       "course": "DevOps / SRE",
+       "faculty": [
+        "Leonard Emelieze",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-30",
+     "week": 7,
+     "kind": "test",
+     "label": "Weekly test"
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "days": [
+    {
+     "date": "2027-02-01",
+     "week": 8,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Statistics",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Toluwani Bankole"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-02",
+     "week": 8,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Vulnerability Management",
+       "faculty": [
+        "Abimbolu Olufemi",
+        "Munachi Umeh"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-03",
+     "week": 8,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Data Engineering & ETL Pipelines",
+       "course": "Data Engineering",
+       "faculty": [
+        "Daniel Idu",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-04",
+     "week": 8,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "AI & Machine Learning",
+       "faculty": [
+        "Counsel Ediomoabasi Udoaka",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-05",
+     "week": null,
+     "kind": "break",
+     "label": "Election break"
+    },
+    {
+     "date": "2027-02-06",
+     "week": null,
+     "kind": "break",
+     "label": "Election break"
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "days": [
+    {
+     "date": "2027-02-08",
+     "week": 9,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Advanced SQL",
+       "faculty": [
+        "Counsel Ediomoabasi Udoaka",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-09",
+     "week": 9,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Python for Data Analytics",
+       "faculty": [
+        "Counsel Ediomoabasi Udoaka",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-10",
+     "week": 9,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Business Analysis",
+       "faculty": [
+        "Daniel Idu",
+        "Counsel Ediomoabasi Udoaka"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-11",
+     "week": 9,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "UI/UX & Customer Experience",
+       "course": "UI/UX",
+       "faculty": [
+        "Rowland Emmanuel",
+        "Leonard Emelieze"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-12",
+     "week": 9,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "Product Visioning",
+       "course": "Product Management",
+       "faculty": [
+        "Olutiriko Blessing",
+        "Miracle Alozie"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "",
+       "course": "Automation",
+       "faculty": [
+        "Aladejebi Gbenga",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-13",
+     "week": 9,
+     "kind": "test",
+     "label": "Weekly test"
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "days": [
+    {
+     "date": "2027-02-15",
+     "week": 10,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Enterprise Architecture",
+       "faculty": [
+        "Daniel Idu",
+        "Counsel Ediomoabasi Udoaka"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-16",
+     "week": 10,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "Applied Lab and Generative AI Productivity",
+       "course": "AI & Machine Learning",
+       "faculty": [
+        "Counsel Ediomoabasi Udoaka",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "AI Inference Pipelines",
+       "course": "AI & Machine Learning",
+       "faculty": [
+        "Counsel Ediomoabasi Udoaka",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-17",
+     "week": 10,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "ITIL",
+       "course": "IT Service Management",
+       "faculty": [
+        "Seun Oni",
+        "Abe Samuel"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-18",
+     "week": 10,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Data Visualization & BI",
+       "faculty": [
+        "Daniel Idu",
+        "Ademitan Fajemirokun"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-19",
+     "week": 10,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "",
+       "course": "Digital Analytics",
+       "faculty": [
+        "Leonard Emelieze",
+        "Ibrahim Qomorudeen"
+       ],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-20",
+     "week": 10,
+     "kind": "test",
+     "label": "Weekly test"
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "days": [
+    {
+     "date": "2027-02-22",
+     "week": 11,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "Capstone Preparation",
+       "course": "Bank Practical Immersion, Hackathon, Final Assessment & Deployment",
+       "faculty": [],
+       "supervisor": "Olabode"
+      },
+      {
+       "slot": "PM",
+       "topic": "Bank Practical Immersion",
+       "course": "Bank Practical Immersion, Hackathon, Final Assessment & Deployment",
+       "faculty": [],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-23",
+     "week": 11,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Hackathon Build",
+       "course": "Bank Practical Immersion, Hackathon, Final Assessment & Deployment",
+       "faculty": [],
+       "supervisor": "Olabode"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-24",
+     "week": 11,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "AM",
+       "topic": "Hackathon Build, Presentation and Final Assessment",
+       "course": "Bank Practical Immersion, Hackathon, Final Assessment & Deployment",
+       "faculty": [],
+       "supervisor": ""
+      },
+      {
+       "slot": "PM",
+       "topic": "Final Assessment and Deployment",
+       "course": "Bank Practical Immersion, Hackathon, Final Assessment & Deployment",
+       "faculty": [],
+       "supervisor": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
