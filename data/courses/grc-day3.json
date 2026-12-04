@@ -2762,6 +2762,1319 @@
    ],
    "why": "Staff resistance: People don't like following strict rules.",
    "level": 1
+  },
+  {
+   "id": "grc3-u001",
+   "section": "A",
+   "q": "“Who decides?” belongs to which part of GRC?",
+   "answer": "Governance",
+   "wrong": [
+    "Finance",
+    "Audit",
+    "Marketing"
+   ],
+   "why": "Slide 3: Who decides? → Governance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u002",
+   "section": "A",
+   "q": "“Who is in charge of IT?” belongs to which part of GRC?",
+   "answer": "Governance",
+   "wrong": [
+    "Finance",
+    "Audit",
+    "Risk"
+   ],
+   "why": "Slide 3: Who is in charge of IT? → Governance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u003",
+   "section": "A",
+   "q": "“What are the rules?” belongs to which part of GRC?",
+   "answer": "Governance",
+   "wrong": [
+    "Audit",
+    "Marketing",
+    "Compliance"
+   ],
+   "why": "Slide 3: What are the rules? → Governance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u004",
+   "section": "A",
+   "q": "“How do we know IT is helping the business?” belongs to which part of GRC?",
+   "answer": "Governance",
+   "wrong": [
+    "Compliance",
+    "Risk",
+    "Marketing"
+   ],
+   "why": "Slide 3: How do we know IT is helping the business? → Governance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u005",
+   "section": "A",
+   "q": "“Leadership, decisions and accountability for technology” belongs to which part of GRC?",
+   "answer": "Governance",
+   "wrong": [
+    "Finance",
+    "Compliance",
+    "Risk"
+   ],
+   "why": "Slide 3: Leadership, decisions and accountability for technology → Governance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u006",
+   "section": "A",
+   "q": "“What can go wrong?” belongs to which part of GRC?",
+   "answer": "Risk",
+   "wrong": [
+    "Marketing",
+    "Finance",
+    "Audit"
+   ],
+   "why": "Slide 3: What can go wrong? → Risk.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u007",
+   "section": "A",
+   "q": "“How bad will it be?” belongs to which part of GRC?",
+   "answer": "Risk",
+   "wrong": [
+    "Audit",
+    "Finance",
+    "Compliance"
+   ],
+   "why": "Slide 3: How bad will it be? → Risk.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u008",
+   "section": "A",
+   "q": "“What will we do to prevent it?” belongs to which part of GRC?",
+   "answer": "Risk",
+   "wrong": [
+    "Governance",
+    "Audit",
+    "Finance"
+   ],
+   "why": "Slide 3: What will we do to prevent it? → Risk.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u009",
+   "section": "A",
+   "q": "“Identifying, assessing and reducing threats to technology” belongs to which part of GRC?",
+   "answer": "Risk",
+   "wrong": [
+    "Marketing",
+    "Audit",
+    "Governance"
+   ],
+   "why": "Slide 3: Identifying, assessing and reducing threats to technology → Risk.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u010",
+   "section": "A",
+   "q": "“Are we following the rules?” belongs to which part of GRC?",
+   "answer": "Compliance",
+   "wrong": [
+    "Finance",
+    "Marketing",
+    "Audit"
+   ],
+   "why": "Slide 3: Are we following the rules? → Compliance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u011",
+   "section": "A",
+   "q": "“Are we obeying the law?” belongs to which part of GRC?",
+   "answer": "Compliance",
+   "wrong": [
+    "Marketing",
+    "Governance",
+    "Audit"
+   ],
+   "why": "Slide 3: Are we obeying the law? → Compliance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u012",
+   "section": "A",
+   "q": "“Are we following industry standards?” belongs to which part of GRC?",
+   "answer": "Compliance",
+   "wrong": [
+    "Risk",
+    "Audit",
+    "Marketing"
+   ],
+   "why": "Slide 3: Are we following industry standards? → Compliance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u013",
+   "section": "A",
+   "q": "“Following laws, regulations and internal policies” belongs to which part of GRC?",
+   "answer": "Compliance",
+   "wrong": [
+    "Risk",
+    "Finance",
+    "Audit"
+   ],
+   "why": "Slide 3: Following laws, regulations and internal policies → Compliance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u014",
+   "section": "A",
+   "q": "Slide 1 says Tech GRC is:",
+   "answer": "The control system for technology",
+   "wrong": [
+    "A programming language",
+    "A brand of server",
+    "A type of malware"
+   ],
+   "why": "Slide 1.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u015",
+   "section": "A",
+   "q": "How many parts of GRC work together?",
+   "answer": "3",
+   "wrong": [
+    "2",
+    "5",
+    "7"
+   ],
+   "why": "Slide 2.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u016",
+   "section": "A",
+   "q": "Slide 11 sums up GRC as technology that is well-managed, well-protected and:",
+   "answer": "Lawful",
+   "wrong": [
+    "Cheap",
+    "Fast",
+    "Popular"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u017",
+   "section": "A",
+   "q": "In the slide 11 summary, “well-protected” refers to:",
+   "answer": "Risk",
+   "wrong": [
+    "Governance",
+    "Compliance",
+    "Marketing"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u018",
+   "section": "A",
+   "q": "In the slide 11 summary, “well-managed” refers to:",
+   "answer": "Governance",
+   "wrong": [
+    "Risk",
+    "Compliance",
+    "Finance"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u019",
+   "section": "A",
+   "q": "In the slide 11 summary, “lawful” refers to:",
+   "answer": "Compliance",
+   "wrong": [
+    "Governance",
+    "Risk",
+    "Operations"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u020",
+   "section": "B",
+   "q": "On slide 3, “Does the company buy new software because it is needed, or just because it is trendy?” is an example of which governance element?",
+   "answer": "IT Strategy",
+   "wrong": [
+    "Roles",
+    "Oversight",
+    "Policies"
+   ],
+   "why": "Slide 3: Does the company buy new software because it is needed, or just because it is trendy? → IT Strategy.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u021",
+   "section": "B",
+   "q": "On slide 3, “Password policy, acceptable use policy, data backup policy” is an example of which governance element?",
+   "answer": "Policies",
+   "wrong": [
+    "Roles",
+    "Oversight",
+    "IT Strategy"
+   ],
+   "why": "Slide 3: Password policy, acceptable use policy, data backup policy → Policies.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u022",
+   "section": "B",
+   "q": "Without governance, slide 3 says:",
+   "answer": "Everyone does what they want with technology",
+   "wrong": [
+    "Risk disappears",
+    "Laws are followed",
+    "IT costs fall to zero"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u023",
+   "section": "B",
+   "q": "A password policy is an example of governance:",
+   "answer": "Policies",
+   "wrong": [
+    "Oversight",
+    "IT Strategy",
+    "Roles"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u024",
+   "section": "B",
+   "q": "A board checks that IT money is not wasted. Which part of GRC is this?",
+   "answer": "Governance (oversight)",
+   "wrong": [
+    "Risk",
+    "Compliance",
+    "Forensics"
+   ],
+   "why": "Slide 3.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u025",
+   "section": "B",
+   "q": "A firm buys software only because it is trendy. Which governance element is weak?",
+   "answer": "IT Strategy",
+   "wrong": [
+    "Roles",
+    "Oversight",
+    "Policies"
+   ],
+   "why": "Slide 3.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u026",
+   "section": "C",
+   "q": "Which example matches **Cybersecurity risk**?",
+   "answer": "Hacker steals customer data",
+   "wrong": [
+    "A vendor you use gets hacked",
+    "Staff loses a laptop with private data",
+    "You are fined for breaking data law"
+   ],
+   "why": "Slide 4: Cybersecurity risk: Hacker steals customer data",
+   "level": 1
+  },
+  {
+   "id": "grc3-u027",
+   "section": "C",
+   "q": "“Hacker steals customer data” is which type of technology risk?",
+   "answer": "Cybersecurity risk",
+   "wrong": [
+    "Data risk",
+    "Third-party risk",
+    "Operational risk"
+   ],
+   "why": "Slide 4: Cybersecurity risk: Hacker steals customer data",
+   "level": 2
+  },
+  {
+   "id": "grc3-u028",
+   "section": "C",
+   "q": "Which example matches **Operational risk**?",
+   "answer": "Server crashes, business stops",
+   "wrong": [
+    "Staff loses a laptop with private data",
+    "A vendor you use gets hacked",
+    "Hacker steals customer data"
+   ],
+   "why": "Slide 4: Operational risk: Server crashes, business stops",
+   "level": 1
+  },
+  {
+   "id": "grc3-u029",
+   "section": "C",
+   "q": "“Server crashes, business stops” is which type of technology risk?",
+   "answer": "Operational risk",
+   "wrong": [
+    "Data risk",
+    "Third-party risk",
+    "Compliance risk"
+   ],
+   "why": "Slide 4: Operational risk: Server crashes, business stops",
+   "level": 2
+  },
+  {
+   "id": "grc3-u030",
+   "section": "C",
+   "q": "Which example matches **Data risk**?",
+   "answer": "Staff loses a laptop with private data",
+   "wrong": [
+    "Hacker steals customer data",
+    "A vendor you use gets hacked",
+    "Server crashes, business stops"
+   ],
+   "why": "Slide 4: Data risk: Staff loses a laptop with private data",
+   "level": 1
+  },
+  {
+   "id": "grc3-u031",
+   "section": "C",
+   "q": "“Staff loses a laptop with private data” is which type of technology risk?",
+   "answer": "Data risk",
+   "wrong": [
+    "Operational risk",
+    "Compliance risk",
+    "Third-party risk"
+   ],
+   "why": "Slide 4: Data risk: Staff loses a laptop with private data",
+   "level": 2
+  },
+  {
+   "id": "grc3-u032",
+   "section": "C",
+   "q": "“A vendor you use gets hacked” is which type of technology risk?",
+   "answer": "Third-party risk",
+   "wrong": [
+    "Cybersecurity risk",
+    "Compliance risk",
+    "Data risk"
+   ],
+   "why": "Slide 4: Third-party risk: A vendor you use gets hacked",
+   "level": 2
+  },
+  {
+   "id": "grc3-u033",
+   "section": "C",
+   "q": "“You are fined for breaking data law” is which type of technology risk?",
+   "answer": "Compliance risk",
+   "wrong": [
+    "Third-party risk",
+    "Cybersecurity risk",
+    "Operational risk"
+   ],
+   "why": "Slide 4: Compliance risk: You are fined for breaking data law",
+   "level": 2
+  },
+  {
+   "id": "grc3-u034",
+   "section": "C",
+   "q": "In the risk process, which step comes first?",
+   "answer": "Identify",
+   "wrong": [
+    "Assess",
+    "Treat",
+    "Monitor"
+   ],
+   "why": "Slide 4: Identify → Assess → Treat → Monitor.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u035",
+   "section": "C",
+   "q": "In the risk process, which step comes last?",
+   "answer": "Monitor",
+   "wrong": [
+    "Identify",
+    "Treat",
+    "Assess"
+   ],
+   "why": "Slide 4: Identify → Assess → Treat → Monitor.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u036",
+   "section": "C",
+   "q": "Which risk step matches this: “List all risks”?",
+   "answer": "Identify",
+   "wrong": [
+    "Monitor",
+    "Assess",
+    "Treat"
+   ],
+   "why": "Slide 4: Identify: List all risks",
+   "level": 2
+  },
+  {
+   "id": "grc3-u037",
+   "section": "C",
+   "q": "What happens in the **Assess** step?",
+   "answer": "How likely? How serious? High, Medium, Low",
+   "wrong": [
+    "Avoid it, reduce it, transfer it, or accept it",
+    "Keep checking if new risks appear",
+    "List all risks"
+   ],
+   "why": "Slide 4: Assess: How likely? How serious? High, Medium, Low",
+   "level": 1
+  },
+  {
+   "id": "grc3-u038",
+   "section": "C",
+   "q": "Which risk step matches this: “How likely? How serious? High, Medium, Low”?",
+   "answer": "Assess",
+   "wrong": [
+    "Identify",
+    "Treat",
+    "Monitor"
+   ],
+   "why": "Slide 4: Assess: How likely? How serious? High, Medium, Low",
+   "level": 2
+  },
+  {
+   "id": "grc3-u039",
+   "section": "C",
+   "q": "What happens in the **Treat** step?",
+   "answer": "Avoid it, reduce it, transfer it, or accept it",
+   "wrong": [
+    "Keep checking if new risks appear",
+    "List all risks",
+    "How likely? How serious? High, Medium, Low"
+   ],
+   "why": "Slide 4: Treat: Avoid it, reduce it, transfer it, or accept it",
+   "level": 1
+  },
+  {
+   "id": "grc3-u040",
+   "section": "C",
+   "q": "Which risk step matches this: “Avoid it, reduce it, transfer it, or accept it”?",
+   "answer": "Treat",
+   "wrong": [
+    "Assess",
+    "Identify",
+    "Monitor"
+   ],
+   "why": "Slide 4: Treat: Avoid it, reduce it, transfer it, or accept it",
+   "level": 2
+  },
+  {
+   "id": "grc3-u041",
+   "section": "C",
+   "q": "Which risk step matches this: “Keep checking if new risks appear”?",
+   "answer": "Monitor",
+   "wrong": [
+    "Identify",
+    "Treat",
+    "Assess"
+   ],
+   "why": "Slide 4: Monitor: Keep checking if new risks appear",
+   "level": 2
+  },
+  {
+   "id": "grc3-u042",
+   "section": "C",
+   "q": "Buying insurance is which risk treatment?",
+   "answer": "Transfer",
+   "wrong": [
+    "Avoid",
+    "Reduce",
+    "Accept"
+   ],
+   "why": "Slide 4.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u043",
+   "section": "C",
+   "q": "How many risk treatments does slide 4 list?",
+   "answer": "4",
+   "wrong": [
+    "2",
+    "3",
+    "6"
+   ],
+   "why": "Slide 4: avoid, reduce, transfer, accept.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u044",
+   "section": "C",
+   "q": "Which scale does slide 4 use in the Assess step?",
+   "answer": "High, Medium, Low",
+   "wrong": [
+    "1 to 1,000",
+    "Red only",
+    "A to Z"
+   ],
+   "why": "Slide 4.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u045",
+   "section": "C",
+   "q": "A bank trains staff and installs email filters against phishing. Which treatment is this?",
+   "answer": "Reduce",
+   "wrong": [
+    "Avoid",
+    "Transfer",
+    "Accept"
+   ],
+   "why": "Slide 4.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u046",
+   "section": "C",
+   "q": "Why does the bank in slide 4 act on phishing?",
+   "answer": "It knows phishing is a high risk",
+   "wrong": [
+    "It is required to ignore it",
+    "Phishing is low risk",
+    "It wants to transfer it"
+   ],
+   "why": "Slide 4.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u047",
+   "section": "C",
+   "q": "A cloud supplier the bank uses is breached. Which risk type?",
+   "answer": "Third-party risk",
+   "wrong": [
+    "Data risk",
+    "Operational risk",
+    "Compliance risk"
+   ],
+   "why": "Slide 4.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u048",
+   "section": "C",
+   "q": "The core server crashes and branches stop serving customers. Which risk type?",
+   "answer": "Operational risk",
+   "wrong": [
+    "Third-party risk",
+    "Data risk",
+    "Compliance risk"
+   ],
+   "why": "Slide 4.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u049",
+   "section": "C",
+   "q": "Which risk step keeps checking for new risks?",
+   "answer": "Monitor",
+   "wrong": [
+    "Identify",
+    "Assess",
+    "Treat"
+   ],
+   "why": "Slide 4.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u050",
+   "section": "C",
+   "q": "Which question belongs to the Assess step?",
+   "answer": "How likely? How serious?",
+   "wrong": [
+    "Who is in charge of IT?",
+    "Are we obeying the law?",
+    "List all risks"
+   ],
+   "why": "Slide 4.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u051",
+   "section": "D",
+   "q": "Which rule or body matches this: “You must protect personal data and get consent before collecting it”?",
+   "answer": "NDPA 2023",
+   "wrong": [
+    "ISO 27001",
+    "NDPC",
+    "PCI DSS"
+   ],
+   "why": "Slide 5: NDPA 2023: You must protect personal data and get consent before collecting it",
+   "level": 2
+  },
+  {
+   "id": "grc3-u052",
+   "section": "D",
+   "q": "Which rule or body matches this: “The regulator that can fine you”?",
+   "answer": "NDPC",
+   "wrong": [
+    "NDPA 2023",
+    "ISO 27001",
+    "PCI DSS"
+   ],
+   "why": "Slide 5: NDPC: The regulator that can fine you",
+   "level": 2
+  },
+  {
+   "id": "grc3-u053",
+   "section": "D",
+   "q": "Which rule or body matches this: “Banks must have cybersecurity frameworks”?",
+   "answer": "CBN Guidelines",
+   "wrong": [
+    "NDPA 2023",
+    "ISO 27001",
+    "PCI DSS"
+   ],
+   "why": "Slide 5: CBN Guidelines: Banks must have cybersecurity frameworks",
+   "level": 2
+  },
+  {
+   "id": "grc3-u054",
+   "section": "D",
+   "q": "Which rule or body matches this: “International standard for information security”?",
+   "answer": "ISO 27001",
+   "wrong": [
+    "CBN Guidelines",
+    "NDPC",
+    "NDPA 2023"
+   ],
+   "why": "Slide 5: ISO 27001: International standard for information security",
+   "level": 2
+  },
+  {
+   "id": "grc3-u055",
+   "section": "D",
+   "q": "Which rule or body matches this: “Standard for companies that handle card payments”?",
+   "answer": "PCI DSS",
+   "wrong": [
+    "NDPC",
+    "ISO 27001",
+    "CBN Guidelines"
+   ],
+   "why": "Slide 5: PCI DSS: Standard for companies that handle card payments",
+   "level": 2
+  },
+  {
+   "id": "grc3-u056",
+   "section": "D",
+   "q": "What does NDPA stand for?",
+   "answer": "Nigeria Data Protection Act",
+   "wrong": [
+    "National Digital Payment Authority",
+    "New Data Privacy Agreement",
+    "Nigeria Device Protection Act"
+   ],
+   "why": "Slide 5.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u057",
+   "section": "D",
+   "q": "What does NDPC stand for?",
+   "answer": "Nigeria Data Protection Commission",
+   "wrong": [
+    "National Data Processing Centre",
+    "New Digital Policy Council",
+    "Nigeria Debt Payment Commission"
+   ],
+   "why": "Slide 5.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u058",
+   "section": "D",
+   "q": "In which year was the NDPA passed, per slide 5?",
+   "answer": "2023",
+   "wrong": [
+    "2013",
+    "2018",
+    "2025"
+   ],
+   "why": "Slide 5.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u059",
+   "section": "D",
+   "q": "A company collects customer data without consent and leaks it. What has it failed?",
+   "answer": "Compliance",
+   "wrong": [
+    "Governance only",
+    "Nothing",
+    "Marketing"
+   ],
+   "why": "Slide 5.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u060",
+   "section": "D",
+   "q": "What two consequences does slide 5 give for failed compliance?",
+   "answer": "It can be fined and lose trust",
+   "wrong": [
+    "It gets a tax refund",
+    "It wins awards",
+    "Nothing happens"
+   ],
+   "why": "Slide 5.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u061",
+   "section": "D",
+   "q": "A fintech handles card payments. Which standard applies most directly?",
+   "answer": "PCI DSS",
+   "wrong": [
+    "COBIT",
+    "ITIL",
+    "NDPC"
+   ],
+   "why": "Slide 5.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u062",
+   "section": "D",
+   "q": "Which body can fine you under Nigerian data law?",
+   "answer": "NDPC",
+   "wrong": [
+    "ISO",
+    "PCI",
+    "ITIL"
+   ],
+   "why": "Slide 5.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u063",
+   "section": "E",
+   "q": "Slide 6: “Good plans, but no one checks risks”. Which situation is this?",
+   "answer": "Only Governance",
+   "wrong": [
+    "All 3 (GRC)",
+    "Only Compliance",
+    "Only Risk"
+   ],
+   "why": "Slide 6: Good plans, but no one checks risks → Only Governance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u064",
+   "section": "E",
+   "q": "Slide 6: “You know the dangers, but no one makes decisions”. Which situation is this?",
+   "answer": "Only Risk",
+   "wrong": [
+    "Only Compliance",
+    "Only Governance",
+    "All 3 (GRC)"
+   ],
+   "why": "Slide 6: You know the dangers, but no one makes decisions → Only Risk.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u065",
+   "section": "E",
+   "q": "Slide 6: “You follow rules, but you may still be unsafe”. Which situation is this?",
+   "answer": "Only Compliance",
+   "wrong": [
+    "All 3 (GRC)",
+    "Only Risk",
+    "Only Governance"
+   ],
+   "why": "Slide 6: You follow rules, but you may still be unsafe → Only Compliance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u066",
+   "section": "E",
+   "q": "Slide 6: “You decide well, protect yourself, and obey the law”. Which situation is this?",
+   "answer": "All 3 (GRC)",
+   "wrong": [
+    "Only Governance",
+    "Only Compliance",
+    "Only Risk"
+   ],
+   "why": "Slide 6: You decide well, protect yourself, and obey the law → All 3 (GRC).",
+   "level": 2
+  },
+  {
+   "id": "grc3-u067",
+   "section": "E",
+   "q": "In the Lagos hospital example, “Hospital board creates a policy: only doctors can access patient records” is which part?",
+   "answer": "Governance",
+   "wrong": [
+    "Risk",
+    "Audit",
+    "Marketing"
+   ],
+   "why": "Slide 6: Hospital board creates a policy: only doctors can access patient records → Governance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u068",
+   "section": "E",
+   "q": "In the Lagos hospital example, “IT team finds nurses share passwords and rates it HIGH risk” is which part?",
+   "answer": "Risk",
+   "wrong": [
+    "Compliance",
+    "Audit",
+    "Finance"
+   ],
+   "why": "Slide 6: IT team finds nurses share passwords and rates it HIGH risk → Risk.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u069",
+   "section": "E",
+   "q": "In the Lagos hospital example, “They install access control and audit logs to prove NDPA compliance” is which part?",
+   "answer": "Compliance",
+   "wrong": [
+    "Marketing",
+    "Risk",
+    "Finance"
+   ],
+   "why": "Slide 6: They install access control and audit logs to prove NDPA compliance → Compliance.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u070",
+   "section": "E",
+   "q": "Which framework matches this: “IT governance, from ISACA; aligns IT with business goals”?",
+   "answer": "COBIT",
+   "wrong": [
+    "ITIL",
+    "NIST Cybersecurity Framework",
+    "ISO 27001"
+   ],
+   "why": "Slide 7: COBIT: IT governance, from ISACA; aligns IT with business goals",
+   "level": 2
+  },
+  {
+   "id": "grc3-u071",
+   "section": "E",
+   "q": "Which framework matches this: “Information security management”?",
+   "answer": "ISO 27001",
+   "wrong": [
+    "ITIL",
+    "COBIT",
+    "NIST Cybersecurity Framework"
+   ],
+   "why": "Slide 7: ISO 27001: Information security management",
+   "level": 2
+  },
+  {
+   "id": "grc3-u072",
+   "section": "E",
+   "q": "Which framework matches this: “Identifying and managing cyber risks, from the USA”?",
+   "answer": "NIST Cybersecurity Framework",
+   "wrong": [
+    "COBIT",
+    "ITIL",
+    "ISO 27001"
+   ],
+   "why": "Slide 7: NIST Cybersecurity Framework: Identifying and managing cyber risks, from the USA",
+   "level": 2
+  },
+  {
+   "id": "grc3-u073",
+   "section": "E",
+   "q": "Which framework matches this: “IT service management”?",
+   "answer": "ITIL",
+   "wrong": [
+    "NIST Cybersecurity Framework",
+    "ISO 27001",
+    "COBIT"
+   ],
+   "why": "Slide 7: ITIL: IT service management",
+   "level": 2
+  },
+  {
+   "id": "grc3-u074",
+   "section": "E",
+   "q": "Which organisation produces COBIT?",
+   "answer": "ISACA",
+   "wrong": [
+    "NIST",
+    "NDPC",
+    "CBN"
+   ],
+   "why": "Slide 7.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u075",
+   "section": "E",
+   "q": "Which framework comes from the USA?",
+   "answer": "NIST Cybersecurity Framework",
+   "wrong": [
+    "COBIT",
+    "ITIL",
+    "NDPA"
+   ],
+   "why": "Slide 7.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u076",
+   "section": "E",
+   "q": "Do companies need to use all the frameworks?",
+   "answer": "No, they pick one that fits their size",
+   "wrong": [
+    "Yes, all of them",
+    "Only COBIT is allowed",
+    "Only ITIL is allowed"
+   ],
+   "why": "Slide 7.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u077",
+   "section": "E",
+   "q": "A firm wants to align IT with business goals. Which framework fits?",
+   "answer": "COBIT",
+   "wrong": [
+    "ITIL",
+    "PCI DSS",
+    "NDPA"
+   ],
+   "why": "Slide 7.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u078",
+   "section": "E",
+   "q": "A firm wants to improve IT service management. Which framework fits?",
+   "answer": "ITIL",
+   "wrong": [
+    "COBIT",
+    "ISO 27001",
+    "NIST CSF"
+   ],
+   "why": "Slide 7.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u079",
+   "section": "E",
+   "q": "In the hospital, what gives proof of compliance?",
+   "answer": "Access control and audit logs",
+   "wrong": [
+    "A new logo",
+    "More nurses",
+    "A bigger server"
+   ],
+   "why": "Slide 6.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u080",
+   "section": "F",
+   "q": "Which benefit matches this: “Stops hackers and insider leaks”?",
+   "answer": "Prevents data breaches",
+   "wrong": [
+    "Supports digital forensics",
+    "Saves money",
+    "Helps decision making"
+   ],
+   "why": "Slide 8: Prevents data breaches: Stops hackers and insider leaks",
+   "level": 2
+  },
+  {
+   "id": "grc3-u081",
+   "section": "F",
+   "q": "Which benefit matches this: “Cheaper to prevent a breach than to pay a fine and lose customers”?",
+   "answer": "Saves money",
+   "wrong": [
+    "Prevents data breaches",
+    "Helps decision making",
+    "Builds trust"
+   ],
+   "why": "Slide 8: Saves money: Cheaper to prevent a breach than to pay a fine and lose customers",
+   "level": 2
+  },
+  {
+   "id": "grc3-u082",
+   "section": "F",
+   "q": "Which benefit matches this: “Customers trust companies that protect their data”?",
+   "answer": "Builds trust",
+   "wrong": [
+    "Prevents data breaches",
+    "Supports digital forensics",
+    "Keeps you legal"
+   ],
+   "why": "Slide 8: Builds trust: Customers trust companies that protect their data",
+   "level": 2
+  },
+  {
+   "id": "grc3-u083",
+   "section": "F",
+   "q": "Which benefit matches this: “Leaders know where to invest IT money”?",
+   "answer": "Helps decision making",
+   "wrong": [
+    "Prevents data breaches",
+    "Builds trust",
+    "Saves money"
+   ],
+   "why": "Slide 8: Helps decision making: Leaders know where to invest IT money",
+   "level": 2
+  },
+  {
+   "id": "grc3-u084",
+   "section": "F",
+   "q": "Which benefit matches this: “Avoids fines from NDPC, CBN, etc.”?",
+   "answer": "Keeps you legal",
+   "wrong": [
+    "Saves money",
+    "Prevents data breaches",
+    "Supports digital forensics"
+   ],
+   "why": "Slide 8: Keeps you legal: Avoids fines from NDPC, CBN, etc.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u085",
+   "section": "F",
+   "q": "Which benefit matches this: “Logs and evidence are available for investigation”?",
+   "answer": "Supports digital forensics",
+   "wrong": [
+    "Prevents data breaches",
+    "Keeps you legal",
+    "Saves money"
+   ],
+   "why": "Slide 8: Supports digital forensics: Logs and evidence are available for investigation",
+   "level": 2
+  },
+  {
+   "id": "grc3-u086",
+   "section": "F",
+   "q": "How many reasons does slide 8 give for why Tech GRC is important?",
+   "answer": "6",
+   "wrong": [
+    "2",
+    "4",
+    "10"
+   ],
+   "why": "Slide 8.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u087",
+   "section": "F",
+   "q": "Which is NOT a GRC role on slide 9?",
+   "answer": "Graphic Designer",
+   "wrong": [
+    "IT Auditor",
+    "Compliance Officer",
+    "Information Security Officer"
+   ],
+   "why": "Slide 9.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u088",
+   "section": "F",
+   "q": "Which challenge says many Nigerian companies misunderstand GRC?",
+   "answer": "They see it as just paperwork, not protection",
+   "wrong": [
+    "It is too cheap",
+    "There are too many experts",
+    "Laws change too fast"
+   ],
+   "why": "Slide 10.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u089",
+   "section": "F",
+   "q": "Which challenge is about the pace of change?",
+   "answer": "Technology changes faster than laws",
+   "wrong": [
+    "High cost of tools",
+    "Staff resistance",
+    "Lack of skills"
+   ],
+   "why": "Slide 10.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u090",
+   "section": "F",
+   "q": "How many challenges does slide 10 list?",
+   "answer": "5",
+   "wrong": [
+    "2",
+    "3",
+    "8"
+   ],
+   "why": "Slide 10.",
+   "level": 1
+  },
+  {
+   "id": "grc3-u091",
+   "section": "F",
+   "q": "An incident happens and investigators need logs. Which GRC benefit helps?",
+   "answer": "Supports digital forensics",
+   "wrong": [
+    "Builds trust",
+    "Saves money",
+    "Helps decision making"
+   ],
+   "why": "Slide 8.",
+   "level": 3
+  },
+  {
+   "id": "grc3-u092",
+   "section": "F",
+   "q": "On slides 9 and 10, “GRC Analyst” is listed as a:",
+   "answer": "Career",
+   "wrong": [
+    "Framework",
+    "Regulator",
+    "Challenge"
+   ],
+   "why": "Slide 9: GRC Analyst → Career.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u093",
+   "section": "F",
+   "q": "On slides 9 and 10, “IT Auditor” is listed as a:",
+   "answer": "Career",
+   "wrong": [
+    "Regulator",
+    "Risk type",
+    "Challenge"
+   ],
+   "why": "Slide 9: IT Auditor → Career.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u094",
+   "section": "F",
+   "q": "On slides 9 and 10, “Compliance Officer” is listed as a:",
+   "answer": "Career",
+   "wrong": [
+    "Regulator",
+    "Challenge",
+    "Framework"
+   ],
+   "why": "Slide 9: Compliance Officer → Career.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u095",
+   "section": "F",
+   "q": "On slides 9 and 10, “Risk Manager” is listed as a:",
+   "answer": "Career",
+   "wrong": [
+    "Risk type",
+    "Challenge",
+    "Framework"
+   ],
+   "why": "Slide 9: Risk Manager → Career.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u096",
+   "section": "F",
+   "q": "On slides 9 and 10, “Information Security Officer” is listed as a:",
+   "answer": "Career",
+   "wrong": [
+    "Risk type",
+    "Regulator",
+    "Challenge"
+   ],
+   "why": "Slide 9: Information Security Officer → Career.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u097",
+   "section": "F",
+   "q": "On slides 9 and 10, “Data Protection Officer” is listed as a:",
+   "answer": "Career",
+   "wrong": [
+    "Framework",
+    "Challenge",
+    "Risk type"
+   ],
+   "why": "Slide 9: Data Protection Officer → Career.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u098",
+   "section": "F",
+   "q": "On slides 9 and 10, “Lack of skilled GRC professionals” is listed as a:",
+   "answer": "Challenge",
+   "wrong": [
+    "Career",
+    "Risk type",
+    "Framework"
+   ],
+   "why": "Slide 9: Lack of skilled GRC professionals → Challenge.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u099",
+   "section": "F",
+   "q": "On slides 9 and 10, “High cost of tools” is listed as a:",
+   "answer": "Challenge",
+   "wrong": [
+    "Regulator",
+    "Framework",
+    "Risk type"
+   ],
+   "why": "Slide 9: High cost of tools → Challenge.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u100",
+   "section": "F",
+   "q": "On slides 9 and 10, “Staff resistance” is listed as a:",
+   "answer": "Challenge",
+   "wrong": [
+    "Regulator",
+    "Career",
+    "Risk type"
+   ],
+   "why": "Slide 9: Staff resistance → Challenge.",
+   "level": 2
+  },
+  {
+   "id": "grc3-u101",
+   "section": "F",
+   "q": "On slides 9 and 10, “Technology changes faster than laws” is listed as a:",
+   "answer": "Challenge",
+   "wrong": [
+    "Framework",
+    "Regulator",
+    "Career"
+   ],
+   "why": "Slide 9: Technology changes faster than laws → Challenge.",
+   "level": 2
   }
  ],
  "keypoints": [

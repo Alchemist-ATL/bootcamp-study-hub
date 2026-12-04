@@ -5368,6 +5368,5778 @@
    ],
    "why": "CAPM is designed for little or no experience. PMP needs documented experience.",
    "level": 3
+  },
+  {
+   "id": "pm2-u001",
+   "section": "A",
+   "q": "Which best describes **Project**?",
+   "answer": "A temporary, organized effort undertaken to create a specific and unique result",
+   "wrong": [
+    "A formal document that officially authorizes the project and gives the PM authority to use organizational resources",
+    "The framework of rules, roles, responsibilities, processes and decision-making structures used to direct, control and oversee a project",
+    "Ongoing, repetitive activities an organization performs to keep the business running"
+   ],
+   "why": "Slide 6: Project: A temporary, organized effort undertaken to create a specific and unique result",
+   "level": 1
+  },
+  {
+   "id": "pm2-u002",
+   "section": "A",
+   "q": "Which term matches this: “A temporary, organized effort undertaken to create a specific and unique result”?",
+   "answer": "Project",
+   "wrong": [
+    "Operations",
+    "Project charter",
+    "Project governance"
+   ],
+   "why": "Slide 6: Project: A temporary, organized effort undertaken to create a specific and unique result",
+   "level": 2
+  },
+  {
+   "id": "pm2-u003",
+   "section": "A",
+   "q": "Which best describes **Operations**?",
+   "answer": "Ongoing, repetitive activities an organization performs to keep the business running",
+   "wrong": [
+    "The framework of rules, roles, responsibilities, processes and decision-making structures used to direct, control and oversee a project",
+    "A formal document that officially authorizes the project and gives the PM authority to use organizational resources",
+    "A temporary, organized effort undertaken to create a specific and unique result"
+   ],
+   "why": "Slide 6: Operations: Ongoing, repetitive activities an organization performs to keep the business running",
+   "level": 1
+  },
+  {
+   "id": "pm2-u004",
+   "section": "A",
+   "q": "Which term matches this: “Ongoing, repetitive activities an organization performs to keep the business running”?",
+   "answer": "Operations",
+   "wrong": [
+    "Project governance",
+    "Project charter",
+    "Project"
+   ],
+   "why": "Slide 6: Operations: Ongoing, repetitive activities an organization performs to keep the business running",
+   "level": 2
+  },
+  {
+   "id": "pm2-u005",
+   "section": "A",
+   "q": "Which best describes **Project governance**?",
+   "answer": "The framework of rules, roles, responsibilities, processes and decision-making structures used to direct, control and oversee a project",
+   "wrong": [
+    "A temporary, organized effort undertaken to create a specific and unique result",
+    "Ongoing, repetitive activities an organization performs to keep the business running",
+    "A formal document that officially authorizes the project and gives the PM authority to use organizational resources"
+   ],
+   "why": "Slide 6: Project governance: The framework of rules, roles, responsibilities, processes and decision-making structures used to direct, control and oversee a project",
+   "level": 1
+  },
+  {
+   "id": "pm2-u006",
+   "section": "A",
+   "q": "Which term matches this: “The framework of rules, roles, responsibilities, processes and decision-making structures used to direct, control and oversee a project”?",
+   "answer": "Project governance",
+   "wrong": [
+    "Project",
+    "Project charter",
+    "Operations"
+   ],
+   "why": "Slide 6: Project governance: The framework of rules, roles, responsibilities, processes and decision-making structures used to direct, control and oversee a project",
+   "level": 2
+  },
+  {
+   "id": "pm2-u007",
+   "section": "A",
+   "q": "Which best describes **Project charter**?",
+   "answer": "A formal document that officially authorizes the project and gives the PM authority to use organizational resources",
+   "wrong": [
+    "A temporary, organized effort undertaken to create a specific and unique result",
+    "The framework of rules, roles, responsibilities, processes and decision-making structures used to direct, control and oversee a project",
+    "Ongoing, repetitive activities an organization performs to keep the business running"
+   ],
+   "why": "Slide 6: Project charter: A formal document that officially authorizes the project and gives the PM authority to use organizational resources",
+   "level": 1
+  },
+  {
+   "id": "pm2-u008",
+   "section": "A",
+   "q": "Which term matches this: “A formal document that officially authorizes the project and gives the PM authority to use organizational resources”?",
+   "answer": "Project charter",
+   "wrong": [
+    "Operations",
+    "Project governance",
+    "Project"
+   ],
+   "why": "Slide 6: Project charter: A formal document that officially authorizes the project and gives the PM authority to use organizational resources",
+   "level": 2
+  },
+  {
+   "id": "pm2-u009",
+   "section": "A",
+   "q": "On slide 9, “Has a defined start and a defined end” describes which?",
+   "answer": "Project",
+   "wrong": [
+    "Neither",
+    "Both a project and an operation",
+    "A programme only"
+   ],
+   "why": "Slide 9: Has a defined start and a defined end → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u010",
+   "section": "A",
+   "q": "On slide 9, “Produces a unique output” describes which?",
+   "answer": "Project",
+   "wrong": [
+    "Neither",
+    "Both a project and an operation",
+    "Operation"
+   ],
+   "why": "Slide 9: Produces a unique output → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u011",
+   "section": "A",
+   "q": "On slide 9, “Funded from a capital or change budget” describes which?",
+   "answer": "Project",
+   "wrong": [
+    "A programme only",
+    "Operation",
+    "Neither"
+   ],
+   "why": "Slide 9: Funded from a capital or change budget → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u012",
+   "section": "A",
+   "q": "On slide 9, “Staffed by a team pulled together temporarily” describes which?",
+   "answer": "Project",
+   "wrong": [
+    "A programme only",
+    "Both a project and an operation",
+    "Neither"
+   ],
+   "why": "Slide 9: Staffed by a team pulled together temporarily → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u013",
+   "section": "A",
+   "q": "On slide 9, “Success measured against scope, time, cost and benefit” describes which?",
+   "answer": "Project",
+   "wrong": [
+    "Both a project and an operation",
+    "A programme only",
+    "Neither"
+   ],
+   "why": "Slide 9: Success measured against scope, time, cost and benefit → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u014",
+   "section": "A",
+   "q": "On slide 9, “Ongoing and repetitive with no planned end date” describes which?",
+   "answer": "Operation",
+   "wrong": [
+    "Both a project and an operation",
+    "Neither",
+    "Project"
+   ],
+   "why": "Slide 9: Ongoing and repetitive with no planned end date → Operation.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u015",
+   "section": "A",
+   "q": "On slide 9, “Produces the same output again and again” describes which?",
+   "answer": "Operation",
+   "wrong": [
+    "A programme only",
+    "Project",
+    "Both a project and an operation"
+   ],
+   "why": "Slide 9: Produces the same output again and again → Operation.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u016",
+   "section": "A",
+   "q": "On slide 9, “Funded from the operating budget” describes which?",
+   "answer": "Operation",
+   "wrong": [
+    "A programme only",
+    "Both a project and an operation",
+    "Project"
+   ],
+   "why": "Slide 9: Funded from the operating budget → Operation.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u017",
+   "section": "A",
+   "q": "On slide 9, “Staffed by a permanent team in a fixed structure” describes which?",
+   "answer": "Operation",
+   "wrong": [
+    "Project",
+    "A programme only",
+    "Both a project and an operation"
+   ],
+   "why": "Slide 9: Staffed by a permanent team in a fixed structure → Operation.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u018",
+   "section": "A",
+   "q": "On slide 9, “Success measured against service levels and efficiency” describes which?",
+   "answer": "Operation",
+   "wrong": [
+    "Both a project and an operation",
+    "A programme only",
+    "Project"
+   ],
+   "why": "Slide 9: Success measured against service levels and efficiency → Operation.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u019",
+   "section": "A",
+   "q": "Activity 1 card: “Migrating 2.1m customer records to a new core banking platform”. What is the revealed answer?",
+   "answer": "Project",
+   "wrong": [
+    "Depends",
+    "Both",
+    "Operation"
+   ],
+   "why": "Slide 17: Migrating 2.1m customer records to a new core banking platform → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u020",
+   "section": "A",
+   "q": "Activity 1 card: “Opening 25 new branches across three states this year”. What is the revealed answer?",
+   "answer": "Project",
+   "wrong": [
+    "Both",
+    "Operation",
+    "Depends"
+   ],
+   "why": "Slide 17: Opening 25 new branches across three states this year → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u021",
+   "section": "A",
+   "q": "Activity 1 card: “Building a chatbot for the customer contact centre”. What is the revealed answer?",
+   "answer": "Project",
+   "wrong": [
+    "Operation",
+    "Both",
+    "Depends"
+   ],
+   "why": "Slide 17: Building a chatbot for the customer contact centre → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u022",
+   "section": "A",
+   "q": "Activity 1 card: “Rebranding all signage after a merger”. What is the revealed answer?",
+   "answer": "Project",
+   "wrong": [
+    "Operation",
+    "Both",
+    "Depends"
+   ],
+   "why": "Slide 17: Rebranding all signage after a merger → Project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u023",
+   "section": "A",
+   "q": "Activity 1 card: “Daily reconciliation of NIBSS instant payment settlement”. What is the revealed answer?",
+   "answer": "Operation",
+   "wrong": [
+    "Depends",
+    "Project",
+    "Both"
+   ],
+   "why": "Slide 17: Daily reconciliation of NIBSS instant payment settlement → Operation.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u024",
+   "section": "A",
+   "q": "Activity 1 card: “Monthly production of the regulatory returns pack”. What is the revealed answer?",
+   "answer": "Operation",
+   "wrong": [
+    "Depends",
+    "Project",
+    "Both"
+   ],
+   "why": "Slide 17: Monthly production of the regulatory returns pack → Operation.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u025",
+   "section": "A",
+   "q": "Activity 1 card: “Processing loan applications at the branch counter”. What is the revealed answer?",
+   "answer": "Operation",
+   "wrong": [
+    "Depends",
+    "Project",
+    "Both"
+   ],
+   "why": "Slide 17: Processing loan applications at the branch counter → Operation.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u026",
+   "section": "A",
+   "q": "Activity 1 card: “The annual internal audit”. What is the revealed answer?",
+   "answer": "Both",
+   "wrong": [
+    "Operation",
+    "Project",
+    "Depends"
+   ],
+   "why": "Slide 17: The annual internal audit → Both.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u027",
+   "section": "A",
+   "q": "Activity 1 card: “Continuous improvement of the account opening journey”. What is the revealed answer?",
+   "answer": "Both",
+   "wrong": [
+    "Operation",
+    "Depends",
+    "Project"
+   ],
+   "why": "Slide 17: Continuous improvement of the account opening journey → Both.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u028",
+   "section": "A",
+   "q": "Activity 1 card: “Responding to a new central bank circular”. What is the revealed answer?",
+   "answer": "Depends",
+   "wrong": [
+    "Both",
+    "Project",
+    "Operation"
+   ],
+   "why": "Slide 17: Responding to a new central bank circular → Depends.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u029",
+   "section": "A",
+   "q": "Why is the annual internal audit a contested card in Activity 1?",
+   "answer": "It is repeated, but scoped and time-boxed each year",
+   "wrong": [
+    "It has no budget",
+    "It is run by a vendor",
+    "It never repeats"
+   ],
+   "why": "Slide 17: Both — repeated, but scoped and time-boxed each year.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u030",
+   "section": "A",
+   "q": "How does slide 17 treat a new central bank circular?",
+   "answer": "Assess as operation, implement as project",
+   "wrong": [
+    "Always a project",
+    "Always an operation",
+    "Ignore until the deadline"
+   ],
+   "why": "Slide 17: Depends — assess as operation, implement as project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u031",
+   "section": "A",
+   "q": "Continuous improvement of the account opening journey is described as:",
+   "answer": "A stream of small projects inside an operation",
+   "wrong": [
+    "One single large project",
+    "Pure routine operations",
+    "A regulatory return"
+   ],
+   "why": "Slide 17.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u032",
+   "section": "A",
+   "q": "Which is NOT on the slide 7 list of project characteristics?",
+   "answer": "Permanent team in a fixed structure",
+   "wrong": [
+    "Specific objective",
+    "Defined beginning and end",
+    "Unique output"
+   ],
+   "why": "Slide 7 lists: specific objective, defined beginning and end, unique output, resources, scope, constraints, planning and coordination.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u033",
+   "section": "A",
+   "q": "Roughly how much of the training day is hands-on team work?",
+   "answer": "About 50%",
+   "wrong": [
+    "About 10%",
+    "About 25%",
+    "About 90%"
+   ],
+   "why": "Slide 2: roughly 50% of the day is hands-on team work.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u034",
+   "section": "A",
+   "q": "Where do off-topic but good questions go during the class?",
+   "answer": "The Parking Lot flip chart",
+   "wrong": [
+    "The risk register",
+    "An email to the facilitator",
+    "The issue log"
+   ],
+   "why": "Slide 2.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u035",
+   "section": "A",
+   "q": "How many case studies does the day use, and where are they drawn from?",
+   "answer": "Three, drawn from real banking programmes",
+   "wrong": [
+    "One, from a retail store",
+    "Five, all fictional startups",
+    "Two, from government agencies"
+   ],
+   "why": "Slide 2: apps, core migration, agency banking.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u036",
+   "section": "A",
+   "q": "In the icebreaker, what does the facilitator capture on the flip chart?",
+   "answer": "Every “thing planned”, to be reused later",
+   "wrong": [
+    "Every name in the room",
+    "Only the failures",
+    "The scores of each table"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u037",
+   "section": "A",
+   "q": "What does the icebreaker want you to notice?",
+   "answer": "How often “I organised X” already means you have managed a project",
+   "wrong": [
+    "That plans never fail",
+    "That only managers run projects",
+    "That projects need software"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u038",
+   "section": "A",
+   "q": "Technology and change spend is often what share of a bank's operating cost?",
+   "answer": "8–12%",
+   "wrong": [
+    "1–2%",
+    "25–30%",
+    "50%"
+   ],
+   "why": "Slide 10.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u039",
+   "section": "A",
+   "q": "How many large IT projects overrun cost by more than 100%?",
+   "answer": "1 in 6",
+   "wrong": [
+    "1 in 100",
+    "1 in 2",
+    "9 in 10"
+   ],
+   "why": "Slide 10.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u040",
+   "section": "A",
+   "q": "Organisations with mature PM practice have about what delivery success rate?",
+   "answer": "≈ 2× the others",
+   "wrong": [
+    "The same as others",
+    "Half of the others",
+    "10× the others"
+   ],
+   "why": "Slide 10.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u041",
+   "section": "A",
+   "q": "Which reason on slide 10 says a missed compliance date can mean sanctions or licence conditions?",
+   "answer": "Regulators are watching",
+   "wrong": [
+    "Change is constant",
+    "The money is real",
+    "Customers notice"
+   ],
+   "why": "Slide 10.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u042",
+   "section": "A",
+   "q": "Which reason on slide 10 is about failed transactions and trending complaints within hours?",
+   "answer": "Customers notice",
+   "wrong": [
+    "Regulators are watching",
+    "The money is real",
+    "Change is constant"
+   ],
+   "why": "Slide 10.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u043",
+   "section": "A",
+   "q": "In the triple constraint, what sits in the middle and is sacrificed first?",
+   "answer": "Quality",
+   "wrong": [
+    "Cost",
+    "Scope",
+    "Time"
+   ],
+   "why": "Slide 11.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u044",
+   "section": "A",
+   "q": "For a regulatory deadline, which constraint is fixed?",
+   "answer": "Time, so scope must flex",
+   "wrong": [
+    "Cost, so time must flex",
+    "Scope, so time must flex",
+    "Quality, so cost must flex"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u045",
+   "section": "A",
+   "q": "Modern practice adds which fourth and fifth constraints?",
+   "answer": "Risk appetite and resource availability",
+   "wrong": [
+    "Brand and marketing",
+    "Audit and tax",
+    "Training and travel"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u046",
+   "section": "A",
+   "q": "The sponsor adds two features at no extra cost and no extra time. What does slide 11 say happens?",
+   "answer": "Something breaks, usually quality, usually silently",
+   "wrong": [
+    "Nothing changes",
+    "The deadline is automatically extended",
+    "The budget grows automatically"
+   ],
+   "why": "Slide 11: pull one lever, another moves.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u047",
+   "section": "A",
+   "q": "In a bank, slide 11 says the scarce resource is rarely money. What is it?",
+   "answer": "The few people who understand the core system",
+   "wrong": [
+    "Office space",
+    "Laptops",
+    "Printer paper"
+   ],
+   "why": "Slide 11.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u048",
+   "section": "A",
+   "q": "Where should you say out loud which constraint is fixed?",
+   "answer": "In the charter",
+   "wrong": [
+    "In the lessons learned",
+    "Only to the vendor",
+    "In the closing report"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u049",
+   "section": "B",
+   "q": "In the five process groups, which step comes first?",
+   "answer": "Initiating",
+   "wrong": [
+    "Closing",
+    "Monitoring & Controlling",
+    "Executing"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u050",
+   "section": "B",
+   "q": "In the five process groups, which step comes last?",
+   "answer": "Closing",
+   "wrong": [
+    "Planning",
+    "Monitoring & Controlling",
+    "Initiating"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u051",
+   "section": "B",
+   "q": "In the five process groups, which step comes straight after **Initiating**?",
+   "answer": "Planning",
+   "wrong": [
+    "Closing",
+    "Executing",
+    "Monitoring & Controlling"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u052",
+   "section": "B",
+   "q": "In the five process groups, which step comes straight after **Planning**?",
+   "answer": "Executing",
+   "wrong": [
+    "Closing",
+    "Initiating",
+    "Monitoring & Controlling"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u053",
+   "section": "B",
+   "q": "In the five process groups, which step comes straight after **Executing**?",
+   "answer": "Monitoring & Controlling",
+   "wrong": [
+    "Closing",
+    "Initiating",
+    "Planning"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u054",
+   "section": "B",
+   "q": "In the five process groups, which step comes straight after **Monitoring & Controlling**?",
+   "answer": "Closing",
+   "wrong": [
+    "Initiating",
+    "Planning",
+    "Executing"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u055",
+   "section": "B",
+   "q": "In the five process groups, which step comes straight before **Planning**?",
+   "answer": "Initiating",
+   "wrong": [
+    "Monitoring & Controlling",
+    "Closing",
+    "Executing"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u056",
+   "section": "B",
+   "q": "In the five process groups, which step comes straight before **Executing**?",
+   "answer": "Planning",
+   "wrong": [
+    "Monitoring & Controlling",
+    "Closing",
+    "Initiating"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u057",
+   "section": "B",
+   "q": "In the five process groups, which step comes straight before **Monitoring & Controlling**?",
+   "answer": "Executing",
+   "wrong": [
+    "Planning",
+    "Initiating",
+    "Closing"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u058",
+   "section": "B",
+   "q": "In the five process groups, which step comes straight before **Closing**?",
+   "answer": "Monitoring & Controlling",
+   "wrong": [
+    "Planning",
+    "Initiating",
+    "Executing"
+   ],
+   "why": "Slide 12: Initiating → Planning → Executing → Monitoring & Controlling → Closing.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u059",
+   "section": "B",
+   "q": "Which process group matches this: “Approved charter”?",
+   "answer": "Initiating",
+   "wrong": [
+    "Closing",
+    "Monitoring & Controlling",
+    "Planning"
+   ],
+   "why": "Slide 12: Initiating: Approved charter",
+   "level": 2
+  },
+  {
+   "id": "pm2-u060",
+   "section": "B",
+   "q": "Which process group matches this: “Baselined plan”?",
+   "answer": "Planning",
+   "wrong": [
+    "Initiating",
+    "Executing",
+    "Closing"
+   ],
+   "why": "Slide 12: Planning: Baselined plan",
+   "level": 2
+  },
+  {
+   "id": "pm2-u061",
+   "section": "B",
+   "q": "What is the exit deliverable of **Executing**?",
+   "answer": "Deliverables built",
+   "wrong": [
+    "Status + change log",
+    "Approved charter",
+    "Baselined plan"
+   ],
+   "why": "Slide 12: Executing: Deliverables built",
+   "level": 1
+  },
+  {
+   "id": "pm2-u062",
+   "section": "B",
+   "q": "Which process group matches this: “Deliverables built”?",
+   "answer": "Executing",
+   "wrong": [
+    "Closing",
+    "Monitoring & Controlling",
+    "Initiating"
+   ],
+   "why": "Slide 12: Executing: Deliverables built",
+   "level": 2
+  },
+  {
+   "id": "pm2-u063",
+   "section": "B",
+   "q": "What is the exit deliverable of **Monitoring & Controlling**?",
+   "answer": "Status + change log",
+   "wrong": [
+    "Deliverables built",
+    "Sign-off + lessons",
+    "Baselined plan"
+   ],
+   "why": "Slide 12: Monitoring & Controlling: Status + change log",
+   "level": 1
+  },
+  {
+   "id": "pm2-u064",
+   "section": "B",
+   "q": "Which process group matches this: “Status + change log”?",
+   "answer": "Monitoring & Controlling",
+   "wrong": [
+    "Executing",
+    "Initiating",
+    "Closing"
+   ],
+   "why": "Slide 12: Monitoring & Controlling: Status + change log",
+   "level": 2
+  },
+  {
+   "id": "pm2-u065",
+   "section": "B",
+   "q": "What is the exit deliverable of **Closing**?",
+   "answer": "Sign-off + lessons",
+   "wrong": [
+    "Baselined plan",
+    "Approved charter",
+    "Status + change log"
+   ],
+   "why": "Slide 12: Closing: Sign-off + lessons",
+   "level": 1
+  },
+  {
+   "id": "pm2-u066",
+   "section": "B",
+   "q": "Which process group matches this: “Sign-off + lessons”?",
+   "answer": "Closing",
+   "wrong": [
+    "Monitoring & Controlling",
+    "Planning",
+    "Executing"
+   ],
+   "why": "Slide 12: Closing: Sign-off + lessons",
+   "level": 2
+  },
+  {
+   "id": "pm2-u067",
+   "section": "B",
+   "q": "Which question does **Initiating** answer?",
+   "answer": "Is this worth doing?",
+   "wrong": [
+    "Hand over and learn",
+    "How will we do it?",
+    "Are we on track?"
+   ],
+   "why": "Slide 12: Initiating: Is this worth doing?",
+   "level": 1
+  },
+  {
+   "id": "pm2-u068",
+   "section": "B",
+   "q": "Which process group matches this: “Is this worth doing?”?",
+   "answer": "Initiating",
+   "wrong": [
+    "Planning",
+    "Monitoring & Controlling",
+    "Executing"
+   ],
+   "why": "Slide 12: Initiating: Is this worth doing?",
+   "level": 2
+  },
+  {
+   "id": "pm2-u069",
+   "section": "B",
+   "q": "Which question does **Planning** answer?",
+   "answer": "How will we do it?",
+   "wrong": [
+    "Is this worth doing?",
+    "Are we on track?",
+    "Hand over and learn"
+   ],
+   "why": "Slide 12: Planning: How will we do it?",
+   "level": 1
+  },
+  {
+   "id": "pm2-u070",
+   "section": "B",
+   "q": "Which process group matches this: “How will we do it?”?",
+   "answer": "Planning",
+   "wrong": [
+    "Closing",
+    "Initiating",
+    "Monitoring & Controlling"
+   ],
+   "why": "Slide 12: Planning: How will we do it?",
+   "level": 2
+  },
+  {
+   "id": "pm2-u071",
+   "section": "B",
+   "q": "Which question does **Executing** answer?",
+   "answer": "Do the work",
+   "wrong": [
+    "How will we do it?",
+    "Hand over and learn",
+    "Are we on track?"
+   ],
+   "why": "Slide 12: Executing: Do the work",
+   "level": 1
+  },
+  {
+   "id": "pm2-u072",
+   "section": "B",
+   "q": "Which process group matches this: “Do the work”?",
+   "answer": "Executing",
+   "wrong": [
+    "Initiating",
+    "Planning",
+    "Closing"
+   ],
+   "why": "Slide 12: Executing: Do the work",
+   "level": 2
+  },
+  {
+   "id": "pm2-u073",
+   "section": "B",
+   "q": "Which question does **Monitoring & Controlling** answer?",
+   "answer": "Are we on track?",
+   "wrong": [
+    "How will we do it?",
+    "Hand over and learn",
+    "Is this worth doing?"
+   ],
+   "why": "Slide 12: Monitoring & Controlling: Are we on track?",
+   "level": 1
+  },
+  {
+   "id": "pm2-u074",
+   "section": "B",
+   "q": "Which process group matches this: “Are we on track?”?",
+   "answer": "Monitoring & Controlling",
+   "wrong": [
+    "Executing",
+    "Planning",
+    "Closing"
+   ],
+   "why": "Slide 12: Monitoring & Controlling: Are we on track?",
+   "level": 2
+  },
+  {
+   "id": "pm2-u075",
+   "section": "B",
+   "q": "Which question does **Closing** answer?",
+   "answer": "Hand over and learn",
+   "wrong": [
+    "Do the work",
+    "Are we on track?",
+    "How will we do it?"
+   ],
+   "why": "Slide 12: Closing: Hand over and learn",
+   "level": 1
+  },
+  {
+   "id": "pm2-u076",
+   "section": "B",
+   "q": "Which process group matches this: “Hand over and learn”?",
+   "answer": "Closing",
+   "wrong": [
+    "Planning",
+    "Monitoring & Controlling",
+    "Executing"
+   ],
+   "why": "Slide 12: Closing: Hand over and learn",
+   "level": 2
+  },
+  {
+   "id": "pm2-u077",
+   "section": "B",
+   "q": "What does slide 12 say about Monitoring and Controlling?",
+   "answer": "It is not a phase: it runs across all the others",
+   "wrong": [
+    "It happens only at the end",
+    "It is optional for small projects",
+    "It is the vendor's job"
+   ],
+   "why": "Slide 12.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u078",
+   "section": "B",
+   "q": "Trainees often treat Monitoring and Controlling as a reporting chore. What does slide 12 say instead?",
+   "answer": "It is the job",
+   "wrong": [
+    "It can be skipped",
+    "It belongs to the PMO only",
+    "It starts after go-live"
+   ],
+   "why": "Slide 12.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u079",
+   "section": "B",
+   "q": "Waterfall is also called:",
+   "answer": "Predictive",
+   "wrong": [
+    "Adaptive",
+    "Iterative",
+    "Hybrid"
+   ],
+   "why": "Slide 13.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u080",
+   "section": "B",
+   "q": "Agile is also called:",
+   "answer": "Adaptive",
+   "wrong": [
+    "Predictive",
+    "Sequential",
+    "Plan-driven"
+   ],
+   "why": "Slide 13.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u081",
+   "section": "B",
+   "q": "How often does Agile produce working output?",
+   "answer": "Every 2–4 weeks",
+   "wrong": [
+    "Once, at the end",
+    "Every 6 months",
+    "Every day"
+   ],
+   "why": "Slide 13.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u082",
+   "section": "B",
+   "q": "Slide 13 says to choose a delivery approach by:",
+   "answer": "Risk, not by fashion",
+   "wrong": [
+    "Fashion, not risk",
+    "The vendor's preference",
+    "The cheapest tool"
+   ],
+   "why": "Slide 13.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u083",
+   "section": "B",
+   "q": "Which approach is best for most real bank programmes?",
+   "answer": "Hybrid",
+   "wrong": [
+    "Waterfall",
+    "Agile",
+    "None"
+   ],
+   "why": "Slide 13.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u084",
+   "section": "B",
+   "q": "A core banking migration where requirements are known and rework is enormously costly suits:",
+   "answer": "Waterfall",
+   "wrong": [
+    "Agile",
+    "No approach",
+    "Ad hoc"
+   ],
+   "why": "Slide 13: best for core banking migration, regulatory reporting builds, branch construction.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u085",
+   "section": "B",
+   "q": "A customer journey redesign where feedback beats forecasting suits:",
+   "answer": "Agile",
+   "wrong": [
+    "Waterfall",
+    "Predictive",
+    "Fixed-price"
+   ],
+   "why": "Slide 13.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u086",
+   "section": "B",
+   "q": "What is Waterfall's “watch out”?",
+   "answer": "Late discovery of a wrong assumption is very expensive",
+   "wrong": [
+    "No plan and no budget control",
+    "Too many stage gates",
+    "Locked decisions are unclear"
+   ],
+   "why": "Slide 13.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u087",
+   "section": "B",
+   "q": "What is Agile's “watch out”?",
+   "answer": "Without discipline it becomes an excuse for no plan and no budget control",
+   "wrong": [
+    "Late discovery is expensive",
+    "Too much documentation",
+    "Scope fixed up front"
+   ],
+   "why": "Slide 13.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u088",
+   "section": "B",
+   "q": "What is Hybrid's “watch out”?",
+   "answer": "Be explicit about which decisions are locked and which stay open",
+   "wrong": [
+    "Late discovery is expensive",
+    "No user involvement",
+    "Heavy documentation"
+   ],
+   "why": "Slide 13.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u089",
+   "section": "B",
+   "q": "In Hybrid, what does the steering committee get and what does the build team get?",
+   "answer": "Stage gates and a budget; sprints",
+   "wrong": [
+    "Sprints; stage gates",
+    "Nothing; everything",
+    "Daily stand-ups; monthly reports"
+   ],
+   "why": "Slide 13.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u090",
+   "section": "B",
+   "q": "Which best describes **Steering Committee**?",
+   "answer": "Senior executives who approve funding, resolve escalations and decide at stage gates; meets monthly",
+   "wrong": [
+    "Plans, coordinates, reports, manages risk and change; rarely has line authority",
+    "Sets standards, keeps the portfolio view, challenges your numbers, collects reports",
+    "One accountable executive who owns the business case and the benefits"
+   ],
+   "why": "Slide 15: Steering Committee: Senior executives who approve funding, resolve escalations and decide at stage gates; meets monthly",
+   "level": 1
+  },
+  {
+   "id": "pm2-u091",
+   "section": "B",
+   "q": "Which role matches this: “Senior executives who approve funding, resolve escalations and decide at stage gates; meets monthly”?",
+   "answer": "Steering Committee",
+   "wrong": [
+    "Product / Process Owner",
+    "Technical Lead & Team",
+    "PMO"
+   ],
+   "why": "Slide 15: Steering Committee: Senior executives who approve funding, resolve escalations and decide at stage gates; meets monthly",
+   "level": 2
+  },
+  {
+   "id": "pm2-u092",
+   "section": "B",
+   "q": "Which best describes **Sponsor**?",
+   "answer": "One accountable executive who owns the business case and the benefits",
+   "wrong": [
+    "Senior executives who approve funding, resolve escalations and decide at stage gates; meets monthly",
+    "Elicits and documents requirements, models processes, supports UAT",
+    "Plans, coordinates, reports, manages risk and change; rarely has line authority"
+   ],
+   "why": "Slide 15: Sponsor: One accountable executive who owns the business case and the benefits",
+   "level": 1
+  },
+  {
+   "id": "pm2-u093",
+   "section": "B",
+   "q": "Which role matches this: “One accountable executive who owns the business case and the benefits”?",
+   "answer": "Sponsor",
+   "wrong": [
+    "Risk & Compliance",
+    "PMO",
+    "Technical Lead & Team"
+   ],
+   "why": "Slide 15: Sponsor: One accountable executive who owns the business case and the benefits",
+   "level": 2
+  },
+  {
+   "id": "pm2-u094",
+   "section": "B",
+   "q": "Which best describes **Project Manager**?",
+   "answer": "Plans, coordinates, reports, manages risk and change; rarely has line authority",
+   "wrong": [
+    "Reviews regulatory, operational and information-security implications",
+    "Senior executives who approve funding, resolve escalations and decide at stage gates; meets monthly",
+    "The business voice: prioritises, signs off requirements, owns the process after go-live"
+   ],
+   "why": "Slide 15: Project Manager: Plans, coordinates, reports, manages risk and change; rarely has line authority",
+   "level": 1
+  },
+  {
+   "id": "pm2-u095",
+   "section": "B",
+   "q": "Which role matches this: “Plans, coordinates, reports, manages risk and change; rarely has line authority”?",
+   "answer": "Project Manager",
+   "wrong": [
+    "PMO",
+    "Sponsor",
+    "Business Analyst"
+   ],
+   "why": "Slide 15: Project Manager: Plans, coordinates, reports, manages risk and change; rarely has line authority",
+   "level": 2
+  },
+  {
+   "id": "pm2-u096",
+   "section": "B",
+   "q": "Which best describes **Business Analyst**?",
+   "answer": "Elicits and documents requirements, models processes, supports UAT",
+   "wrong": [
+    "The business voice: prioritises, signs off requirements, owns the process after go-live",
+    "Senior executives who approve funding, resolve escalations and decide at stage gates; meets monthly",
+    "One accountable executive who owns the business case and the benefits"
+   ],
+   "why": "Slide 15: Business Analyst: Elicits and documents requirements, models processes, supports UAT",
+   "level": 1
+  },
+  {
+   "id": "pm2-u097",
+   "section": "B",
+   "q": "Which role matches this: “Elicits and documents requirements, models processes, supports UAT”?",
+   "answer": "Business Analyst",
+   "wrong": [
+    "Project Manager",
+    "Risk & Compliance",
+    "Technical Lead & Team"
+   ],
+   "why": "Slide 15: Business Analyst: Elicits and documents requirements, models processes, supports UAT",
+   "level": 2
+  },
+  {
+   "id": "pm2-u098",
+   "section": "B",
+   "q": "Which best describes **Product / Process Owner**?",
+   "answer": "The business voice: prioritises, signs off requirements, owns the process after go-live",
+   "wrong": [
+    "Builds, configures and tests; often internal IT plus a vendor team",
+    "Sets standards, keeps the portfolio view, challenges your numbers, collects reports",
+    "Reviews regulatory, operational and information-security implications"
+   ],
+   "why": "Slide 15: Product / Process Owner: The business voice: prioritises, signs off requirements, owns the process after go-live",
+   "level": 1
+  },
+  {
+   "id": "pm2-u099",
+   "section": "B",
+   "q": "Which role matches this: “The business voice: prioritises, signs off requirements, owns the process after go-live”?",
+   "answer": "Product / Process Owner",
+   "wrong": [
+    "Risk & Compliance",
+    "Project Manager",
+    "Business Analyst"
+   ],
+   "why": "Slide 15: Product / Process Owner: The business voice: prioritises, signs off requirements, owns the process after go-live",
+   "level": 2
+  },
+  {
+   "id": "pm2-u100",
+   "section": "B",
+   "q": "Which best describes **Technical Lead & Team**?",
+   "answer": "Builds, configures and tests; often internal IT plus a vendor team",
+   "wrong": [
+    "Plans, coordinates, reports, manages risk and change; rarely has line authority",
+    "Reviews regulatory, operational and information-security implications",
+    "One accountable executive who owns the business case and the benefits"
+   ],
+   "why": "Slide 15: Technical Lead & Team: Builds, configures and tests; often internal IT plus a vendor team",
+   "level": 1
+  },
+  {
+   "id": "pm2-u101",
+   "section": "B",
+   "q": "Which role matches this: “Builds, configures and tests; often internal IT plus a vendor team”?",
+   "answer": "Technical Lead & Team",
+   "wrong": [
+    "Risk & Compliance",
+    "Steering Committee",
+    "Sponsor"
+   ],
+   "why": "Slide 15: Technical Lead & Team: Builds, configures and tests; often internal IT plus a vendor team",
+   "level": 2
+  },
+  {
+   "id": "pm2-u102",
+   "section": "B",
+   "q": "Which best describes **Risk & Compliance**?",
+   "answer": "Reviews regulatory, operational and information-security implications",
+   "wrong": [
+    "Sets standards, keeps the portfolio view, challenges your numbers, collects reports",
+    "One accountable executive who owns the business case and the benefits",
+    "Senior executives who approve funding, resolve escalations and decide at stage gates; meets monthly"
+   ],
+   "why": "Slide 15: Risk & Compliance: Reviews regulatory, operational and information-security implications",
+   "level": 1
+  },
+  {
+   "id": "pm2-u103",
+   "section": "B",
+   "q": "Which role matches this: “Reviews regulatory, operational and information-security implications”?",
+   "answer": "Risk & Compliance",
+   "wrong": [
+    "Project Manager",
+    "Steering Committee",
+    "Technical Lead & Team"
+   ],
+   "why": "Slide 15: Risk & Compliance: Reviews regulatory, operational and information-security implications",
+   "level": 2
+  },
+  {
+   "id": "pm2-u104",
+   "section": "B",
+   "q": "Which best describes **PMO**?",
+   "answer": "Sets standards, keeps the portfolio view, challenges your numbers, collects reports",
+   "wrong": [
+    "The business voice: prioritises, signs off requirements, owns the process after go-live",
+    "Builds, configures and tests; often internal IT plus a vendor team",
+    "One accountable executive who owns the business case and the benefits"
+   ],
+   "why": "Slide 15: PMO: Sets standards, keeps the portfolio view, challenges your numbers, collects reports",
+   "level": 1
+  },
+  {
+   "id": "pm2-u105",
+   "section": "B",
+   "q": "Which role matches this: “Sets standards, keeps the portfolio view, challenges your numbers, collects reports”?",
+   "answer": "PMO",
+   "wrong": [
+    "Business Analyst",
+    "Project Manager",
+    "Risk & Compliance"
+   ],
+   "why": "Slide 15: PMO: Sets standards, keeps the portfolio view, challenges your numbers, collects reports",
+   "level": 2
+  },
+  {
+   "id": "pm2-u106",
+   "section": "B",
+   "q": "How often does the Steering Committee meet, per slide 15?",
+   "answer": "Monthly",
+   "wrong": [
+    "Daily",
+    "Weekly",
+    "Once a year"
+   ],
+   "why": "Slide 15.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u107",
+   "section": "B",
+   "q": "“If you cannot name your sponsor, you do not have a project.” Which slide idea is this?",
+   "answer": "One accountable executive must own the business case",
+   "wrong": [
+    "The PMO owns benefits",
+    "The team is accountable",
+    "The vendor sponsors"
+   ],
+   "why": "Slide 15.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u108",
+   "section": "B",
+   "q": "What is the golden rule of governance on slide 15?",
+   "answer": "Accountability sits with one named person per role",
+   "wrong": [
+    "The team is accountable together",
+    "The committee is accountable",
+    "Nobody is accountable"
+   ],
+   "why": "Slide 15.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u109",
+   "section": "C",
+   "q": "Which best describes **Problem or opportunity**?",
+   "answer": "State what is broken or available, in numbers",
+   "wrong": [
+    "Financial and non-financial gains, such as revenue up or compliance",
+    "A clear ask: amount, sponsor, timeline and gates",
+    "Always include “do nothing”, then at least two real alternatives"
+   ],
+   "why": "Slide 19: Problem or opportunity: State what is broken or available, in numbers",
+   "level": 1
+  },
+  {
+   "id": "pm2-u110",
+   "section": "C",
+   "q": "Which business case section matches this: “State what is broken or available, in numbers”?",
+   "answer": "Problem or opportunity",
+   "wrong": [
+    "Risks and assumptions",
+    "Benefits",
+    "Costs"
+   ],
+   "why": "Slide 19: Problem or opportunity: State what is broken or available, in numbers",
+   "level": 2
+  },
+  {
+   "id": "pm2-u111",
+   "section": "C",
+   "q": "Which best describes **Options considered**?",
+   "answer": "Always include “do nothing”, then at least two real alternatives",
+   "wrong": [
+    "State what is broken or available, in numbers",
+    "A clear ask: amount, sponsor, timeline and gates",
+    "What must be true for this to work"
+   ],
+   "why": "Slide 19: Options considered: Always include “do nothing”, then at least two real alternatives",
+   "level": 1
+  },
+  {
+   "id": "pm2-u112",
+   "section": "C",
+   "q": "Which business case section matches this: “Always include “do nothing”, then at least two real alternatives”?",
+   "answer": "Options considered",
+   "wrong": [
+    "Problem or opportunity",
+    "Costs",
+    "Benefits"
+   ],
+   "why": "Slide 19: Options considered: Always include “do nothing”, then at least two real alternatives",
+   "level": 2
+  },
+  {
+   "id": "pm2-u113",
+   "section": "C",
+   "q": "Which best describes **Costs**?",
+   "answer": "One-off build cost plus the run cost for three years",
+   "wrong": [
+    "Always include “do nothing”, then at least two real alternatives",
+    "State what is broken or available, in numbers",
+    "A clear ask: amount, sponsor, timeline and gates"
+   ],
+   "why": "Slide 19: Costs: One-off build cost plus the run cost for three years",
+   "level": 1
+  },
+  {
+   "id": "pm2-u114",
+   "section": "C",
+   "q": "Which business case section matches this: “One-off build cost plus the run cost for three years”?",
+   "answer": "Costs",
+   "wrong": [
+    "Risks and assumptions",
+    "Recommendation",
+    "Problem or opportunity"
+   ],
+   "why": "Slide 19: Costs: One-off build cost plus the run cost for three years",
+   "level": 2
+  },
+  {
+   "id": "pm2-u115",
+   "section": "C",
+   "q": "Which best describes **Benefits**?",
+   "answer": "Financial and non-financial gains, such as revenue up or compliance",
+   "wrong": [
+    "What must be true for this to work",
+    "A clear ask: amount, sponsor, timeline and gates",
+    "One-off build cost plus the run cost for three years"
+   ],
+   "why": "Slide 19: Benefits: Financial and non-financial gains, such as revenue up or compliance",
+   "level": 1
+  },
+  {
+   "id": "pm2-u116",
+   "section": "C",
+   "q": "Which business case section matches this: “Financial and non-financial gains, such as revenue up or compliance”?",
+   "answer": "Benefits",
+   "wrong": [
+    "Costs",
+    "Risks and assumptions",
+    "Problem or opportunity"
+   ],
+   "why": "Slide 19: Benefits: Financial and non-financial gains, such as revenue up or compliance",
+   "level": 2
+  },
+  {
+   "id": "pm2-u117",
+   "section": "C",
+   "q": "Which best describes **Risks and assumptions**?",
+   "answer": "What must be true for this to work",
+   "wrong": [
+    "State what is broken or available, in numbers",
+    "One-off build cost plus the run cost for three years",
+    "Financial and non-financial gains, such as revenue up or compliance"
+   ],
+   "why": "Slide 19: Risks and assumptions: What must be true for this to work",
+   "level": 1
+  },
+  {
+   "id": "pm2-u118",
+   "section": "C",
+   "q": "Which business case section matches this: “What must be true for this to work”?",
+   "answer": "Risks and assumptions",
+   "wrong": [
+    "Options considered",
+    "Problem or opportunity",
+    "Costs"
+   ],
+   "why": "Slide 19: Risks and assumptions: What must be true for this to work",
+   "level": 2
+  },
+  {
+   "id": "pm2-u119",
+   "section": "C",
+   "q": "Which business case section matches this: “A clear ask: amount, sponsor, timeline and gates”?",
+   "answer": "Recommendation",
+   "wrong": [
+    "Problem or opportunity",
+    "Benefits",
+    "Risks and assumptions"
+   ],
+   "why": "Slide 19: Recommendation: A clear ask: amount, sponsor, timeline and gates",
+   "level": 2
+  },
+  {
+   "id": "pm2-u120",
+   "section": "C",
+   "q": "What question does the business case answer?",
+   "answer": "Should we do this at all?",
+   "wrong": [
+    "How will we do it?",
+    "Are we on track?",
+    "Who is to blame?"
+   ],
+   "why": "Slide 19.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u121",
+   "section": "C",
+   "q": "Which example of stating the problem in numbers is on slide 19?",
+   "answer": "38% of account openings abandoned at document upload",
+   "wrong": [
+    "70% of projects fail",
+    "2.4-star app rating",
+    "4.2% balances not reconciling"
+   ],
+   "why": "Slide 19.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u122",
+   "section": "C",
+   "q": "The three real alternatives named on slide 19 are:",
+   "answer": "Build, buy, or partner",
+   "wrong": [
+    "Hire, fire, or retrain",
+    "Plan, do, or check",
+    "Borrow, lend, or save"
+   ],
+   "why": "Slide 19.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u123",
+   "section": "C",
+   "q": "Costs in the business case cover the run cost for how many years?",
+   "answer": "Three",
+   "wrong": [
+    "One",
+    "Five",
+    "Ten"
+   ],
+   "why": "Slide 19.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u124",
+   "section": "C",
+   "q": "Which is NOT a common measure on slide 19?",
+   "answer": "Net promoter score",
+   "wrong": [
+    "Payback period",
+    "NPV",
+    "IRR"
+   ],
+   "why": "Slide 19: payback, NPV, IRR, cost-to-income impact.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u125",
+   "section": "C",
+   "q": "Which assumptions should you name, per slide 19?",
+   "answer": "The ones you are least confident about",
+   "wrong": [
+    "Only the safe ones",
+    "None",
+    "The vendor's assumptions only"
+   ],
+   "why": "Slide 19.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u126",
+   "section": "C",
+   "q": "Which best describes **Project name & sponsor**?",
+   "answer": "Who is accountable, in one name",
+   "wrong": [
+    "PM, core team, steering committee, meeting cadence",
+    "Specific, measurable, achievable, relevant, time-bound",
+    "Two sentences, linked to the business case"
+   ],
+   "why": "Slide 21: Project name & sponsor: Who is accountable, in one name",
+   "level": 1
+  },
+  {
+   "id": "pm2-u127",
+   "section": "C",
+   "q": "Which charter section matches this: “Who is accountable, in one name”?",
+   "answer": "Project name & sponsor",
+   "wrong": [
+    "Key deliverables",
+    "Objectives (SMART)",
+    "Budget"
+   ],
+   "why": "Slide 21: Project name & sponsor: Who is accountable, in one name",
+   "level": 2
+  },
+  {
+   "id": "pm2-u128",
+   "section": "C",
+   "q": "Which charter section matches this: “Two sentences, linked to the business case”?",
+   "answer": "Business need",
+   "wrong": [
+    "Key deliverables",
+    "Objectives (SMART)",
+    "Scope — in"
+   ],
+   "why": "Slide 21: Business need: Two sentences, linked to the business case",
+   "level": 2
+  },
+  {
+   "id": "pm2-u129",
+   "section": "C",
+   "q": "Which best describes **Objectives (SMART)**?",
+   "answer": "Specific, measurable, achievable, relevant, time-bound",
+   "wrong": [
+    "Two sentences, linked to the business case",
+    "Explicitly what it will not; this line saves you later",
+    "What you are taking on trust; what boxes you in"
+   ],
+   "why": "Slide 21: Objectives (SMART): Specific, measurable, achievable, relevant, time-bound",
+   "level": 1
+  },
+  {
+   "id": "pm2-u130",
+   "section": "C",
+   "q": "Which charter section matches this: “Specific, measurable, achievable, relevant, time-bound”?",
+   "answer": "Objectives (SMART)",
+   "wrong": [
+    "Team & governance",
+    "High-level risks",
+    "Key deliverables"
+   ],
+   "why": "Slide 21: Objectives (SMART): Specific, measurable, achievable, relevant, time-bound",
+   "level": 2
+  },
+  {
+   "id": "pm2-u131",
+   "section": "C",
+   "q": "Which best describes **Scope — in**?",
+   "answer": "What this project will deliver",
+   "wrong": [
+    "What you are taking on trust; what boxes you in",
+    "The three that could kill it",
+    "Who is accountable, in one name"
+   ],
+   "why": "Slide 21: Scope — in: What this project will deliver",
+   "level": 1
+  },
+  {
+   "id": "pm2-u132",
+   "section": "C",
+   "q": "Which charter section matches this: “What this project will deliver”?",
+   "answer": "Scope — in",
+   "wrong": [
+    "Objectives (SMART)",
+    "Business need",
+    "High-level risks"
+   ],
+   "why": "Slide 21: Scope — in: What this project will deliver",
+   "level": 2
+  },
+  {
+   "id": "pm2-u133",
+   "section": "C",
+   "q": "Which best describes **Scope — out**?",
+   "answer": "Explicitly what it will not; this line saves you later",
+   "wrong": [
+    "PM, core team, steering committee, meeting cadence",
+    "Two sentences, linked to the business case",
+    "The tangible outputs"
+   ],
+   "why": "Slide 21: Scope — out: Explicitly what it will not; this line saves you later",
+   "level": 1
+  },
+  {
+   "id": "pm2-u134",
+   "section": "C",
+   "q": "Which charter section matches this: “Explicitly what it will not; this line saves you later”?",
+   "answer": "Scope — out",
+   "wrong": [
+    "Budget",
+    "High-level risks",
+    "Milestones"
+   ],
+   "why": "Slide 21: Scope — out: Explicitly what it will not; this line saves you later",
+   "level": 2
+  },
+  {
+   "id": "pm2-u135",
+   "section": "C",
+   "q": "Which best describes **Key deliverables**?",
+   "answer": "The tangible outputs",
+   "wrong": [
+    "What this project will deliver",
+    "Who is accountable, in one name",
+    "Explicitly what it will not; this line saves you later"
+   ],
+   "why": "Slide 21: Key deliverables: The tangible outputs",
+   "level": 1
+  },
+  {
+   "id": "pm2-u136",
+   "section": "C",
+   "q": "Which charter section matches this: “The tangible outputs”?",
+   "answer": "Key deliverables",
+   "wrong": [
+    "Business need",
+    "Team & governance",
+    "Project name & sponsor"
+   ],
+   "why": "Slide 21: Key deliverables: The tangible outputs",
+   "level": 2
+  },
+  {
+   "id": "pm2-u137",
+   "section": "C",
+   "q": "Which best describes **Milestones**?",
+   "answer": "Five to eight dated checkpoints, no more",
+   "wrong": [
+    "What you are taking on trust; what boxes you in",
+    "Two sentences, linked to the business case",
+    "PM, core team, steering committee, meeting cadence"
+   ],
+   "why": "Slide 21: Milestones: Five to eight dated checkpoints, no more",
+   "level": 1
+  },
+  {
+   "id": "pm2-u138",
+   "section": "C",
+   "q": "Which charter section matches this: “Five to eight dated checkpoints, no more”?",
+   "answer": "Milestones",
+   "wrong": [
+    "Objectives (SMART)",
+    "Scope — out",
+    "Key deliverables"
+   ],
+   "why": "Slide 21: Milestones: Five to eight dated checkpoints, no more",
+   "level": 2
+  },
+  {
+   "id": "pm2-u139",
+   "section": "C",
+   "q": "Which best describes **Budget**?",
+   "answer": "Approved amount and funding source",
+   "wrong": [
+    "Five to eight dated checkpoints, no more",
+    "What this project will deliver",
+    "Specific, measurable, achievable, relevant, time-bound"
+   ],
+   "why": "Slide 21: Budget: Approved amount and funding source",
+   "level": 1
+  },
+  {
+   "id": "pm2-u140",
+   "section": "C",
+   "q": "Which charter section matches this: “Approved amount and funding source”?",
+   "answer": "Budget",
+   "wrong": [
+    "Milestones",
+    "Business need",
+    "Key deliverables"
+   ],
+   "why": "Slide 21: Budget: Approved amount and funding source",
+   "level": 2
+  },
+  {
+   "id": "pm2-u141",
+   "section": "C",
+   "q": "Which best describes **Team & governance**?",
+   "answer": "PM, core team, steering committee, meeting cadence",
+   "wrong": [
+    "Five to eight dated checkpoints, no more",
+    "The three that could kill it",
+    "The tangible outputs"
+   ],
+   "why": "Slide 21: Team & governance: PM, core team, steering committee, meeting cadence",
+   "level": 1
+  },
+  {
+   "id": "pm2-u142",
+   "section": "C",
+   "q": "Which charter section matches this: “PM, core team, steering committee, meeting cadence”?",
+   "answer": "Team & governance",
+   "wrong": [
+    "High-level risks",
+    "Scope — in",
+    "Scope — out"
+   ],
+   "why": "Slide 21: Team & governance: PM, core team, steering committee, meeting cadence",
+   "level": 2
+  },
+  {
+   "id": "pm2-u143",
+   "section": "C",
+   "q": "Which best describes **Assumptions & constraints**?",
+   "answer": "What you are taking on trust; what boxes you in",
+   "wrong": [
+    "What this project will deliver",
+    "The tangible outputs",
+    "Two sentences, linked to the business case"
+   ],
+   "why": "Slide 21: Assumptions & constraints: What you are taking on trust; what boxes you in",
+   "level": 1
+  },
+  {
+   "id": "pm2-u144",
+   "section": "C",
+   "q": "Which charter section matches this: “What you are taking on trust; what boxes you in”?",
+   "answer": "Assumptions & constraints",
+   "wrong": [
+    "Team & governance",
+    "Project name & sponsor",
+    "Scope — in"
+   ],
+   "why": "Slide 21: Assumptions & constraints: What you are taking on trust; what boxes you in",
+   "level": 2
+  },
+  {
+   "id": "pm2-u145",
+   "section": "C",
+   "q": "Which charter section matches this: “The three that could kill it”?",
+   "answer": "High-level risks",
+   "wrong": [
+    "Project name & sponsor",
+    "Budget",
+    "Scope — in"
+   ],
+   "why": "Slide 21: High-level risks: The three that could kill it",
+   "level": 2
+  },
+  {
+   "id": "pm2-u146",
+   "section": "C",
+   "q": "On the slide 23 power/interest grid, where does **Head of Ops** sit?",
+   "answer": "Manage closely",
+   "wrong": [
+    "Monitor",
+    "Keep informed",
+    "Keep satisfied"
+   ],
+   "why": "Slide 23: Head of Ops → Manage closely.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u147",
+   "section": "C",
+   "q": "On the slide 23 power/interest grid, where does **Other departments** sit?",
+   "answer": "Monitor",
+   "wrong": [
+    "Keep satisfied",
+    "Keep informed",
+    "Manage closely"
+   ],
+   "why": "Slide 23: Other departments → Monitor.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u148",
+   "section": "C",
+   "q": "On the slide 23 power/interest grid, where does **Future users** sit?",
+   "answer": "Monitor",
+   "wrong": [
+    "Keep satisfied",
+    "Manage closely",
+    "Keep informed"
+   ],
+   "why": "Slide 23: Future users → Monitor.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u149",
+   "section": "C",
+   "q": "Which best describes **Manage closely**?",
+   "answer": "High power, high interest",
+   "wrong": [
+    "Low power, low interest",
+    "High power, low interest",
+    "Low power, high interest"
+   ],
+   "why": "Slide 23: Manage closely: High power, high interest",
+   "level": 1
+  },
+  {
+   "id": "pm2-u150",
+   "section": "C",
+   "q": "Which quadrant matches this: “High power, high interest”?",
+   "answer": "Manage closely",
+   "wrong": [
+    "Keep satisfied",
+    "Monitor",
+    "Keep informed"
+   ],
+   "why": "Slide 23: Manage closely: High power, high interest",
+   "level": 2
+  },
+  {
+   "id": "pm2-u151",
+   "section": "C",
+   "q": "Which best describes **Keep satisfied**?",
+   "answer": "High power, low interest",
+   "wrong": [
+    "High power, high interest",
+    "Low power, low interest",
+    "Low power, high interest"
+   ],
+   "why": "Slide 23: Keep satisfied: High power, low interest",
+   "level": 1
+  },
+  {
+   "id": "pm2-u152",
+   "section": "C",
+   "q": "Which quadrant matches this: “High power, low interest”?",
+   "answer": "Keep satisfied",
+   "wrong": [
+    "Manage closely",
+    "Monitor",
+    "Keep informed"
+   ],
+   "why": "Slide 23: Keep satisfied: High power, low interest",
+   "level": 2
+  },
+  {
+   "id": "pm2-u153",
+   "section": "C",
+   "q": "Which best describes **Keep informed**?",
+   "answer": "Low power, high interest",
+   "wrong": [
+    "Low power, low interest",
+    "High power, high interest",
+    "High power, low interest"
+   ],
+   "why": "Slide 23: Keep informed: Low power, high interest",
+   "level": 1
+  },
+  {
+   "id": "pm2-u154",
+   "section": "C",
+   "q": "Which quadrant matches this: “Low power, high interest”?",
+   "answer": "Keep informed",
+   "wrong": [
+    "Keep satisfied",
+    "Manage closely",
+    "Monitor"
+   ],
+   "why": "Slide 23: Keep informed: Low power, high interest",
+   "level": 2
+  },
+  {
+   "id": "pm2-u155",
+   "section": "C",
+   "q": "Which best describes **Monitor**?",
+   "answer": "Low power, low interest",
+   "wrong": [
+    "Low power, high interest",
+    "High power, high interest",
+    "High power, low interest"
+   ],
+   "why": "Slide 23: Monitor: Low power, low interest",
+   "level": 1
+  },
+  {
+   "id": "pm2-u156",
+   "section": "C",
+   "q": "Which quadrant matches this: “Low power, low interest”?",
+   "answer": "Monitor",
+   "wrong": [
+    "Keep informed",
+    "Keep satisfied",
+    "Manage closely"
+   ],
+   "why": "Slide 23: Monitor: Low power, low interest",
+   "level": 2
+  },
+  {
+   "id": "pm2-u157",
+   "section": "C",
+   "q": "When should you map stakeholders?",
+   "answer": "In week one, before you plan",
+   "wrong": [
+    "After go-live",
+    "At closure",
+    "Only when there is a problem"
+   ],
+   "why": "Slide 23.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u158",
+   "section": "C",
+   "q": "A supporter who loses a budget fight can become:",
+   "answer": "A blocker",
+   "wrong": [
+    "A sponsor",
+    "Irrelevant",
+    "A vendor"
+   ],
+   "why": "Slide 23.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u159",
+   "section": "C",
+   "q": "Who are the “quiet veto” in banks, per slide 23?",
+   "answer": "Information Security and Compliance",
+   "wrong": [
+    "Branch staff",
+    "Pilot customers",
+    "Marketing"
+   ],
+   "why": "Slide 23: they can stop a launch on the last day.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u160",
+   "section": "C",
+   "q": "In Case Study A, what is the app's rating?",
+   "answer": "2.4 stars",
+   "wrong": [
+    "4.5 stars",
+    "1 star",
+    "3.8 stars"
+   ],
+   "why": "Slide 24.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u161",
+   "section": "C",
+   "q": "In Case Study A, what share of reviews mention failed transfers and slow login?",
+   "answer": "61%",
+   "wrong": [
+    "24%",
+    "38%",
+    "90%"
+   ],
+   "why": "Slide 24.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u162",
+   "section": "C",
+   "q": "In Case Study A, the market grew 24% while digital transactions were:",
+   "answer": "Flat",
+   "wrong": [
+    "Up 50%",
+    "Down 90%",
+    "Doubled"
+   ],
+   "why": "Slide 24.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u163",
+   "section": "C",
+   "q": "What is Project X's estimated cost?",
+   "answer": "N1.4bn",
+   "wrong": [
+    "N100m",
+    "N2.1bn",
+    "N50m"
+   ],
+   "why": "Slide 24.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u164",
+   "section": "C",
+   "q": "How long does the Head of Digital want for the full rebuild?",
+   "answer": "Nine months",
+   "wrong": [
+    "Three months",
+    "Eighteen months",
+    "Five years"
+   ],
+   "why": "Slide 24.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u165",
+   "section": "C",
+   "q": "In Case Study A, why is “the Executive Committee” a problem as sponsor?",
+   "answer": "Accountability must sit with one named person, not a committee",
+   "wrong": [
+    "Committees are too small",
+    "It is too cheap",
+    "It is illegal"
+   ],
+   "why": "Slides 15, 24 and 51.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u166",
+   "section": "C",
+   "q": "Which complication in Case Study A clashes with the timeline?",
+   "answer": "The core banking upgrade is scheduled for month six",
+   "wrong": [
+    "The app has too many users",
+    "The vendor is too cheap",
+    "The market shrank"
+   ],
+   "why": "Slide 24.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u167",
+   "section": "C",
+   "q": "Which Case Study A gap shows a stakeholder discovered too late?",
+   "answer": "The security team has not been consulted",
+   "wrong": [
+    "The app has 2.4 stars",
+    "Competitors launched apps",
+    "The market grew 24%"
+   ],
+   "why": "Slide 24.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u168",
+   "section": "C",
+   "q": "In Activity 2, what must you do where the brief is silent?",
+   "answer": "Invent reasonable figures and mark them as assumptions",
+   "wrong": [
+    "Leave it blank",
+    "Ask the vendor",
+    "Copy another team"
+   ],
+   "why": "Slide 25.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u169",
+   "section": "D",
+   "q": "In the slide 27 WBS, **User research** sits under which branch?",
+   "answer": "1.1 Discovery & Design",
+   "wrong": [
+    "1.3 Integration",
+    "1.5 Launch & Adoption",
+    "1.2 Build"
+   ],
+   "why": "Slide 27: User research → 1.1 Discovery & Design.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u170",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Journey maps** sits under which branch?",
+   "answer": "1.1 Discovery & Design",
+   "wrong": [
+    "1.2 Build",
+    "1.4 Testing",
+    "1.5 Launch & Adoption"
+   ],
+   "why": "Slide 27: Journey maps → 1.1 Discovery & Design.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u171",
+   "section": "D",
+   "q": "In the slide 27 WBS, **UI design** sits under which branch?",
+   "answer": "1.1 Discovery & Design",
+   "wrong": [
+    "1.2 Build",
+    "1.4 Testing",
+    "1.5 Launch & Adoption"
+   ],
+   "why": "Slide 27: UI design → 1.1 Discovery & Design.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u172",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Design sign-off** sits under which branch?",
+   "answer": "1.1 Discovery & Design",
+   "wrong": [
+    "1.2 Build",
+    "1.3 Integration",
+    "1.5 Launch & Adoption"
+   ],
+   "why": "Slide 27: Design sign-off → 1.1 Discovery & Design.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u173",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Front-end build** sits under which branch?",
+   "answer": "1.2 Build",
+   "wrong": [
+    "1.3 Integration",
+    "1.1 Discovery & Design",
+    "1.4 Testing"
+   ],
+   "why": "Slide 27: Front-end build → 1.2 Build.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u174",
+   "section": "D",
+   "q": "In the slide 27 WBS, **API layer** sits under which branch?",
+   "answer": "1.2 Build",
+   "wrong": [
+    "1.4 Testing",
+    "1.1 Discovery & Design",
+    "1.5 Launch & Adoption"
+   ],
+   "why": "Slide 27: API layer → 1.2 Build.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u175",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Biometric module** sits under which branch?",
+   "answer": "1.2 Build",
+   "wrong": [
+    "1.5 Launch & Adoption",
+    "1.3 Integration",
+    "1.1 Discovery & Design"
+   ],
+   "why": "Slide 27: Biometric module → 1.2 Build.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u176",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Code review** sits under which branch?",
+   "answer": "1.2 Build",
+   "wrong": [
+    "1.1 Discovery & Design",
+    "1.4 Testing",
+    "1.5 Launch & Adoption"
+   ],
+   "why": "Slide 27: Code review → 1.2 Build.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u177",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Core banking API** sits under which branch?",
+   "answer": "1.3 Integration",
+   "wrong": [
+    "1.1 Discovery & Design",
+    "1.4 Testing",
+    "1.2 Build"
+   ],
+   "why": "Slide 27: Core banking API → 1.3 Integration.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u178",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Payment switch** sits under which branch?",
+   "answer": "1.3 Integration",
+   "wrong": [
+    "1.5 Launch & Adoption",
+    "1.2 Build",
+    "1.1 Discovery & Design"
+   ],
+   "why": "Slide 27: Payment switch → 1.3 Integration.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u179",
+   "section": "D",
+   "q": "In the slide 27 WBS, **SMS/OTP gateway** sits under which branch?",
+   "answer": "1.3 Integration",
+   "wrong": [
+    "1.5 Launch & Adoption",
+    "1.2 Build",
+    "1.4 Testing"
+   ],
+   "why": "Slide 27: SMS/OTP gateway → 1.3 Integration.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u180",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Unit testing** sits under which branch?",
+   "answer": "1.4 Testing",
+   "wrong": [
+    "1.1 Discovery & Design",
+    "1.5 Launch & Adoption",
+    "1.3 Integration"
+   ],
+   "why": "Slide 27: Unit testing → 1.4 Testing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u181",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Security testing** sits under which branch?",
+   "answer": "1.4 Testing",
+   "wrong": [
+    "1.3 Integration",
+    "1.1 Discovery & Design",
+    "1.5 Launch & Adoption"
+   ],
+   "why": "Slide 27: Security testing → 1.4 Testing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u182",
+   "section": "D",
+   "q": "In the slide 27 WBS, **UAT with branches** sits under which branch?",
+   "answer": "1.4 Testing",
+   "wrong": [
+    "1.3 Integration",
+    "1.5 Launch & Adoption",
+    "1.2 Build"
+   ],
+   "why": "Slide 27: UAT with branches → 1.4 Testing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u183",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Performance test** sits under which branch?",
+   "answer": "1.4 Testing",
+   "wrong": [
+    "1.3 Integration",
+    "1.2 Build",
+    "1.1 Discovery & Design"
+   ],
+   "why": "Slide 27: Performance test → 1.4 Testing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u184",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Pilot 500 users** sits under which branch?",
+   "answer": "1.5 Launch & Adoption",
+   "wrong": [
+    "1.1 Discovery & Design",
+    "1.4 Testing",
+    "1.2 Build"
+   ],
+   "why": "Slide 27: Pilot 500 users → 1.5 Launch & Adoption.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u185",
+   "section": "D",
+   "q": "In the slide 27 WBS, **App store release** sits under which branch?",
+   "answer": "1.5 Launch & Adoption",
+   "wrong": [
+    "1.4 Testing",
+    "1.1 Discovery & Design",
+    "1.3 Integration"
+   ],
+   "why": "Slide 27: App store release → 1.5 Launch & Adoption.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u186",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Staff training** sits under which branch?",
+   "answer": "1.5 Launch & Adoption",
+   "wrong": [
+    "1.3 Integration",
+    "1.1 Discovery & Design",
+    "1.2 Build"
+   ],
+   "why": "Slide 27: Staff training → 1.5 Launch & Adoption.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u187",
+   "section": "D",
+   "q": "In the slide 27 WBS, **Comms campaign** sits under which branch?",
+   "answer": "1.5 Launch & Adoption",
+   "wrong": [
+    "1.2 Build",
+    "1.4 Testing",
+    "1.1 Discovery & Design"
+   ],
+   "why": "Slide 27: Comms campaign → 1.5 Launch & Adoption.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u188",
+   "section": "D",
+   "q": "Which best describes **Dependencies**?",
+   "answer": "Finish-to-start is the default: testing cannot start until build ends",
+   "wrong": [
+    "The longest chain of dependent tasks; any slip on it slips the whole project",
+    "Slack on non-critical tasks",
+    "Hold contingency openly at project level"
+   ],
+   "why": "Slide 28: Dependencies: Finish-to-start is the default: testing cannot start until build ends",
+   "level": 1
+  },
+  {
+   "id": "pm2-u189",
+   "section": "D",
+   "q": "Which scheduling term matches this: “Finish-to-start is the default: testing cannot start until build ends”?",
+   "answer": "Dependencies",
+   "wrong": [
+    "Buffer, not padding",
+    "Critical path",
+    "Float"
+   ],
+   "why": "Slide 28: Dependencies: Finish-to-start is the default: testing cannot start until build ends",
+   "level": 2
+  },
+  {
+   "id": "pm2-u190",
+   "section": "D",
+   "q": "Which best describes **Critical path**?",
+   "answer": "The longest chain of dependent tasks; any slip on it slips the whole project",
+   "wrong": [
+    "Slack on non-critical tasks",
+    "Finish-to-start is the default: testing cannot start until build ends",
+    "Hold contingency openly at project level"
+   ],
+   "why": "Slide 28: Critical path: The longest chain of dependent tasks; any slip on it slips the whole project",
+   "level": 1
+  },
+  {
+   "id": "pm2-u191",
+   "section": "D",
+   "q": "Which scheduling term matches this: “The longest chain of dependent tasks; any slip on it slips the whole project”?",
+   "answer": "Critical path",
+   "wrong": [
+    "Dependencies",
+    "Buffer, not padding",
+    "Float"
+   ],
+   "why": "Slide 28: Critical path: The longest chain of dependent tasks; any slip on it slips the whole project",
+   "level": 2
+  },
+  {
+   "id": "pm2-u192",
+   "section": "D",
+   "q": "Which best describes **Float**?",
+   "answer": "Slack on non-critical tasks",
+   "wrong": [
+    "Hold contingency openly at project level",
+    "Finish-to-start is the default: testing cannot start until build ends",
+    "The longest chain of dependent tasks; any slip on it slips the whole project"
+   ],
+   "why": "Slide 28: Float: Slack on non-critical tasks",
+   "level": 1
+  },
+  {
+   "id": "pm2-u193",
+   "section": "D",
+   "q": "Which scheduling term matches this: “Slack on non-critical tasks”?",
+   "answer": "Float",
+   "wrong": [
+    "Dependencies",
+    "Buffer, not padding",
+    "Critical path"
+   ],
+   "why": "Slide 28: Float: Slack on non-critical tasks",
+   "level": 2
+  },
+  {
+   "id": "pm2-u194",
+   "section": "D",
+   "q": "Which best describes **Buffer, not padding**?",
+   "answer": "Hold contingency openly at project level",
+   "wrong": [
+    "Slack on non-critical tasks",
+    "Finish-to-start is the default: testing cannot start until build ends",
+    "The longest chain of dependent tasks; any slip on it slips the whole project"
+   ],
+   "why": "Slide 28: Buffer, not padding: Hold contingency openly at project level",
+   "level": 1
+  },
+  {
+   "id": "pm2-u195",
+   "section": "D",
+   "q": "Which scheduling term matches this: “Hold contingency openly at project level”?",
+   "answer": "Buffer, not padding",
+   "wrong": [
+    "Float",
+    "Dependencies",
+    "Critical path"
+   ],
+   "why": "Slide 28: Buffer, not padding: Hold contingency openly at project level",
+   "level": 2
+  },
+  {
+   "id": "pm2-u196",
+   "section": "D",
+   "q": "The WBS rule on slide 27 is to decompose until you can:",
+   "answer": "Estimate",
+   "wrong": [
+    "Delegate",
+    "Celebrate",
+    "Close"
+   ],
+   "why": "Slide 27.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u197",
+   "section": "D",
+   "q": "Over how many months does the slide 28 schedule run?",
+   "answer": "Nine (M1 to M9)",
+   "wrong": [
+    "Six",
+    "Twelve",
+    "Eighteen"
+   ],
+   "why": "Slide 28.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u198",
+   "section": "D",
+   "q": "Why is padding hidden inside every task a problem?",
+   "answer": "It gets consumed silently",
+   "wrong": [
+    "It is illegal",
+    "It makes tasks too short",
+    "It removes float"
+   ],
+   "why": "Slide 28.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u199",
+   "section": "D",
+   "q": "Security review has float on slide 28 — until when?",
+   "answer": "Until it finds something",
+   "wrong": [
+    "Until go-live",
+    "Until month one",
+    "Never"
+   ],
+   "why": "Slide 28.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u200",
+   "section": "D",
+   "q": "Which is the default dependency type on slide 28?",
+   "answer": "Finish-to-start",
+   "wrong": [
+    "Start-to-finish",
+    "Finish-to-finish",
+    "No dependency"
+   ],
+   "why": "Slide 28.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u201",
+   "section": "D",
+   "q": "Which best describes **Analogous**?",
+   "answer": "Compare to a similar past project: fast, cheap, low accuracy",
+   "wrong": [
+    "Use a rate per unit; accurate where unit work is genuinely repeatable",
+    "(Optimistic + 4×Most likely + Pessimistic) ÷ 6",
+    "Estimate every work package in the WBS and sum; slowest, most accurate"
+   ],
+   "why": "Slide 29: Analogous: Compare to a similar past project: fast, cheap, low accuracy",
+   "level": 1
+  },
+  {
+   "id": "pm2-u202",
+   "section": "D",
+   "q": "Which estimating technique matches this: “Compare to a similar past project: fast, cheap, low accuracy”?",
+   "answer": "Analogous",
+   "wrong": [
+    "Parametric",
+    "Three-point (PERT)",
+    "Bottom-up"
+   ],
+   "why": "Slide 29: Analogous: Compare to a similar past project: fast, cheap, low accuracy",
+   "level": 2
+  },
+  {
+   "id": "pm2-u203",
+   "section": "D",
+   "q": "Which best describes **Parametric**?",
+   "answer": "Use a rate per unit; accurate where unit work is genuinely repeatable",
+   "wrong": [
+    "(Optimistic + 4×Most likely + Pessimistic) ÷ 6",
+    "Estimate every work package in the WBS and sum; slowest, most accurate",
+    "Compare to a similar past project: fast, cheap, low accuracy"
+   ],
+   "why": "Slide 29: Parametric: Use a rate per unit; accurate where unit work is genuinely repeatable",
+   "level": 1
+  },
+  {
+   "id": "pm2-u204",
+   "section": "D",
+   "q": "Which estimating technique matches this: “Use a rate per unit; accurate where unit work is genuinely repeatable”?",
+   "answer": "Parametric",
+   "wrong": [
+    "Analogous",
+    "Three-point (PERT)",
+    "Bottom-up"
+   ],
+   "why": "Slide 29: Parametric: Use a rate per unit; accurate where unit work is genuinely repeatable",
+   "level": 2
+  },
+  {
+   "id": "pm2-u205",
+   "section": "D",
+   "q": "Which best describes **Bottom-up**?",
+   "answer": "Estimate every work package in the WBS and sum; slowest, most accurate",
+   "wrong": [
+    "(Optimistic + 4×Most likely + Pessimistic) ÷ 6",
+    "Compare to a similar past project: fast, cheap, low accuracy",
+    "Use a rate per unit; accurate where unit work is genuinely repeatable"
+   ],
+   "why": "Slide 29: Bottom-up: Estimate every work package in the WBS and sum; slowest, most accurate",
+   "level": 1
+  },
+  {
+   "id": "pm2-u206",
+   "section": "D",
+   "q": "Which estimating technique matches this: “Estimate every work package in the WBS and sum; slowest, most accurate”?",
+   "answer": "Bottom-up",
+   "wrong": [
+    "Parametric",
+    "Analogous",
+    "Three-point (PERT)"
+   ],
+   "why": "Slide 29: Bottom-up: Estimate every work package in the WBS and sum; slowest, most accurate",
+   "level": 2
+  },
+  {
+   "id": "pm2-u207",
+   "section": "D",
+   "q": "Which best describes **Three-point (PERT)**?",
+   "answer": "(Optimistic + 4×Most likely + Pessimistic) ÷ 6",
+   "wrong": [
+    "Estimate every work package in the WBS and sum; slowest, most accurate",
+    "Use a rate per unit; accurate where unit work is genuinely repeatable",
+    "Compare to a similar past project: fast, cheap, low accuracy"
+   ],
+   "why": "Slide 29: Three-point (PERT): (Optimistic + 4×Most likely + Pessimistic) ÷ 6",
+   "level": 1
+  },
+  {
+   "id": "pm2-u208",
+   "section": "D",
+   "q": "Which estimating technique matches this: “(Optimistic + 4×Most likely + Pessimistic) ÷ 6”?",
+   "answer": "Three-point (PERT)",
+   "wrong": [
+    "Bottom-up",
+    "Parametric",
+    "Analogous"
+   ],
+   "why": "Slide 29: Three-point (PERT): (Optimistic + 4×Most likely + Pessimistic) ÷ 6",
+   "level": 2
+  },
+  {
+   "id": "pm2-u209",
+   "section": "D",
+   "q": "“The last app build took 11 months, so assume 11.” Which technique?",
+   "answer": "Analogous",
+   "wrong": [
+    "Parametric",
+    "Bottom-up",
+    "Three-point"
+   ],
+   "why": "Slide 29.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u210",
+   "section": "D",
+   "q": "“N180,000 per branch for signage × 25 branches.” Which technique?",
+   "answer": "Parametric",
+   "wrong": [
+    "Analogous",
+    "Bottom-up",
+    "Three-point"
+   ],
+   "why": "Slide 29.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u211",
+   "section": "D",
+   "q": "Which technique forces people to state their uncertainty?",
+   "answer": "Three-point (PERT)",
+   "wrong": [
+    "Analogous",
+    "Parametric",
+    "Bottom-up"
+   ],
+   "why": "Slide 29.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u212",
+   "section": "D",
+   "q": "Early estimates can be off by how much?",
+   "answer": "±50%",
+   "wrong": [
+    "±1%",
+    "±5%",
+    "±500%"
+   ],
+   "why": "Slide 29.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u213",
+   "section": "D",
+   "q": "Contingency is typically what share of the estimate?",
+   "answer": "10–15%",
+   "wrong": [
+    "1–2%",
+    "40–50%",
+    "100%"
+   ],
+   "why": "Slide 29.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u214",
+   "section": "D",
+   "q": "Which is on the “what trainees forget to cost” list?",
+   "answer": "Internal staff time",
+   "wrong": [
+    "Office rent for the bank",
+    "The CEO's salary",
+    "Competitors' budgets"
+   ],
+   "why": "Slide 29: staff time, training and comms, three years of run-cost, contingency.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u215",
+   "section": "D",
+   "q": "When should estimates be refined?",
+   "answer": "At each stage gate as uncertainty falls",
+   "wrong": [
+    "Never",
+    "Only at closure",
+    "Only when the sponsor asks"
+   ],
+   "why": "Slide 29.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u216",
+   "section": "D",
+   "q": "How does slide 29 say careers end?",
+   "answer": "A rough figure becomes the baseline by accident",
+   "wrong": [
+    "Using PERT",
+    "Holding contingency",
+    "Asking questions"
+   ],
+   "why": "Slide 29.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u217",
+   "section": "D",
+   "q": "Which best describes **Responsible**?",
+   "answer": "Does the work",
+   "wrong": [
+    "Told after the decision",
+    "Two-way input before the decision",
+    "Owns the outcome; only one per row"
+   ],
+   "why": "Slide 31: Responsible: Does the work",
+   "level": 1
+  },
+  {
+   "id": "pm2-u218",
+   "section": "D",
+   "q": "Which RACI role matches this: “Does the work”?",
+   "answer": "Responsible",
+   "wrong": [
+    "Accountable",
+    "Consulted",
+    "Informed"
+   ],
+   "why": "Slide 31: Responsible: Does the work",
+   "level": 2
+  },
+  {
+   "id": "pm2-u219",
+   "section": "D",
+   "q": "Which best describes **Accountable**?",
+   "answer": "Owns the outcome; only one per row",
+   "wrong": [
+    "Two-way input before the decision",
+    "Does the work",
+    "Told after the decision"
+   ],
+   "why": "Slide 31: Accountable: Owns the outcome; only one per row",
+   "level": 1
+  },
+  {
+   "id": "pm2-u220",
+   "section": "D",
+   "q": "Which RACI role matches this: “Owns the outcome; only one per row”?",
+   "answer": "Accountable",
+   "wrong": [
+    "Consulted",
+    "Informed",
+    "Responsible"
+   ],
+   "why": "Slide 31: Accountable: Owns the outcome; only one per row",
+   "level": 2
+  },
+  {
+   "id": "pm2-u221",
+   "section": "D",
+   "q": "Which RACI role matches this: “Two-way input before the decision”?",
+   "answer": "Consulted",
+   "wrong": [
+    "Responsible",
+    "Informed",
+    "Accountable"
+   ],
+   "why": "Slide 31: Consulted: Two-way input before the decision",
+   "level": 2
+  },
+  {
+   "id": "pm2-u222",
+   "section": "D",
+   "q": "Which RACI role matches this: “Told after the decision”?",
+   "answer": "Informed",
+   "wrong": [
+    "Accountable",
+    "Consulted",
+    "Responsible"
+   ],
+   "why": "Slide 31: Informed: Told after the decision",
+   "level": 2
+  },
+  {
+   "id": "pm2-u223",
+   "section": "D",
+   "q": "The RACI rule on slide 31 is:",
+   "answer": "One A per row, always",
+   "wrong": [
+    "Two A's per row",
+    "No A's needed",
+    "Everyone is an R"
+   ],
+   "why": "Slide 31.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u224",
+   "section": "D",
+   "q": "What is the difference between Consulted and Informed?",
+   "answer": "Consulted gives input before the decision; Informed is told after",
+   "wrong": [
+    "They are the same",
+    "Informed decides; Consulted acts",
+    "Consulted owns the outcome"
+   ],
+   "why": "Slide 31.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u225",
+   "section": "D",
+   "q": "Which best describes **Avoid**?",
+   "answer": "Change the plan so the risk cannot occur",
+   "wrong": [
+    "Move the impact to someone else",
+    "Consciously live with it, with a contingency reserve and a named trigger",
+    "Reduce probability or impact"
+   ],
+   "why": "Slide 32: Avoid: Change the plan so the risk cannot occur",
+   "level": 1
+  },
+  {
+   "id": "pm2-u226",
+   "section": "D",
+   "q": "Which risk response matches this: “Change the plan so the risk cannot occur”?",
+   "answer": "Avoid",
+   "wrong": [
+    "Accept",
+    "Transfer",
+    "Mitigate"
+   ],
+   "why": "Slide 32: Avoid: Change the plan so the risk cannot occur",
+   "level": 2
+  },
+  {
+   "id": "pm2-u227",
+   "section": "D",
+   "q": "Which best describes **Transfer**?",
+   "answer": "Move the impact to someone else",
+   "wrong": [
+    "Change the plan so the risk cannot occur",
+    "Reduce probability or impact",
+    "Consciously live with it, with a contingency reserve and a named trigger"
+   ],
+   "why": "Slide 32: Transfer: Move the impact to someone else",
+   "level": 1
+  },
+  {
+   "id": "pm2-u228",
+   "section": "D",
+   "q": "Which risk response matches this: “Move the impact to someone else”?",
+   "answer": "Transfer",
+   "wrong": [
+    "Mitigate",
+    "Accept",
+    "Avoid"
+   ],
+   "why": "Slide 32: Transfer: Move the impact to someone else",
+   "level": 2
+  },
+  {
+   "id": "pm2-u229",
+   "section": "D",
+   "q": "Which best describes **Mitigate**?",
+   "answer": "Reduce probability or impact",
+   "wrong": [
+    "Move the impact to someone else",
+    "Change the plan so the risk cannot occur",
+    "Consciously live with it, with a contingency reserve and a named trigger"
+   ],
+   "why": "Slide 32: Mitigate: Reduce probability or impact",
+   "level": 1
+  },
+  {
+   "id": "pm2-u230",
+   "section": "D",
+   "q": "Which risk response matches this: “Reduce probability or impact”?",
+   "answer": "Mitigate",
+   "wrong": [
+    "Transfer",
+    "Avoid",
+    "Accept"
+   ],
+   "why": "Slide 32: Mitigate: Reduce probability or impact",
+   "level": 2
+  },
+  {
+   "id": "pm2-u231",
+   "section": "D",
+   "q": "Which best describes **Accept**?",
+   "answer": "Consciously live with it, with a contingency reserve and a named trigger",
+   "wrong": [
+    "Change the plan so the risk cannot occur",
+    "Reduce probability or impact",
+    "Move the impact to someone else"
+   ],
+   "why": "Slide 32: Accept: Consciously live with it, with a contingency reserve and a named trigger",
+   "level": 1
+  },
+  {
+   "id": "pm2-u232",
+   "section": "D",
+   "q": "Which risk response matches this: “Consciously live with it, with a contingency reserve and a named trigger”?",
+   "answer": "Accept",
+   "wrong": [
+    "Mitigate",
+    "Transfer",
+    "Avoid"
+   ],
+   "why": "Slide 32: Accept: Consciously live with it, with a contingency reserve and a named trigger",
+   "level": 2
+  },
+  {
+   "id": "pm2-u233",
+   "section": "D",
+   "q": "“Drop the feature that needs the untested integration.” Which response?",
+   "answer": "Avoid",
+   "wrong": [
+    "Transfer",
+    "Mitigate",
+    "Accept"
+   ],
+   "why": "Slide 32.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u234",
+   "section": "D",
+   "q": "“Run the security review in month two instead of month five.” Which response?",
+   "answer": "Mitigate",
+   "wrong": [
+    "Avoid",
+    "Transfer",
+    "Accept"
+   ],
+   "why": "Slide 32.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u235",
+   "section": "D",
+   "q": "What are the two axes of the slide 32 risk grid?",
+   "answer": "Probability and impact",
+   "wrong": [
+    "Cost and time",
+    "Power and interest",
+    "Urgency and importance"
+   ],
+   "why": "Slide 32.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u236",
+   "section": "D",
+   "q": "Which is NOT on the slide 32 list of typical bank project risks?",
+   "answer": "Too many holidays",
+   "wrong": [
+    "Regulatory deadline change",
+    "Key person leaves",
+    "Data migration quality"
+   ],
+   "why": "Slide 32.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u237",
+   "section": "D",
+   "q": "In the slide 33 communication plan, how often and how is the **Steering Committee** reached?",
+   "answer": "Monthly: one-page status report + 20-min meeting",
+   "wrong": [
+    "Weekly: 15-minute call or walk-in",
+    "At milestones: town hall, internal newsletter",
+    "Fortnightly: email brief, intranet post, team huddle"
+   ],
+   "why": "Slide 33: Steering Committee: Monthly: one-page status report + 20-min meeting",
+   "level": 1
+  },
+  {
+   "id": "pm2-u238",
+   "section": "D",
+   "q": "Which audience matches this: “Monthly: one-page status report + 20-min meeting”?",
+   "answer": "Steering Committee",
+   "wrong": [
+    "Risk & Compliance",
+    "Project team",
+    "Branch & operations staff"
+   ],
+   "why": "Slide 33: Steering Committee: Monthly: one-page status report + 20-min meeting",
+   "level": 2
+  },
+  {
+   "id": "pm2-u239",
+   "section": "D",
+   "q": "In the slide 33 communication plan, how often and how is the **Sponsor** reached?",
+   "answer": "Weekly: 15-minute call or walk-in",
+   "wrong": [
+    "Daily / weekly: stand-up and working session",
+    "Fortnightly: email brief, intranet post, team huddle",
+    "Monthly: one-page status report + 20-min meeting"
+   ],
+   "why": "Slide 33: Sponsor: Weekly: 15-minute call or walk-in",
+   "level": 1
+  },
+  {
+   "id": "pm2-u240",
+   "section": "D",
+   "q": "Which audience matches this: “Weekly: 15-minute call or walk-in”?",
+   "answer": "Sponsor",
+   "wrong": [
+    "Project team",
+    "Steering Committee",
+    "Whole bank"
+   ],
+   "why": "Slide 33: Sponsor: Weekly: 15-minute call or walk-in",
+   "level": 2
+  },
+  {
+   "id": "pm2-u241",
+   "section": "D",
+   "q": "In the slide 33 communication plan, how often and how is the **Project team** reached?",
+   "answer": "Daily / weekly: stand-up and working session",
+   "wrong": [
+    "At milestones: town hall, internal newsletter",
+    "At each gate: formal review pack",
+    "Fortnightly: email brief, intranet post, team huddle"
+   ],
+   "why": "Slide 33: Project team: Daily / weekly: stand-up and working session",
+   "level": 1
+  },
+  {
+   "id": "pm2-u242",
+   "section": "D",
+   "q": "Which audience matches this: “Daily / weekly: stand-up and working session”?",
+   "answer": "Project team",
+   "wrong": [
+    "Steering Committee",
+    "Branch & operations staff",
+    "Whole bank"
+   ],
+   "why": "Slide 33: Project team: Daily / weekly: stand-up and working session",
+   "level": 2
+  },
+  {
+   "id": "pm2-u243",
+   "section": "D",
+   "q": "In the slide 33 communication plan, how often and how is the **Risk & Compliance** reached?",
+   "answer": "At each gate: formal review pack",
+   "wrong": [
+    "Fortnightly: email brief, intranet post, team huddle",
+    "At milestones: town hall, internal newsletter",
+    "Monthly: one-page status report + 20-min meeting"
+   ],
+   "why": "Slide 33: Risk & Compliance: At each gate: formal review pack",
+   "level": 1
+  },
+  {
+   "id": "pm2-u244",
+   "section": "D",
+   "q": "Which audience matches this: “At each gate: formal review pack”?",
+   "answer": "Risk & Compliance",
+   "wrong": [
+    "Whole bank",
+    "Project team",
+    "Sponsor"
+   ],
+   "why": "Slide 33: Risk & Compliance: At each gate: formal review pack",
+   "level": 2
+  },
+  {
+   "id": "pm2-u245",
+   "section": "D",
+   "q": "In the slide 33 communication plan, how often and how is the **Branch & operations staff** reached?",
+   "answer": "Fortnightly: email brief, intranet post, team huddle",
+   "wrong": [
+    "At milestones: town hall, internal newsletter",
+    "Weekly: 15-minute call or walk-in",
+    "Daily / weekly: stand-up and working session"
+   ],
+   "why": "Slide 33: Branch & operations staff: Fortnightly: email brief, intranet post, team huddle",
+   "level": 1
+  },
+  {
+   "id": "pm2-u246",
+   "section": "D",
+   "q": "Which audience matches this: “Fortnightly: email brief, intranet post, team huddle”?",
+   "answer": "Branch & operations staff",
+   "wrong": [
+    "Whole bank",
+    "Sponsor",
+    "Steering Committee"
+   ],
+   "why": "Slide 33: Branch & operations staff: Fortnightly: email brief, intranet post, team huddle",
+   "level": 2
+  },
+  {
+   "id": "pm2-u247",
+   "section": "D",
+   "q": "In the slide 33 communication plan, how often and how is the **Whole bank** reached?",
+   "answer": "At milestones: town hall, internal newsletter",
+   "wrong": [
+    "Fortnightly: email brief, intranet post, team huddle",
+    "Monthly: one-page status report + 20-min meeting",
+    "Daily / weekly: stand-up and working session"
+   ],
+   "why": "Slide 33: Whole bank: At milestones: town hall, internal newsletter",
+   "level": 1
+  },
+  {
+   "id": "pm2-u248",
+   "section": "D",
+   "q": "Which audience matches this: “At milestones: town hall, internal newsletter”?",
+   "answer": "Whole bank",
+   "wrong": [
+    "Risk & Compliance",
+    "Sponsor",
+    "Project team"
+   ],
+   "why": "Slide 33: Whole bank: At milestones: town hall, internal newsletter",
+   "level": 2
+  },
+  {
+   "id": "pm2-u249",
+   "section": "D",
+   "q": "What content goes to the sponsor weekly?",
+   "answer": "Risks, blockers, anything about to go red",
+   "wrong": [
+    "Decisions, escalations, budget",
+    "Why this matters",
+    "Regulatory implications"
+   ],
+   "why": "Slide 33.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u250",
+   "section": "D",
+   "q": "What content goes to the Steering Committee?",
+   "answer": "Decisions, escalations, budget",
+   "wrong": [
+    "Progress and impediments",
+    "What is changing for them",
+    "Why this matters"
+   ],
+   "why": "Slide 33.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u251",
+   "section": "D",
+   "q": "The communication rule of thumb on slide 33 is:",
+   "answer": "You will over-communicate long before anyone complains",
+   "wrong": [
+    "Say as little as possible",
+    "Only email the sponsor",
+    "Communicate at closure"
+   ],
+   "why": "Slide 33.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u252",
+   "section": "D",
+   "q": "In Activity 3, how many top risks does each team identify?",
+   "answer": "6",
+   "wrong": [
+    "2",
+    "10",
+    "20"
+   ],
+   "why": "Slide 34.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u253",
+   "section": "D",
+   "q": "In Activity 3, the WBS is built to which level?",
+   "answer": "Level 3",
+   "wrong": [
+    "Level 1",
+    "Level 7",
+    "Level 10"
+   ],
+   "why": "Slide 34.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u254",
+   "section": "D",
+   "q": "How many dated checkpoints does the Activity 3 milestone line have?",
+   "answer": "5",
+   "wrong": [
+    "2",
+    "12",
+    "20"
+   ],
+   "why": "Slide 34.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u255",
+   "section": "D",
+   "q": "On slide 30, “Unclear or shifting objectives” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "RACI roles",
+    "Charter sections",
+    "What the good ones do"
+   ],
+   "why": "Slide 30: Unclear or shifting objectives → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u256",
+   "section": "D",
+   "q": "On slide 30, “No engaged sponsor” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "What the good ones do",
+    "RACI roles",
+    "Benefits realisation steps"
+   ],
+   "why": "Slide 30: No engaged sponsor → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u257",
+   "section": "D",
+   "q": "On slide 30, “Unrealistic timeline set before any estimating” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "What the good ones do",
+    "Charter sections",
+    "RACI roles"
+   ],
+   "why": "Slide 30: Unrealistic timeline set before any estimating → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u258",
+   "section": "D",
+   "q": "On slide 30, “Requirements never properly defined” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "What the good ones do",
+    "Benefits realisation steps",
+    "RACI roles"
+   ],
+   "why": "Slide 30: Requirements never properly defined → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u259",
+   "section": "D",
+   "q": "On slide 30, “Stakeholders discovered late” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "Charter sections",
+    "RACI roles",
+    "Benefits realisation steps"
+   ],
+   "why": "Slide 30: Stakeholders discovered late → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u260",
+   "section": "D",
+   "q": "On slide 30, “Risks logged but never managed” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "Benefits realisation steps",
+    "RACI roles",
+    "Charter sections"
+   ],
+   "why": "Slide 30: Risks logged but never managed → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u261",
+   "section": "D",
+   "q": "On slide 30, “Status reported optimistically” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "What the good ones do",
+    "Charter sections",
+    "Benefits realisation steps"
+   ],
+   "why": "Slide 30: Status reported optimistically → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u262",
+   "section": "D",
+   "q": "On slide 30, “Change accepted without impact assessment” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "Charter sections",
+    "Benefits realisation steps",
+    "What the good ones do"
+   ],
+   "why": "Slide 30: Change accepted without impact assessment → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u263",
+   "section": "D",
+   "q": "On slide 30, “No user adoption plan” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "What the good ones do",
+    "RACI roles",
+    "Charter sections"
+   ],
+   "why": "Slide 30: No user adoption plan → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u264",
+   "section": "D",
+   "q": "On slide 30, “Benefits never measured” is listed under:",
+   "answer": "Causes of failure",
+   "wrong": [
+    "Benefits realisation steps",
+    "Charter sections",
+    "RACI roles"
+   ],
+   "why": "Slide 30: Benefits never measured → Causes of failure.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u265",
+   "section": "D",
+   "q": "On slide 30, “One named, visible, engaged sponsor” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "Charter sections",
+    "RACI roles",
+    "Causes of failure"
+   ],
+   "why": "Slide 30: One named, visible, engaged sponsor → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u266",
+   "section": "D",
+   "q": "On slide 30, “Written scope with an explicit out-of-scope list” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "RACI roles",
+    "Causes of failure",
+    "Charter sections"
+   ],
+   "why": "Slide 30: Written scope with an explicit out-of-scope list → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u267",
+   "section": "D",
+   "q": "On slide 30, “Estimates built bottom-up and openly ranged” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "Causes of failure",
+    "Benefits realisation steps",
+    "RACI roles"
+   ],
+   "why": "Slide 30: Estimates built bottom-up and openly ranged → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u268",
+   "section": "D",
+   "q": "On slide 30, “Stakeholders mapped and re-mapped at each gate” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "Charter sections",
+    "Causes of failure",
+    "RACI roles"
+   ],
+   "why": "Slide 30: Stakeholders mapped and re-mapped at each gate → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u269",
+   "section": "D",
+   "q": "On slide 30, “Risks reviewed weekly and actually closed” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "Charter sections",
+    "Benefits realisation steps",
+    "RACI roles"
+   ],
+   "why": "Slide 30: Risks reviewed weekly and actually closed → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u270",
+   "section": "D",
+   "q": "On slide 30, “Honest status, escalated early with a recommendation” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "RACI roles",
+    "Benefits realisation steps",
+    "Charter sections"
+   ],
+   "why": "Slide 30: Honest status, escalated early with a recommendation → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u271",
+   "section": "D",
+   "q": "On slide 30, “Users involved from design, not from UAT” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "Causes of failure",
+    "Benefits realisation steps",
+    "RACI roles"
+   ],
+   "why": "Slide 30: Users involved from design, not from UAT → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u272",
+   "section": "D",
+   "q": "On slide 30, “Operations ready before go-live, not after” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "RACI roles",
+    "Causes of failure",
+    "Charter sections"
+   ],
+   "why": "Slide 30: Operations ready before go-live, not after → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u273",
+   "section": "D",
+   "q": "On slide 30, “Benefits owned by the business and measured” is listed under:",
+   "answer": "What the good ones do",
+   "wrong": [
+    "Causes of failure",
+    "Charter sections",
+    "Benefits realisation steps"
+   ],
+   "why": "Slide 30: Benefits owned by the business and measured → What the good ones do.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u274",
+   "section": "E",
+   "q": "Which best describes **Remove blockers**?",
+   "answer": "Chase the approval, book the environment, get the vendor on the phone",
+   "wrong": [
+    "Update actuals against the baseline",
+    "The corridor tells you what is actually happening",
+    "Absorb political pressure rather than passing it down"
+   ],
+   "why": "Slide 36: Remove blockers: Chase the approval, book the environment, get the vendor on the phone",
+   "level": 1
+  },
+  {
+   "id": "pm2-u275",
+   "section": "E",
+   "q": "Which PM habit matches this: “Chase the approval, book the environment, get the vendor on the phone”?",
+   "answer": "Remove blockers",
+   "wrong": [
+    "Manage by walking around",
+    "Tell the truth early",
+    "Run useful meetings"
+   ],
+   "why": "Slide 36: Remove blockers: Chase the approval, book the environment, get the vendor on the phone",
+   "level": 2
+  },
+  {
+   "id": "pm2-u276",
+   "section": "E",
+   "q": "Which best describes **Keep the plan honest**?",
+   "answer": "Update actuals against the baseline",
+   "wrong": [
+    "Chase the approval, book the environment, get the vendor on the phone",
+    "Agenda in advance, decisions recorded, minutes out within 24 hours",
+    "Absorb political pressure rather than passing it down"
+   ],
+   "why": "Slide 36: Keep the plan honest: Update actuals against the baseline",
+   "level": 1
+  },
+  {
+   "id": "pm2-u277",
+   "section": "E",
+   "q": "Which PM habit matches this: “Update actuals against the baseline”?",
+   "answer": "Keep the plan honest",
+   "wrong": [
+    "Run useful meetings",
+    "Remove blockers",
+    "Tell the truth early"
+   ],
+   "why": "Slide 36: Keep the plan honest: Update actuals against the baseline",
+   "level": 2
+  },
+  {
+   "id": "pm2-u278",
+   "section": "E",
+   "q": "Which best describes **Run useful meetings**?",
+   "answer": "Agenda in advance, decisions recorded, minutes out within 24 hours",
+   "wrong": [
+    "The corridor tells you what is actually happening",
+    "Bad news does not improve with age",
+    "Chase the approval, book the environment, get the vendor on the phone"
+   ],
+   "why": "Slide 36: Run useful meetings: Agenda in advance, decisions recorded, minutes out within 24 hours",
+   "level": 1
+  },
+  {
+   "id": "pm2-u279",
+   "section": "E",
+   "q": "Which PM habit matches this: “Agenda in advance, decisions recorded, minutes out within 24 hours”?",
+   "answer": "Run useful meetings",
+   "wrong": [
+    "Remove blockers",
+    "Protect the team",
+    "Tell the truth early"
+   ],
+   "why": "Slide 36: Run useful meetings: Agenda in advance, decisions recorded, minutes out within 24 hours",
+   "level": 2
+  },
+  {
+   "id": "pm2-u280",
+   "section": "E",
+   "q": "Which PM habit matches this: “The corridor tells you what is actually happening”?",
+   "answer": "Manage by walking around",
+   "wrong": [
+    "Run useful meetings",
+    "Tell the truth early",
+    "Protect the team"
+   ],
+   "why": "Slide 36: Manage by walking around: The corridor tells you what is actually happening",
+   "level": 2
+  },
+  {
+   "id": "pm2-u281",
+   "section": "E",
+   "q": "Which best describes **Protect the team**?",
+   "answer": "Absorb political pressure rather than passing it down",
+   "wrong": [
+    "Bad news does not improve with age",
+    "The corridor tells you what is actually happening",
+    "Update actuals against the baseline"
+   ],
+   "why": "Slide 36: Protect the team: Absorb political pressure rather than passing it down",
+   "level": 1
+  },
+  {
+   "id": "pm2-u282",
+   "section": "E",
+   "q": "Which PM habit matches this: “Absorb political pressure rather than passing it down”?",
+   "answer": "Protect the team",
+   "wrong": [
+    "Remove blockers",
+    "Manage by walking around",
+    "Keep the plan honest"
+   ],
+   "why": "Slide 36: Protect the team: Absorb political pressure rather than passing it down",
+   "level": 2
+  },
+  {
+   "id": "pm2-u283",
+   "section": "E",
+   "q": "Which best describes **Tell the truth early**?",
+   "answer": "Bad news does not improve with age",
+   "wrong": [
+    "Chase the approval, book the environment, get the vendor on the phone",
+    "Update actuals against the baseline",
+    "The corridor tells you what is actually happening"
+   ],
+   "why": "Slide 36: Tell the truth early: Bad news does not improve with age",
+   "level": 1
+  },
+  {
+   "id": "pm2-u284",
+   "section": "E",
+   "q": "Which PM habit matches this: “Bad news does not improve with age”?",
+   "answer": "Tell the truth early",
+   "wrong": [
+    "Remove blockers",
+    "Keep the plan honest",
+    "Manage by walking around"
+   ],
+   "why": "Slide 36: Tell the truth early: Bad news does not improve with age",
+   "level": 2
+  },
+  {
+   "id": "pm2-u285",
+   "section": "E",
+   "q": "A plan that has not changed in how long is not being used?",
+   "answer": "Eight weeks",
+   "wrong": [
+    "One day",
+    "One year",
+    "Two hours"
+   ],
+   "why": "Slide 36.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u286",
+   "section": "E",
+   "q": "Why protect the team from political pressure?",
+   "answer": "A panicked team delivers worse, not faster",
+   "wrong": [
+    "It saves money",
+    "It shortens meetings",
+    "It is required by law"
+   ],
+   "why": "Slide 36.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u287",
+   "section": "E",
+   "q": "The sponsor can help you in week three. In week eleven they can only:",
+   "answer": "Be angry",
+   "wrong": [
+    "Add budget",
+    "Approve everything",
+    "Do nothing different"
+   ],
+   "why": "Slide 36.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u288",
+   "section": "E",
+   "q": "Which best describes **Green**?",
+   "answer": "On track; will deliver to scope, time and cost with no help needed",
+   "wrong": [
+    "Off track; cannot recover without a sponsor or steering committee decision",
+    "At risk; a specific issue and a specific recovery plan",
+    "Green on the outside, red on the inside"
+   ],
+   "why": "Slide 37: Green: On track; will deliver to scope, time and cost with no help needed",
+   "level": 1
+  },
+  {
+   "id": "pm2-u289",
+   "section": "E",
+   "q": "Which status matches this: “On track; will deliver to scope, time and cost with no help needed”?",
+   "answer": "Green",
+   "wrong": [
+    "Red",
+    "Watermelon project",
+    "Amber"
+   ],
+   "why": "Slide 37: Green: On track; will deliver to scope, time and cost with no help needed",
+   "level": 2
+  },
+  {
+   "id": "pm2-u290",
+   "section": "E",
+   "q": "Which best describes **Amber**?",
+   "answer": "At risk; a specific issue and a specific recovery plan",
+   "wrong": [
+    "On track; will deliver to scope, time and cost with no help needed",
+    "Green on the outside, red on the inside",
+    "Off track; cannot recover without a sponsor or steering committee decision"
+   ],
+   "why": "Slide 37: Amber: At risk; a specific issue and a specific recovery plan",
+   "level": 1
+  },
+  {
+   "id": "pm2-u291",
+   "section": "E",
+   "q": "Which status matches this: “At risk; a specific issue and a specific recovery plan”?",
+   "answer": "Amber",
+   "wrong": [
+    "Green",
+    "Red",
+    "Watermelon project"
+   ],
+   "why": "Slide 37: Amber: At risk; a specific issue and a specific recovery plan",
+   "level": 2
+  },
+  {
+   "id": "pm2-u292",
+   "section": "E",
+   "q": "Which best describes **Red**?",
+   "answer": "Off track; cannot recover without a sponsor or steering committee decision",
+   "wrong": [
+    "At risk; a specific issue and a specific recovery plan",
+    "On track; will deliver to scope, time and cost with no help needed",
+    "Green on the outside, red on the inside"
+   ],
+   "why": "Slide 37: Red: Off track; cannot recover without a sponsor or steering committee decision",
+   "level": 1
+  },
+  {
+   "id": "pm2-u293",
+   "section": "E",
+   "q": "Which status matches this: “Off track; cannot recover without a sponsor or steering committee decision”?",
+   "answer": "Red",
+   "wrong": [
+    "Green",
+    "Watermelon project",
+    "Amber"
+   ],
+   "why": "Slide 37: Red: Off track; cannot recover without a sponsor or steering committee decision",
+   "level": 2
+  },
+  {
+   "id": "pm2-u294",
+   "section": "E",
+   "q": "Which status matches this: “Green on the outside, red on the inside”?",
+   "answer": "Watermelon project",
+   "wrong": [
+    "Green",
+    "Amber",
+    "Red"
+   ],
+   "why": "Slide 37: Watermelon project: Green on the outside, red on the inside",
+   "level": 2
+  },
+  {
+   "id": "pm2-u295",
+   "section": "E",
+   "q": "An SPI below 1.0 means:",
+   "answer": "Behind schedule",
+   "wrong": [
+    "Over budget",
+    "Ahead of schedule",
+    "Under budget"
+   ],
+   "why": "Slide 37.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u296",
+   "section": "E",
+   "q": "A CPI below 1.0 means:",
+   "answer": "Over budget",
+   "wrong": [
+    "Behind schedule",
+    "Under budget",
+    "Ahead of schedule"
+   ],
+   "why": "Slide 37.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u297",
+   "section": "E",
+   "q": "In the slide 37 worked example, what is SPI?",
+   "answer": "0.80",
+   "wrong": [
+    "0.73",
+    "1.25",
+    "1.37"
+   ],
+   "why": "Slide 37: 40/50 = 0.80.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u298",
+   "section": "E",
+   "q": "In the slide 37 worked example, what is CPI?",
+   "answer": "0.73",
+   "wrong": [
+    "0.80",
+    "1.37",
+    "1.10"
+   ],
+   "why": "Slide 37: 40/55 = 0.73.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u299",
+   "section": "E",
+   "q": "In the slide 37 worked example, what is Planned Value at month 5?",
+   "answer": "N50m",
+   "wrong": [
+    "N40m",
+    "N55m",
+    "N100m"
+   ],
+   "why": "Slide 37.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u300",
+   "section": "E",
+   "q": "In the slide 37 worked example, what is Earned Value?",
+   "answer": "N40m",
+   "wrong": [
+    "N50m",
+    "N55m",
+    "N100m"
+   ],
+   "why": "Slide 37.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u301",
+   "section": "E",
+   "q": "In the slide 37 worked example, what is Actual Cost?",
+   "answer": "N55m",
+   "wrong": [
+    "N40m",
+    "N50m",
+    "N100m"
+   ],
+   "why": "Slide 37.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u302",
+   "section": "E",
+   "q": "In the slide 37 worked example, how much is spent for every N1 of value?",
+   "answer": "N1.37",
+   "wrong": [
+    "N0.73",
+    "N0.80",
+    "N1.00"
+   ],
+   "why": "Slide 37.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u303",
+   "section": "E",
+   "q": "In the slide 37 worked example, the project is how far behind schedule?",
+   "answer": "20%",
+   "wrong": [
+    "27%",
+    "37%",
+    "50%"
+   ],
+   "why": "Slide 37.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u304",
+   "section": "E",
+   "q": "Why do watermelon projects happen, per slide 37?",
+   "answer": "Reporting green is rewarded and reporting amber is punished",
+   "wrong": [
+    "The software is old",
+    "The budget is too big",
+    "Sponsors read too many reports"
+   ],
+   "why": "Slide 37.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u305",
+   "section": "E",
+   "q": "Green for six months, then red overnight. What does slide 37 conclude?",
+   "answer": "It was never green, and everybody knew",
+   "wrong": [
+    "Bad luck",
+    "The vendor failed suddenly",
+    "The RAG tool broke"
+   ],
+   "why": "Slide 37.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u306",
+   "section": "E",
+   "q": "In change control, which step comes first?",
+   "answer": "Request raised",
+   "wrong": [
+    "Decision made",
+    "Impact assessed",
+    "Baseline updated"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u307",
+   "section": "E",
+   "q": "In change control, which step comes last?",
+   "answer": "Everyone informed",
+   "wrong": [
+    "Request raised",
+    "Decision made",
+    "Baseline updated"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u308",
+   "section": "E",
+   "q": "In change control, which step comes straight after **Request raised**?",
+   "answer": "Impact assessed",
+   "wrong": [
+    "Baseline updated",
+    "Decision made",
+    "Everyone informed"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u309",
+   "section": "E",
+   "q": "In change control, which step comes straight after **Impact assessed**?",
+   "answer": "Decision made",
+   "wrong": [
+    "Baseline updated",
+    "Everyone informed",
+    "Request raised"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u310",
+   "section": "E",
+   "q": "In change control, which step comes straight after **Decision made**?",
+   "answer": "Baseline updated",
+   "wrong": [
+    "Request raised",
+    "Impact assessed",
+    "Everyone informed"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u311",
+   "section": "E",
+   "q": "In change control, which step comes straight after **Baseline updated**?",
+   "answer": "Everyone informed",
+   "wrong": [
+    "Request raised",
+    "Decision made",
+    "Impact assessed"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u312",
+   "section": "E",
+   "q": "In change control, which step comes straight before **Impact assessed**?",
+   "answer": "Request raised",
+   "wrong": [
+    "Baseline updated",
+    "Decision made",
+    "Everyone informed"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u313",
+   "section": "E",
+   "q": "In change control, which step comes straight before **Decision made**?",
+   "answer": "Impact assessed",
+   "wrong": [
+    "Everyone informed",
+    "Request raised",
+    "Baseline updated"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u314",
+   "section": "E",
+   "q": "In change control, which step comes straight before **Baseline updated**?",
+   "answer": "Decision made",
+   "wrong": [
+    "Impact assessed",
+    "Everyone informed",
+    "Request raised"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u315",
+   "section": "E",
+   "q": "In change control, which step comes straight before **Everyone informed**?",
+   "answer": "Baseline updated",
+   "wrong": [
+    "Decision made",
+    "Impact assessed",
+    "Request raised"
+   ],
+   "why": "Slide 38: Request raised → Impact assessed → Decision made → Baseline updated → Everyone informed.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u316",
+   "section": "E",
+   "q": "Slide 38 says scope creep is caused by:",
+   "answer": "Unmanaged change",
+   "wrong": [
+    "All change",
+    "The sponsor",
+    "Agile"
+   ],
+   "why": "Slide 38.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u317",
+   "section": "E",
+   "q": "What beats a hallway agreement every time?",
+   "answer": "A written request",
+   "wrong": [
+    "A phone call",
+    "A nod in a meeting",
+    "An emoji"
+   ],
+   "why": "Slide 38.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u318",
+   "section": "E",
+   "q": "A change request should be logged with:",
+   "answer": "A number, a date and a requester",
+   "wrong": [
+    "A photo",
+    "Only a name",
+    "Nothing"
+   ],
+   "why": "Slide 38.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u319",
+   "section": "E",
+   "q": "Who decides a change touching budget, date or benefit?",
+   "answer": "The sponsor or steering committee",
+   "wrong": [
+    "The PM alone",
+    "Any team member",
+    "The vendor"
+   ],
+   "why": "Slide 38.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u320",
+   "section": "E",
+   "q": "Who decides small changes within tolerance?",
+   "answer": "The PM",
+   "wrong": [
+    "The board",
+    "The regulator",
+    "The customer"
+   ],
+   "why": "Slide 38.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u321",
+   "section": "E",
+   "q": "If an approved change is not re-baselined, you are:",
+   "answer": "Reporting against a fiction",
+   "wrong": [
+    "Saving time",
+    "Following Agile",
+    "Compliant"
+   ],
+   "why": "Slide 38.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u322",
+   "section": "E",
+   "q": "Slide 38's rule for impact assessment is:",
+   "answer": "No impact assessment, no decision",
+   "wrong": [
+    "Decide first, assess later",
+    "Assessment is optional",
+    "Only assess large changes"
+   ],
+   "why": "Slide 38.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u323",
+   "section": "E",
+   "q": "On slide 39, ““The vendor may not deliver the API on time.”” describes which item?",
+   "answer": "Risk",
+   "wrong": [
+    "Benefit",
+    "Dependency",
+    "Issue"
+   ],
+   "why": "Slide 39: “The vendor may not deliver the API on time.” → Risk.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u324",
+   "section": "E",
+   "q": "On slide 39, “Has a probability, an impact and a response plan” describes which item?",
+   "answer": "Risk",
+   "wrong": [
+    "Issue",
+    "Lesson learned",
+    "Benefit"
+   ],
+   "why": "Slide 39: Has a probability, an impact and a response plan → Risk.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u325",
+   "section": "E",
+   "q": "On slide 39, “Reviewed weekly” describes which item?",
+   "answer": "Risk",
+   "wrong": [
+    "Dependency",
+    "Lesson learned",
+    "Benefit"
+   ],
+   "why": "Slide 39: Reviewed weekly → Risk.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u326",
+   "section": "E",
+   "q": "On slide 39, ““The vendor missed the API deadline by three weeks.”” describes which item?",
+   "answer": "Issue",
+   "wrong": [
+    "Lesson learned",
+    "Dependency",
+    "Risk"
+   ],
+   "why": "Slide 39: “The vendor missed the API deadline by three weeks.” → Issue.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u327",
+   "section": "E",
+   "q": "On slide 39, “Has an owner, a target resolution date and a status” describes which item?",
+   "answer": "Issue",
+   "wrong": [
+    "Risk",
+    "Dependency",
+    "Lesson learned"
+   ],
+   "why": "Slide 39: Has an owner, a target resolution date and a status → Issue.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u328",
+   "section": "E",
+   "q": "On slide 39, “Reviewed daily if critical” describes which item?",
+   "answer": "Issue",
+   "wrong": [
+    "Dependency",
+    "Lesson learned",
+    "Risk"
+   ],
+   "why": "Slide 39: Reviewed daily if critical → Issue.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u329",
+   "section": "E",
+   "q": "On slide 39, ““We need the core upgrade team's test environment in March.”” describes which item?",
+   "answer": "Dependency",
+   "wrong": [
+    "Benefit",
+    "Lesson learned",
+    "Issue"
+   ],
+   "why": "Slide 39: “We need the core upgrade team's test environment in March.” → Dependency.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u330",
+   "section": "E",
+   "q": "On slide 39, “Lives in a log with a named external owner” describes which item?",
+   "answer": "Dependency",
+   "wrong": [
+    "Benefit",
+    "Risk",
+    "Issue"
+   ],
+   "why": "Slide 39: Lives in a log with a named external owner → Dependency.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u331",
+   "section": "E",
+   "q": "Which best describes **Beyond your authority**?",
+   "answer": "Needs a budget, a policy exception or a decision you cannot make",
+   "wrong": [
+    "Regulatory, reputational, security or customer impact is now credible",
+    "Will breach the agreed time, cost or scope tolerance",
+    "You tried twice to resolve it at your level and failed"
+   ],
+   "why": "Slide 39: Beyond your authority: Needs a budget, a policy exception or a decision you cannot make",
+   "level": 1
+  },
+  {
+   "id": "pm2-u332",
+   "section": "E",
+   "q": "Which escalation trigger matches this: “Needs a budget, a policy exception or a decision you cannot make”?",
+   "answer": "Beyond your authority",
+   "wrong": [
+    "Material risk emerging",
+    "Stuck after two attempts",
+    "Beyond your tolerance"
+   ],
+   "why": "Slide 39: Beyond your authority: Needs a budget, a policy exception or a decision you cannot make",
+   "level": 2
+  },
+  {
+   "id": "pm2-u333",
+   "section": "E",
+   "q": "Which best describes **Beyond your tolerance**?",
+   "answer": "Will breach the agreed time, cost or scope tolerance",
+   "wrong": [
+    "Regulatory, reputational, security or customer impact is now credible",
+    "Needs a budget, a policy exception or a decision you cannot make",
+    "You tried twice to resolve it at your level and failed"
+   ],
+   "why": "Slide 39: Beyond your tolerance: Will breach the agreed time, cost or scope tolerance",
+   "level": 1
+  },
+  {
+   "id": "pm2-u334",
+   "section": "E",
+   "q": "Which escalation trigger matches this: “Will breach the agreed time, cost or scope tolerance”?",
+   "answer": "Beyond your tolerance",
+   "wrong": [
+    "Beyond your authority",
+    "Stuck after two attempts",
+    "Material risk emerging"
+   ],
+   "why": "Slide 39: Beyond your tolerance: Will breach the agreed time, cost or scope tolerance",
+   "level": 2
+  },
+  {
+   "id": "pm2-u335",
+   "section": "E",
+   "q": "Which best describes **Stuck after two attempts**?",
+   "answer": "You tried twice to resolve it at your level and failed",
+   "wrong": [
+    "Regulatory, reputational, security or customer impact is now credible",
+    "Needs a budget, a policy exception or a decision you cannot make",
+    "Will breach the agreed time, cost or scope tolerance"
+   ],
+   "why": "Slide 39: Stuck after two attempts: You tried twice to resolve it at your level and failed",
+   "level": 1
+  },
+  {
+   "id": "pm2-u336",
+   "section": "E",
+   "q": "Which escalation trigger matches this: “You tried twice to resolve it at your level and failed”?",
+   "answer": "Stuck after two attempts",
+   "wrong": [
+    "Beyond your authority",
+    "Beyond your tolerance",
+    "Material risk emerging"
+   ],
+   "why": "Slide 39: Stuck after two attempts: You tried twice to resolve it at your level and failed",
+   "level": 2
+  },
+  {
+   "id": "pm2-u337",
+   "section": "E",
+   "q": "Which best describes **Material risk emerging**?",
+   "answer": "Regulatory, reputational, security or customer impact is now credible",
+   "wrong": [
+    "Needs a budget, a policy exception or a decision you cannot make",
+    "Will breach the agreed time, cost or scope tolerance",
+    "You tried twice to resolve it at your level and failed"
+   ],
+   "why": "Slide 39: Material risk emerging: Regulatory, reputational, security or customer impact is now credible",
+   "level": 1
+  },
+  {
+   "id": "pm2-u338",
+   "section": "E",
+   "q": "Which escalation trigger matches this: “Regulatory, reputational, security or customer impact is now credible”?",
+   "answer": "Material risk emerging",
+   "wrong": [
+    "Stuck after two attempts",
+    "Beyond your authority",
+    "Beyond your tolerance"
+   ],
+   "why": "Slide 39: Material risk emerging: Regulatory, reputational, security or customer impact is now credible",
+   "level": 2
+  },
+  {
+   "id": "pm2-u339",
+   "section": "E",
+   "q": "In Case Study B, how many consecutive months was Horizon reported GREEN?",
+   "answer": "Eleven",
+   "wrong": [
+    "Two",
+    "Eighteen",
+    "Fourteen"
+   ],
+   "why": "Slide 40.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u340",
+   "section": "E",
+   "q": "In Case Study B, what share of the budget is spent?",
+   "answer": "78%",
+   "wrong": [
+    "60%",
+    "4.2%",
+    "100%"
+   ],
+   "why": "Slide 40.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u341",
+   "section": "E",
+   "q": "In Case Study B, how complete is testing according to the plan?",
+   "answer": "60%",
+   "wrong": [
+    "78%",
+    "100%",
+    "10%"
+   ],
+   "why": "Slide 40.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u342",
+   "section": "E",
+   "q": "In Case Study B, what share of account balances do not reconcile?",
+   "answer": "4.2%",
+   "wrong": [
+    "0.1%",
+    "28%",
+    "78%"
+   ],
+   "why": "Slide 40.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u343",
+   "section": "E",
+   "q": "In Case Study B, the newly assigned PM arrives in which month?",
+   "answer": "Month 14 of 18",
+   "wrong": [
+    "Month 1 of 18",
+    "Month 18 of 18",
+    "Month 3 of 9"
+   ],
+   "why": "Slide 40.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u344",
+   "section": "E",
+   "q": "Case Study B: the sponsor asks you to “keep it green”. Applying slides 36–37, what should you do?",
+   "answer": "Report the honest status and escalate early with a recommendation",
+   "wrong": [
+    "Keep it green as asked",
+    "Report nothing",
+    "Resign immediately"
+   ],
+   "why": "Slides 36, 37 and 40.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u345",
+   "section": "E",
+   "q": "Which Case Study B finding shows the rollback plan is weak?",
+   "answer": "It is a two-page document from month three",
+   "wrong": [
+    "It was tested last week",
+    "It has 200 pages",
+    "It belongs to the vendor"
+   ],
+   "why": "Slide 40.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u346",
+   "section": "E",
+   "q": "How must the Activity 4 meeting end?",
+   "answer": "With a documented decision on go-live and three named actions with owners",
+   "wrong": [
+    "With applause",
+    "With a new sponsor",
+    "With no decision"
+   ],
+   "why": "Slide 41.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u347",
+   "section": "F",
+   "q": "Which best describes **Confirm deliverables**?",
+   "answer": "Every deliverable formally accepted by the named owner in writing",
+   "wrong": [
+    "Support model, runbooks, service levels, ops team trained and willing",
+    "Documents stored; lessons shared with the PMO",
+    "Vendor obligations met, invoices settled, retentions released"
+   ],
+   "why": "Slide 43: Confirm deliverables: Every deliverable formally accepted by the named owner in writing",
+   "level": 1
+  },
+  {
+   "id": "pm2-u348",
+   "section": "F",
+   "q": "Which closing step matches this: “Every deliverable formally accepted by the named owner in writing”?",
+   "answer": "Confirm deliverables",
+   "wrong": [
+    "Release the team",
+    "Close the finances",
+    "Close contracts"
+   ],
+   "why": "Slide 43: Confirm deliverables: Every deliverable formally accepted by the named owner in writing",
+   "level": 2
+  },
+  {
+   "id": "pm2-u349",
+   "section": "F",
+   "q": "Which best describes **Hand over to operations**?",
+   "answer": "Support model, runbooks, service levels, ops team trained and willing",
+   "wrong": [
+    "Final cost vs budget, remaining budget returned",
+    "Every deliverable formally accepted by the named owner in writing",
+    "Documents stored; lessons shared with the PMO"
+   ],
+   "why": "Slide 43: Hand over to operations: Support model, runbooks, service levels, ops team trained and willing",
+   "level": 1
+  },
+  {
+   "id": "pm2-u350",
+   "section": "F",
+   "q": "Which closing step matches this: “Support model, runbooks, service levels, ops team trained and willing”?",
+   "answer": "Hand over to operations",
+   "wrong": [
+    "Confirm deliverables",
+    "Archive and learn",
+    "Close the finances"
+   ],
+   "why": "Slide 43: Hand over to operations: Support model, runbooks, service levels, ops team trained and willing",
+   "level": 2
+  },
+  {
+   "id": "pm2-u351",
+   "section": "F",
+   "q": "Which best describes **Close contracts**?",
+   "answer": "Vendor obligations met, invoices settled, retentions released",
+   "wrong": [
+    "People returned, feedback given, contributions recognised",
+    "Every deliverable formally accepted by the named owner in writing",
+    "Support model, runbooks, service levels, ops team trained and willing"
+   ],
+   "why": "Slide 43: Close contracts: Vendor obligations met, invoices settled, retentions released",
+   "level": 1
+  },
+  {
+   "id": "pm2-u352",
+   "section": "F",
+   "q": "Which closing step matches this: “Vendor obligations met, invoices settled, retentions released”?",
+   "answer": "Close contracts",
+   "wrong": [
+    "Confirm deliverables",
+    "Hand over to operations",
+    "Release the team"
+   ],
+   "why": "Slide 43: Close contracts: Vendor obligations met, invoices settled, retentions released",
+   "level": 2
+  },
+  {
+   "id": "pm2-u353",
+   "section": "F",
+   "q": "Which best describes **Release the team**?",
+   "answer": "People returned, feedback given, contributions recognised",
+   "wrong": [
+    "Support model, runbooks, service levels, ops team trained and willing",
+    "Vendor obligations met, invoices settled, retentions released",
+    "Documents stored; lessons shared with the PMO"
+   ],
+   "why": "Slide 43: Release the team: People returned, feedback given, contributions recognised",
+   "level": 1
+  },
+  {
+   "id": "pm2-u354",
+   "section": "F",
+   "q": "Which closing step matches this: “People returned, feedback given, contributions recognised”?",
+   "answer": "Release the team",
+   "wrong": [
+    "Hand over to operations",
+    "Close contracts",
+    "Confirm deliverables"
+   ],
+   "why": "Slide 43: Release the team: People returned, feedback given, contributions recognised",
+   "level": 2
+  },
+  {
+   "id": "pm2-u355",
+   "section": "F",
+   "q": "Which best describes **Close the finances**?",
+   "answer": "Final cost vs budget, remaining budget returned",
+   "wrong": [
+    "People returned, feedback given, contributions recognised",
+    "Documents stored; lessons shared with the PMO",
+    "Vendor obligations met, invoices settled, retentions released"
+   ],
+   "why": "Slide 43: Close the finances: Final cost vs budget, remaining budget returned",
+   "level": 1
+  },
+  {
+   "id": "pm2-u356",
+   "section": "F",
+   "q": "Which closing step matches this: “Final cost vs budget, remaining budget returned”?",
+   "answer": "Close the finances",
+   "wrong": [
+    "Hand over to operations",
+    "Close contracts",
+    "Release the team"
+   ],
+   "why": "Slide 43: Close the finances: Final cost vs budget, remaining budget returned",
+   "level": 2
+  },
+  {
+   "id": "pm2-u357",
+   "section": "F",
+   "q": "Which best describes **Archive and learn**?",
+   "answer": "Documents stored; lessons shared with the PMO",
+   "wrong": [
+    "Vendor obligations met, invoices settled, retentions released",
+    "People returned, feedback given, contributions recognised",
+    "Final cost vs budget, remaining budget returned"
+   ],
+   "why": "Slide 43: Archive and learn: Documents stored; lessons shared with the PMO",
+   "level": 1
+  },
+  {
+   "id": "pm2-u358",
+   "section": "F",
+   "q": "Which closing step matches this: “Documents stored; lessons shared with the PMO”?",
+   "answer": "Archive and learn",
+   "wrong": [
+    "Close the finances",
+    "Hand over to operations",
+    "Confirm deliverables"
+   ],
+   "why": "Slide 43: Archive and learn: Documents stored; lessons shared with the PMO",
+   "level": 2
+  },
+  {
+   "id": "pm2-u359",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes first?",
+   "answer": "Business case",
+   "wrong": [
+    "Go-live",
+    "+3 months",
+    "+6 to 12 months"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u360",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes last?",
+   "answer": "Ongoing",
+   "wrong": [
+    "+3 months",
+    "+6 to 12 months",
+    "Go-live"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u361",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes straight after **Business case**?",
+   "answer": "Go-live",
+   "wrong": [
+    "+6 to 12 months",
+    "Ongoing",
+    "+3 months"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u362",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes straight after **Go-live**?",
+   "answer": "+3 months",
+   "wrong": [
+    "Ongoing",
+    "+6 to 12 months",
+    "Business case"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u363",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes straight after **+3 months**?",
+   "answer": "+6 to 12 months",
+   "wrong": [
+    "Ongoing",
+    "Business case",
+    "Go-live"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u364",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes straight after **+6 to 12 months**?",
+   "answer": "Ongoing",
+   "wrong": [
+    "Business case",
+    "+3 months",
+    "Go-live"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u365",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes straight before **Go-live**?",
+   "answer": "Business case",
+   "wrong": [
+    "Ongoing",
+    "+6 to 12 months",
+    "+3 months"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u366",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes straight before **+3 months**?",
+   "answer": "Go-live",
+   "wrong": [
+    "+6 to 12 months",
+    "Business case",
+    "Ongoing"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u367",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes straight before **+6 to 12 months**?",
+   "answer": "+3 months",
+   "wrong": [
+    "Business case",
+    "Go-live",
+    "Ongoing"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u368",
+   "section": "F",
+   "q": "In the benefits realisation timeline, which step comes straight before **Ongoing**?",
+   "answer": "+6 to 12 months",
+   "wrong": [
+    "Business case",
+    "Go-live",
+    "+3 months"
+   ],
+   "why": "Slide 44: Business case → Go-live → +3 months → +6 to 12 months → Ongoing.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u369",
+   "section": "F",
+   "q": "Which best describes **Business case**?",
+   "answer": "Benefits defined, owner named",
+   "wrong": [
+    "Owned by the business, not the PM",
+    "Post-implementation review",
+    "Benefits measured against baseline"
+   ],
+   "why": "Slide 44: Business case: Benefits defined, owner named",
+   "level": 1
+  },
+  {
+   "id": "pm2-u370",
+   "section": "F",
+   "q": "Which point in the timeline matches this: “Benefits defined, owner named”?",
+   "answer": "Business case",
+   "wrong": [
+    "Go-live",
+    "Ongoing",
+    "+6 to 12 months"
+   ],
+   "why": "Slide 44: Business case: Benefits defined, owner named",
+   "level": 2
+  },
+  {
+   "id": "pm2-u371",
+   "section": "F",
+   "q": "Which best describes **Go-live**?",
+   "answer": "Capability delivered",
+   "wrong": [
+    "Owned by the business, not the PM",
+    "Post-implementation review",
+    "Benefits defined, owner named"
+   ],
+   "why": "Slide 44: Go-live: Capability delivered",
+   "level": 1
+  },
+  {
+   "id": "pm2-u372",
+   "section": "F",
+   "q": "Which point in the timeline matches this: “Capability delivered”?",
+   "answer": "Go-live",
+   "wrong": [
+    "Business case",
+    "Ongoing",
+    "+6 to 12 months"
+   ],
+   "why": "Slide 44: Go-live: Capability delivered",
+   "level": 2
+  },
+  {
+   "id": "pm2-u373",
+   "section": "F",
+   "q": "Which best describes **+3 months**?",
+   "answer": "Post-implementation review",
+   "wrong": [
+    "Capability delivered",
+    "Benefits measured against baseline",
+    "Owned by the business, not the PM"
+   ],
+   "why": "Slide 44: +3 months: Post-implementation review",
+   "level": 1
+  },
+  {
+   "id": "pm2-u374",
+   "section": "F",
+   "q": "Which point in the timeline matches this: “Post-implementation review”?",
+   "answer": "+3 months",
+   "wrong": [
+    "Business case",
+    "Go-live",
+    "+6 to 12 months"
+   ],
+   "why": "Slide 44: +3 months: Post-implementation review",
+   "level": 2
+  },
+  {
+   "id": "pm2-u375",
+   "section": "F",
+   "q": "Which best describes **+6 to 12 months**?",
+   "answer": "Benefits measured against baseline",
+   "wrong": [
+    "Benefits defined, owner named",
+    "Post-implementation review",
+    "Owned by the business, not the PM"
+   ],
+   "why": "Slide 44: +6 to 12 months: Benefits measured against baseline",
+   "level": 1
+  },
+  {
+   "id": "pm2-u376",
+   "section": "F",
+   "q": "Which point in the timeline matches this: “Benefits measured against baseline”?",
+   "answer": "+6 to 12 months",
+   "wrong": [
+    "+3 months",
+    "Ongoing",
+    "Go-live"
+   ],
+   "why": "Slide 44: +6 to 12 months: Benefits measured against baseline",
+   "level": 2
+  },
+  {
+   "id": "pm2-u377",
+   "section": "F",
+   "q": "Which best describes **Ongoing**?",
+   "answer": "Owned by the business, not the PM",
+   "wrong": [
+    "Post-implementation review",
+    "Capability delivered",
+    "Benefits defined, owner named"
+   ],
+   "why": "Slide 44: Ongoing: Owned by the business, not the PM",
+   "level": 1
+  },
+  {
+   "id": "pm2-u378",
+   "section": "F",
+   "q": "Which point in the timeline matches this: “Owned by the business, not the PM”?",
+   "answer": "Ongoing",
+   "wrong": [
+    "+6 to 12 months",
+    "+3 months",
+    "Go-live"
+   ],
+   "why": "Slide 44: Ongoing: Owned by the business, not the PM",
+   "level": 2
+  },
+  {
+   "id": "pm2-u379",
+   "section": "F",
+   "q": "On slide 44, **Revenue growth** is which kind of benefit?",
+   "answer": "Financial benefits",
+   "wrong": [
+    "Customer & risk benefits",
+    "Charter sections",
+    "Project costs"
+   ],
+   "why": "Slide 44: Revenue growth → Financial benefits.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u380",
+   "section": "F",
+   "q": "On slide 44, **Cost reduction** is which kind of benefit?",
+   "answer": "Financial benefits",
+   "wrong": [
+    "Customer & risk benefits",
+    "Project costs",
+    "Operational benefits"
+   ],
+   "why": "Slide 44: Cost reduction → Financial benefits.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u381",
+   "section": "F",
+   "q": "On slide 44, **Loss avoidance** is which kind of benefit?",
+   "answer": "Financial benefits",
+   "wrong": [
+    "Operational benefits",
+    "Charter sections",
+    "Customer & risk benefits"
+   ],
+   "why": "Slide 44: Loss avoidance → Financial benefits.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u382",
+   "section": "F",
+   "q": "On slide 44, **Cycle time** is which kind of benefit?",
+   "answer": "Operational benefits",
+   "wrong": [
+    "Customer & risk benefits",
+    "Financial benefits",
+    "Charter sections"
+   ],
+   "why": "Slide 44: Cycle time → Operational benefits.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u383",
+   "section": "F",
+   "q": "On slide 44, **Staff hours released** is which kind of benefit?",
+   "answer": "Operational benefits",
+   "wrong": [
+    "Customer & risk benefits",
+    "Project costs",
+    "Financial benefits"
+   ],
+   "why": "Slide 44: Staff hours released → Operational benefits.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u384",
+   "section": "F",
+   "q": "On slide 44, **Adoption rate** is which kind of benefit?",
+   "answer": "Customer & risk benefits",
+   "wrong": [
+    "Project costs",
+    "Operational benefits",
+    "Charter sections"
+   ],
+   "why": "Slide 44: Adoption rate → Customer & risk benefits.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u385",
+   "section": "F",
+   "q": "On slide 44, **Audit findings closed** is which kind of benefit?",
+   "answer": "Customer & risk benefits",
+   "wrong": [
+    "Operational benefits",
+    "Financial benefits",
+    "Charter sections"
+   ],
+   "why": "Slide 44: Audit findings closed → Customer & risk benefits.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u386",
+   "section": "F",
+   "q": "Slide 44's headline is:",
+   "answer": "Go-live is not success. Benefit is success.",
+   "wrong": [
+    "Go-live is success",
+    "Budget is success",
+    "Speed is success"
+   ],
+   "why": "Slide 44.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u387",
+   "section": "F",
+   "q": "Why are financial benefits the hardest to fake?",
+   "answer": "They are measurable in the general ledger",
+   "wrong": [
+    "Nobody checks them",
+    "They are estimated",
+    "Vendors report them"
+   ],
+   "why": "Slide 44.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u388",
+   "section": "F",
+   "q": "When must operational benefits be baselined?",
+   "answer": "Before you change anything",
+   "wrong": [
+    "After go-live",
+    "At closure",
+    "Never"
+   ],
+   "why": "Slide 44.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u389",
+   "section": "F",
+   "q": "Lessons learned should be held within how long of closure?",
+   "answer": "Two weeks",
+   "wrong": [
+    "Two years",
+    "Two days before start",
+    "Six months"
+   ],
+   "why": "Slide 45.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u390",
+   "section": "F",
+   "q": "What is the lessons-learned prime directive?",
+   "answer": "Everyone did the best they could with what they knew at the time",
+   "wrong": [
+    "Find who is to blame",
+    "Seniors speak first",
+    "Only discuss successes"
+   ],
+   "why": "Slide 45.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u391",
+   "section": "F",
+   "q": "Which is one of the four lessons-learned questions?",
+   "answer": "What surprised us?",
+   "wrong": [
+    "Who failed?",
+    "How much did we spend on lunch?",
+    "Who gets promoted?"
+   ],
+   "why": "Slide 45: went well, did not, surprised us, do differently.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u392",
+   "section": "F",
+   "q": "An unassigned lesson is:",
+   "answer": "A lesson unlearned",
+   "wrong": [
+    "A lesson learned",
+    "A risk",
+    "A benefit"
+   ],
+   "why": "Slide 45.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u393",
+   "section": "F",
+   "q": "Which is a reason lessons learned usually fail?",
+   "answer": "The most senior person speaks first and sets the acceptable version",
+   "wrong": [
+    "It is held within two weeks",
+    "Everyone is invited",
+    "Actions are captured"
+   ],
+   "why": "Slide 45.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u394",
+   "section": "F",
+   "q": "Where should lessons-learned output go?",
+   "answer": "The PMO, so the next project inherits it",
+   "wrong": [
+    "The bin",
+    "Only the sponsor",
+    "The vendor"
+   ],
+   "why": "Slide 45.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u395",
+   "section": "F",
+   "q": "How many agent locations did Project Reach promise?",
+   "answer": "500",
+   "wrong": [
+    "512",
+    "180,000",
+    "41"
+   ],
+   "why": "Slide 46.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u396",
+   "section": "F",
+   "q": "How many agents were actually onboarded and live?",
+   "answer": "512",
+   "wrong": [
+    "500",
+    "63,000",
+    "41"
+   ],
+   "why": "Slide 46.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u397",
+   "section": "F",
+   "q": "How many new accounts did the Project Reach business case project?",
+   "answer": "180,000",
+   "wrong": [
+    "63,000",
+    "512",
+    "22,000"
+   ],
+   "why": "Slide 46.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u398",
+   "section": "F",
+   "q": "How many new accounts were actually opened?",
+   "answer": "63,000",
+   "wrong": [
+    "180,000",
+    "512",
+    "2.1bn"
+   ],
+   "why": "Slide 46.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u399",
+   "section": "F",
+   "q": "What is agent attrition in Project Reach?",
+   "answer": "28%",
+   "wrong": [
+    "4%",
+    "22%",
+    "41%"
+   ],
+   "why": "Slide 46.",
+   "level": 1
+  },
+  {
+   "id": "pm2-u400",
+   "section": "F",
+   "q": "What share of agents processed fewer than ten transactions?",
+   "answer": "41%",
+   "wrong": [
+    "28%",
+    "22%",
+    "4%"
+   ],
+   "why": "Slide 46.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u401",
+   "section": "F",
+   "q": "What reduction in branch counter traffic was projected?",
+   "answer": "22%",
+   "wrong": [
+    "41%",
+    "28%",
+    "4%"
+   ],
+   "why": "Slide 46.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u402",
+   "section": "F",
+   "q": "Project Reach was delivered how compared to budget?",
+   "answer": "4% under budget",
+   "wrong": [
+    "4% over budget",
+    "Double the budget",
+    "Exactly on budget"
+   ],
+   "why": "Slide 46.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u403",
+   "section": "F",
+   "q": "Why can nobody prove branch traffic changed in Project Reach?",
+   "answer": "Nobody measured the baseline before launch",
+   "wrong": [
+    "The data was deleted",
+    "Branches closed",
+    "Agents refused"
+   ],
+   "why": "Slide 46.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u404",
+   "section": "F",
+   "q": "Project Reach is the clearest example of which takeaway?",
+   "answer": "Outputs are not outcomes",
+   "wrong": [
+    "Plan the work, then work the plan",
+    "No sponsor, no project",
+    "Bad news early is a gift"
+   ],
+   "why": "Slides 46 and 51.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u405",
+   "section": "F",
+   "q": "Which best describes **Excel / Google Sheets**?",
+   "answer": "Risk registers, issue logs, RACI, trackers; still the most-used tool in banking",
+   "wrong": [
+    "Dependency-heavy, critical-path schedules for large programmes",
+    "Backlogs, sprints, defect tracking",
+    "Your most important tool"
+   ],
+   "why": "Slide 49: Excel / Google Sheets: Risk registers, issue logs, RACI, trackers; still the most-used tool in banking",
+   "level": 1
+  },
+  {
+   "id": "pm2-u406",
+   "section": "F",
+   "q": "Which tool matches this: “Risk registers, issue logs, RACI, trackers; still the most-used tool in banking”?",
+   "answer": "Excel / Google Sheets",
+   "wrong": [
+    "Trello / Asana / Monday",
+    "Microsoft Project / Primavera",
+    "Jira / Azure DevOps"
+   ],
+   "why": "Slide 49: Excel / Google Sheets: Risk registers, issue logs, RACI, trackers; still the most-used tool in banking",
+   "level": 2
+  },
+  {
+   "id": "pm2-u407",
+   "section": "F",
+   "q": "Which best describes **Microsoft Project / Primavera**?",
+   "answer": "Dependency-heavy, critical-path schedules for large programmes",
+   "wrong": [
+    "Lightweight task boards; weak on dependencies and cost",
+    "Risk registers, issue logs, RACI, trackers; still the most-used tool in banking",
+    "Your most important tool"
+   ],
+   "why": "Slide 49: Microsoft Project / Primavera: Dependency-heavy, critical-path schedules for large programmes",
+   "level": 1
+  },
+  {
+   "id": "pm2-u408",
+   "section": "F",
+   "q": "Which tool matches this: “Dependency-heavy, critical-path schedules for large programmes”?",
+   "answer": "Microsoft Project / Primavera",
+   "wrong": [
+    "PowerPoint & a one-pager",
+    "Trello / Asana / Monday",
+    "Excel / Google Sheets"
+   ],
+   "why": "Slide 49: Microsoft Project / Primavera: Dependency-heavy, critical-path schedules for large programmes",
+   "level": 2
+  },
+  {
+   "id": "pm2-u409",
+   "section": "F",
+   "q": "Which best describes **Jira / Azure DevOps**?",
+   "answer": "Backlogs, sprints, defect tracking",
+   "wrong": [
+    "Single source of truth for documents and decisions",
+    "Your most important tool",
+    "Lightweight task boards; weak on dependencies and cost"
+   ],
+   "why": "Slide 49: Jira / Azure DevOps: Backlogs, sprints, defect tracking",
+   "level": 1
+  },
+  {
+   "id": "pm2-u410",
+   "section": "F",
+   "q": "Which tool matches this: “Backlogs, sprints, defect tracking”?",
+   "answer": "Jira / Azure DevOps",
+   "wrong": [
+    "SharePoint / Confluence",
+    "PowerPoint & a one-pager",
+    "Trello / Asana / Monday"
+   ],
+   "why": "Slide 49: Jira / Azure DevOps: Backlogs, sprints, defect tracking",
+   "level": 2
+  },
+  {
+   "id": "pm2-u411",
+   "section": "F",
+   "q": "Which best describes **Trello / Asana / Monday**?",
+   "answer": "Lightweight task boards; weak on dependencies and cost",
+   "wrong": [
+    "Your most important tool",
+    "Risk registers, issue logs, RACI, trackers; still the most-used tool in banking",
+    "Single source of truth for documents and decisions"
+   ],
+   "why": "Slide 49: Trello / Asana / Monday: Lightweight task boards; weak on dependencies and cost",
+   "level": 1
+  },
+  {
+   "id": "pm2-u412",
+   "section": "F",
+   "q": "Which tool matches this: “Lightweight task boards; weak on dependencies and cost”?",
+   "answer": "Trello / Asana / Monday",
+   "wrong": [
+    "Microsoft Project / Primavera",
+    "Jira / Azure DevOps",
+    "PowerPoint & a one-pager"
+   ],
+   "why": "Slide 49: Trello / Asana / Monday: Lightweight task boards; weak on dependencies and cost",
+   "level": 2
+  },
+  {
+   "id": "pm2-u413",
+   "section": "F",
+   "q": "Which best describes **SharePoint / Confluence**?",
+   "answer": "Single source of truth for documents and decisions",
+   "wrong": [
+    "Backlogs, sprints, defect tracking",
+    "Your most important tool",
+    "Risk registers, issue logs, RACI, trackers; still the most-used tool in banking"
+   ],
+   "why": "Slide 49: SharePoint / Confluence: Single source of truth for documents and decisions",
+   "level": 1
+  },
+  {
+   "id": "pm2-u414",
+   "section": "F",
+   "q": "Which tool matches this: “Single source of truth for documents and decisions”?",
+   "answer": "SharePoint / Confluence",
+   "wrong": [
+    "PowerPoint & a one-pager",
+    "Microsoft Project / Primavera",
+    "Jira / Azure DevOps"
+   ],
+   "why": "Slide 49: SharePoint / Confluence: Single source of truth for documents and decisions",
+   "level": 2
+  },
+  {
+   "id": "pm2-u415",
+   "section": "F",
+   "q": "Which best describes **PowerPoint & a one-pager**?",
+   "answer": "Your most important tool",
+   "wrong": [
+    "Single source of truth for documents and decisions",
+    "Dependency-heavy, critical-path schedules for large programmes",
+    "Risk registers, issue logs, RACI, trackers; still the most-used tool in banking"
+   ],
+   "why": "Slide 49: PowerPoint & a one-pager: Your most important tool",
+   "level": 1
+  },
+  {
+   "id": "pm2-u416",
+   "section": "F",
+   "q": "Which tool matches this: “Your most important tool”?",
+   "answer": "PowerPoint & a one-pager",
+   "wrong": [
+    "SharePoint / Confluence",
+    "Jira / Azure DevOps",
+    "Microsoft Project / Primavera"
+   ],
+   "why": "Slide 49: PowerPoint & a one-pager: Your most important tool",
+   "level": 2
+  },
+  {
+   "id": "pm2-u417",
+   "section": "F",
+   "q": "Which best describes **Regulatory approval**?",
+   "answer": "Some changes need central bank notification or approval; build in the lead time",
+   "wrong": [
+    "Security assessment, pen testing and data-protection review are gates, not tasks",
+    "CAB approval, change windows, rollback plans, post-implementation verification",
+    "Decisions, approvals and sign-offs documented and retrievable"
+   ],
+   "why": "Slide 50: Regulatory approval: Some changes need central bank notification or approval; build in the lead time",
+   "level": 1
+  },
+  {
+   "id": "pm2-u418",
+   "section": "F",
+   "q": "Which guardrail matches this: “Some changes need central bank notification or approval; build in the lead time”?",
+   "answer": "Regulatory approval",
+   "wrong": [
+    "Business continuity",
+    "Operational risk & change management",
+    "Audit trail"
+   ],
+   "why": "Slide 50: Regulatory approval: Some changes need central bank notification or approval; build in the lead time",
+   "level": 2
+  },
+  {
+   "id": "pm2-u419",
+   "section": "F",
+   "q": "Which best describes **Information security & data**?",
+   "answer": "Security assessment, pen testing and data-protection review are gates, not tasks",
+   "wrong": [
+    "CAB approval, change windows, rollback plans, post-implementation verification",
+    "Decisions, approvals and sign-offs documented and retrievable",
+    "Due diligence, contracting, SLAs and exit plans"
+   ],
+   "why": "Slide 50: Information security & data: Security assessment, pen testing and data-protection review are gates, not tasks",
+   "level": 1
+  },
+  {
+   "id": "pm2-u420",
+   "section": "F",
+   "q": "Which guardrail matches this: “Security assessment, pen testing and data-protection review are gates, not tasks”?",
+   "answer": "Information security & data",
+   "wrong": [
+    "Business continuity",
+    "Audit trail",
+    "Vendor and third-party risk"
+   ],
+   "why": "Slide 50: Information security & data: Security assessment, pen testing and data-protection review are gates, not tasks",
+   "level": 2
+  },
+  {
+   "id": "pm2-u421",
+   "section": "F",
+   "q": "Which best describes **Operational risk & change management**?",
+   "answer": "CAB approval, change windows, rollback plans, post-implementation verification",
+   "wrong": [
+    "Security assessment, pen testing and data-protection review are gates, not tasks",
+    "What happens to customers if this fails at 09:00 on a Monday?",
+    "Due diligence, contracting, SLAs and exit plans"
+   ],
+   "why": "Slide 50: Operational risk & change management: CAB approval, change windows, rollback plans, post-implementation verification",
+   "level": 1
+  },
+  {
+   "id": "pm2-u422",
+   "section": "F",
+   "q": "Which guardrail matches this: “CAB approval, change windows, rollback plans, post-implementation verification”?",
+   "answer": "Operational risk & change management",
+   "wrong": [
+    "Regulatory approval",
+    "Audit trail",
+    "Vendor and third-party risk"
+   ],
+   "why": "Slide 50: Operational risk & change management: CAB approval, change windows, rollback plans, post-implementation verification",
+   "level": 2
+  },
+  {
+   "id": "pm2-u423",
+   "section": "F",
+   "q": "Which best describes **Audit trail**?",
+   "answer": "Decisions, approvals and sign-offs documented and retrievable",
+   "wrong": [
+    "Some changes need central bank notification or approval; build in the lead time",
+    "CAB approval, change windows, rollback plans, post-implementation verification",
+    "Security assessment, pen testing and data-protection review are gates, not tasks"
+   ],
+   "why": "Slide 50: Audit trail: Decisions, approvals and sign-offs documented and retrievable",
+   "level": 1
+  },
+  {
+   "id": "pm2-u424",
+   "section": "F",
+   "q": "Which guardrail matches this: “Decisions, approvals and sign-offs documented and retrievable”?",
+   "answer": "Audit trail",
+   "wrong": [
+    "Regulatory approval",
+    "Vendor and third-party risk",
+    "Business continuity"
+   ],
+   "why": "Slide 50: Audit trail: Decisions, approvals and sign-offs documented and retrievable",
+   "level": 2
+  },
+  {
+   "id": "pm2-u425",
+   "section": "F",
+   "q": "Which best describes **Vendor and third-party risk**?",
+   "answer": "Due diligence, contracting, SLAs and exit plans",
+   "wrong": [
+    "CAB approval, change windows, rollback plans, post-implementation verification",
+    "Some changes need central bank notification or approval; build in the lead time",
+    "What happens to customers if this fails at 09:00 on a Monday?"
+   ],
+   "why": "Slide 50: Vendor and third-party risk: Due diligence, contracting, SLAs and exit plans",
+   "level": 1
+  },
+  {
+   "id": "pm2-u426",
+   "section": "F",
+   "q": "Which guardrail matches this: “Due diligence, contracting, SLAs and exit plans”?",
+   "answer": "Vendor and third-party risk",
+   "wrong": [
+    "Operational risk & change management",
+    "Information security & data",
+    "Audit trail"
+   ],
+   "why": "Slide 50: Vendor and third-party risk: Due diligence, contracting, SLAs and exit plans",
+   "level": 2
+  },
+  {
+   "id": "pm2-u427",
+   "section": "F",
+   "q": "Which guardrail matches this: “What happens to customers if this fails at 09:00 on a Monday?”?",
+   "answer": "Business continuity",
+   "wrong": [
+    "Regulatory approval",
+    "Information security & data",
+    "Vendor and third-party risk"
+   ],
+   "why": "Slide 50: Business continuity: What happens to customers if this fails at 09:00 on a Monday?",
+   "level": 2
+  },
+  {
+   "id": "pm2-u428",
+   "section": "F",
+   "q": "Which best describes **CAPM**?",
+   "answer": "PMI certification for people with little or no project experience",
+   "wrong": [
+    "PMI global standard; needs documented project experience",
+    "Process- and governance-heavy; strong fit for regulated environments",
+    "For people heading toward digital product teams"
+   ],
+   "why": "Slide 52: CAPM: PMI certification for people with little or no project experience",
+   "level": 1
+  },
+  {
+   "id": "pm2-u429",
+   "section": "F",
+   "q": "Which certification matches this: “PMI certification for people with little or no project experience”?",
+   "answer": "CAPM",
+   "wrong": [
+    "PRINCE2 Foundation",
+    "Professional Scrum Master / Certified ScrumMaster",
+    "PMP"
+   ],
+   "why": "Slide 52: CAPM: PMI certification for people with little or no project experience",
+   "level": 2
+  },
+  {
+   "id": "pm2-u430",
+   "section": "F",
+   "q": "Which best describes **PMP**?",
+   "answer": "PMI global standard; needs documented project experience",
+   "wrong": [
+    "PMI certification for people with little or no project experience",
+    "Process- and governance-heavy; strong fit for regulated environments",
+    "For people heading toward digital product teams"
+   ],
+   "why": "Slide 52: PMP: PMI global standard; needs documented project experience",
+   "level": 1
+  },
+  {
+   "id": "pm2-u431",
+   "section": "F",
+   "q": "Which certification matches this: “PMI global standard; needs documented project experience”?",
+   "answer": "PMP",
+   "wrong": [
+    "Professional Scrum Master / Certified ScrumMaster",
+    "PRINCE2 Foundation",
+    "CAPM"
+   ],
+   "why": "Slide 52: PMP: PMI global standard; needs documented project experience",
+   "level": 2
+  },
+  {
+   "id": "pm2-u432",
+   "section": "F",
+   "q": "Which best describes **PRINCE2 Foundation**?",
+   "answer": "Process- and governance-heavy; strong fit for regulated environments",
+   "wrong": [
+    "PMI global standard; needs documented project experience",
+    "For people heading toward digital product teams",
+    "PMI certification for people with little or no project experience"
+   ],
+   "why": "Slide 52: PRINCE2 Foundation: Process- and governance-heavy; strong fit for regulated environments",
+   "level": 1
+  },
+  {
+   "id": "pm2-u433",
+   "section": "F",
+   "q": "Which certification matches this: “Process- and governance-heavy; strong fit for regulated environments”?",
+   "answer": "PRINCE2 Foundation",
+   "wrong": [
+    "Professional Scrum Master / Certified ScrumMaster",
+    "PMP",
+    "CAPM"
+   ],
+   "why": "Slide 52: PRINCE2 Foundation: Process- and governance-heavy; strong fit for regulated environments",
+   "level": 2
+  },
+  {
+   "id": "pm2-u434",
+   "section": "F",
+   "q": "Which best describes **Professional Scrum Master / Certified ScrumMaster**?",
+   "answer": "For people heading toward digital product teams",
+   "wrong": [
+    "Process- and governance-heavy; strong fit for regulated environments",
+    "PMI certification for people with little or no project experience",
+    "PMI global standard; needs documented project experience"
+   ],
+   "why": "Slide 52: Professional Scrum Master / Certified ScrumMaster: For people heading toward digital product teams",
+   "level": 1
+  },
+  {
+   "id": "pm2-u435",
+   "section": "F",
+   "q": "Which certification matches this: “For people heading toward digital product teams”?",
+   "answer": "Professional Scrum Master / Certified ScrumMaster",
+   "wrong": [
+    "CAPM",
+    "PMP",
+    "PRINCE2 Foundation"
+   ],
+   "why": "Slide 52: Professional Scrum Master / Certified ScrumMaster: For people heading toward digital product teams",
+   "level": 2
+  },
+  {
+   "id": "pm2-u436",
+   "section": "F",
+   "q": "When should you target the PMP, per slide 52?",
+   "answer": "In two to three years",
+   "wrong": [
+    "Today",
+    "Never",
+    "In ten years"
+   ],
+   "why": "Slide 52.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u437",
+   "section": "F",
+   "q": "What matters more than every item on the slide 52 list?",
+   "answer": "One real project",
+   "wrong": [
+    "A second certificate",
+    "Reading PMBOK cover to cover",
+    "Buying Primavera"
+   ],
+   "why": "Slide 52.",
+   "level": 3
+  },
+  {
+   "id": "pm2-u438",
+   "section": "F",
+   "q": "Assume an auditor will read your project file when?",
+   "answer": "Two years from now",
+   "wrong": [
+    "Never",
+    "Tomorrow only",
+    "Fifty years from now"
+   ],
+   "why": "Slide 50.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u439",
+   "section": "F",
+   "q": "If you cannot explain status on one page, slide 49 says:",
+   "answer": "You do not understand it yet",
+   "wrong": [
+    "Use more slides",
+    "Buy a new tool",
+    "Ask the vendor"
+   ],
+   "why": "Slide 49.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u440",
+   "section": "F",
+   "q": "Which takeaway ends with “… it needs governance that routine operations do not”?",
+   "answer": "A project is temporary and unique",
+   "wrong": [
+    "Outputs are not outcomes",
+    "No named sponsor, no project",
+    "Plan the work, then work the plan"
+   ],
+   "why": "Slide 51: it needs governance that routine operations do not → A project is temporary and unique.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u441",
+   "section": "F",
+   "q": "Which takeaway ends with “… accountability sits with one person, never with a committee”?",
+   "answer": "No named sponsor, no project",
+   "wrong": [
+    "A project is temporary and unique",
+    "Bad news early is a gift",
+    "Outputs are not outcomes"
+   ],
+   "why": "Slide 51: accountability sits with one person, never with a committee → No named sponsor, no project.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u442",
+   "section": "F",
+   "q": "Which takeaway ends with “… update the plan honestly when reality disagrees with it”?",
+   "answer": "Plan the work, then work the plan",
+   "wrong": [
+    "Outputs are not outcomes",
+    "A project is temporary and unique",
+    "Bad news early is a gift"
+   ],
+   "why": "Slide 51: update the plan honestly when reality disagrees with it → Plan the work, then work the plan.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u443",
+   "section": "F",
+   "q": "Which takeaway ends with “… bad news late is a problem you now own alone”?",
+   "answer": "Bad news early is a gift",
+   "wrong": [
+    "Outputs are not outcomes",
+    "Plan the work, then work the plan",
+    "No named sponsor, no project"
+   ],
+   "why": "Slide 51: bad news late is a problem you now own alone → Bad news early is a gift.",
+   "level": 2
+  },
+  {
+   "id": "pm2-u444",
+   "section": "F",
+   "q": "Which takeaway ends with “… success is the benefit realised, not the deliverable shipped”?",
+   "answer": "Outputs are not outcomes",
+   "wrong": [
+    "Plan the work, then work the plan",
+    "Bad news early is a gift",
+    "A project is temporary and unique"
+   ],
+   "why": "Slide 51: success is the benefit realised, not the deliverable shipped → Outputs are not outcomes.",
+   "level": 2
   }
  ],
  "keypoints": [

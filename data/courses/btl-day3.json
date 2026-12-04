@@ -4813,6 +4813,2567 @@
    ],
    "why": "Basel: Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale.",
    "level": 1
+  },
+  {
+   "id": "btl3-u001",
+   "section": "B",
+   "q": "Which analogy does the deck use for **Core Banking System**?",
+   "answer": "Like the engine room of a ship",
+   "wrong": [
+    "Like locks, alarms and guards for a building",
+    "Like an old, sturdy bridge that carries heavy traffic but is hard to widen",
+    "Like a food court of small stalls instead of one huge kitchen"
+   ],
+   "why": "Slide 9.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u002",
+   "section": "B",
+   "q": "Which of these is a key point of **Core Banking System**?",
+   "answer": "Runs interest, fees and end-of-day",
+   "wrong": [
+    "All share the same core",
+    "Use APIs and cloud",
+    "Feeds reports and analytics"
+   ],
+   "why": "Slide 9: Holds accounts and balances; Posts every transaction; Runs interest, fees and end-of-day.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u003",
+   "section": "C",
+   "q": "Which analogy does the deck use for **Digital Channels**?",
+   "answer": "Like the shop windows and doors of the bank",
+   "wrong": [
+    "Like a food court of small stalls instead of one huge kitchen",
+    "Like a tax return that fills itself in",
+    "Like nimble start-ups opening new shops on the bank's street"
+   ],
+   "why": "Slide 18.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u004",
+   "section": "C",
+   "q": "Which of these is a key point of **Digital Channels**?",
+   "answer": "All share the same core",
+   "wrong": [
+    "Routes transactions between banks",
+    "Deployed and scaled independently",
+    "Translates messages between systems"
+   ],
+   "why": "Slide 18: Mobile, web, USSD and agents; All share the same core; Must feel consistent.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u005",
+   "section": "C",
+   "q": "Which analogy does the deck use for **Payment Switch**?",
+   "answer": "Like a sorting centre that routes letters to the right town",
+   "wrong": [
+    "Like renting a flat instead of buying: pay for what you use",
+    "Like a food court of small stalls instead of one huge kitchen",
+    "Like an old, sturdy bridge that carries heavy traffic but is hard to widen"
+   ],
+   "why": "Slide 19.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u006",
+   "section": "C",
+   "q": "Which of these is a key point of **Payment Switch**?",
+   "answer": "Returns approvals",
+   "wrong": [
+    "People are part of the defence",
+    "Run old and new together",
+    "Reads card and PIN"
+   ],
+   "why": "Slide 19: Routes transactions between banks; Applies rules and fees; Returns approvals.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u007",
+   "section": "C",
+   "q": "Which analogy does the deck use for **ATM and POS**?",
+   "answer": "Like cash machines and shop tills at the edge of the network",
+   "wrong": [
+    "Like a shopkeeper's notebook about each customer",
+    "Like a spare generator when the power fails",
+    "Like the shop windows and doors of the bank"
+   ],
+   "why": "Slide 21.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u008",
+   "section": "C",
+   "q": "Which of these is a key point of **ATM and POS**?",
+   "answer": "Needs uptime and fraud checks",
+   "wrong": [
+    "Partner with or compete against banks",
+    "Backup site and data copies",
+    "Replace piece by piece"
+   ],
+   "why": "Slide 21: Reads card and PIN; Connects to the switch; Needs uptime and fraud checks.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u009",
+   "section": "D",
+   "q": "Which analogy does the deck use for **Data Warehouse**?",
+   "answer": "Like an archive room where records are organised for research",
+   "wrong": [
+    "Like a security camera that spots suspicious behaviour",
+    "Like renovating a house room by room while living in it",
+    "Like the shop windows and doors of the bank"
+   ],
+   "why": "Slide 23.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u010",
+   "section": "D",
+   "q": "Which of these is a key point of **Data Warehouse**?",
+   "answer": "Feeds reports and analytics",
+   "wrong": [
+    "Focus on one customer problem",
+    "People are part of the defence",
+    "Replace in stages"
+   ],
+   "why": "Slide 23: Collects data from many systems; Cleaned and structured; Feeds reports and analytics.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u011",
+   "section": "D",
+   "q": "Which analogy does the deck use for **CRM**?",
+   "answer": "Like a shopkeeper's notebook about each customer",
+   "wrong": [
+    "Like an old, sturdy bridge that carries heavy traffic but is hard to widen",
+    "Like nimble start-ups opening new shops on the bank's street",
+    "Like cash machines and shop tills at the edge of the network"
+   ],
+   "why": "Slide 25.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u012",
+   "section": "D",
+   "q": "Which of these is a key point of **CRM**?",
+   "answer": "Customer history in one view",
+   "wrong": [
+    "People are part of the defence",
+    "Needs good monitoring",
+    "Reliable but rigid"
+   ],
+   "why": "Slide 25: Customer history in one view; Tracks service requests; Supports sales and loyalty.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u013",
+   "section": "D",
+   "q": "Which analogy does the deck use for **Middleware**?",
+   "answer": "Like interpreters at a conference connecting different languages",
+   "wrong": [
+    "Like an archive room where records are organised for research",
+    "Like the engine room of a ship",
+    "Like a shopkeeper's notebook about each customer"
+   ],
+   "why": "Slide 26.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u014",
+   "section": "D",
+   "q": "Which of these is a key point of **Middleware**?",
+   "answer": "Translates messages between systems",
+   "wrong": [
+    "Needs uptime and fraud checks",
+    "Holds accounts and balances",
+    "Learns from new patterns"
+   ],
+   "why": "Slide 26: Translates messages between systems; Queues and routes them; Reduces tight coupling.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u015",
+   "section": "D",
+   "q": "Which analogy does the deck use for **Cloud Computing**?",
+   "answer": "Like renting a flat instead of buying: pay for what you use",
+   "wrong": [
+    "Like a sorting centre that routes letters to the right town",
+    "Like the shop windows and doors of the bank",
+    "Like nimble start-ups opening new shops on the bank's street"
+   ],
+   "why": "Slide 28.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u016",
+   "section": "D",
+   "q": "Which of these is a key point of **Cloud Computing**?",
+   "answer": "Security is a shared responsibility",
+   "wrong": [
+    "Needs good monitoring",
+    "Posts every transaction",
+    "Customer history in one view"
+   ],
+   "why": "Slide 28: On-demand servers; Scales up and down; Security is a shared responsibility.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u017",
+   "section": "E",
+   "q": "Which analogy does the deck use for **Cybersecurity**?",
+   "answer": "Like locks, alarms and guards for a building",
+   "wrong": [
+    "Like a security camera that spots suspicious behaviour",
+    "Like renovating a house room by room while living in it",
+    "Like an old, sturdy bridge that carries heavy traffic but is hard to widen"
+   ],
+   "why": "Slide 30.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u018",
+   "section": "E",
+   "q": "Which of these is a key point of **Cybersecurity**?",
+   "answer": "People are part of the defence",
+   "wrong": [
+    "Run old and new together",
+    "Returns approvals",
+    "Learns from new patterns"
+   ],
+   "why": "Slide 30: Prevent, detect, respond; Layers of protection; People are part of the defence.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u019",
+   "section": "E",
+   "q": "Which analogy does the deck use for **Fraud Management**?",
+   "answer": "Like a security camera that spots suspicious behaviour",
+   "wrong": [
+    "Like a sorting centre that routes letters to the right town",
+    "Like a tax return that fills itself in",
+    "Like locks, alarms and guards for a building"
+   ],
+   "why": "Slide 31.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u020",
+   "section": "E",
+   "q": "Which of these is a key point of **Fraud Management**?",
+   "answer": "Rules and models score each transaction",
+   "wrong": [
+    "Reads card and PIN",
+    "Needs uptime and fraud checks",
+    "Needs good monitoring"
+   ],
+   "why": "Slide 31: Rules and models score each transaction; Block or add extra checks; Learns from new patterns.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u021",
+   "section": "E",
+   "q": "Which analogy does the deck use for **RegTech**?",
+   "answer": "Like a tax return that fills itself in",
+   "wrong": [
+    "Like a security camera that spots suspicious behaviour",
+    "Like an archive room where records are organised for research",
+    "Like the engine room of a ship"
+   ],
+   "why": "Slide 32.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u022",
+   "section": "E",
+   "q": "Which of these is a key point of **RegTech**?",
+   "answer": "Automates regulatory reports",
+   "wrong": [
+    "Needs good monitoring",
+    "Replace in stages",
+    "Security is a shared responsibility"
+   ],
+   "why": "Slide 32: Automates regulatory reports; Monitors compliance; Reduces errors and cost.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u023",
+   "section": "E",
+   "q": "Which analogy does the deck use for **Legacy Systems**?",
+   "answer": "Like an old, sturdy bridge that carries heavy traffic but is hard to widen",
+   "wrong": [
+    "Like the engine room of a ship",
+    "Like interpreters at a conference connecting different languages",
+    "Like a tax return that fills itself in"
+   ],
+   "why": "Slide 33.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u024",
+   "section": "E",
+   "q": "Which of these is a key point of **Legacy Systems**?",
+   "answer": "Reliable but rigid",
+   "wrong": [
+    "Mobile, web, USSD and agents",
+    "Connects to the switch",
+    "Partner with or compete against banks"
+   ],
+   "why": "Slide 33: Reliable but rigid; Hard to integrate; Replace in stages.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u025",
+   "section": "F",
+   "q": "Which analogy does the deck use for **Microservices**?",
+   "answer": "Like a food court of small stalls instead of one huge kitchen",
+   "wrong": [
+    "Like a sorting centre that routes letters to the right town",
+    "Like interpreters at a conference connecting different languages",
+    "Like locks, alarms and guards for a building"
+   ],
+   "why": "Slide 35.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u026",
+   "section": "F",
+   "q": "Which of these is a key point of **Microservices**?",
+   "answer": "Deployed and scaled independently",
+   "wrong": [
+    "Reduces errors and cost",
+    "All share the same core",
+    "Collects data from many systems"
+   ],
+   "why": "Slide 35: Each service does one job; Deployed and scaled independently; Needs good monitoring.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u027",
+   "section": "F",
+   "q": "Which analogy does the deck use for **Disaster Recovery**?",
+   "answer": "Like a spare generator when the power fails",
+   "wrong": [
+    "Like an archive room where records are organised for research",
+    "Like renovating a house room by room while living in it",
+    "Like a food court of small stalls instead of one huge kitchen"
+   ],
+   "why": "Slide 36.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u028",
+   "section": "F",
+   "q": "Which of these is a key point of **Disaster Recovery**?",
+   "answer": "Targets for recovery time and data loss",
+   "wrong": [
+    "Translates messages between systems",
+    "Migrate data carefully",
+    "Scales up and down"
+   ],
+   "why": "Slide 36: Backup site and data copies; Targets for recovery time and data loss; Practised in regular drills.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u029",
+   "section": "F",
+   "q": "Which analogy does the deck use for **Fintech**?",
+   "answer": "Like nimble start-ups opening new shops on the bank's street",
+   "wrong": [
+    "Like a sorting centre that routes letters to the right town",
+    "Like locks, alarms and guards for a building",
+    "Like an old, sturdy bridge that carries heavy traffic but is hard to widen"
+   ],
+   "why": "Slide 37.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u030",
+   "section": "F",
+   "q": "Which of these is a key point of **Fintech**?",
+   "answer": "Use APIs and cloud",
+   "wrong": [
+    "Queues and routes them",
+    "Scales up and down",
+    "Mobile, web, USSD and agents"
+   ],
+   "why": "Slide 37: Focus on one customer problem; Use APIs and cloud; Partner with or compete against banks.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u031",
+   "section": "F",
+   "q": "Which analogy does the deck use for **Core Modernisation**?",
+   "answer": "Like renovating a house room by room while living in it",
+   "wrong": [
+    "Like nimble start-ups opening new shops on the bank's street",
+    "Like a tax return that fills itself in",
+    "Like a security camera that spots suspicious behaviour"
+   ],
+   "why": "Slide 38.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u032",
+   "section": "F",
+   "q": "Which of these is a key point of **Core Modernisation**?",
+   "answer": "Replace piece by piece",
+   "wrong": [
+    "Feeds reports and analytics",
+    "Collects data from many systems",
+    "Returns approvals"
+   ],
+   "why": "Slide 38: Replace piece by piece; Run old and new together; Migrate data carefully.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u033",
+   "section": "A",
+   "q": "How many concepts does the Bank Technology Landscape workshop cover?",
+   "answer": "16",
+   "wrong": [
+    "4",
+    "8",
+    "30"
+   ],
+   "why": "Slide 3: four parts of four concepts.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u034",
+   "section": "A",
+   "q": "How long is the workshop?",
+   "answer": "About 3.8 hours with breaks",
+   "wrong": [
+    "A full week",
+    "30 minutes",
+    "Two days"
+   ],
+   "why": "Slide 1.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u035",
+   "section": "A",
+   "q": "How long is each of the four concept parts?",
+   "answer": "30 minutes",
+   "wrong": [
+    "5 minutes",
+    "2 hours",
+    "90 minutes"
+   ],
+   "why": "Slide 3.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u036",
+   "section": "A",
+   "q": "Which part covers Cybersecurity, Fraud Management, RegTech and Legacy Systems?",
+   "answer": "Part 3",
+   "wrong": [
+    "Part 1",
+    "Part 2",
+    "Part 4"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u037",
+   "section": "A",
+   "q": "Which part covers Data Warehouse, CRM, Middleware and Cloud Computing?",
+   "answer": "Part 2",
+   "wrong": [
+    "Part 1",
+    "Part 3",
+    "Part 4"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u038",
+   "section": "A",
+   "q": "Which part covers Microservices, Disaster Recovery, Fintech and Core Modernisation?",
+   "answer": "Part 4",
+   "wrong": [
+    "Part 1",
+    "Part 2",
+    "Part 3"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u039",
+   "section": "A",
+   "q": "Which part covers Core Banking, Digital Channels, Payment Switch and ATM/POS?",
+   "answer": "Part 1",
+   "wrong": [
+    "Part 2",
+    "Part 3",
+    "Part 4"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u040",
+   "section": "A",
+   "q": "In the timetable, when is the hands-on lab?",
+   "answer": "11:40-12:20",
+   "wrong": [
+    "09:00-09:15",
+    "10:15-10:25",
+    "12:35-12:45"
+   ],
+   "why": "Slide 2.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u041",
+   "section": "A",
+   "q": "In the timetable, when is the break?",
+   "answer": "10:15-10:25",
+   "wrong": [
+    "09:15-09:45",
+    "11:40-12:20",
+    "12:20-12:35"
+   ],
+   "why": "Slide 2.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u042",
+   "section": "A",
+   "q": "How much does Ife send to her sister?",
+   "answer": "N5,000",
+   "wrong": [
+    "N500",
+    "N50,000",
+    "N5m"
+   ],
+   "why": "Slide 7.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u043",
+   "section": "A",
+   "q": "Ife's transfer looks like one tap, but how many systems wake up?",
+   "answer": "A dozen",
+   "wrong": [
+    "One",
+    "Two",
+    "A thousand"
+   ],
+   "why": "Slide 7.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u044",
+   "section": "A",
+   "q": "In the story's turning point, what does middleware do?",
+   "answer": "Routes the call",
+   "wrong": [
+    "Debits the account",
+    "Reaches the other bank",
+    "Sends the alert"
+   ],
+   "why": "Slide 7.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u045",
+   "section": "A",
+   "q": "In which decades did batch-processing mainframes enable large-scale transaction handling?",
+   "answer": "1960s and 1970s",
+   "wrong": [
+    "1880s",
+    "1980s and 1990s",
+    "2010s"
+   ],
+   "why": "Slide 4.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u046",
+   "section": "A",
+   "q": "In which decade did ATMs make cash available 24/7?",
+   "answer": "1980s",
+   "wrong": [
+    "1950s",
+    "2000s",
+    "2020s"
+   ],
+   "why": "Slide 4.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u047",
+   "section": "A",
+   "q": "With early mainframes, when did deposits and balances often update?",
+   "answer": "Overnight runs",
+   "wrong": [
+    "Instantly",
+    "Once a month",
+    "Never"
+   ],
+   "why": "Slide 4.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u048",
+   "section": "A",
+   "q": "What do slide 4 call the current frontier?",
+   "answer": "APIs and cloud modernization",
+   "wrong": [
+    "Paper ledgers",
+    "Mainframes",
+    "ATMs"
+   ],
+   "why": "Slide 4.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u049",
+   "section": "A",
+   "q": "Open banking and modular architecture let banks deliver:",
+   "answer": "Banking-as-a-service",
+   "wrong": [
+    "Paper statements",
+    "Overnight balances",
+    "Handwritten ledgers"
+   ],
+   "why": "Slide 4.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u050",
+   "section": "A",
+   "q": "In the evolution of banking technology, which step comes first?",
+   "answer": "Paper ledgers",
+   "wrong": [
+    "ATMs",
+    "Batch mainframes",
+    "APIs and cloud"
+   ],
+   "why": "Slide 4: Paper ledgers → Batch mainframes → ATMs → APIs and cloud.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u051",
+   "section": "A",
+   "q": "In the evolution of banking technology, which step comes last?",
+   "answer": "APIs and cloud",
+   "wrong": [
+    "ATMs",
+    "Batch mainframes",
+    "Paper ledgers"
+   ],
+   "why": "Slide 4: Paper ledgers → Batch mainframes → ATMs → APIs and cloud.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u052",
+   "section": "A",
+   "q": "Which best describes **Customer expectations**?",
+   "answer": "Speed and personalization set by global technology leaders",
+   "wrong": [
+    "PSD2, GDPR and Basel demand automation and security at scale",
+    "Margins and costs make efficiency non-negotiable",
+    "Fintechs and Big Tech now offer payments and lending"
+   ],
+   "why": "Slide 6: Customer expectations: Speed and personalization set by global technology leaders",
+   "level": 1
+  },
+  {
+   "id": "btl3-u053",
+   "section": "A",
+   "q": "Which pressure matches this: “Speed and personalization set by global technology leaders”?",
+   "answer": "Customer expectations",
+   "wrong": [
+    "Cost pressure",
+    "Regulation",
+    "Competition"
+   ],
+   "why": "Slide 6: Customer expectations: Speed and personalization set by global technology leaders",
+   "level": 2
+  },
+  {
+   "id": "btl3-u054",
+   "section": "A",
+   "q": "Which best describes **Competition**?",
+   "answer": "Fintechs and Big Tech now offer payments and lending",
+   "wrong": [
+    "Speed and personalization set by global technology leaders",
+    "PSD2, GDPR and Basel demand automation and security at scale",
+    "Margins and costs make efficiency non-negotiable"
+   ],
+   "why": "Slide 6: Competition: Fintechs and Big Tech now offer payments and lending",
+   "level": 1
+  },
+  {
+   "id": "btl3-u055",
+   "section": "A",
+   "q": "Which pressure matches this: “Fintechs and Big Tech now offer payments and lending”?",
+   "answer": "Competition",
+   "wrong": [
+    "Cost pressure",
+    "Regulation",
+    "Customer expectations"
+   ],
+   "why": "Slide 6: Competition: Fintechs and Big Tech now offer payments and lending",
+   "level": 2
+  },
+  {
+   "id": "btl3-u056",
+   "section": "A",
+   "q": "Which best describes **Regulation**?",
+   "answer": "PSD2, GDPR and Basel demand automation and security at scale",
+   "wrong": [
+    "Speed and personalization set by global technology leaders",
+    "Fintechs and Big Tech now offer payments and lending",
+    "Margins and costs make efficiency non-negotiable"
+   ],
+   "why": "Slide 6: Regulation: PSD2, GDPR and Basel demand automation and security at scale",
+   "level": 1
+  },
+  {
+   "id": "btl3-u057",
+   "section": "A",
+   "q": "Which pressure matches this: “PSD2, GDPR and Basel demand automation and security at scale”?",
+   "answer": "Regulation",
+   "wrong": [
+    "Cost pressure",
+    "Customer expectations",
+    "Competition"
+   ],
+   "why": "Slide 6: Regulation: PSD2, GDPR and Basel demand automation and security at scale",
+   "level": 2
+  },
+  {
+   "id": "btl3-u058",
+   "section": "A",
+   "q": "Which best describes **Cost pressure**?",
+   "answer": "Margins and costs make efficiency non-negotiable",
+   "wrong": [
+    "PSD2, GDPR and Basel demand automation and security at scale",
+    "Fintechs and Big Tech now offer payments and lending",
+    "Speed and personalization set by global technology leaders"
+   ],
+   "why": "Slide 6: Cost pressure: Margins and costs make efficiency non-negotiable",
+   "level": 1
+  },
+  {
+   "id": "btl3-u059",
+   "section": "A",
+   "q": "Which pressure matches this: “Margins and costs make efficiency non-negotiable”?",
+   "answer": "Cost pressure",
+   "wrong": [
+    "Regulation",
+    "Competition",
+    "Customer expectations"
+   ],
+   "why": "Slide 6: Cost pressure: Margins and costs make efficiency non-negotiable",
+   "level": 2
+  },
+  {
+   "id": "btl3-u060",
+   "section": "A",
+   "q": "Which companies set customer expectations, per slide 6?",
+   "answer": "Amazon, Netflix and Uber",
+   "wrong": [
+    "Only other banks",
+    "Government agencies",
+    "Newspapers"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u061",
+   "section": "A",
+   "q": "Which firms are named as Big Tech/fintech competition on slide 6?",
+   "answer": "Stripe, Apple and Google",
+   "wrong": [
+    "NIBSS and Interswitch",
+    "COBIT and ITIL",
+    "Amazon only"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u062",
+   "section": "A",
+   "q": "Without modernising, slide 6 says traditional banks risk becoming:",
+   "answer": "Invisible utilities",
+   "wrong": [
+    "Fintechs",
+    "Regulators",
+    "Big Tech"
+   ],
+   "why": "Slide 6.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u063",
+   "section": "A",
+   "q": "What does PSD2 stand for?",
+   "answer": "Payment Services Directive 2",
+   "wrong": [
+    "Private Savings Deposit 2",
+    "Public Security Data 2",
+    "Payment Switch Design 2"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u064",
+   "section": "A",
+   "q": "What does GDPR stand for?",
+   "answer": "General Data Protection Regulation",
+   "wrong": [
+    "Global Deposit Payment Rule",
+    "General Digital Payment Register",
+    "Group Data Processing Report"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u065",
+   "section": "B",
+   "q": "The core ensures every channel works off:",
+   "answer": "A single, accurate source of truth",
+   "wrong": [
+    "Its own separate ledger",
+    "Paper records",
+    "The CRM only"
+   ],
+   "why": "Slide 10.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u066",
+   "section": "B",
+   "q": "For every transaction, the core validates it, applies debits and credits, checks for errors or fraud, and:",
+   "answer": "Posts results across accounts in real time",
+   "wrong": [
+    "Prints a receipt only",
+    "Waits a month",
+    "Emails the regulator"
+   ],
+   "why": "Slide 10.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u067",
+   "section": "B",
+   "q": "Which requirements do core compliance controls help banks meet?",
+   "answer": "AML, KYC and reporting",
+   "wrong": [
+    "Marketing targets",
+    "HR payroll",
+    "Branch design"
+   ],
+   "why": "Slide 10.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u068",
+   "section": "B",
+   "q": "Why can small product changes be risky on a legacy core?",
+   "answer": "Mainframe systems are reliable but hard to adapt",
+   "wrong": [
+    "They are too new",
+    "They have no data",
+    "They run in the cloud"
+   ],
+   "why": "Slide 10.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u069",
+   "section": "B",
+   "q": "What share of IT budgets do legacy cores consume just to maintain?",
+   "answer": "70%",
+   "wrong": [
+    "7%",
+    "30%",
+    "100%"
+   ],
+   "why": "Slide 11.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u070",
+   "section": "B",
+   "q": "Legacy mainframes are built on which language?",
+   "answer": "COBOL",
+   "wrong": [
+    "Python",
+    "JavaScript",
+    "Swift"
+   ],
+   "why": "Slide 11.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u071",
+   "section": "B",
+   "q": "Legacy systems are monolithic. Modern cores are:",
+   "answer": "Modular",
+   "wrong": [
+    "Paper-based",
+    "Batch-only",
+    "Single-block"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u072",
+   "section": "B",
+   "q": "Modern cores shift costs to which model?",
+   "answer": "Flexible OPEX",
+   "wrong": [
+    "Fixed CAPEX only",
+    "Free",
+    "Barter"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u073",
+   "section": "B",
+   "q": "Who sets the pace that traditional banks must match, per slide 11?",
+   "answer": "Neobanks and fintechs",
+   "wrong": [
+    "Mainframe vendors",
+    "Paper suppliers",
+    "Regulators only"
+   ],
+   "why": "Slide 11.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u074",
+   "section": "B",
+   "q": "Core integration connects bank systems so they function as:",
+   "answer": "One coherent whole",
+   "wrong": [
+    "Separate islands",
+    "A backup site",
+    "A data warehouse"
+   ],
+   "why": "Slide 12.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u075",
+   "section": "B",
+   "q": "Which tools does modern integration rely on?",
+   "answer": "APIs, middleware and event-driven architecture",
+   "wrong": [
+    "Batch files and paper",
+    "Fax and phone",
+    "Spreadsheets only"
+   ],
+   "why": "Slide 12.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u076",
+   "section": "B",
+   "q": "Mismatched balances between web and mobile apps are a sign of:",
+   "answer": "Integration failure",
+   "wrong": [
+    "Good integration",
+    "Cloud success",
+    "Strong governance"
+   ],
+   "why": "Slide 12.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u077",
+   "section": "B",
+   "q": "A unified customer view helps banks to:",
+   "answer": "Cross-sell based on holistic data",
+   "wrong": [
+    "Close branches",
+    "Remove the core",
+    "Avoid regulators"
+   ],
+   "why": "Slide 12.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u078",
+   "section": "B",
+   "q": "On slide 12, “Deposits, ledgers, accounts” belongs to which system?",
+   "answer": "Core Banking",
+   "wrong": [
+    "Lending",
+    "Payments",
+    "CRM"
+   ],
+   "why": "Slide 12: Deposits, ledgers, accounts → Core Banking.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u079",
+   "section": "B",
+   "q": "On slide 12, “Mortgages, loans, credit lines” belongs to which system?",
+   "answer": "Lending",
+   "wrong": [
+    "CRM",
+    "Payments",
+    "Core Banking"
+   ],
+   "why": "Slide 12: Mortgages, loans, credit lines → Lending.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u080",
+   "section": "B",
+   "q": "On slide 12, “Cards, transfers, wires” belongs to which system?",
+   "answer": "Payments",
+   "wrong": [
+    "Lending",
+    "CRM",
+    "Core Banking"
+   ],
+   "why": "Slide 12: Cards, transfers, wires → Payments.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u081",
+   "section": "B",
+   "q": "On slide 12, “Customer interactions, preferences” belongs to which system?",
+   "answer": "CRM",
+   "wrong": [
+    "Lending",
+    "Core Banking",
+    "Payments"
+   ],
+   "why": "Slide 12: Customer interactions, preferences → CRM.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u082",
+   "section": "B",
+   "q": "Which architecture element matches this: “Where the bank meets the customer: apps, ATMs, web portals, wearables”?",
+   "answer": "Presentation layer",
+   "wrong": [
+    "Backend layer",
+    "Middleware layer",
+    "Firewall"
+   ],
+   "why": "Slide 13: Presentation layer: Where the bank meets the customer: apps, ATMs, web portals, wearables",
+   "level": 2
+  },
+  {
+   "id": "btl3-u083",
+   "section": "B",
+   "q": "Which architecture element matches this: “Traffic controller: authentication, integration and orchestration”?",
+   "answer": "Middleware layer",
+   "wrong": [
+    "Firewall",
+    "Orchestration",
+    "Backend layer"
+   ],
+   "why": "Slide 13: Middleware layer: Traffic controller: authentication, integration and orchestration",
+   "level": 2
+  },
+  {
+   "id": "btl3-u084",
+   "section": "B",
+   "q": "Which architecture element matches this: “Core ledgers, payment engines, risk systems and ERP”?",
+   "answer": "Backend layer",
+   "wrong": [
+    "Presentation layer",
+    "Middleware layer",
+    "Orchestration"
+   ],
+   "why": "Slide 13: Backend layer: Core ledgers, payment engines, risk systems and ERP",
+   "level": 2
+  },
+  {
+   "id": "btl3-u085",
+   "section": "B",
+   "q": "Which architecture element matches this: “Preventing unauthorized access to the stack”?",
+   "answer": "Firewall",
+   "wrong": [
+    "Orchestration",
+    "Middleware layer",
+    "Presentation layer"
+   ],
+   "why": "Slide 13: Firewall: Preventing unauthorized access to the stack",
+   "level": 2
+  },
+  {
+   "id": "btl3-u086",
+   "section": "B",
+   "q": "Which best describes **Mobile security**?",
+   "answer": "Preventing the mobile app from malware",
+   "wrong": [
+    "Traffic controller: authentication, integration and orchestration",
+    "Preventing unauthorized access to the stack",
+    "Core ledgers, payment engines, risk systems and ERP"
+   ],
+   "why": "Slide 13: Mobile security: Preventing the mobile app from malware",
+   "level": 1
+  },
+  {
+   "id": "btl3-u087",
+   "section": "B",
+   "q": "Which architecture element matches this: “Preventing the mobile app from malware”?",
+   "answer": "Mobile security",
+   "wrong": [
+    "Middleware layer",
+    "Backend layer",
+    "Orchestration"
+   ],
+   "why": "Slide 13: Mobile security: Preventing the mobile app from malware",
+   "level": 2
+  },
+  {
+   "id": "btl3-u088",
+   "section": "B",
+   "q": "Which architecture element matches this: “Rules engines that apply business logic, like how payments are routed”?",
+   "answer": "Orchestration",
+   "wrong": [
+    "Mobile security",
+    "Middleware layer",
+    "Firewall"
+   ],
+   "why": "Slide 13: Orchestration: Rules engines that apply business logic, like how payments are routed",
+   "level": 2
+  },
+  {
+   "id": "btl3-u089",
+   "section": "B",
+   "q": "Which layer does slide 13 call “the true heart of banking”?",
+   "answer": "The backend",
+   "wrong": [
+    "The presentation layer",
+    "The middleware layer",
+    "The firewall"
+   ],
+   "why": "Slide 13.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u090",
+   "section": "B",
+   "q": "What does the “strangler approach” to modernisation involve?",
+   "answer": "Wrapping legacy cores with APIs and gradually adding new",
+   "wrong": [
+    "Shutting down old systems overnight",
+    "Outsourcing all IT",
+    "Replacing the core in one go"
+   ],
+   "why": "Slide 15.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u091",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes first?",
+   "answer": "Initiation",
+   "wrong": [
+    "Response",
+    "Clearing and settlement",
+    "Fulfillment"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u092",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes last?",
+   "answer": "Clearing and settlement",
+   "wrong": [
+    "Message creation",
+    "Fulfillment",
+    "Validation"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u093",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Initiation**?",
+   "answer": "Message creation",
+   "wrong": [
+    "Validation",
+    "Return path",
+    "Fulfillment"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u094",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Message creation**?",
+   "answer": "Validation",
+   "wrong": [
+    "Return path",
+    "Issuer authorization",
+    "Routing"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u095",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Validation**?",
+   "answer": "Routing",
+   "wrong": [
+    "Return path",
+    "Initiation",
+    "Response"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u096",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Routing**?",
+   "answer": "Issuer authorization",
+   "wrong": [
+    "Initiation",
+    "Logging",
+    "Validation"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u097",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Issuer authorization**?",
+   "answer": "Response",
+   "wrong": [
+    "Validation",
+    "Logging",
+    "Routing"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u098",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Response**?",
+   "answer": "Return path",
+   "wrong": [
+    "Issuer authorization",
+    "Initiation",
+    "Clearing and settlement"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u099",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Return path**?",
+   "answer": "Fulfillment",
+   "wrong": [
+    "Message creation",
+    "Issuer authorization",
+    "Initiation"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u100",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Fulfillment**?",
+   "answer": "Logging",
+   "wrong": [
+    "Initiation",
+    "Issuer authorization",
+    "Return path"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u101",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight after **Logging**?",
+   "answer": "Clearing and settlement",
+   "wrong": [
+    "Routing",
+    "Validation",
+    "Return path"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u102",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Message creation**?",
+   "answer": "Initiation",
+   "wrong": [
+    "Return path",
+    "Logging",
+    "Issuer authorization"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u103",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Validation**?",
+   "answer": "Message creation",
+   "wrong": [
+    "Issuer authorization",
+    "Return path",
+    "Routing"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u104",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Routing**?",
+   "answer": "Validation",
+   "wrong": [
+    "Message creation",
+    "Return path",
+    "Initiation"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u105",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Issuer authorization**?",
+   "answer": "Routing",
+   "wrong": [
+    "Message creation",
+    "Clearing and settlement",
+    "Response"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u106",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Response**?",
+   "answer": "Issuer authorization",
+   "wrong": [
+    "Routing",
+    "Validation",
+    "Fulfillment"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u107",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Return path**?",
+   "answer": "Response",
+   "wrong": [
+    "Clearing and settlement",
+    "Initiation",
+    "Fulfillment"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u108",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Fulfillment**?",
+   "answer": "Return path",
+   "wrong": [
+    "Routing",
+    "Message creation",
+    "Issuer authorization"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u109",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Logging**?",
+   "answer": "Fulfillment",
+   "wrong": [
+    "Validation",
+    "Clearing and settlement",
+    "Message creation"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u110",
+   "section": "C",
+   "q": "In the life of an ATM transaction through the switch, which step comes straight before **Clearing and settlement**?",
+   "answer": "Logging",
+   "wrong": [
+    "Initiation",
+    "Validation",
+    "Response"
+   ],
+   "why": "Slide 20: Initiation → Message creation → Validation → Routing → Issuer authorization → Response → Return path → Fulfillment → Logging → Clearing and settlement.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u111",
+   "section": "C",
+   "q": "Which best describes **Initiation**?",
+   "answer": "Customer inserts card with PIN",
+   "wrong": [
+    "The ATM dispenses cash and sends confirmation",
+    "The ATM sends an authorization request (ISO 8583)",
+    "Usually at the end of the day"
+   ],
+   "why": "Slide 20: Initiation: Customer inserts card with PIN",
+   "level": 1
+  },
+  {
+   "id": "btl3-u112",
+   "section": "C",
+   "q": "Which step matches this: “Customer inserts card with PIN”?",
+   "answer": "Initiation",
+   "wrong": [
+    "Logging",
+    "Routing",
+    "Issuer authorization"
+   ],
+   "why": "Slide 20: Initiation: Customer inserts card with PIN",
+   "level": 2
+  },
+  {
+   "id": "btl3-u113",
+   "section": "C",
+   "q": "Which best describes **Message creation**?",
+   "answer": "The ATM sends an authorization request (ISO 8583)",
+   "wrong": [
+    "The ATM dispenses cash and sends confirmation",
+    "Check the message format, terminal ID and card number",
+    "The switch passes the request to the issuer's core banking"
+   ],
+   "why": "Slide 20: Message creation: The ATM sends an authorization request (ISO 8583)",
+   "level": 1
+  },
+  {
+   "id": "btl3-u114",
+   "section": "C",
+   "q": "Which step matches this: “The ATM sends an authorization request (ISO 8583)”?",
+   "answer": "Message creation",
+   "wrong": [
+    "Initiation",
+    "Clearing and settlement",
+    "Issuer authorization"
+   ],
+   "why": "Slide 20: Message creation: The ATM sends an authorization request (ISO 8583)",
+   "level": 2
+  },
+  {
+   "id": "btl3-u115",
+   "section": "C",
+   "q": "Which best describes **Validation**?",
+   "answer": "Check the message format, terminal ID and card number",
+   "wrong": [
+    "The ATM dispenses cash and sends confirmation",
+    "Customer inserts card with PIN",
+    "The ATM sends an authorization request (ISO 8583)"
+   ],
+   "why": "Slide 20: Validation: Check the message format, terminal ID and card number",
+   "level": 1
+  },
+  {
+   "id": "btl3-u116",
+   "section": "C",
+   "q": "Which step matches this: “Check the message format, terminal ID and card number”?",
+   "answer": "Validation",
+   "wrong": [
+    "Message creation",
+    "Routing",
+    "Logging"
+   ],
+   "why": "Slide 20: Validation: Check the message format, terminal ID and card number",
+   "level": 2
+  },
+  {
+   "id": "btl3-u117",
+   "section": "C",
+   "q": "Which best describes **Routing**?",
+   "answer": "The switch reads the BIN and identifies the issuer",
+   "wrong": [
+    "The ATM dispenses cash and sends confirmation",
+    "The ATM sends an authorization request (ISO 8583)",
+    "The switch passes the request to the issuer's core banking"
+   ],
+   "why": "Slide 20: Routing: The switch reads the BIN and identifies the issuer",
+   "level": 1
+  },
+  {
+   "id": "btl3-u118",
+   "section": "C",
+   "q": "Which step matches this: “The switch reads the BIN and identifies the issuer”?",
+   "answer": "Routing",
+   "wrong": [
+    "Fulfillment",
+    "Logging",
+    "Validation"
+   ],
+   "why": "Slide 20: Routing: The switch reads the BIN and identifies the issuer",
+   "level": 2
+  },
+  {
+   "id": "btl3-u119",
+   "section": "C",
+   "q": "Which best describes **Issuer authorization**?",
+   "answer": "The switch passes the request to the issuer's core banking",
+   "wrong": [
+    "The ATM sends an authorization request (ISO 8583)",
+    "Every leg is logged for reconciliation (STAN)",
+    "Usually at the end of the day"
+   ],
+   "why": "Slide 20: Issuer authorization: The switch passes the request to the issuer's core banking",
+   "level": 1
+  },
+  {
+   "id": "btl3-u120",
+   "section": "C",
+   "q": "Which step matches this: “The switch passes the request to the issuer's core banking”?",
+   "answer": "Issuer authorization",
+   "wrong": [
+    "Validation",
+    "Clearing and settlement",
+    "Message creation"
+   ],
+   "why": "Slide 20: Issuer authorization: The switch passes the request to the issuer's core banking",
+   "level": 2
+  },
+  {
+   "id": "btl3-u121",
+   "section": "C",
+   "q": "Which best describes **Fulfillment**?",
+   "answer": "The ATM dispenses cash and sends confirmation",
+   "wrong": [
+    "Customer inserts card with PIN",
+    "Check the message format, terminal ID and card number",
+    "Every leg is logged for reconciliation (STAN)"
+   ],
+   "why": "Slide 20: Fulfillment: The ATM dispenses cash and sends confirmation",
+   "level": 1
+  },
+  {
+   "id": "btl3-u122",
+   "section": "C",
+   "q": "Which step matches this: “The ATM dispenses cash and sends confirmation”?",
+   "answer": "Fulfillment",
+   "wrong": [
+    "Logging",
+    "Validation",
+    "Routing"
+   ],
+   "why": "Slide 20: Fulfillment: The ATM dispenses cash and sends confirmation",
+   "level": 2
+  },
+  {
+   "id": "btl3-u123",
+   "section": "C",
+   "q": "Which best describes **Logging**?",
+   "answer": "Every leg is logged for reconciliation (STAN)",
+   "wrong": [
+    "Check the message format, terminal ID and card number",
+    "The ATM sends an authorization request (ISO 8583)",
+    "Usually at the end of the day"
+   ],
+   "why": "Slide 20: Logging: Every leg is logged for reconciliation (STAN)",
+   "level": 1
+  },
+  {
+   "id": "btl3-u124",
+   "section": "C",
+   "q": "Which step matches this: “Every leg is logged for reconciliation (STAN)”?",
+   "answer": "Logging",
+   "wrong": [
+    "Fulfillment",
+    "Message creation",
+    "Routing"
+   ],
+   "why": "Slide 20: Logging: Every leg is logged for reconciliation (STAN)",
+   "level": 2
+  },
+  {
+   "id": "btl3-u125",
+   "section": "C",
+   "q": "Which step matches this: “Usually at the end of the day”?",
+   "answer": "Clearing and settlement",
+   "wrong": [
+    "Routing",
+    "Message creation",
+    "Validation"
+   ],
+   "why": "Slide 20: Clearing and settlement: Usually at the end of the day",
+   "level": 2
+  },
+  {
+   "id": "btl3-u126",
+   "section": "C",
+   "q": "Which example matches this: “Instant payment and central switching infrastructure”?",
+   "answer": "NIBSS",
+   "wrong": [
+    "SWIFT",
+    "Interswitch",
+    "eTranzact"
+   ],
+   "why": "Slide 20: NIBSS: Instant payment and central switching infrastructure",
+   "level": 2
+  },
+  {
+   "id": "btl3-u127",
+   "section": "C",
+   "q": "Which example matches this: “Verve and Quickteller”?",
+   "answer": "Interswitch",
+   "wrong": [
+    "NIBSS",
+    "SWIFT",
+    "eTranzact"
+   ],
+   "why": "Slide 20: Interswitch: Verve and Quickteller",
+   "level": 2
+  },
+  {
+   "id": "btl3-u128",
+   "section": "C",
+   "q": "Which best describes **eTranzact**?",
+   "answer": "A well-known switch example on slide 20",
+   "wrong": [
+    "Messaging network for cross-border payments",
+    "Instant payment and central switching infrastructure",
+    "Verve and Quickteller"
+   ],
+   "why": "Slide 20: eTranzact: A well-known switch example on slide 20",
+   "level": 1
+  },
+  {
+   "id": "btl3-u129",
+   "section": "C",
+   "q": "Which example matches this: “A well-known switch example on slide 20”?",
+   "answer": "eTranzact",
+   "wrong": [
+    "Interswitch",
+    "NIBSS",
+    "SWIFT"
+   ],
+   "why": "Slide 20: eTranzact: A well-known switch example on slide 20",
+   "level": 2
+  },
+  {
+   "id": "btl3-u130",
+   "section": "C",
+   "q": "Which example matches this: “Messaging network for cross-border payments”?",
+   "answer": "SWIFT",
+   "wrong": [
+    "eTranzact",
+    "NIBSS",
+    "Interswitch"
+   ],
+   "why": "Slide 20: SWIFT: Messaging network for cross-border payments",
+   "level": 2
+  },
+  {
+   "id": "btl3-u131",
+   "section": "C",
+   "q": "Which message standard does the ATM use for the authorization request?",
+   "answer": "ISO 8583",
+   "wrong": [
+    "ISO 27001",
+    "PCI DSS",
+    "COBOL"
+   ],
+   "why": "Slide 20.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u132",
+   "section": "C",
+   "q": "Response code 00 means:",
+   "answer": "Approved",
+   "wrong": [
+    "Insufficient funds",
+    "Incorrect PIN",
+    "Card expired"
+   ],
+   "why": "Slide 20.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u133",
+   "section": "C",
+   "q": "What does the switch read to identify the issuer?",
+   "answer": "The BIN",
+   "wrong": [
+    "The PIN",
+    "The STAN",
+    "The IP address"
+   ],
+   "why": "Slide 20.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u134",
+   "section": "C",
+   "q": "What is used to log every leg for reconciliation?",
+   "answer": "STAN",
+   "wrong": [
+    "BIN",
+    "PIN",
+    "KYC"
+   ],
+   "why": "Slide 20.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u135",
+   "section": "C",
+   "q": "Slide 20 calls the payment switch:",
+   "answer": "The traffic controller of electronic payment",
+   "wrong": [
+    "The engine room",
+    "The archive room",
+    "The front door"
+   ],
+   "why": "Slide 20.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u136",
+   "section": "C",
+   "q": "A customer enters the wrong PIN. Which code comes back through the switch?",
+   "answer": "55",
+   "wrong": [
+    "00",
+    "51",
+    "99"
+   ],
+   "why": "Slide 20.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u137",
+   "section": "C",
+   "q": "Why does the Part 1 activity ask which systems the customer sees?",
+   "answer": "Channels are visible; the core and switch work behind them",
+   "wrong": [
+    "Customers see every system",
+    "Only the core is visible",
+    "Nothing is visible"
+   ],
+   "why": "Slides 18, 22 and 41.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u138",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes first?",
+   "answer": "Core finishes end-of-day",
+   "wrong": [
+    "Transformation",
+    "Loading",
+    "Staging"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u139",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes last?",
+   "answer": "Loading",
+   "wrong": [
+    "Staging",
+    "Core finishes end-of-day",
+    "Extraction"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u140",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes straight after **Core finishes end-of-day**?",
+   "answer": "Extraction",
+   "wrong": [
+    "Transformation",
+    "Staging",
+    "Loading"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u141",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes straight after **Extraction**?",
+   "answer": "Staging",
+   "wrong": [
+    "Transformation",
+    "Loading",
+    "Core finishes end-of-day"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u142",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes straight after **Staging**?",
+   "answer": "Transformation",
+   "wrong": [
+    "Extraction",
+    "Core finishes end-of-day",
+    "Loading"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u143",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes straight after **Transformation**?",
+   "answer": "Loading",
+   "wrong": [
+    "Staging",
+    "Core finishes end-of-day",
+    "Extraction"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u144",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes straight before **Extraction**?",
+   "answer": "Core finishes end-of-day",
+   "wrong": [
+    "Loading",
+    "Transformation",
+    "Staging"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u145",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes straight before **Staging**?",
+   "answer": "Extraction",
+   "wrong": [
+    "Core finishes end-of-day",
+    "Transformation",
+    "Loading"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u146",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes straight before **Transformation**?",
+   "answer": "Staging",
+   "wrong": [
+    "Extraction",
+    "Core finishes end-of-day",
+    "Loading"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u147",
+   "section": "D",
+   "q": "In loading the data warehouse, which step comes straight before **Loading**?",
+   "answer": "Transformation",
+   "wrong": [
+    "Extraction",
+    "Core finishes end-of-day",
+    "Staging"
+   ],
+   "why": "Slide 24: Core finishes end-of-day → Extraction → Staging → Transformation → Loading.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u148",
+   "section": "D",
+   "q": "Which warehouse term matches this: “Copy an entire table”?",
+   "answer": "Full extract",
+   "wrong": [
+    "Dimension table",
+    "Change data capture",
+    "Fact table"
+   ],
+   "why": "Slide 24: Full extract: Copy an entire table",
+   "level": 2
+  },
+  {
+   "id": "btl3-u149",
+   "section": "D",
+   "q": "Which warehouse term matches this: “Copy only rows changed since the last load, using a timestamp”?",
+   "answer": "Incremental extract",
+   "wrong": [
+    "Full extract",
+    "Staging",
+    "Dimension table"
+   ],
+   "why": "Slide 24: Incremental extract: Copy only rows changed since the last load, using a timestamp",
+   "level": 2
+  },
+  {
+   "id": "btl3-u150",
+   "section": "D",
+   "q": "Which warehouse term matches this: “Read the database log and stream each insert, update and delete”?",
+   "answer": "Change data capture",
+   "wrong": [
+    "Dimension table",
+    "Full extract",
+    "Staging"
+   ],
+   "why": "Slide 24: Change data capture: Read the database log and stream each insert, update and delete",
+   "level": 2
+  },
+  {
+   "id": "btl3-u151",
+   "section": "D",
+   "q": "Which best describes **Staging**?",
+   "answer": "A safe copy, an audit trail and isolation from bad data",
+   "wrong": [
+    "Copy an entire table",
+    "Read the database log and stream each insert, update and delete",
+    "Copy only rows changed since the last load, using a timestamp"
+   ],
+   "why": "Slide 24: Staging: A safe copy, an audit trail and isolation from bad data",
+   "level": 1
+  },
+  {
+   "id": "btl3-u152",
+   "section": "D",
+   "q": "Which warehouse term matches this: “A safe copy, an audit trail and isolation from bad data”?",
+   "answer": "Staging",
+   "wrong": [
+    "Dimension table",
+    "Incremental extract",
+    "Change data capture"
+   ],
+   "why": "Slide 24: Staging: A safe copy, an audit trail and isolation from bad data",
+   "level": 2
+  },
+  {
+   "id": "btl3-u153",
+   "section": "D",
+   "q": "Which warehouse term matches this: “Records measurable events or states”?",
+   "answer": "Fact table",
+   "wrong": [
+    "Full extract",
+    "Change data capture",
+    "Incremental extract"
+   ],
+   "why": "Slide 24: Fact table: Records measurable events or states",
+   "level": 2
+  },
+  {
+   "id": "btl3-u154",
+   "section": "D",
+   "q": "Which warehouse term matches this: “Describes the context: customer, account, product, branch, date”?",
+   "answer": "Dimension table",
+   "wrong": [
+    "Incremental extract",
+    "Fact table",
+    "Staging"
+   ],
+   "why": "Slide 24: Dimension table: Describes the context: customer, account, product, branch, date",
+   "level": 2
+  },
+  {
+   "id": "btl3-u155",
+   "section": "D",
+   "q": "A data warehouse is built for analysis and reporting, known as:",
+   "answer": "OLAP",
+   "wrong": [
+    "OLTP",
+    "ATM",
+    "POS"
+   ],
+   "why": "Slide 24.",
+   "level": 1
+  },
+  {
+   "id": "btl3-u156",
+   "section": "D",
+   "q": "Why must the warehouse wait for end-of-day?",
+   "answer": "The core must close the day: post interest and charges, roll the date, balance the GL",
+   "wrong": [
+    "The lights are off",
+    "Regulators sleep",
+    "Customers stop banking"
+   ],
+   "why": "Slide 24.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u157",
+   "section": "D",
+   "q": "Fact_Transaction has one row per:",
+   "answer": "Transaction",
+   "wrong": [
+    "Customer",
+    "Branch",
+    "Year"
+   ],
+   "why": "Slide 24.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u158",
+   "section": "D",
+   "q": "Fact_Account_Balance_Daily has one row per:",
+   "answer": "Account per day",
+   "wrong": [
+    "Transaction",
+    "Branch per year",
+    "Customer per month"
+   ],
+   "why": "Slide 24.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u159",
+   "section": "D",
+   "q": "Converting currencies and deduplicating happen in which step?",
+   "answer": "Transformation",
+   "wrong": [
+    "Extraction",
+    "Staging",
+    "Loading"
+   ],
+   "why": "Slide 24.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u160",
+   "section": "D",
+   "q": "Why is staging used before the warehouse?",
+   "answer": "So bad data never touches the warehouse directly",
+   "wrong": [
+    "To delete data",
+    "To speed up ATMs",
+    "To send alerts"
+   ],
+   "why": "Slide 24.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u161",
+   "section": "D",
+   "q": "Middleware sits:",
+   "answer": "Between systems and manages how they connect and exchange data",
+   "wrong": [
+    "Inside the ATM only",
+    "In the customer's phone only",
+    "In the data warehouse only"
+   ],
+   "why": "Slide 27.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u162",
+   "section": "E",
+   "q": "A rule flags an unusual large transfer and pauses it. Which concept?",
+   "answer": "Fraud Management",
+   "wrong": [
+    "RegTech",
+    "CRM",
+    "Cloud Computing"
+   ],
+   "why": "Slide 31.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u163",
+   "section": "E",
+   "q": "Why do banks wrap legacy cores with APIs rather than switch them off?",
+   "answer": "Legacy cores are reliable, so they are replaced in stages",
+   "wrong": [
+    "APIs are cheaper than electricity",
+    "Regulators forbid change",
+    "Legacy cores are useless"
+   ],
+   "why": "Slides 33 and 41.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u164",
+   "section": "E",
+   "q": "Which Part 3 activity is on slide 34?",
+   "answer": "Trace a card swipe from POS to switch to core",
+   "wrong": [
+    "Show a fraud alert",
+    "Ask about channels",
+    "Draw the warehouse"
+   ],
+   "why": "Slide 34.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u165",
+   "section": "F",
+   "q": "Which Part 4 activity is on slide 39?",
+   "answer": "Show a fraud alert example and ask what rule triggered it",
+   "wrong": [
+    "Trace a card swipe",
+    "List channels",
+    "Draw a WBS"
+   ],
+   "why": "Slide 39.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u166",
+   "section": "F",
+   "q": "In how it all fits together, which step comes first?",
+   "answer": "Channel",
+   "wrong": [
+    "Core",
+    "Switch",
+    "Reports"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u167",
+   "section": "F",
+   "q": "In how it all fits together, which step comes last?",
+   "answer": "Reports",
+   "wrong": [
+    "Channel",
+    "Core",
+    "Switch"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u168",
+   "section": "F",
+   "q": "In how it all fits together, which step comes straight after **Channel**?",
+   "answer": "Middleware",
+   "wrong": [
+    "Core",
+    "Reports",
+    "Switch"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u169",
+   "section": "F",
+   "q": "In how it all fits together, which step comes straight after **Middleware**?",
+   "answer": "Core",
+   "wrong": [
+    "Channel",
+    "Switch",
+    "Reports"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u170",
+   "section": "F",
+   "q": "In how it all fits together, which step comes straight after **Core**?",
+   "answer": "Switch",
+   "wrong": [
+    "Middleware",
+    "Reports",
+    "Channel"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u171",
+   "section": "F",
+   "q": "In how it all fits together, which step comes straight after **Switch**?",
+   "answer": "Reports",
+   "wrong": [
+    "Core",
+    "Channel",
+    "Middleware"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u172",
+   "section": "F",
+   "q": "In how it all fits together, which step comes straight before **Middleware**?",
+   "answer": "Channel",
+   "wrong": [
+    "Core",
+    "Reports",
+    "Switch"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u173",
+   "section": "F",
+   "q": "In how it all fits together, which step comes straight before **Core**?",
+   "answer": "Middleware",
+   "wrong": [
+    "Reports",
+    "Switch",
+    "Channel"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u174",
+   "section": "F",
+   "q": "In how it all fits together, which step comes straight before **Switch**?",
+   "answer": "Core",
+   "wrong": [
+    "Reports",
+    "Channel",
+    "Middleware"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u175",
+   "section": "F",
+   "q": "In how it all fits together, which step comes straight before **Reports**?",
+   "answer": "Switch",
+   "wrong": [
+    "Channel",
+    "Core",
+    "Middleware"
+   ],
+   "why": "Slide 40: Channel → Middleware → Core → Switch → Reports.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u176",
+   "section": "F",
+   "q": "On slide 41, “The app is the bank” is a:",
+   "answer": "Myth",
+   "wrong": [
+    "Quiz answer",
+    "Lab step",
+    "Key takeaway"
+   ],
+   "why": "Slide 41: The app is the bank → Myth.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u177",
+   "section": "F",
+   "q": "On slide 41, “Legacy means useless” is a:",
+   "answer": "Myth",
+   "wrong": [
+    "Fact",
+    "Quiz answer",
+    "Key takeaway"
+   ],
+   "why": "Slide 41: Legacy means useless → Myth.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u178",
+   "section": "F",
+   "q": "On slide 41, “Cloud is less secure” is a:",
+   "answer": "Myth",
+   "wrong": [
+    "Fact",
+    "Key takeaway",
+    "Quiz answer"
+   ],
+   "why": "Slide 41: Cloud is less secure → Myth.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u179",
+   "section": "F",
+   "q": "On slide 41, “The app is only the front door; the core and many systems do the work” is a:",
+   "answer": "Fact",
+   "wrong": [
+    "Myth",
+    "Quiz answer",
+    "Lab step"
+   ],
+   "why": "Slide 41: The app is only the front door; the core and many systems do the work → Fact.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u180",
+   "section": "F",
+   "q": "On slide 41, “Legacy cores are reliable, so banks wrap them with APIs before replacing them” is a:",
+   "answer": "Fact",
+   "wrong": [
+    "Lab step",
+    "Myth",
+    "Quiz answer"
+   ],
+   "why": "Slide 41: Legacy cores are reliable, so banks wrap them with APIs before replacing them → Fact.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u181",
+   "section": "F",
+   "q": "On slide 41, “Well-governed cloud can exceed on-site security through shared responsibility” is a:",
+   "answer": "Fact",
+   "wrong": [
+    "Quiz answer",
+    "Key takeaway",
+    "Myth"
+   ],
+   "why": "Slide 41: Well-governed cloud can exceed on-site security through shared responsibility → Fact.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u182",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes first?",
+   "answer": "Draw the landscape",
+   "wrong": [
+    "Present in 2 minutes",
+    "Add controls",
+    "Plan the recovery"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u183",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes last?",
+   "answer": "Present in 2 minutes",
+   "wrong": [
+    "Add controls",
+    "Trace the N5,000 transfer",
+    "Inject a failure"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u184",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight after **Draw the landscape**?",
+   "answer": "Trace the N5,000 transfer",
+   "wrong": [
+    "Plan the recovery",
+    "Add controls",
+    "Present in 2 minutes"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u185",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight after **Trace the N5,000 transfer**?",
+   "answer": "Add controls",
+   "wrong": [
+    "Inject a failure",
+    "Plan the recovery",
+    "Present in 2 minutes"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u186",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight after **Add controls**?",
+   "answer": "Inject a failure",
+   "wrong": [
+    "Present in 2 minutes",
+    "Draw the landscape",
+    "Plan the recovery"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u187",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight after **Inject a failure**?",
+   "answer": "Plan the recovery",
+   "wrong": [
+    "Present in 2 minutes",
+    "Add controls",
+    "Draw the landscape"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u188",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight after **Plan the recovery**?",
+   "answer": "Present in 2 minutes",
+   "wrong": [
+    "Draw the landscape",
+    "Trace the N5,000 transfer",
+    "Inject a failure"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u189",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight before **Trace the N5,000 transfer**?",
+   "answer": "Draw the landscape",
+   "wrong": [
+    "Add controls",
+    "Present in 2 minutes",
+    "Plan the recovery"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u190",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight before **Add controls**?",
+   "answer": "Trace the N5,000 transfer",
+   "wrong": [
+    "Plan the recovery",
+    "Draw the landscape",
+    "Inject a failure"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u191",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight before **Inject a failure**?",
+   "answer": "Add controls",
+   "wrong": [
+    "Present in 2 minutes",
+    "Plan the recovery",
+    "Draw the landscape"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u192",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight before **Plan the recovery**?",
+   "answer": "Inject a failure",
+   "wrong": [
+    "Present in 2 minutes",
+    "Draw the landscape",
+    "Add controls"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u193",
+   "section": "F",
+   "q": "In the hands-on lab, which step comes straight before **Present in 2 minutes**?",
+   "answer": "Plan the recovery",
+   "wrong": [
+    "Trace the N5,000 transfer",
+    "Add controls",
+    "Draw the landscape"
+   ],
+   "why": "Slide 42: Draw the landscape → Trace the N5,000 transfer → Add controls → Inject a failure → Plan the recovery → Present in 2 minutes.",
+   "level": 3
+  },
+  {
+   "id": "btl3-u194",
+   "section": "F",
+   "q": "What does the slide 43 exercise ask you to draw?",
+   "answer": "Every system a card payment touches, from POS to statement",
+   "wrong": [
+    "An org chart",
+    "A WBS",
+    "A Gantt chart"
+   ],
+   "why": "Slide 43.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u195",
+   "section": "F",
+   "q": "In the slide 43 exercise, step 3 asks you to identify:",
+   "answer": "One failure point and its backup",
+   "wrong": [
+    "Your manager",
+    "A new product",
+    "The cheapest vendor"
+   ],
+   "why": "Slide 43.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u196",
+   "section": "F",
+   "q": "Which is a slide 60 key takeaway?",
+   "answer": "Banks run on layered systems, with the core at the centre",
+   "wrong": [
+    "The app is the bank",
+    "Legacy is useless",
+    "Cloud is unsafe"
+   ],
+   "why": "Slide 60.",
+   "level": 2
+  },
+  {
+   "id": "btl3-u197",
+   "section": "F",
+   "q": "Slide 60 says modernising legacy technology is key to:",
+   "answer": "Speed and resilience",
+   "wrong": [
+    "Closing branches",
+    "Firing staff",
+    "Avoiding customers"
+   ],
+   "why": "Slide 60.",
+   "level": 2
   }
  ],
  "keypoints": [

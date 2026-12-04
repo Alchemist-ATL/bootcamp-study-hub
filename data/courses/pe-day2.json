@@ -4841,6 +4841,3594 @@
    ],
    "why": "30 days: weekly planning + first milestone. 60: second habit + feedback. 90: review + next plan.",
    "level": 3
+  },
+  {
+   "id": "pe2-u001",
+   "section": "A",
+   "q": "Slide 2 defines personal effectiveness as achieving the results that matter, consistently, using your:",
+   "answer": "Time, energy, relationships and skills",
+   "wrong": [
+    "Salary, title and office",
+    "Phone, laptop and car",
+    "Luck and connections"
+   ],
+   "why": "Slide 2.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u002",
+   "section": "A",
+   "q": "According to slide 2, personal effectiveness is NOT about:",
+   "answer": "Doing more",
+   "wrong": [
+    "Doing the right things",
+    "The right way",
+    "The right reasons"
+   ],
+   "why": "Slide 2.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u003",
+   "section": "A",
+   "q": "What do participants leave the programme with?",
+   "answer": "A written Personal Effectiveness Plan",
+   "wrong": [
+    "A certificate exam",
+    "A new job title",
+    "A laptop"
+   ],
+   "why": "Slide 2.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u004",
+   "section": "A",
+   "q": "How many modules does the programme have, besides the action planning session?",
+   "answer": "Six",
+   "wrong": [
+    "Three",
+    "Ten",
+    "Twelve"
+   ],
+   "why": "Slide 3.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u005",
+   "section": "A",
+   "q": "What are the prerequisites for the course?",
+   "answer": "None",
+   "wrong": [
+    "A degree",
+    "Five years' experience",
+    "A manager's approval"
+   ],
+   "why": "Slide 3.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u006",
+   "section": "A",
+   "q": "The suggested pacing is two days, or six short sessions of about:",
+   "answer": "90 minutes",
+   "wrong": [
+    "10 minutes",
+    "4 hours",
+    "8 hours"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u007",
+   "section": "A",
+   "q": "The Personal Effectiveness Plan contains commitments for:",
+   "answer": "30, 60 and 90 days",
+   "wrong": [
+    "1, 2 and 3 years",
+    "7, 14 and 21 days",
+    "Every hour"
+   ],
+   "why": "Slide 3.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u008",
+   "section": "A",
+   "q": "In the typical session flow, what happens at 10:30?",
+   "answer": "Break",
+   "wrong": [
+    "Welcome",
+    "Knowledge check",
+    "Plan update"
+   ],
+   "why": "Slide 6.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u009",
+   "section": "A",
+   "q": "In the typical session flow, what happens at 12:15?",
+   "answer": "Plan update: add your commitments",
+   "wrong": [
+    "Welcome",
+    "Break",
+    "Module concepts"
+   ],
+   "why": "Slide 6.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u010",
+   "section": "A",
+   "q": "In the typical session flow, what happens at 11:45?",
+   "answer": "Knowledge check and takeaways",
+   "wrong": [
+    "Break",
+    "Welcome",
+    "Individual exercise"
+   ],
+   "why": "Slide 6.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u011",
+   "section": "A",
+   "q": "In the typical session flow, which step comes first?",
+   "answer": "Welcome, objectives and check-in",
+   "wrong": [
+    "Individual exercise or group activity",
+    "Break",
+    "Knowledge check and takeaways"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u012",
+   "section": "A",
+   "q": "In the typical session flow, which step comes last?",
+   "answer": "Plan update",
+   "wrong": [
+    "Break",
+    "Individual exercise or group activity",
+    "Welcome, objectives and check-in"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u013",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight after **Welcome, objectives and check-in**?",
+   "answer": "Module concepts and discussion",
+   "wrong": [
+    "Plan update",
+    "Break",
+    "Knowledge check and takeaways"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u014",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight after **Module concepts and discussion**?",
+   "answer": "Break",
+   "wrong": [
+    "Individual exercise or group activity",
+    "Knowledge check and takeaways",
+    "Plan update"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u015",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight after **Break**?",
+   "answer": "Individual exercise or group activity",
+   "wrong": [
+    "Knowledge check and takeaways",
+    "Plan update",
+    "Welcome, objectives and check-in"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u016",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight after **Individual exercise or group activity**?",
+   "answer": "Knowledge check and takeaways",
+   "wrong": [
+    "Welcome, objectives and check-in",
+    "Module concepts and discussion",
+    "Break"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u017",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight after **Knowledge check and takeaways**?",
+   "answer": "Plan update",
+   "wrong": [
+    "Module concepts and discussion",
+    "Individual exercise or group activity",
+    "Break"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u018",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight before **Module concepts and discussion**?",
+   "answer": "Welcome, objectives and check-in",
+   "wrong": [
+    "Break",
+    "Knowledge check and takeaways",
+    "Plan update"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u019",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight before **Break**?",
+   "answer": "Module concepts and discussion",
+   "wrong": [
+    "Individual exercise or group activity",
+    "Welcome, objectives and check-in",
+    "Plan update"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u020",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight before **Individual exercise or group activity**?",
+   "answer": "Break",
+   "wrong": [
+    "Module concepts and discussion",
+    "Plan update",
+    "Knowledge check and takeaways"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u021",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight before **Knowledge check and takeaways**?",
+   "answer": "Individual exercise or group activity",
+   "wrong": [
+    "Plan update",
+    "Break",
+    "Module concepts and discussion"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u022",
+   "section": "A",
+   "q": "In the typical session flow, which step comes straight before **Plan update**?",
+   "answer": "Knowledge check and takeaways",
+   "wrong": [
+    "Break",
+    "Individual exercise or group activity",
+    "Module concepts and discussion"
+   ],
+   "why": "Slide 6: Welcome, objectives and check-in → Module concepts and discussion → Break → Individual exercise or group activity → Knowledge check and takeaways → Plan update.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u023",
+   "section": "A",
+   "q": "Which box matches this: “The central point to remember”?",
+   "answer": "Key idea",
+   "wrong": [
+    "Example",
+    "Tip",
+    "Warning"
+   ],
+   "why": "Slide 7: Key idea: The central point to remember",
+   "level": 2
+  },
+  {
+   "id": "pe2-u024",
+   "section": "A",
+   "q": "Which box matches this: “A practical habit you can try straight away”?",
+   "answer": "Tip",
+   "wrong": [
+    "Key idea",
+    "Warning",
+    "Example"
+   ],
+   "why": "Slide 7: Tip: A practical habit you can try straight away",
+   "level": 2
+  },
+  {
+   "id": "pe2-u025",
+   "section": "A",
+   "q": "Which box matches this: “A common trap that reduces effectiveness”?",
+   "answer": "Warning",
+   "wrong": [
+    "Tip",
+    "Key idea",
+    "Example"
+   ],
+   "why": "Slide 7: Warning: A common trap that reduces effectiveness",
+   "level": 2
+  },
+  {
+   "id": "pe2-u026",
+   "section": "A",
+   "q": "Which box matches this: “A short workplace illustration”?",
+   "answer": "Example",
+   "wrong": [
+    "Tip",
+    "Key idea",
+    "Warning"
+   ],
+   "why": "Slide 7: Example: A short workplace illustration",
+   "level": 2
+  },
+  {
+   "id": "pe2-u027",
+   "section": "A",
+   "q": "Which best describes **Know yourself**?",
+   "answer": "Understand strengths, values, blind spots and how others experience you",
+   "wrong": [
+    "Write clear, motivating goals and choose priorities deliberately",
+    "Manage stress, bounce back from setbacks and keep learning",
+    "Make good routines automatic and manage energy, not only hours"
+   ],
+   "why": "Slide 4: Know yourself: Understand strengths, values, blind spots and how others experience you",
+   "level": 1
+  },
+  {
+   "id": "pe2-u028",
+   "section": "A",
+   "q": "Which outcome matches this: “Understand strengths, values, blind spots and how others experience you”?",
+   "answer": "Know yourself",
+   "wrong": [
+    "Manage time and focus",
+    "Communicate and influence",
+    "Stay resilient and keep growing"
+   ],
+   "why": "Slide 4: Know yourself: Understand strengths, values, blind spots and how others experience you",
+   "level": 2
+  },
+  {
+   "id": "pe2-u029",
+   "section": "A",
+   "q": "Which best describes **Set direction**?",
+   "answer": "Write clear, motivating goals and choose priorities deliberately",
+   "wrong": [
+    "Listen well, speak assertively, give and receive feedback",
+    "Manage stress, bounce back from setbacks and keep learning",
+    "Understand strengths, values, blind spots and how others experience you"
+   ],
+   "why": "Slide 4: Set direction: Write clear, motivating goals and choose priorities deliberately",
+   "level": 1
+  },
+  {
+   "id": "pe2-u030",
+   "section": "A",
+   "q": "Which outcome matches this: “Write clear, motivating goals and choose priorities deliberately”?",
+   "answer": "Set direction",
+   "wrong": [
+    "Stay resilient and keep growing",
+    "Build habits and energy",
+    "Communicate and influence"
+   ],
+   "why": "Slide 4: Set direction: Write clear, motivating goals and choose priorities deliberately",
+   "level": 2
+  },
+  {
+   "id": "pe2-u031",
+   "section": "A",
+   "q": "Which best describes **Manage time and focus**?",
+   "answer": "Plan the week, protect deep work and handle interruptions",
+   "wrong": [
+    "Understand strengths, values, blind spots and how others experience you",
+    "Listen well, speak assertively, give and receive feedback",
+    "Write clear, motivating goals and choose priorities deliberately"
+   ],
+   "why": "Slide 4: Manage time and focus: Plan the week, protect deep work and handle interruptions",
+   "level": 1
+  },
+  {
+   "id": "pe2-u032",
+   "section": "A",
+   "q": "Which outcome matches this: “Plan the week, protect deep work and handle interruptions”?",
+   "answer": "Manage time and focus",
+   "wrong": [
+    "Stay resilient and keep growing",
+    "Communicate and influence",
+    "Build habits and energy"
+   ],
+   "why": "Slide 4: Manage time and focus: Plan the week, protect deep work and handle interruptions",
+   "level": 2
+  },
+  {
+   "id": "pe2-u033",
+   "section": "A",
+   "q": "Which best describes **Build habits and energy**?",
+   "answer": "Make good routines automatic and manage energy, not only hours",
+   "wrong": [
+    "Write clear, motivating goals and choose priorities deliberately",
+    "Listen well, speak assertively, give and receive feedback",
+    "Manage stress, bounce back from setbacks and keep learning"
+   ],
+   "why": "Slide 4: Build habits and energy: Make good routines automatic and manage energy, not only hours",
+   "level": 1
+  },
+  {
+   "id": "pe2-u034",
+   "section": "A",
+   "q": "Which outcome matches this: “Make good routines automatic and manage energy, not only hours”?",
+   "answer": "Build habits and energy",
+   "wrong": [
+    "Set direction",
+    "Stay resilient and keep growing",
+    "Manage time and focus"
+   ],
+   "why": "Slide 4: Build habits and energy: Make good routines automatic and manage energy, not only hours",
+   "level": 2
+  },
+  {
+   "id": "pe2-u035",
+   "section": "A",
+   "q": "Which best describes **Communicate and influence**?",
+   "answer": "Listen well, speak assertively, give and receive feedback",
+   "wrong": [
+    "Plan the week, protect deep work and handle interruptions",
+    "Write clear, motivating goals and choose priorities deliberately",
+    "Make good routines automatic and manage energy, not only hours"
+   ],
+   "why": "Slide 4: Communicate and influence: Listen well, speak assertively, give and receive feedback",
+   "level": 1
+  },
+  {
+   "id": "pe2-u036",
+   "section": "A",
+   "q": "Which outcome matches this: “Listen well, speak assertively, give and receive feedback”?",
+   "answer": "Communicate and influence",
+   "wrong": [
+    "Know yourself",
+    "Build habits and energy",
+    "Manage time and focus"
+   ],
+   "why": "Slide 4: Communicate and influence: Listen well, speak assertively, give and receive feedback",
+   "level": 2
+  },
+  {
+   "id": "pe2-u037",
+   "section": "A",
+   "q": "Which best describes **Stay resilient and keep growing**?",
+   "answer": "Manage stress, bounce back from setbacks and keep learning",
+   "wrong": [
+    "Make good routines automatic and manage energy, not only hours",
+    "Understand strengths, values, blind spots and how others experience you",
+    "Write clear, motivating goals and choose priorities deliberately"
+   ],
+   "why": "Slide 4: Stay resilient and keep growing: Manage stress, bounce back from setbacks and keep learning",
+   "level": 1
+  },
+  {
+   "id": "pe2-u038",
+   "section": "A",
+   "q": "Which outcome matches this: “Manage stress, bounce back from setbacks and keep learning”?",
+   "answer": "Stay resilient and keep growing",
+   "wrong": [
+    "Build habits and energy",
+    "Set direction",
+    "Know yourself"
+   ],
+   "why": "Slide 4: Stay resilient and keep growing: Manage stress, bounce back from setbacks and keep learning",
+   "level": 2
+  },
+  {
+   "id": "pe2-u039",
+   "section": "A",
+   "q": "On slide 11, “Does tasks quickly” describes someone who is:",
+   "answer": "Efficient",
+   "wrong": [
+    "Resilient",
+    "Effective",
+    "Assertive"
+   ],
+   "why": "Slide 11: Does tasks quickly → Efficient.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u040",
+   "section": "A",
+   "q": "On slide 11, “Busy all day” describes someone who is:",
+   "answer": "Efficient",
+   "wrong": [
+    "Resilient",
+    "Assertive",
+    "Effective"
+   ],
+   "why": "Slide 11: Busy all day → Efficient.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u041",
+   "section": "A",
+   "q": "On slide 11, “Reacts to requests” describes someone who is:",
+   "answer": "Efficient",
+   "wrong": [
+    "Passive",
+    "Assertive",
+    "Effective"
+   ],
+   "why": "Slide 11: Reacts to requests → Efficient.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u042",
+   "section": "A",
+   "q": "On slide 11, “Measures hours worked” describes someone who is:",
+   "answer": "Efficient",
+   "wrong": [
+    "Assertive",
+    "Effective",
+    "Passive"
+   ],
+   "why": "Slide 11: Measures hours worked → Efficient.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u043",
+   "section": "A",
+   "q": "On slide 11, “Chooses the tasks that matter” describes someone who is:",
+   "answer": "Effective",
+   "wrong": [
+    "Resilient",
+    "Assertive",
+    "Efficient"
+   ],
+   "why": "Slide 11: Chooses the tasks that matter → Effective.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u044",
+   "section": "A",
+   "q": "On slide 11, “Produces valuable results” describes someone who is:",
+   "answer": "Effective",
+   "wrong": [
+    "Assertive",
+    "Passive",
+    "Resilient"
+   ],
+   "why": "Slide 11: Produces valuable results → Effective.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u045",
+   "section": "A",
+   "q": "On slide 11, “Measures outcomes achieved” describes someone who is:",
+   "answer": "Effective",
+   "wrong": [
+    "Resilient",
+    "Passive",
+    "Assertive"
+   ],
+   "why": "Slide 11: Measures outcomes achieved → Effective.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u046",
+   "section": "A",
+   "q": "What question should you ask every week, per slide 11?",
+   "answer": "What results did I create?",
+   "wrong": [
+    "How many hours did I work?",
+    "How many emails did I send?",
+    "Who noticed me?"
+   ],
+   "why": "Slide 11.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u047",
+   "section": "A",
+   "q": "Strengths are things you:",
+   "answer": "Do well and enjoy",
+   "wrong": [
+    "Are told to do",
+    "Avoid",
+    "Find boring"
+   ],
+   "why": "Slide 12.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u048",
+   "section": "A",
+   "q": "How many top values should you choose, per slide 12?",
+   "answer": "Five",
+   "wrong": [
+    "One",
+    "Ten",
+    "Twenty"
+   ],
+   "why": "Slide 12.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u049",
+   "section": "A",
+   "q": "Which question helps you find your strengths?",
+   "answer": "What do colleagues ask you for help with?",
+   "wrong": [
+    "What do you dislike?",
+    "Who earns most?",
+    "What is urgent?"
+   ],
+   "why": "Slide 12.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u050",
+   "section": "A",
+   "q": "What makes the Johari open area larger?",
+   "answer": "Feedback and openness",
+   "wrong": [
+    "Silence",
+    "Working longer",
+    "Avoiding colleagues"
+   ],
+   "why": "Slide 13.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u051",
+   "section": "A",
+   "q": "In the Johari Window, “Known to me: yes · known to others: yes” is which area?",
+   "answer": "Open",
+   "wrong": [
+    "Blind spot",
+    "Hidden",
+    "Unknown"
+   ],
+   "why": "Slide 14: Known to me: yes · known to others: yes → Open.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u052",
+   "section": "A",
+   "q": "In the Johari Window, “Known to me: no · known to others: yes” is which area?",
+   "answer": "Blind spot",
+   "wrong": [
+    "Open",
+    "Hidden",
+    "Unknown"
+   ],
+   "why": "Slide 14: Known to me: no · known to others: yes → Blind spot.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u053",
+   "section": "A",
+   "q": "In the Johari Window, “Known to me: yes · known to others: no” is which area?",
+   "answer": "Hidden",
+   "wrong": [
+    "Blind spot",
+    "Unknown",
+    "Open"
+   ],
+   "why": "Slide 14: Known to me: yes · known to others: no → Hidden.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u054",
+   "section": "A",
+   "q": "In the Johari Window, “Known to me: no · known to others: no” is which area?",
+   "answer": "Unknown",
+   "wrong": [
+    "Hidden",
+    "Open",
+    "Blind spot"
+   ],
+   "why": "Slide 14: Known to me: no · known to others: no → Unknown.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u055",
+   "section": "A",
+   "q": "What moves a blind spot into the open area?",
+   "answer": "Regular feedback",
+   "wrong": [
+    "Ignoring it",
+    "Promotion",
+    "Working alone"
+   ],
+   "why": "Slide 14.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u056",
+   "section": "A",
+   "q": "A vision is written in which tense?",
+   "answer": "Present tense",
+   "wrong": [
+    "Past tense",
+    "Future tense only",
+    "Any tense"
+   ],
+   "why": "Slide 15.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u057",
+   "section": "A",
+   "q": "How many sentences should your vision be?",
+   "answer": "5 to 8",
+   "wrong": [
+    "1",
+    "20 to 30",
+    "100"
+   ],
+   "why": "Slide 15.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u058",
+   "section": "A",
+   "q": "How far ahead should you imagine for your vision?",
+   "answer": "Three years",
+   "wrong": [
+    "One week",
+    "Thirty years",
+    "One day"
+   ],
+   "why": "Slide 15.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u059",
+   "section": "A",
+   "q": "A vision should be linked to your:",
+   "answer": "Top values",
+   "wrong": [
+    "Manager's targets",
+    "Competitors",
+    "Salary only"
+   ],
+   "why": "Slide 15.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u060",
+   "section": "A",
+   "q": "Why does a vision help you say no to distractions?",
+   "answer": "It gives goals a purpose",
+   "wrong": [
+    "It is signed by HR",
+    "It is long",
+    "It is secret"
+   ],
+   "why": "Slide 15.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u061",
+   "section": "A",
+   "q": "How long is Activity 1 individual work?",
+   "answer": "25 minutes",
+   "wrong": [
+    "5 minutes",
+    "2 hours",
+    "1 day"
+   ],
+   "why": "Slide 16.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u062",
+   "section": "A",
+   "q": "Activity 1 forms which part of your Personal Effectiveness Plan?",
+   "answer": "Part 1",
+   "wrong": [
+    "Part 6",
+    "The appendix",
+    "None"
+   ],
+   "why": "Slide 16.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u063",
+   "section": "A",
+   "q": "In Activity 1, how many strengths do you list?",
+   "answer": "Five",
+   "wrong": [
+    "One",
+    "Ten",
+    "Fifteen"
+   ],
+   "why": "Slide 17.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u064",
+   "section": "B",
+   "q": "What does **Specific** mean in SMART?",
+   "answer": "Clear and precise",
+   "wrong": [
+    "Challenging but realistic",
+    "Has a number or evidence",
+    "Has a deadline"
+   ],
+   "why": "Slide 27: Specific: Clear and precise",
+   "level": 1
+  },
+  {
+   "id": "pe2-u065",
+   "section": "B",
+   "q": "Which SMART letter matches this: “Clear and precise”?",
+   "answer": "Specific",
+   "wrong": [
+    "Relevant",
+    "Time-bound",
+    "Achievable"
+   ],
+   "why": "Slide 27: Specific: Clear and precise",
+   "level": 2
+  },
+  {
+   "id": "pe2-u066",
+   "section": "B",
+   "q": "What does **Measurable** mean in SMART?",
+   "answer": "Has a number or evidence",
+   "wrong": [
+    "Linked to your vision and role",
+    "Challenging but realistic",
+    "Has a deadline"
+   ],
+   "why": "Slide 27: Measurable: Has a number or evidence",
+   "level": 1
+  },
+  {
+   "id": "pe2-u067",
+   "section": "B",
+   "q": "Which SMART letter matches this: “Has a number or evidence”?",
+   "answer": "Measurable",
+   "wrong": [
+    "Achievable",
+    "Time-bound",
+    "Specific"
+   ],
+   "why": "Slide 27: Measurable: Has a number or evidence",
+   "level": 2
+  },
+  {
+   "id": "pe2-u068",
+   "section": "B",
+   "q": "What does **Achievable** mean in SMART?",
+   "answer": "Challenging but realistic",
+   "wrong": [
+    "Clear and precise",
+    "Has a deadline",
+    "Linked to your vision and role"
+   ],
+   "why": "Slide 27: Achievable: Challenging but realistic",
+   "level": 1
+  },
+  {
+   "id": "pe2-u069",
+   "section": "B",
+   "q": "Which SMART letter matches this: “Challenging but realistic”?",
+   "answer": "Achievable",
+   "wrong": [
+    "Time-bound",
+    "Relevant",
+    "Specific"
+   ],
+   "why": "Slide 27: Achievable: Challenging but realistic",
+   "level": 2
+  },
+  {
+   "id": "pe2-u070",
+   "section": "B",
+   "q": "What does **Relevant** mean in SMART?",
+   "answer": "Linked to your vision and role",
+   "wrong": [
+    "Has a number or evidence",
+    "Challenging but realistic",
+    "Has a deadline"
+   ],
+   "why": "Slide 27: Relevant: Linked to your vision and role",
+   "level": 1
+  },
+  {
+   "id": "pe2-u071",
+   "section": "B",
+   "q": "Which SMART letter matches this: “Linked to your vision and role”?",
+   "answer": "Relevant",
+   "wrong": [
+    "Specific",
+    "Time-bound",
+    "Achievable"
+   ],
+   "why": "Slide 27: Relevant: Linked to your vision and role",
+   "level": 2
+  },
+  {
+   "id": "pe2-u072",
+   "section": "B",
+   "q": "What does **Time-bound** mean in SMART?",
+   "answer": "Has a deadline",
+   "wrong": [
+    "Linked to your vision and role",
+    "Clear and precise",
+    "Has a number or evidence"
+   ],
+   "why": "Slide 27: Time-bound: Has a deadline",
+   "level": 1
+  },
+  {
+   "id": "pe2-u073",
+   "section": "B",
+   "q": "Which SMART letter matches this: “Has a deadline”?",
+   "answer": "Time-bound",
+   "wrong": [
+    "Achievable",
+    "Specific",
+    "Measurable"
+   ],
+   "why": "Slide 27: Time-bound: Has a deadline",
+   "level": 2
+  },
+  {
+   "id": "pe2-u074",
+   "section": "B",
+   "q": "Which question goes with **Specific** in SMART?",
+   "answer": "What exactly will I achieve?",
+   "wrong": [
+    "Do I have the resources and skills?",
+    "By when?",
+    "Why does this matter?"
+   ],
+   "why": "Slide 27: Specific: What exactly will I achieve?",
+   "level": 1
+  },
+  {
+   "id": "pe2-u075",
+   "section": "B",
+   "q": "Which SMART letter matches this: “What exactly will I achieve?”?",
+   "answer": "Specific",
+   "wrong": [
+    "Time-bound",
+    "Measurable",
+    "Achievable"
+   ],
+   "why": "Slide 27: Specific: What exactly will I achieve?",
+   "level": 2
+  },
+  {
+   "id": "pe2-u076",
+   "section": "B",
+   "q": "Which question goes with **Measurable** in SMART?",
+   "answer": "How will I know it is done?",
+   "wrong": [
+    "By when?",
+    "Do I have the resources and skills?",
+    "What exactly will I achieve?"
+   ],
+   "why": "Slide 27: Measurable: How will I know it is done?",
+   "level": 1
+  },
+  {
+   "id": "pe2-u077",
+   "section": "B",
+   "q": "Which SMART letter matches this: “How will I know it is done?”?",
+   "answer": "Measurable",
+   "wrong": [
+    "Achievable",
+    "Specific",
+    "Time-bound"
+   ],
+   "why": "Slide 27: Measurable: How will I know it is done?",
+   "level": 2
+  },
+  {
+   "id": "pe2-u078",
+   "section": "B",
+   "q": "Which question goes with **Achievable** in SMART?",
+   "answer": "Do I have the resources and skills?",
+   "wrong": [
+    "What exactly will I achieve?",
+    "Why does this matter?",
+    "How will I know it is done?"
+   ],
+   "why": "Slide 27: Achievable: Do I have the resources and skills?",
+   "level": 1
+  },
+  {
+   "id": "pe2-u079",
+   "section": "B",
+   "q": "Which SMART letter matches this: “Do I have the resources and skills?”?",
+   "answer": "Achievable",
+   "wrong": [
+    "Specific",
+    "Time-bound",
+    "Relevant"
+   ],
+   "why": "Slide 27: Achievable: Do I have the resources and skills?",
+   "level": 2
+  },
+  {
+   "id": "pe2-u080",
+   "section": "B",
+   "q": "Which question goes with **Relevant** in SMART?",
+   "answer": "Why does this matter?",
+   "wrong": [
+    "What exactly will I achieve?",
+    "How will I know it is done?",
+    "By when?"
+   ],
+   "why": "Slide 27: Relevant: Why does this matter?",
+   "level": 1
+  },
+  {
+   "id": "pe2-u081",
+   "section": "B",
+   "q": "Which SMART letter matches this: “Why does this matter?”?",
+   "answer": "Relevant",
+   "wrong": [
+    "Time-bound",
+    "Specific",
+    "Achievable"
+   ],
+   "why": "Slide 27: Relevant: Why does this matter?",
+   "level": 2
+  },
+  {
+   "id": "pe2-u082",
+   "section": "B",
+   "q": "Which question goes with **Time-bound** in SMART?",
+   "answer": "By when?",
+   "wrong": [
+    "What exactly will I achieve?",
+    "Do I have the resources and skills?",
+    "How will I know it is done?"
+   ],
+   "why": "Slide 27: Time-bound: By when?",
+   "level": 1
+  },
+  {
+   "id": "pe2-u083",
+   "section": "B",
+   "q": "Which SMART letter matches this: “By when?”?",
+   "answer": "Time-bound",
+   "wrong": [
+    "Relevant",
+    "Achievable",
+    "Specific"
+   ],
+   "why": "Slide 27: Time-bound: By when?",
+   "level": 2
+  },
+  {
+   "id": "pe2-u084",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes first?",
+   "answer": "Outcome you want in 90 days",
+   "wrong": [
+    "3 to 5 milestones",
+    "Next physical action under each",
+    "Review weekly and adjust"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u085",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes last?",
+   "answer": "Review weekly and adjust",
+   "wrong": [
+    "First actions in your calendar this week",
+    "Outcome you want in 90 days",
+    "Next physical action under each"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u086",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes straight after **Outcome you want in 90 days**?",
+   "answer": "3 to 5 milestones",
+   "wrong": [
+    "Review weekly and adjust",
+    "Next physical action under each",
+    "First actions in your calendar this week"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u087",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes straight after **3 to 5 milestones**?",
+   "answer": "Next physical action under each",
+   "wrong": [
+    "Review weekly and adjust",
+    "First actions in your calendar this week",
+    "Outcome you want in 90 days"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u088",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes straight after **Next physical action under each**?",
+   "answer": "First actions in your calendar this week",
+   "wrong": [
+    "3 to 5 milestones",
+    "Review weekly and adjust",
+    "Outcome you want in 90 days"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u089",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes straight after **First actions in your calendar this week**?",
+   "answer": "Review weekly and adjust",
+   "wrong": [
+    "3 to 5 milestones",
+    "Outcome you want in 90 days",
+    "Next physical action under each"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u090",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes straight before **3 to 5 milestones**?",
+   "answer": "Outcome you want in 90 days",
+   "wrong": [
+    "Next physical action under each",
+    "Review weekly and adjust",
+    "First actions in your calendar this week"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u091",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes straight before **Next physical action under each**?",
+   "answer": "3 to 5 milestones",
+   "wrong": [
+    "Review weekly and adjust",
+    "First actions in your calendar this week",
+    "Outcome you want in 90 days"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u092",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes straight before **First actions in your calendar this week**?",
+   "answer": "Next physical action under each",
+   "wrong": [
+    "Review weekly and adjust",
+    "Outcome you want in 90 days",
+    "3 to 5 milestones"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u093",
+   "section": "B",
+   "q": "In turning a goal into action, which step comes straight before **Review weekly and adjust**?",
+   "answer": "First actions in your calendar this week",
+   "wrong": [
+    "3 to 5 milestones",
+    "Next physical action under each",
+    "Outcome you want in 90 days"
+   ],
+   "why": "Slide 28: Outcome you want in 90 days → 3 to 5 milestones → Next physical action under each → First actions in your calendar this week → Review weekly and adjust.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u094",
+   "section": "B",
+   "q": "Vague goals produce:",
+   "answer": "Vague results",
+   "wrong": [
+    "Fast results",
+    "No work",
+    "Clear results"
+   ],
+   "why": "Slide 26.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u095",
+   "section": "B",
+   "q": "How many milestones should a 90-day goal be divided into?",
+   "answer": "3 to 5",
+   "wrong": [
+    "1",
+    "10 to 20",
+    "50"
+   ],
+   "why": "Slide 28.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u096",
+   "section": "B",
+   "q": "How many major goals should you hold at one time?",
+   "answer": "Three",
+   "wrong": [
+    "One",
+    "Ten",
+    "As many as possible"
+   ],
+   "why": "Slide 28.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u097",
+   "section": "B",
+   "q": "Why limit the number of goals?",
+   "answer": "Too many goals means none gets enough attention",
+   "wrong": [
+    "Goals are expensive",
+    "Managers forbid it",
+    "It looks lazy"
+   ],
+   "why": "Slide 28.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u098",
+   "section": "B",
+   "q": "Which best describes **Quadrant 1**?",
+   "answer": "Urgent and important: do now",
+   "wrong": [
+    "Important, not urgent: schedule",
+    "Neither: eliminate",
+    "Urgent, not important: delegate or limit"
+   ],
+   "why": "Slide 30: Quadrant 1: Urgent and important: do now",
+   "level": 1
+  },
+  {
+   "id": "pe2-u099",
+   "section": "B",
+   "q": "Which quadrant matches this: “Urgent and important: do now”?",
+   "answer": "Quadrant 1",
+   "wrong": [
+    "Quadrant 3",
+    "Quadrant 4",
+    "Quadrant 2"
+   ],
+   "why": "Slide 30: Quadrant 1: Urgent and important: do now",
+   "level": 2
+  },
+  {
+   "id": "pe2-u100",
+   "section": "B",
+   "q": "Which best describes **Quadrant 2**?",
+   "answer": "Important, not urgent: schedule",
+   "wrong": [
+    "Urgent, not important: delegate or limit",
+    "Urgent and important: do now",
+    "Neither: eliminate"
+   ],
+   "why": "Slide 30: Quadrant 2: Important, not urgent: schedule",
+   "level": 1
+  },
+  {
+   "id": "pe2-u101",
+   "section": "B",
+   "q": "Which quadrant matches this: “Important, not urgent: schedule”?",
+   "answer": "Quadrant 2",
+   "wrong": [
+    "Quadrant 1",
+    "Quadrant 3",
+    "Quadrant 4"
+   ],
+   "why": "Slide 30: Quadrant 2: Important, not urgent: schedule",
+   "level": 2
+  },
+  {
+   "id": "pe2-u102",
+   "section": "B",
+   "q": "Which best describes **Quadrant 3**?",
+   "answer": "Urgent, not important: delegate or limit",
+   "wrong": [
+    "Neither: eliminate",
+    "Urgent and important: do now",
+    "Important, not urgent: schedule"
+   ],
+   "why": "Slide 30: Quadrant 3: Urgent, not important: delegate or limit",
+   "level": 1
+  },
+  {
+   "id": "pe2-u103",
+   "section": "B",
+   "q": "Which quadrant matches this: “Urgent, not important: delegate or limit”?",
+   "answer": "Quadrant 3",
+   "wrong": [
+    "Quadrant 4",
+    "Quadrant 2",
+    "Quadrant 1"
+   ],
+   "why": "Slide 30: Quadrant 3: Urgent, not important: delegate or limit",
+   "level": 2
+  },
+  {
+   "id": "pe2-u104",
+   "section": "B",
+   "q": "Which best describes **Quadrant 4**?",
+   "answer": "Neither: eliminate",
+   "wrong": [
+    "Urgent, not important: delegate or limit",
+    "Important, not urgent: schedule",
+    "Urgent and important: do now"
+   ],
+   "why": "Slide 30: Quadrant 4: Neither: eliminate",
+   "level": 1
+  },
+  {
+   "id": "pe2-u105",
+   "section": "B",
+   "q": "Which quadrant matches this: “Neither: eliminate”?",
+   "answer": "Quadrant 4",
+   "wrong": [
+    "Quadrant 1",
+    "Quadrant 3",
+    "Quadrant 2"
+   ],
+   "why": "Slide 30: Quadrant 4: Neither: eliminate",
+   "level": 2
+  },
+  {
+   "id": "pe2-u106",
+   "section": "B",
+   "q": "Urgent tasks demand attention now. Important tasks:",
+   "answer": "Contribute to your goals",
+   "wrong": [
+    "Can always wait",
+    "Are someone else's",
+    "Have no deadline"
+   ],
+   "why": "Slide 29.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u107",
+   "section": "B",
+   "q": "Most people spend too long on which tasks?",
+   "answer": "Urgent ones",
+   "wrong": [
+    "Important ones",
+    "Quadrant 2",
+    "Learning"
+   ],
+   "why": "Slide 29.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u108",
+   "section": "B",
+   "q": "Which quadrant is “where growth happens”?",
+   "answer": "Quadrant 2",
+   "wrong": [
+    "Quadrant 1",
+    "Quadrant 3",
+    "Quadrant 4"
+   ],
+   "why": "Slide 30.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u109",
+   "section": "B",
+   "q": "Planning, learning, relationships and prevention belong in:",
+   "answer": "Quadrant 2",
+   "wrong": [
+    "Quadrant 1",
+    "Quadrant 3",
+    "Quadrant 4"
+   ],
+   "why": "Slide 30.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u110",
+   "section": "B",
+   "q": "What stops crises, per slide 30?",
+   "answer": "Quadrant 2 work",
+   "wrong": [
+    "Quadrant 4 work",
+    "More meetings",
+    "Faster email"
+   ],
+   "why": "Slide 30.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u111",
+   "section": "B",
+   "q": "“Every yes is a no to something else” is about:",
+   "answer": "Saying no well",
+   "wrong": [
+    "Time blocking",
+    "Habit loops",
+    "SBI"
+   ],
+   "why": "Slide 31.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u112",
+   "section": "B",
+   "q": "In saying no well, which step comes first?",
+   "answer": "Pause",
+   "wrong": [
+    "Offer an alternative",
+    "Explain the trade-off",
+    "Be brief and kind"
+   ],
+   "why": "Slide 31: Pause → Explain the trade-off → Offer an alternative → Be brief and kind.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u113",
+   "section": "B",
+   "q": "In saying no well, which step comes last?",
+   "answer": "Be brief and kind",
+   "wrong": [
+    "Offer an alternative",
+    "Explain the trade-off",
+    "Pause"
+   ],
+   "why": "Slide 31: Pause → Explain the trade-off → Offer an alternative → Be brief and kind.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u114",
+   "section": "B",
+   "q": "“I can do this, but then X will be delayed. Which matters more?” is which step?",
+   "answer": "Explain the trade-off",
+   "wrong": [
+    "Pause",
+    "Offer an alternative",
+    "Over-apologise"
+   ],
+   "why": "Slide 31.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u115",
+   "section": "B",
+   "q": "“Let me check my priorities and come back to you” is which step?",
+   "answer": "Pause",
+   "wrong": [
+    "Explain the trade-off",
+    "Offer an alternative",
+    "Be brief"
+   ],
+   "why": "Slide 31.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u116",
+   "section": "B",
+   "q": "Which is NOT an alternative named on slide 31?",
+   "answer": "Doing it for free at midnight",
+   "wrong": [
+    "A later date",
+    "A smaller version",
+    "Another person"
+   ],
+   "why": "Slide 31.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u117",
+   "section": "B",
+   "q": "How long is Activity 2 individual work?",
+   "answer": "30 minutes",
+   "wrong": [
+    "5 minutes",
+    "3 hours",
+    "1 week"
+   ],
+   "why": "Slide 32.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u118",
+   "section": "B",
+   "q": "In Activity 2, how many Quadrant 2 activities do you schedule this week?",
+   "answer": "Two",
+   "wrong": [
+    "Zero",
+    "Ten",
+    "Twenty"
+   ],
+   "why": "Slide 33.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u119",
+   "section": "B",
+   "q": "In Activity 2, how many SMART goals do you write?",
+   "answer": "Three",
+   "wrong": [
+    "One",
+    "Seven",
+    "Ten"
+   ],
+   "why": "Slide 33.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u120",
+   "section": "C",
+   "q": "In a time audit, record activities in blocks of:",
+   "answer": "30 minutes",
+   "wrong": [
+    "5 minutes",
+    "4 hours",
+    "1 day"
+   ],
+   "why": "Slide 42.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u121",
+   "section": "C",
+   "q": "For how many days should you run the time audit?",
+   "answer": "3 to 5",
+   "wrong": [
+    "1",
+    "30",
+    "365"
+   ],
+   "why": "Slide 42.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u122",
+   "section": "C",
+   "q": "After counting hours per tag, what do you ask?",
+   "answer": "What can I stop, delegate, shorten or batch?",
+   "wrong": [
+    "Who is slowest?",
+    "How do I work longer?",
+    "What is my salary?"
+   ],
+   "why": "Slide 42.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u123",
+   "section": "C",
+   "q": "Most people overestimate how much time they spend on:",
+   "answer": "Important work",
+   "wrong": [
+    "Email",
+    "Breaks",
+    "Meetings"
+   ],
+   "why": "Slide 42.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u124",
+   "section": "C",
+   "q": "Time blocking makes what visible?",
+   "answer": "Trade-offs",
+   "wrong": [
+    "Salaries",
+    "Mistakes",
+    "Holidays"
+   ],
+   "why": "Slide 43.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u125",
+   "section": "C",
+   "q": "How much buffer time should you add in a week?",
+   "answer": "About 20%",
+   "wrong": [
+    "None",
+    "About 2%",
+    "About 80%"
+   ],
+   "why": "Slide 44.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u126",
+   "section": "C",
+   "q": "Where should the top three priorities go?",
+   "answer": "In your best energy hours",
+   "wrong": [
+    "After email",
+    "At the end of the day",
+    "Whenever time is left"
+   ],
+   "why": "Slide 44.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u127",
+   "section": "C",
+   "q": "Slide 44's example blocks which time for the most important task?",
+   "answer": "08:30 to 10:30, notifications off",
+   "wrong": [
+    "16:00 to 17:00",
+    "Lunchtime",
+    "After midnight"
+   ],
+   "why": "Slide 44.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u128",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes first?",
+   "answer": "Review goals and commitments",
+   "wrong": [
+    "Add buffer time",
+    "Block fixed meetings and deadlines",
+    "Schedule your top three priorities"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u129",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes last?",
+   "answer": "Block time for email, admin and breaks",
+   "wrong": [
+    "Block fixed meetings and deadlines",
+    "Schedule your top three priorities",
+    "Add buffer time"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u130",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes straight after **Review goals and commitments**?",
+   "answer": "Block fixed meetings and deadlines",
+   "wrong": [
+    "Block time for email, admin and breaks",
+    "Add buffer time",
+    "Schedule your top three priorities"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u131",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes straight after **Block fixed meetings and deadlines**?",
+   "answer": "Schedule your top three priorities",
+   "wrong": [
+    "Review goals and commitments",
+    "Block time for email, admin and breaks",
+    "Add buffer time"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u132",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes straight after **Schedule your top three priorities**?",
+   "answer": "Add buffer time",
+   "wrong": [
+    "Review goals and commitments",
+    "Block time for email, admin and breaks",
+    "Block fixed meetings and deadlines"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u133",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes straight after **Add buffer time**?",
+   "answer": "Block time for email, admin and breaks",
+   "wrong": [
+    "Schedule your top three priorities",
+    "Review goals and commitments",
+    "Block fixed meetings and deadlines"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u134",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes straight before **Block fixed meetings and deadlines**?",
+   "answer": "Review goals and commitments",
+   "wrong": [
+    "Block time for email, admin and breaks",
+    "Schedule your top three priorities",
+    "Add buffer time"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u135",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes straight before **Schedule your top three priorities**?",
+   "answer": "Block fixed meetings and deadlines",
+   "wrong": [
+    "Review goals and commitments",
+    "Block time for email, admin and breaks",
+    "Add buffer time"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u136",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes straight before **Add buffer time**?",
+   "answer": "Schedule your top three priorities",
+   "wrong": [
+    "Block fixed meetings and deadlines",
+    "Block time for email, admin and breaks",
+    "Review goals and commitments"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u137",
+   "section": "C",
+   "q": "In weekly planning and time blocking, which step comes straight before **Block time for email, admin and breaks**?",
+   "answer": "Add buffer time",
+   "wrong": [
+    "Block fixed meetings and deadlines",
+    "Review goals and commitments",
+    "Schedule your top three priorities"
+   ],
+   "why": "Slide 44: Review goals and commitments → Block fixed meetings and deadlines → Schedule your top three priorities → Add buffer time → Block time for email, admin and breaks.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u138",
+   "section": "C",
+   "q": "Which best describes **Pomodoro**?",
+   "answer": "25 minutes focused work, 5 minutes break, longer break after four rounds",
+   "wrong": [
+    "Long uninterrupted block (60 to 120 minutes) with no notifications",
+    "If it takes under two minutes, do it now",
+    "Do the hardest task first"
+   ],
+   "why": "Slide 45: Pomodoro: 25 minutes focused work, 5 minutes break, longer break after four rounds",
+   "level": 1
+  },
+  {
+   "id": "pe2-u139",
+   "section": "C",
+   "q": "Which technique matches this: “25 minutes focused work, 5 minutes break, longer break after four rounds”?",
+   "answer": "Pomodoro",
+   "wrong": [
+    "Two-minute rule",
+    "Deep work",
+    "Eat the frog"
+   ],
+   "why": "Slide 45: Pomodoro: 25 minutes focused work, 5 minutes break, longer break after four rounds",
+   "level": 2
+  },
+  {
+   "id": "pe2-u140",
+   "section": "C",
+   "q": "Which best describes **Deep work**?",
+   "answer": "Long uninterrupted block (60 to 120 minutes) with no notifications",
+   "wrong": [
+    "25 minutes focused work, 5 minutes break, longer break after four rounds",
+    "If it takes under two minutes, do it now",
+    "Do the hardest task first"
+   ],
+   "why": "Slide 45: Deep work: Long uninterrupted block (60 to 120 minutes) with no notifications",
+   "level": 1
+  },
+  {
+   "id": "pe2-u141",
+   "section": "C",
+   "q": "Which technique matches this: “Long uninterrupted block (60 to 120 minutes) with no notifications”?",
+   "answer": "Deep work",
+   "wrong": [
+    "Two-minute rule",
+    "Eat the frog",
+    "Pomodoro"
+   ],
+   "why": "Slide 45: Deep work: Long uninterrupted block (60 to 120 minutes) with no notifications",
+   "level": 2
+  },
+  {
+   "id": "pe2-u142",
+   "section": "C",
+   "q": "Which technique matches this: “If it takes under two minutes, do it now”?",
+   "answer": "Two-minute rule",
+   "wrong": [
+    "Eat the frog",
+    "Pomodoro",
+    "Deep work"
+   ],
+   "why": "Slide 45: Two-minute rule: If it takes under two minutes, do it now",
+   "level": 2
+  },
+  {
+   "id": "pe2-u143",
+   "section": "C",
+   "q": "Which technique matches this: “Do the hardest task first”?",
+   "answer": "Eat the frog",
+   "wrong": [
+    "Two-minute rule",
+    "Deep work",
+    "Pomodoro"
+   ],
+   "why": "Slide 45: Eat the frog: Do the hardest task first",
+   "level": 2
+  },
+  {
+   "id": "pe2-u144",
+   "section": "C",
+   "q": "Which technique is best for: “Starting tasks you avoid”?",
+   "answer": "Pomodoro",
+   "wrong": [
+    "Eat the frog",
+    "Two-minute rule",
+    "Deep work"
+   ],
+   "why": "Slide 45: Pomodoro: Starting tasks you avoid",
+   "level": 2
+  },
+  {
+   "id": "pe2-u145",
+   "section": "C",
+   "q": "Which technique is best for: “Complex thinking and writing”?",
+   "answer": "Deep work",
+   "wrong": [
+    "Pomodoro",
+    "Eat the frog",
+    "Two-minute rule"
+   ],
+   "why": "Slide 45: Deep work: Complex thinking and writing",
+   "level": 2
+  },
+  {
+   "id": "pe2-u146",
+   "section": "C",
+   "q": "What is **Two-minute rule** best for?",
+   "answer": "Clearing small tasks",
+   "wrong": [
+    "Procrastination",
+    "Starting tasks you avoid",
+    "Complex thinking and writing"
+   ],
+   "why": "Slide 45: Two-minute rule: Clearing small tasks",
+   "level": 1
+  },
+  {
+   "id": "pe2-u147",
+   "section": "C",
+   "q": "What is **Eat the frog** best for?",
+   "answer": "Procrastination",
+   "wrong": [
+    "Complex thinking and writing",
+    "Clearing small tasks",
+    "Starting tasks you avoid"
+   ],
+   "why": "Slide 45: Eat the frog: Procrastination",
+   "level": 1
+  },
+  {
+   "id": "pe2-u148",
+   "section": "C",
+   "q": "How long is a deep work block?",
+   "answer": "60 to 120 minutes",
+   "wrong": [
+    "5 minutes",
+    "8 hours",
+    "25 minutes"
+   ],
+   "why": "Slide 45.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u149",
+   "section": "C",
+   "q": "How should you check email, per slide 46?",
+   "answer": "At set times, not continuously",
+   "wrong": [
+    "Every minute",
+    "Never",
+    "Only on weekends"
+   ],
+   "why": "Slide 46.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u150",
+   "section": "C",
+   "q": "What should you do with meetings that have no agenda?",
+   "answer": "Decline them",
+   "wrong": [
+    "Accept them all",
+    "Extend them",
+    "Record them"
+   ],
+   "why": "Slide 46.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u151",
+   "section": "C",
+   "q": "How many questions per email does slide 46 suggest?",
+   "answer": "One",
+   "wrong": [
+    "Five",
+    "Ten",
+    "As many as possible"
+   ],
+   "why": "Slide 46.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u152",
+   "section": "C",
+   "q": "Constantly responding to messages trains others to:",
+   "answer": "Expect instant replies",
+   "wrong": [
+    "Stop emailing",
+    "Call instead",
+    "Respect your focus"
+   ],
+   "why": "Slide 46.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u153",
+   "section": "C",
+   "q": "What should you agree with your team, per slide 46?",
+   "answer": "Quiet hours, and how to reach you for emergencies",
+   "wrong": [
+    "Longer meetings",
+    "No breaks",
+    "More notifications"
+   ],
+   "why": "Slide 46.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u154",
+   "section": "D",
+   "q": "In building a new habit, which step comes first?",
+   "answer": "Start tiny",
+   "wrong": [
+    "Anchor it to an existing habit",
+    "Track it",
+    "Make it easy"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u155",
+   "section": "D",
+   "q": "In building a new habit, which step comes last?",
+   "answer": "Celebrate small wins",
+   "wrong": [
+    "Track it",
+    "Start tiny",
+    "Make it easy"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u156",
+   "section": "D",
+   "q": "In building a new habit, which step comes straight after **Start tiny**?",
+   "answer": "Anchor it to an existing habit",
+   "wrong": [
+    "Track it",
+    "Make it easy",
+    "Celebrate small wins"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u157",
+   "section": "D",
+   "q": "In building a new habit, which step comes straight after **Anchor it to an existing habit**?",
+   "answer": "Make it easy",
+   "wrong": [
+    "Track it",
+    "Celebrate small wins",
+    "Start tiny"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u158",
+   "section": "D",
+   "q": "In building a new habit, which step comes straight after **Make it easy**?",
+   "answer": "Track it",
+   "wrong": [
+    "Anchor it to an existing habit",
+    "Celebrate small wins",
+    "Start tiny"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u159",
+   "section": "D",
+   "q": "In building a new habit, which step comes straight after **Track it**?",
+   "answer": "Celebrate small wins",
+   "wrong": [
+    "Start tiny",
+    "Make it easy",
+    "Anchor it to an existing habit"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u160",
+   "section": "D",
+   "q": "In building a new habit, which step comes straight before **Anchor it to an existing habit**?",
+   "answer": "Start tiny",
+   "wrong": [
+    "Make it easy",
+    "Track it",
+    "Celebrate small wins"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u161",
+   "section": "D",
+   "q": "In building a new habit, which step comes straight before **Make it easy**?",
+   "answer": "Anchor it to an existing habit",
+   "wrong": [
+    "Celebrate small wins",
+    "Track it",
+    "Start tiny"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u162",
+   "section": "D",
+   "q": "In building a new habit, which step comes straight before **Track it**?",
+   "answer": "Make it easy",
+   "wrong": [
+    "Celebrate small wins",
+    "Start tiny",
+    "Anchor it to an existing habit"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u163",
+   "section": "D",
+   "q": "In building a new habit, which step comes straight before **Celebrate small wins**?",
+   "answer": "Track it",
+   "wrong": [
+    "Start tiny",
+    "Make it easy",
+    "Anchor it to an existing habit"
+   ],
+   "why": "Slide 59: Start tiny → Anchor it to an existing habit → Make it easy → Track it → Celebrate small wins.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u164",
+   "section": "D",
+   "q": "In the habit loop, “Trigger that starts the habit” is the:",
+   "answer": "Cue",
+   "wrong": [
+    "Reward",
+    "Goal",
+    "Routine"
+   ],
+   "why": "Slide 58: Trigger that starts the habit → Cue.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u165",
+   "section": "D",
+   "q": "In the habit loop, “The behaviour” is the:",
+   "answer": "Routine",
+   "wrong": [
+    "Cue",
+    "Reward",
+    "Goal"
+   ],
+   "why": "Slide 58: The behaviour → Routine.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u166",
+   "section": "D",
+   "q": "In the habit loop, “The benefit you feel” is the:",
+   "answer": "Reward",
+   "wrong": [
+    "Goal",
+    "Routine",
+    "Cue"
+   ],
+   "why": "Slide 58: The benefit you feel → Reward.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u167",
+   "section": "D",
+   "q": "A habit is a behaviour repeated until it becomes:",
+   "answer": "Automatic",
+   "wrong": [
+    "Boring",
+    "Optional",
+    "Forgotten"
+   ],
+   "why": "Slide 57.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u168",
+   "section": "D",
+   "q": "Slide 58 says you rarely need more motivation. What you need is:",
+   "answer": "A clear cue, a small routine and an immediate reward",
+   "wrong": [
+    "More willpower",
+    "A bigger goal",
+    "A new job"
+   ],
+   "why": "Slide 58.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u169",
+   "section": "D",
+   "q": "When starting a habit, start with:",
+   "answer": "5 minutes, not 60",
+   "wrong": [
+    "60 minutes, not 5",
+    "A full day",
+    "Nothing"
+   ],
+   "why": "Slide 59.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u170",
+   "section": "D",
+   "q": "What is the rule about missing a day?",
+   "answer": "Do not miss twice in a row",
+   "wrong": [
+    "Never miss, or quit",
+    "Missing is fine forever",
+    "Start over from zero"
+   ],
+   "why": "Slide 59.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u171",
+   "section": "D",
+   "q": "To break a bad habit, add friction to the bad habit and:",
+   "answer": "Remove friction from the good one",
+   "wrong": [
+    "Add friction to the good one",
+    "Remove all rewards",
+    "Rely on willpower"
+   ],
+   "why": "Slide 60.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u172",
+   "section": "D",
+   "q": "Why does relying on willpower alone often fail?",
+   "answer": "You need to change the environment",
+   "wrong": [
+    "Willpower is illegal",
+    "Habits are permanent",
+    "Rewards are bad"
+   ],
+   "why": "Slide 60.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u173",
+   "section": "D",
+   "q": "How do you renew **Physical energy**?",
+   "answer": "Sleep, movement, water, regular meals, breaks",
+   "wrong": [
+    "Appreciation, positive relationships, time for things you enjoy",
+    "Focus on one task, remove distractions, learn something new",
+    "Connect work to your values and vision"
+   ],
+   "why": "Slide 61: Physical energy: Sleep, movement, water, regular meals, breaks",
+   "level": 1
+  },
+  {
+   "id": "pe2-u174",
+   "section": "D",
+   "q": "Which kind of energy matches this: “Sleep, movement, water, regular meals, breaks”?",
+   "answer": "Physical energy",
+   "wrong": [
+    "Mental energy",
+    "Emotional energy",
+    "Purpose energy"
+   ],
+   "why": "Slide 61: Physical energy: Sleep, movement, water, regular meals, breaks",
+   "level": 2
+  },
+  {
+   "id": "pe2-u175",
+   "section": "D",
+   "q": "How do you renew **Mental energy**?",
+   "answer": "Focus on one task, remove distractions, learn something new",
+   "wrong": [
+    "Appreciation, positive relationships, time for things you enjoy",
+    "Sleep, movement, water, regular meals, breaks",
+    "Connect work to your values and vision"
+   ],
+   "why": "Slide 61: Mental energy: Focus on one task, remove distractions, learn something new",
+   "level": 1
+  },
+  {
+   "id": "pe2-u176",
+   "section": "D",
+   "q": "Which kind of energy matches this: “Focus on one task, remove distractions, learn something new”?",
+   "answer": "Mental energy",
+   "wrong": [
+    "Physical energy",
+    "Emotional energy",
+    "Purpose energy"
+   ],
+   "why": "Slide 61: Mental energy: Focus on one task, remove distractions, learn something new",
+   "level": 2
+  },
+  {
+   "id": "pe2-u177",
+   "section": "D",
+   "q": "How do you renew **Emotional energy**?",
+   "answer": "Appreciation, positive relationships, time for things you enjoy",
+   "wrong": [
+    "Connect work to your values and vision",
+    "Sleep, movement, water, regular meals, breaks",
+    "Focus on one task, remove distractions, learn something new"
+   ],
+   "why": "Slide 61: Emotional energy: Appreciation, positive relationships, time for things you enjoy",
+   "level": 1
+  },
+  {
+   "id": "pe2-u178",
+   "section": "D",
+   "q": "Which kind of energy matches this: “Appreciation, positive relationships, time for things you enjoy”?",
+   "answer": "Emotional energy",
+   "wrong": [
+    "Mental energy",
+    "Physical energy",
+    "Purpose energy"
+   ],
+   "why": "Slide 61: Emotional energy: Appreciation, positive relationships, time for things you enjoy",
+   "level": 2
+  },
+  {
+   "id": "pe2-u179",
+   "section": "D",
+   "q": "How do you renew **Purpose energy**?",
+   "answer": "Connect work to your values and vision",
+   "wrong": [
+    "Sleep, movement, water, regular meals, breaks",
+    "Appreciation, positive relationships, time for things you enjoy",
+    "Focus on one task, remove distractions, learn something new"
+   ],
+   "why": "Slide 61: Purpose energy: Connect work to your values and vision",
+   "level": 1
+  },
+  {
+   "id": "pe2-u180",
+   "section": "D",
+   "q": "Which kind of energy matches this: “Connect work to your values and vision”?",
+   "answer": "Purpose energy",
+   "wrong": [
+    "Physical energy",
+    "Emotional energy",
+    "Mental energy"
+   ],
+   "why": "Slide 61: Purpose energy: Connect work to your values and vision",
+   "level": 2
+  },
+  {
+   "id": "pe2-u181",
+   "section": "D",
+   "q": "If your best thinking happens before lunch, slide 61 says:",
+   "answer": "Schedule deep work then and move routine admin later",
+   "wrong": [
+    "Do email first",
+    "Take lunch early",
+    "Work at night"
+   ],
+   "why": "Slide 61.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u182",
+   "section": "D",
+   "q": "How long is the Activity 4 tracker?",
+   "answer": "14 days",
+   "wrong": [
+    "3 days",
+    "100 days",
+    "1 year"
+   ],
+   "why": "Slide 63.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u183",
+   "section": "D",
+   "q": "In Activity 4, how many environment changes do you list?",
+   "answer": "Two",
+   "wrong": [
+    "Zero",
+    "Ten",
+    "Five"
+   ],
+   "why": "Slide 63.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u184",
+   "section": "E",
+   "q": "Most people listen to:",
+   "answer": "Reply, not to understand",
+   "wrong": [
+    "Understand, not to reply",
+    "Music",
+    "Nobody"
+   ],
+   "why": "Slide 72.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u185",
+   "section": "E",
+   "q": "Which is an open question from slide 72?",
+   "answer": "What happened next?",
+   "wrong": [
+    "Did you finish?",
+    "Is it done?",
+    "Yes or no?"
+   ],
+   "why": "Slide 72.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u186",
+   "section": "E",
+   "q": "In a difficult conversation, aim to listen for what share of the time?",
+   "answer": "70%",
+   "wrong": [
+    "10%",
+    "30%",
+    "100%"
+   ],
+   "why": "Slide 72.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u187",
+   "section": "E",
+   "q": "Active listening asks you to notice feelings as well as:",
+   "answer": "Facts",
+   "wrong": [
+    "Clothes",
+    "Salaries",
+    "Titles"
+   ],
+   "why": "Slide 72.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u188",
+   "section": "E",
+   "q": "On slide 73, “Resentment, needs unmet” goes with which style?",
+   "answer": "Passive",
+   "wrong": [
+    "Reflective",
+    "Aggressive",
+    "Assertive"
+   ],
+   "why": "Slide 73: Resentment, needs unmet → Passive.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u189",
+   "section": "E",
+   "q": "On slide 73, “Fear, damaged relationships” goes with which style?",
+   "answer": "Aggressive",
+   "wrong": [
+    "Assertive",
+    "Passive",
+    "Reflective"
+   ],
+   "why": "Slide 73: Fear, damaged relationships → Aggressive.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u190",
+   "section": "E",
+   "q": "On slide 73, “Clear, respectful, honest about needs and limits” goes with which style?",
+   "answer": "Assertive",
+   "wrong": [
+    "Aggressive",
+    "Passive",
+    "Reflective"
+   ],
+   "why": "Slide 73: Clear, respectful, honest about needs and limits → Assertive.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u191",
+   "section": "E",
+   "q": "On slide 73, “Trust and better outcomes” goes with which style?",
+   "answer": "Assertive",
+   "wrong": [
+    "Aggressive",
+    "Reflective",
+    "Passive"
+   ],
+   "why": "Slide 73: Trust and better outcomes → Assertive.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u192",
+   "section": "E",
+   "q": "Feedback should be given:",
+   "answer": "Soon, in private, about behaviour",
+   "wrong": [
+    "Late, in public, about personality",
+    "Never",
+    "Only in writing"
+   ],
+   "why": "Slide 76.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u193",
+   "section": "E",
+   "q": "When receiving feedback, first:",
+   "answer": "Listen, thank and ask questions before responding",
+   "wrong": [
+    "Argue",
+    "Explain yourself",
+    "Leave the room"
+   ],
+   "why": "Slide 76.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u194",
+   "section": "E",
+   "q": "Slide 76 says feedback is:",
+   "answer": "Information, not judgment",
+   "wrong": [
+    "Judgment, not information",
+    "A punishment",
+    "Optional"
+   ],
+   "why": "Slide 76.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u195",
+   "section": "E",
+   "q": "Who improves faster, per slide 76?",
+   "answer": "People who seek feedback",
+   "wrong": [
+    "People who avoid feedback",
+    "Managers only",
+    "Nobody"
+   ],
+   "why": "Slide 76.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u196",
+   "section": "E",
+   "q": "In conflict, separate the person from:",
+   "answer": "The problem",
+   "wrong": [
+    "The team",
+    "The meeting",
+    "The company"
+   ],
+   "why": "Slide 77.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u197",
+   "section": "E",
+   "q": "In conflict, seek to understand their interests, not only their:",
+   "answer": "Position",
+   "wrong": [
+    "Salary",
+    "Title",
+    "Feelings"
+   ],
+   "why": "Slide 77.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u198",
+   "section": "E",
+   "q": "What happens when conflict is avoided?",
+   "answer": "Small issues grow",
+   "wrong": [
+    "It disappears",
+    "Trust increases",
+    "Nothing"
+   ],
+   "why": "Slide 77.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u199",
+   "section": "E",
+   "q": "How many people are in each Activity 5 group?",
+   "answer": "Three",
+   "wrong": [
+    "Two",
+    "Five",
+    "Ten"
+   ],
+   "why": "Slide 78.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u200",
+   "section": "E",
+   "q": "In Activity 5, roles rotate after how many minutes?",
+   "answer": "8",
+   "wrong": [
+    "1",
+    "30",
+    "60"
+   ],
+   "why": "Slide 78.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u201",
+   "section": "E",
+   "q": "In Activity 5, the listener paraphrases and asks two open questions without:",
+   "answer": "Giving advice",
+   "wrong": [
+    "Listening",
+    "Speaking",
+    "Nodding"
+   ],
+   "why": "Slide 79.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u202",
+   "section": "E",
+   "q": "In handling conflict, which step comes first?",
+   "answer": "Stay calm",
+   "wrong": [
+    "Separate the person from the problem",
+    "Look for options that meet both needs",
+    "Agree actions and a follow-up date"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u203",
+   "section": "E",
+   "q": "In handling conflict, which step comes last?",
+   "answer": "Agree actions and a follow-up date",
+   "wrong": [
+    "Stay calm",
+    "Look for options that meet both needs",
+    "Separate the person from the problem"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u204",
+   "section": "E",
+   "q": "In handling conflict, which step comes straight after **Stay calm**?",
+   "answer": "Separate the person from the problem",
+   "wrong": [
+    "Agree actions and a follow-up date",
+    "Look for options that meet both needs",
+    "Seek to understand their interests"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u205",
+   "section": "E",
+   "q": "In handling conflict, which step comes straight after **Separate the person from the problem**?",
+   "answer": "Seek to understand their interests",
+   "wrong": [
+    "Stay calm",
+    "Agree actions and a follow-up date",
+    "Look for options that meet both needs"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u206",
+   "section": "E",
+   "q": "In handling conflict, which step comes straight after **Seek to understand their interests**?",
+   "answer": "Look for options that meet both needs",
+   "wrong": [
+    "Separate the person from the problem",
+    "Stay calm",
+    "Agree actions and a follow-up date"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u207",
+   "section": "E",
+   "q": "In handling conflict, which step comes straight after **Look for options that meet both needs**?",
+   "answer": "Agree actions and a follow-up date",
+   "wrong": [
+    "Separate the person from the problem",
+    "Stay calm",
+    "Seek to understand their interests"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u208",
+   "section": "E",
+   "q": "In handling conflict, which step comes straight before **Separate the person from the problem**?",
+   "answer": "Stay calm",
+   "wrong": [
+    "Look for options that meet both needs",
+    "Seek to understand their interests",
+    "Agree actions and a follow-up date"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u209",
+   "section": "E",
+   "q": "In handling conflict, which step comes straight before **Seek to understand their interests**?",
+   "answer": "Separate the person from the problem",
+   "wrong": [
+    "Look for options that meet both needs",
+    "Stay calm",
+    "Agree actions and a follow-up date"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u210",
+   "section": "E",
+   "q": "In handling conflict, which step comes straight before **Look for options that meet both needs**?",
+   "answer": "Seek to understand their interests",
+   "wrong": [
+    "Stay calm",
+    "Agree actions and a follow-up date",
+    "Separate the person from the problem"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u211",
+   "section": "E",
+   "q": "In handling conflict, which step comes straight before **Agree actions and a follow-up date**?",
+   "answer": "Look for options that meet both needs",
+   "wrong": [
+    "Separate the person from the problem",
+    "Seek to understand their interests",
+    "Stay calm"
+   ],
+   "why": "Slide 77: Stay calm → Separate the person from the problem → Seek to understand their interests → Look for options that meet both needs → Agree actions and a follow-up date.",
+   "level": 3
+  },
+  {
+   "id": "pe2-u212",
+   "section": "F",
+   "q": "On slide 89, **Headaches** is a stress signal in which area?",
+   "answer": "Body",
+   "wrong": [
+    "Behaviour",
+    "Thoughts",
+    "Feelings"
+   ],
+   "why": "Slide 89: Headaches → Body.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u213",
+   "section": "F",
+   "q": "On slide 89, **Tiredness** is a stress signal in which area?",
+   "answer": "Body",
+   "wrong": [
+    "Behaviour",
+    "Feelings",
+    "Thoughts"
+   ],
+   "why": "Slide 89: Tiredness → Body.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u214",
+   "section": "F",
+   "q": "On slide 89, **Poor sleep** is a stress signal in which area?",
+   "answer": "Body",
+   "wrong": [
+    "Thoughts",
+    "Feelings",
+    "Behaviour"
+   ],
+   "why": "Slide 89: Poor sleep → Body.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u215",
+   "section": "F",
+   "q": "On slide 89, **Tension** is a stress signal in which area?",
+   "answer": "Body",
+   "wrong": [
+    "Thoughts",
+    "Behaviour",
+    "Feelings"
+   ],
+   "why": "Slide 89: Tension → Body.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u216",
+   "section": "F",
+   "q": "On slide 89, **Negativity** is a stress signal in which area?",
+   "answer": "Thoughts",
+   "wrong": [
+    "Behaviour",
+    "Body",
+    "Feelings"
+   ],
+   "why": "Slide 89: Negativity → Thoughts.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u217",
+   "section": "F",
+   "q": "On slide 89, **Feeling overwhelmed** is a stress signal in which area?",
+   "answer": "Feelings",
+   "wrong": [
+    "Body",
+    "Thoughts",
+    "Behaviour"
+   ],
+   "why": "Slide 89: Feeling overwhelmed → Feelings.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u218",
+   "section": "F",
+   "q": "Slide 88 says some pressure:",
+   "answer": "Improves performance",
+   "wrong": [
+    "Is always harmful",
+    "Is illegal",
+    "Has no effect"
+   ],
+   "why": "Slide 88.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u219",
+   "section": "F",
+   "q": "Knowing your early warning signs lets you:",
+   "answer": "Act sooner",
+   "wrong": [
+    "Ignore stress",
+    "Work longer",
+    "Blame others"
+   ],
+   "why": "Slide 88.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u220",
+   "section": "F",
+   "q": "The slide 90 breathing technique is in for 4 counts and out for:",
+   "answer": "6",
+   "wrong": [
+    "2",
+    "4",
+    "10"
+   ],
+   "why": "Slide 90.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u221",
+   "section": "F",
+   "q": "How long is the slow breathing exercise?",
+   "answer": "Two minutes",
+   "wrong": [
+    "Ten seconds",
+    "One hour",
+    "All day"
+   ],
+   "why": "Slide 90.",
+   "level": 1
+  },
+  {
+   "id": "pe2-u222",
+   "section": "F",
+   "q": "“Control what you can” means:",
+   "answer": "List worries, circle those you can influence, act on one",
+   "wrong": [
+    "Control everyone",
+    "Ignore worries",
+    "Work longer"
+   ],
+   "why": "Slide 90.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u223",
+   "section": "F",
+   "q": "What does a 'worry list' at the end of the day help with?",
+   "answer": "Clearing your head before you sleep",
+   "wrong": [
+    "Planning holidays",
+    "Writing emails",
+    "Budgeting"
+   ],
+   "why": "Slide 90.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u224",
+   "section": "F",
+   "q": "You cannot always control events, but you can choose your:",
+   "answer": "Response",
+   "wrong": [
+    "Manager",
+    "Salary",
+    "Weather"
+   ],
+   "why": "Slide 92.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u225",
+   "section": "F",
+   "q": "Which learns better: 20 minutes a day or a long session once a month?",
+   "answer": "20 minutes a day",
+   "wrong": [
+    "A long session once a month",
+    "They are equal",
+    "Neither"
+   ],
+   "why": "Slide 93.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u226",
+   "section": "F",
+   "q": "In 70-20-10, most learning comes from:",
+   "answer": "Doing",
+   "wrong": [
+    "Courses",
+    "Books only",
+    "Watching TV"
+   ],
+   "why": "Slide 93.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u227",
+   "section": "F",
+   "q": "In 70-20-10, the 10 stands for learning from:",
+   "answer": "Courses",
+   "wrong": [
+    "Doing",
+    "Others",
+    "Mentors"
+   ],
+   "why": "Slide 93.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u228",
+   "section": "F",
+   "q": "In 70-20-10, the 20 stands for learning from:",
+   "answer": "Others",
+   "wrong": [
+    "Doing",
+    "Courses",
+    "Sleep"
+   ],
+   "why": "Slide 93.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u229",
+   "section": "F",
+   "q": "Slide 93 says find a mentor and:",
+   "answer": "Be a mentor",
+   "wrong": [
+    "Avoid mentors",
+    "Pay a mentor",
+    "Replace your manager"
+   ],
+   "why": "Slide 93.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u230",
+   "section": "F",
+   "q": "How often should you apply, reflect and review learning?",
+   "answer": "Each month",
+   "wrong": [
+    "Each decade",
+    "Never",
+    "Each hour"
+   ],
+   "why": "Slide 93.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u231",
+   "section": "F",
+   "q": "In Activity 6, how many stress signals do you list?",
+   "answer": "Three",
+   "wrong": [
+    "One",
+    "Ten",
+    "Twenty"
+   ],
+   "why": "Slide 95.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u232",
+   "section": "F",
+   "q": "In Activity 6, you select one skill to develop in the next:",
+   "answer": "90 days",
+   "wrong": [
+    "7 days",
+    "10 years",
+    "1 day"
+   ],
+   "why": "Slide 95.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u233",
+   "section": "F",
+   "q": "How often should you review the Personal Effectiveness Plan?",
+   "answer": "Monthly",
+   "wrong": [
+    "Never",
+    "Every ten years",
+    "Every hour"
+   ],
+   "why": "Slide 102.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u234",
+   "section": "F",
+   "q": "What goes in the **Vision** section of the plan?",
+   "answer": "Paste your three-year vision statement",
+   "wrong": [
+    "One conversation, feedback or assertive request to complete",
+    "Quadrant 2 activities and weekly time blocks",
+    "Three SMART goals for the next 90 days"
+   ],
+   "why": "Slide 103: Vision: Paste your three-year vision statement",
+   "level": 1
+  },
+  {
+   "id": "pe2-u235",
+   "section": "F",
+   "q": "Which plan section matches this: “Paste your three-year vision statement”?",
+   "answer": "Vision",
+   "wrong": [
+    "Relationships",
+    "Habits",
+    "Priorities"
+   ],
+   "why": "Slide 103: Vision: Paste your three-year vision statement",
+   "level": 2
+  },
+  {
+   "id": "pe2-u236",
+   "section": "F",
+   "q": "What goes in the **Goals** section of the plan?",
+   "answer": "Three SMART goals for the next 90 days",
+   "wrong": [
+    "One conversation, feedback or assertive request to complete",
+    "One habit to build and one to reduce, with cue and reward",
+    "Quadrant 2 activities and weekly time blocks"
+   ],
+   "why": "Slide 103: Goals: Three SMART goals for the next 90 days",
+   "level": 1
+  },
+  {
+   "id": "pe2-u237",
+   "section": "F",
+   "q": "Which plan section matches this: “Three SMART goals for the next 90 days”?",
+   "answer": "Goals",
+   "wrong": [
+    "Relationships",
+    "Vision",
+    "Habits"
+   ],
+   "why": "Slide 103: Goals: Three SMART goals for the next 90 days",
+   "level": 2
+  },
+  {
+   "id": "pe2-u238",
+   "section": "F",
+   "q": "What goes in the **Priorities** section of the plan?",
+   "answer": "Quadrant 2 activities and weekly time blocks",
+   "wrong": [
+    "One conversation, feedback or assertive request to complete",
+    "Three SMART goals for the next 90 days",
+    "One habit to build and one to reduce, with cue and reward"
+   ],
+   "why": "Slide 103: Priorities: Quadrant 2 activities and weekly time blocks",
+   "level": 1
+  },
+  {
+   "id": "pe2-u239",
+   "section": "F",
+   "q": "Which plan section matches this: “Quadrant 2 activities and weekly time blocks”?",
+   "answer": "Priorities",
+   "wrong": [
+    "Habits",
+    "Relationships",
+    "Goals"
+   ],
+   "why": "Slide 103: Priorities: Quadrant 2 activities and weekly time blocks",
+   "level": 2
+  },
+  {
+   "id": "pe2-u240",
+   "section": "F",
+   "q": "What goes in the **Habits** section of the plan?",
+   "answer": "One habit to build and one to reduce, with cue and reward",
+   "wrong": [
+    "Paste your three-year vision statement",
+    "Three SMART goals for the next 90 days",
+    "One conversation, feedback or assertive request to complete"
+   ],
+   "why": "Slide 103: Habits: One habit to build and one to reduce, with cue and reward",
+   "level": 1
+  },
+  {
+   "id": "pe2-u241",
+   "section": "F",
+   "q": "Which plan section matches this: “One habit to build and one to reduce, with cue and reward”?",
+   "answer": "Habits",
+   "wrong": [
+    "Goals",
+    "Priorities",
+    "Vision"
+   ],
+   "why": "Slide 103: Habits: One habit to build and one to reduce, with cue and reward",
+   "level": 2
+  },
+  {
+   "id": "pe2-u242",
+   "section": "F",
+   "q": "What goes in the **Relationships** section of the plan?",
+   "answer": "One conversation, feedback or assertive request to complete",
+   "wrong": [
+    "One habit to build and one to reduce, with cue and reward",
+    "Three SMART goals for the next 90 days",
+    "Paste your three-year vision statement"
+   ],
+   "why": "Slide 103: Relationships: One conversation, feedback or assertive request to complete",
+   "level": 1
+  },
+  {
+   "id": "pe2-u243",
+   "section": "F",
+   "q": "Which plan section matches this: “One conversation, feedback or assertive request to complete”?",
+   "answer": "Relationships",
+   "wrong": [
+    "Goals",
+    "Priorities",
+    "Habits"
+   ],
+   "why": "Slide 103: Relationships: One conversation, feedback or assertive request to complete",
+   "level": 2
+  },
+  {
+   "id": "pe2-u244",
+   "section": "F",
+   "q": "In the 30-60-90 commitments, “Weekly planning habit in place” is due by:",
+   "answer": "30 days",
+   "wrong": [
+    "7 days",
+    "1 year",
+    "90 days"
+   ],
+   "why": "Slide 104: Weekly planning habit in place → 30 days.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u245",
+   "section": "F",
+   "q": "In the 30-60-90 commitments, “First goal milestone completed” is due by:",
+   "answer": "30 days",
+   "wrong": [
+    "90 days",
+    "7 days",
+    "1 year"
+   ],
+   "why": "Slide 104: First goal milestone completed → 30 days.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u246",
+   "section": "F",
+   "q": "In the 30-60-90 commitments, “Second habit established” is due by:",
+   "answer": "60 days",
+   "wrong": [
+    "1 year",
+    "30 days",
+    "90 days"
+   ],
+   "why": "Slide 104: Second habit established → 60 days.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u247",
+   "section": "F",
+   "q": "In the 30-60-90 commitments, “One feedback conversation held” is due by:",
+   "answer": "60 days",
+   "wrong": [
+    "1 year",
+    "30 days",
+    "7 days"
+   ],
+   "why": "Slide 104: One feedback conversation held → 60 days.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u248",
+   "section": "F",
+   "q": "In the 30-60-90 commitments, “Goals reviewed with manager or mentor” is due by:",
+   "answer": "90 days",
+   "wrong": [
+    "60 days",
+    "1 year",
+    "30 days"
+   ],
+   "why": "Slide 104: Goals reviewed with manager or mentor → 90 days.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u249",
+   "section": "F",
+   "q": "In the 30-60-90 commitments, “Next 90-day plan written” is due by:",
+   "answer": "90 days",
+   "wrong": [
+    "30 days",
+    "60 days",
+    "1 year"
+   ],
+   "why": "Slide 104: Next 90-day plan written → 90 days.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u250",
+   "section": "F",
+   "q": "Which best describes **Weekly review**?",
+   "answer": "Review goals, plan top three priorities, schedule deep work",
+   "wrong": [
+    "After [habit], I will [new habit]",
+    "Sort tasks: do, schedule, delegate, eliminate",
+    "Specific, Measurable, Achievable, Relevant, Time-bound"
+   ],
+   "why": "Slide 105: Weekly review: Review goals, plan top three priorities, schedule deep work",
+   "level": 1
+  },
+  {
+   "id": "pe2-u251",
+   "section": "F",
+   "q": "Which tool matches this: “Review goals, plan top three priorities, schedule deep work”?",
+   "answer": "Weekly review",
+   "wrong": [
+    "Habit formula",
+    "SBI feedback",
+    "SMART"
+   ],
+   "why": "Slide 105: Weekly review: Review goals, plan top three priorities, schedule deep work",
+   "level": 2
+  },
+  {
+   "id": "pe2-u252",
+   "section": "F",
+   "q": "Which best describes **Eisenhower matrix**?",
+   "answer": "Sort tasks: do, schedule, delegate, eliminate",
+   "wrong": [
+    "Specific, Measurable, Achievable, Relevant, Time-bound",
+    "What can I learn? What is the next small step?",
+    "Review goals, plan top three priorities, schedule deep work"
+   ],
+   "why": "Slide 105: Eisenhower matrix: Sort tasks: do, schedule, delegate, eliminate",
+   "level": 1
+  },
+  {
+   "id": "pe2-u253",
+   "section": "F",
+   "q": "Which tool matches this: “Sort tasks: do, schedule, delegate, eliminate”?",
+   "answer": "Eisenhower matrix",
+   "wrong": [
+    "SMART",
+    "Habit formula",
+    "Weekly review"
+   ],
+   "why": "Slide 105: Eisenhower matrix: Sort tasks: do, schedule, delegate, eliminate",
+   "level": 2
+  },
+  {
+   "id": "pe2-u254",
+   "section": "F",
+   "q": "Which best describes **SMART**?",
+   "answer": "Specific, Measurable, Achievable, Relevant, Time-bound",
+   "wrong": [
+    "After [habit], I will [new habit]",
+    "Sort tasks: do, schedule, delegate, eliminate",
+    "Review goals, plan top three priorities, schedule deep work"
+   ],
+   "why": "Slide 105: SMART: Specific, Measurable, Achievable, Relevant, Time-bound",
+   "level": 1
+  },
+  {
+   "id": "pe2-u255",
+   "section": "F",
+   "q": "Which tool matches this: “Specific, Measurable, Achievable, Relevant, Time-bound”?",
+   "answer": "SMART",
+   "wrong": [
+    "Weekly review",
+    "Habit formula",
+    "Eisenhower matrix"
+   ],
+   "why": "Slide 105: SMART: Specific, Measurable, Achievable, Relevant, Time-bound",
+   "level": 2
+  },
+  {
+   "id": "pe2-u256",
+   "section": "F",
+   "q": "Which best describes **Habit formula**?",
+   "answer": "After [habit], I will [new habit]",
+   "wrong": [
+    "What can I learn? What is the next small step?",
+    "Situation, Behaviour, Impact",
+    "Review goals, plan top three priorities, schedule deep work"
+   ],
+   "why": "Slide 105: Habit formula: After [habit], I will [new habit]",
+   "level": 1
+  },
+  {
+   "id": "pe2-u257",
+   "section": "F",
+   "q": "Which tool matches this: “After [habit], I will [new habit]”?",
+   "answer": "Habit formula",
+   "wrong": [
+    "Eisenhower matrix",
+    "SMART",
+    "Reframe"
+   ],
+   "why": "Slide 105: Habit formula: After [habit], I will [new habit]",
+   "level": 2
+  },
+  {
+   "id": "pe2-u258",
+   "section": "F",
+   "q": "Which best describes **SBI feedback**?",
+   "answer": "Situation, Behaviour, Impact",
+   "wrong": [
+    "Sort tasks: do, schedule, delegate, eliminate",
+    "Specific, Measurable, Achievable, Relevant, Time-bound",
+    "Review goals, plan top three priorities, schedule deep work"
+   ],
+   "why": "Slide 105: SBI feedback: Situation, Behaviour, Impact",
+   "level": 1
+  },
+  {
+   "id": "pe2-u259",
+   "section": "F",
+   "q": "Which tool matches this: “Situation, Behaviour, Impact”?",
+   "answer": "SBI feedback",
+   "wrong": [
+    "Reframe",
+    "Weekly review",
+    "SMART"
+   ],
+   "why": "Slide 105: SBI feedback: Situation, Behaviour, Impact",
+   "level": 2
+  },
+  {
+   "id": "pe2-u260",
+   "section": "F",
+   "q": "Which best describes **Reframe**?",
+   "answer": "What can I learn? What is the next small step?",
+   "wrong": [
+    "Situation, Behaviour, Impact",
+    "Specific, Measurable, Achievable, Relevant, Time-bound",
+    "Review goals, plan top three priorities, schedule deep work"
+   ],
+   "why": "Slide 105: Reframe: What can I learn? What is the next small step?",
+   "level": 1
+  },
+  {
+   "id": "pe2-u261",
+   "section": "F",
+   "q": "Which tool matches this: “What can I learn? What is the next small step?”?",
+   "answer": "Reframe",
+   "wrong": [
+    "Habit formula",
+    "SMART",
+    "Eisenhower matrix"
+   ],
+   "why": "Slide 105: Reframe: What can I learn? What is the next small step?",
+   "level": 2
+  },
+  {
+   "id": "pe2-u262",
+   "section": "F",
+   "q": "Which best describes **Assertiveness**?",
+   "answer": "Expressing needs and opinions clearly and respectfully",
+   "wrong": [
+    "Model of self-awareness and feedback",
+    "Tool for sorting tasks by urgency and importance",
+    "Cue, routine and reward"
+   ],
+   "why": "Slide 106: Assertiveness: Expressing needs and opinions clearly and respectfully",
+   "level": 1
+  },
+  {
+   "id": "pe2-u263",
+   "section": "F",
+   "q": "Which glossary term matches this: “Expressing needs and opinions clearly and respectfully”?",
+   "answer": "Assertiveness",
+   "wrong": [
+    "Eisenhower matrix",
+    "Johari Window",
+    "Resilience"
+   ],
+   "why": "Slide 106: Assertiveness: Expressing needs and opinions clearly and respectfully",
+   "level": 2
+  },
+  {
+   "id": "pe2-u264",
+   "section": "F",
+   "q": "Which glossary term matches this: “Focused work without distraction on cognitively demanding tasks”?",
+   "answer": "Deep work",
+   "wrong": [
+    "Johari Window",
+    "Assertiveness",
+    "Resilience"
+   ],
+   "why": "Slide 106: Deep work: Focused work without distraction on cognitively demanding tasks",
+   "level": 2
+  },
+  {
+   "id": "pe2-u265",
+   "section": "F",
+   "q": "Which glossary term matches this: “Tool for sorting tasks by urgency and importance”?",
+   "answer": "Eisenhower matrix",
+   "wrong": [
+    "Deep work",
+    "Resilience",
+    "Habit loop"
+   ],
+   "why": "Slide 106: Eisenhower matrix: Tool for sorting tasks by urgency and importance",
+   "level": 2
+  },
+  {
+   "id": "pe2-u266",
+   "section": "F",
+   "q": "Which best describes **Habit loop**?",
+   "answer": "Cue, routine and reward",
+   "wrong": [
+    "Expressing needs and opinions clearly and respectfully",
+    "Tool for sorting tasks by urgency and importance",
+    "Model of self-awareness and feedback"
+   ],
+   "why": "Slide 106: Habit loop: Cue, routine and reward",
+   "level": 1
+  },
+  {
+   "id": "pe2-u267",
+   "section": "F",
+   "q": "Which glossary term matches this: “Cue, routine and reward”?",
+   "answer": "Habit loop",
+   "wrong": [
+    "Eisenhower matrix",
+    "Johari Window",
+    "Deep work"
+   ],
+   "why": "Slide 106: Habit loop: Cue, routine and reward",
+   "level": 2
+  },
+  {
+   "id": "pe2-u268",
+   "section": "F",
+   "q": "Which best describes **Johari Window**?",
+   "answer": "Model of self-awareness and feedback",
+   "wrong": [
+    "Cue, routine and reward",
+    "Expressing needs and opinions clearly and respectfully",
+    "Tool for sorting tasks by urgency and importance"
+   ],
+   "why": "Slide 106: Johari Window: Model of self-awareness and feedback",
+   "level": 1
+  },
+  {
+   "id": "pe2-u269",
+   "section": "F",
+   "q": "Which glossary term matches this: “Model of self-awareness and feedback”?",
+   "answer": "Johari Window",
+   "wrong": [
+    "Resilience",
+    "Eisenhower matrix",
+    "Assertiveness"
+   ],
+   "why": "Slide 106: Johari Window: Model of self-awareness and feedback",
+   "level": 2
+  },
+  {
+   "id": "pe2-u270",
+   "section": "F",
+   "q": "Which best describes **Resilience**?",
+   "answer": "Ability to recover from setbacks and keep going",
+   "wrong": [
+    "Expressing needs and opinions clearly and respectfully",
+    "Cue, routine and reward",
+    "Focused work without distraction on cognitively demanding tasks"
+   ],
+   "why": "Slide 106: Resilience: Ability to recover from setbacks and keep going",
+   "level": 1
+  },
+  {
+   "id": "pe2-u271",
+   "section": "F",
+   "q": "Which glossary term matches this: “Ability to recover from setbacks and keep going”?",
+   "answer": "Resilience",
+   "wrong": [
+    "Johari Window",
+    "Eisenhower matrix",
+    "Habit loop"
+   ],
+   "why": "Slide 106: Resilience: Ability to recover from setbacks and keep going",
+   "level": 2
+  },
+  {
+   "id": "pe2-u272",
+   "section": "C",
+   "q": "The goal of an honest time audit is:",
+   "answer": "Information, not blame",
+   "wrong": [
+    "Blame, not information",
+    "Punishment",
+    "A pay rise"
+   ],
+   "why": "Slide 42 tip.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u273",
+   "section": "C",
+   "q": "Slide 46 says that, to avoid people expecting instant replies, you should:",
+   "answer": "Set expectations early",
+   "wrong": [
+    "Reply faster",
+    "Turn off your phone forever",
+    "Ignore everyone"
+   ],
+   "why": "Slide 46 warning.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u274",
+   "section": "D",
+   "q": "Slide 60 says that before relying on willpower you should:",
+   "answer": "Change the environment first",
+   "wrong": [
+    "Try harder",
+    "Punish yourself",
+    "Wait for motivation"
+   ],
+   "why": "Slide 60 warning.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u275",
+   "section": "E",
+   "q": "In a difficult conversation, what share should you speak?",
+   "answer": "30%",
+   "wrong": [
+    "70%",
+    "50%",
+    "100%"
+   ],
+   "why": "Slide 72 tip.",
+   "level": 2
+  },
+  {
+   "id": "pe2-u276",
+   "section": "F",
+   "q": "In the slide 93 example for learning to present, what is the cycle?",
+   "answer": "Read 20 minutes, practise in a team meeting, ask for feedback, repeat monthly",
+   "wrong": [
+    "Attend one course a year",
+    "Read only",
+    "Wait for training"
+   ],
+   "why": "Slide 93 example.",
+   "level": 3
   }
  ],
  "keypoints": [
