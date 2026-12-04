@@ -2984,5 +2984,257 @@
    "answer": "COBIT · ITIL · NIST CSF · ISO 27001.",
    "why": "Slide 7. Companies pick the one that fits their size."
   }
+ ],
+ "infographics": [
+  {
+   "kind": "grid",
+   "title": "Three parts that work together",
+   "sub": "Slides 2 to 5",
+   "items": [
+    {
+     "t": "Governance",
+     "d": "Who decides? Leadership, decisions and accountability"
+    },
+    {
+     "t": "Risk",
+     "d": "What can go wrong? Identify, assess and reduce threats"
+    },
+    {
+     "t": "Compliance",
+     "d": "Are we following the rules? Laws, regulations, policies"
+    }
+   ],
+   "note": "Well-managed (Governance), well-protected (Risk), and lawful (Compliance).",
+   "slide": 2
+  },
+  {
+   "kind": "matrix",
+   "title": "Five types of technology risk",
+   "sub": "Slide 4",
+   "header": [
+    "Risk type",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Cybersecurity risk",
+     "Hacker steals customer data"
+    ],
+    [
+     "Operational risk",
+     "Server crashes, business stops"
+    ],
+    [
+     "Data risk",
+     "Staff loses a laptop with private data"
+    ],
+    [
+     "Third-party risk",
+     "A vendor you use gets hacked"
+    ],
+    [
+     "Compliance risk",
+     "You are fined for breaking data law"
+    ]
+   ],
+   "slide": 4
+  },
+  {
+   "kind": "flow",
+   "title": "The risk process",
+   "sub": "Slide 4",
+   "steps": [
+    {
+     "t": "Identify",
+     "d": "List all risks"
+    },
+    {
+     "t": "Assess",
+     "d": "How likely? How serious? High, Medium, Low"
+    },
+    {
+     "t": "Treat",
+     "d": "Avoid, reduce, transfer (insurance) or accept"
+    },
+    {
+     "t": "Monitor",
+     "d": "Keep checking if new risks appear"
+    }
+   ],
+   "loop": true,
+   "note": "Phishing is high risk, so the bank trains staff and installs email filters.",
+   "slide": 4
+  },
+  {
+   "kind": "grid",
+   "title": "Compliance rules in Nigeria",
+   "sub": "Slide 5",
+   "items": [
+    {
+     "t": "NDPA 2023",
+     "d": "Protect personal data; get consent before collecting it"
+    },
+    {
+     "t": "NDPC",
+     "d": "The regulator that can fine you"
+    },
+    {
+     "t": "CBN Guidelines",
+     "d": "Banks must have cybersecurity frameworks"
+    },
+    {
+     "t": "ISO 27001",
+     "d": "International standard for information security"
+    },
+    {
+     "t": "PCI DSS",
+     "d": "Standard for companies that handle card payments"
+    }
+   ],
+   "slide": 5
+  },
+  {
+   "kind": "compare",
+   "title": "Why you need all three",
+   "sub": "Slide 6",
+   "cols": [
+    {
+     "t": "Only Governance",
+     "tone": "warn",
+     "items": [
+      "Good plans, but no one checks risks"
+     ]
+    },
+    {
+     "t": "Only Risk",
+     "tone": "warn",
+     "items": [
+      "You know the dangers, but no one decides"
+     ]
+    },
+    {
+     "t": "Only Compliance",
+     "tone": "warn",
+     "items": [
+      "You follow rules, but may still be unsafe"
+     ]
+    },
+    {
+     "t": "All 3: GRC",
+     "tone": "good",
+     "items": [
+      "You decide well, protect yourself, and obey the law"
+     ]
+    }
+   ],
+   "slide": 6
+  },
+  {
+   "kind": "flow",
+   "title": "Example: a hospital in Lagos",
+   "sub": "Slide 6",
+   "steps": [
+    {
+     "t": "Governance",
+     "d": "Board policy: only doctors can access patient records"
+    },
+    {
+     "t": "Risk",
+     "d": "IT finds nurses share passwords: HIGH risk"
+    },
+    {
+     "t": "Compliance",
+     "d": "Must comply with NDPA: access control and audit logs"
+    }
+   ],
+   "slide": 6
+  },
+  {
+   "kind": "grid",
+   "title": "Popular GRC frameworks",
+   "sub": "Slide 7: companies pick one that fits their size",
+   "items": [
+    {
+     "t": "COBIT",
+     "d": "IT governance, from ISACA. Aligns IT with business goals"
+    },
+    {
+     "t": "ISO 27001",
+     "d": "Information security management"
+    },
+    {
+     "t": "NIST CSF",
+     "d": "Identifying and managing cyber risks, from USA"
+    },
+    {
+     "t": "ITIL",
+     "d": "IT service management"
+    }
+   ],
+   "slide": 7
+  },
+  {
+   "kind": "grid",
+   "title": "Why Tech GRC is important",
+   "sub": "Slide 8",
+   "items": [
+    {
+     "t": "Prevents data breaches",
+     "d": "Stops hackers and insider leaks"
+    },
+    {
+     "t": "Saves money",
+     "d": "Prevention is cheaper than fines and lost customers"
+    },
+    {
+     "t": "Builds trust",
+     "d": "Customers trust companies that protect data"
+    },
+    {
+     "t": "Helps decision making",
+     "d": "Leaders know where to invest IT money"
+    },
+    {
+     "t": "Keeps you legal",
+     "d": "Avoids fines from NDPC, CBN, etc."
+    },
+    {
+     "t": "Supports digital forensics",
+     "d": "Logs and evidence available after an incident"
+    }
+   ],
+   "slide": 8
+  },
+  {
+   "kind": "compare",
+   "title": "Careers and challenges",
+   "sub": "Slides 9 and 10",
+   "cols": [
+    {
+     "t": "Careers in Tech GRC",
+     "tone": "good",
+     "items": [
+      "GRC Analyst",
+      "IT Auditor",
+      "Compliance Officer",
+      "Risk Manager",
+      "Information Security Officer",
+      "Data Protection Officer (required by NDPA)"
+     ]
+    },
+    {
+     "t": "Challenges",
+     "tone": "bad",
+     "items": [
+      "Seen as paperwork, not protection",
+      "Lack of skilled professionals",
+      "High cost of tools",
+      "Staff resistance to strict rules",
+      "Technology changes faster than laws"
+     ]
+    }
+   ],
+   "slide": 9
+  }
  ]
 }

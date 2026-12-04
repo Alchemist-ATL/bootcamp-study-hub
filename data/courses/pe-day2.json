@@ -5138,5 +5138,472 @@
    "answer": "Behaviour.",
    "why": "Knowing your early warning signs lets you act sooner: control what you can, breathe 4 in / 6 out, move, plan, connect."
   }
+ ],
+ "infographics": [
+  {
+   "kind": "flow",
+   "title": "Six modules and a plan",
+   "sub": "Slide 5: programme outline",
+   "steps": [
+    {
+     "t": "Self-awareness & vision",
+     "d": "Strengths, values, blind spots, vision"
+    },
+    {
+     "t": "Goals & priorities",
+     "d": "SMART goals, milestones, Eisenhower matrix"
+    },
+    {
+     "t": "Time & productivity",
+     "d": "Weekly planning, time blocking, deep work"
+    },
+    {
+     "t": "Habits & energy",
+     "d": "Habit loops, routines, energy management"
+    },
+    {
+     "t": "Communication",
+     "d": "Listening, assertiveness, feedback, conflict"
+    },
+    {
+     "t": "Resilience & growth",
+     "d": "Stress, reframing, continuous learning"
+    }
+   ],
+   "note": "Take-away: a Personal Effectiveness Plan with 30, 60 and 90 day commitments.",
+   "slide": 5
+  },
+  {
+   "kind": "compare",
+   "title": "Efficient vs effective",
+   "sub": "Slide 11: efficiency is doing things right; effectiveness is doing the right things",
+   "cols": [
+    {
+     "t": "Efficient",
+     "tone": "warn",
+     "items": [
+      "Does tasks quickly",
+      "Busy all day",
+      "Reacts to requests",
+      "Measures hours worked"
+     ]
+    },
+    {
+     "t": "Effective",
+     "tone": "good",
+     "items": [
+      "Chooses the tasks that matter",
+      "Produces valuable results",
+      "Plans and sets direction",
+      "Measures outcomes achieved"
+     ]
+    }
+   ],
+   "note": "Being busy is not the same as being productive.",
+   "slide": 11
+  },
+  {
+   "kind": "quad",
+   "title": "The Johari Window",
+   "sub": "Slide 14: four areas of self-knowledge",
+   "x": "Known to me",
+   "y": "Known to others",
+   "cells": [
+    {
+     "t": "Blind spot",
+     "d": "Known to others, not to me",
+     "tone": "warn"
+    },
+    {
+     "t": "Open",
+     "d": "Known to me and to others",
+     "tone": "good"
+    },
+    {
+     "t": "Unknown",
+     "d": "Known to no one",
+     "tone": "muted"
+    },
+    {
+     "t": "Hidden",
+     "d": "Known to me, not to others",
+     "tone": "bad"
+    }
+   ],
+   "note": "Feedback and openness make the open area larger.",
+   "axes": [
+    "Known to others: top row yes, bottom row no",
+    "Known to me: left no, right yes"
+   ],
+   "slide": 14
+  },
+  {
+   "kind": "grid",
+   "title": "SMART goals",
+   "sub": "Slide 27",
+   "items": [
+    {
+     "t": "Specific",
+     "d": "What exactly will I achieve?"
+    },
+    {
+     "t": "Measurable",
+     "d": "How will I know it is done?"
+    },
+    {
+     "t": "Achievable",
+     "d": "Do I have the resources and skills?"
+    },
+    {
+     "t": "Relevant",
+     "d": "Why does this matter?"
+    },
+    {
+     "t": "Time-bound",
+     "d": "By when?"
+    }
+   ],
+   "note": "Example: reduce my team's report turnaround from 5 days to 3 days by 30 June.",
+   "slide": 27
+  },
+  {
+   "kind": "flow",
+   "title": "From goal to action",
+   "sub": "Slide 28",
+   "steps": [
+    {
+     "t": "90-day outcome",
+     "d": "Start with what you want"
+    },
+    {
+     "t": "3 to 5 milestones",
+     "d": "Divide it up"
+    },
+    {
+     "t": "Next physical action",
+     "d": "Under each milestone"
+    },
+    {
+     "t": "Into the calendar",
+     "d": "This week"
+    },
+    {
+     "t": "Review weekly",
+     "d": "And adjust"
+    }
+   ],
+   "note": "Limit yourself to three major goals at one time.",
+   "slide": 28
+  },
+  {
+   "kind": "quad",
+   "title": "The Eisenhower matrix",
+   "sub": "Slide 30: urgent vs important",
+   "x": "Urgent",
+   "y": "Important",
+   "cells": [
+    {
+     "t": "Q2 · Schedule",
+     "d": "Important, not urgent. This is where growth happens",
+     "tone": "good"
+    },
+    {
+     "t": "Q1 · Do now",
+     "d": "Urgent and important",
+     "tone": "bad"
+    },
+    {
+     "t": "Q4 · Eliminate",
+     "d": "Neither urgent nor important",
+     "tone": "muted"
+    },
+    {
+     "t": "Q3 · Delegate or limit",
+     "d": "Urgent, not important",
+     "tone": "warn"
+    }
+   ],
+   "axes": [
+    "Important: top row yes, bottom row no",
+    "Urgent: left no, right yes"
+   ],
+   "note": "Quadrant 2 work (planning, learning, relationships, prevention) stops crises.",
+   "slide": 30
+  },
+  {
+   "kind": "flow",
+   "title": "Saying no well",
+   "sub": "Slide 31: every yes is a no to something else",
+   "steps": [
+    {
+     "t": "Pause",
+     "d": "Let me check my priorities and come back to you"
+    },
+    {
+     "t": "Explain the trade-off",
+     "d": "I can do this, but then X will be delayed"
+    },
+    {
+     "t": "Offer an alternative",
+     "d": "A later date, a smaller version, or another person"
+    },
+    {
+     "t": "Be brief and kind",
+     "d": "Do not over-apologise"
+    }
+   ],
+   "slide": 31
+  },
+  {
+   "kind": "flow",
+   "title": "Time blocking a week",
+   "sub": "Slide 44",
+   "steps": [
+    {
+     "t": "Review",
+     "d": "Goals and commitments for the week"
+    },
+    {
+     "t": "Block fixed items",
+     "d": "Meetings and deadlines"
+    },
+    {
+     "t": "Top three priorities",
+     "d": "In your best energy hours"
+    },
+    {
+     "t": "Add buffer",
+     "d": "About 20% for surprises"
+    },
+    {
+     "t": "Block the rest",
+     "d": "Email, admin and breaks"
+    }
+   ],
+   "slide": 44
+  },
+  {
+   "kind": "matrix",
+   "title": "Four focus techniques",
+   "sub": "Slide 45",
+   "header": [
+    "Technique",
+    "How it works",
+    "Best for"
+   ],
+   "rows": [
+    [
+     "Pomodoro",
+     "25 minutes focused work, 5 minutes break, longer break after four rounds",
+     "Starting tasks you avoid"
+    ],
+    [
+     "Deep work",
+     "Long uninterrupted block (60 to 120 minutes), no notifications",
+     "Complex thinking and writing"
+    ],
+    [
+     "Two-minute rule",
+     "If it takes under two minutes, do it now",
+     "Clearing small tasks"
+    ],
+    [
+     "Eat the frog",
+     "Do the hardest task first",
+     "Procrastination"
+    ]
+   ],
+   "slide": 45
+  },
+  {
+   "kind": "flow",
+   "title": "The habit loop",
+   "sub": "Slide 58",
+   "steps": [
+    {
+     "t": "Cue",
+     "d": "Trigger that starts the habit · opening your laptop at 08:30"
+    },
+    {
+     "t": "Routine",
+     "d": "The behaviour · write the day plan"
+    },
+    {
+     "t": "Reward",
+     "d": "The benefit you feel · sense of control and progress"
+    }
+   ],
+   "loop": true,
+   "note": "Formula: After [existing habit], I will [new habit] in [place].",
+   "slide": 58
+  },
+  {
+   "kind": "grid",
+   "title": "Four kinds of energy",
+   "sub": "Slide 61: manage energy, not only hours",
+   "items": [
+    {
+     "t": "Physical",
+     "d": "Sleep, movement, water, regular meals, breaks"
+    },
+    {
+     "t": "Mental",
+     "d": "Focus on one task, remove distractions, learn something new"
+    },
+    {
+     "t": "Emotional",
+     "d": "Appreciation, positive relationships, time for things you enjoy"
+    },
+    {
+     "t": "Purpose",
+     "d": "Connect work to your values and vision"
+    }
+   ],
+   "slide": 61
+  },
+  {
+   "kind": "compare",
+   "title": "Passive, aggressive, assertive",
+   "sub": "Slide 73",
+   "cols": [
+    {
+     "t": "Passive",
+     "tone": "muted",
+     "items": [
+      "Avoids saying what you need",
+      "Result: resentment, needs unmet"
+     ]
+    },
+    {
+     "t": "Aggressive",
+     "tone": "bad",
+     "items": [
+      "Wins at the other person's expense",
+      "Result: fear, damaged relationships"
+     ]
+    },
+    {
+     "t": "Assertive",
+     "tone": "good",
+     "items": [
+      "Clear, respectful, honest about needs and limits",
+      "Result: trust and better outcomes"
+     ]
+    }
+   ],
+   "slide": 73
+  },
+  {
+   "kind": "flow",
+   "title": "SBI feedback",
+   "sub": "Slides 74 to 76",
+   "steps": [
+    {
+     "t": "Situation",
+     "d": "In yesterday's client meeting..."
+    },
+    {
+     "t": "Behaviour",
+     "d": "...you interrupted the client twice..."
+    },
+    {
+     "t": "Impact",
+     "d": "...and the client stopped sharing ideas."
+    }
+   ],
+   "note": "Feedback is information, not judgment.",
+   "slide": 75
+  },
+  {
+   "kind": "grid",
+   "title": "Spot the stress signals",
+   "sub": "Slide 89",
+   "items": [
+    {
+     "t": "Body",
+     "d": "Headaches, tiredness, poor sleep, tension"
+    },
+    {
+     "t": "Thoughts",
+     "d": "Racing thoughts, difficulty concentrating, negativity"
+    },
+    {
+     "t": "Feelings",
+     "d": "Irritability, anxiety, feeling overwhelmed"
+    },
+    {
+     "t": "Behaviour",
+     "d": "Procrastination, withdrawing, longer hours with less result"
+    }
+   ],
+   "slide": 89
+  },
+  {
+   "kind": "compare",
+   "title": "Reframing setbacks",
+   "sub": "Slide 92: you can choose your response",
+   "cols": [
+    {
+     "t": "Unhelpful thought",
+     "tone": "bad",
+     "items": [
+      "I failed, I am useless",
+      "This is a disaster",
+      "I must be perfect"
+     ]
+    },
+    {
+     "t": "Reframe",
+     "tone": "good",
+     "items": [
+      "This did not work. What can I learn and change?",
+      "This is difficult. What is the next small step?",
+      "I will do my best and improve with feedback"
+     ]
+    }
+   ],
+   "slide": 92
+  },
+  {
+   "kind": "stats",
+   "title": "The 70-20-10 idea",
+   "sub": "Slide 93: continuous learning",
+   "items": [
+    {
+     "n": "70",
+     "l": "most learning comes from doing"
+    },
+    {
+     "n": "20",
+     "l": "some comes from others"
+    },
+    {
+     "n": "10",
+     "l": "a little comes from courses"
+    }
+   ],
+   "note": "20 minutes a day beats a long session once a month.",
+   "slide": 93
+  },
+  {
+   "kind": "flow",
+   "title": "30-60-90 day commitments",
+   "sub": "Slide 104",
+   "steps": [
+    {
+     "t": "30 days",
+     "d": "Weekly planning habit in place; first goal milestone completed"
+    },
+    {
+     "t": "60 days",
+     "d": "Second habit established; one feedback conversation held"
+    },
+    {
+     "t": "90 days",
+     "d": "Goals reviewed with manager or mentor; next 90-day plan written"
+    }
+   ],
+   "slide": 104
+  }
  ]
 }

@@ -5669,5 +5669,711 @@
    "answer": "Not a success. Outputs are not outcomes.",
    "why": "Go-live is not success; benefit is success. Benefits are measured 6 to 12 months after go-live, against a baseline taken before the change."
   }
+ ],
+ "infographics": [
+  {
+   "kind": "stats",
+   "title": "Why banks care about project management",
+   "sub": "Slide 10",
+   "items": [
+    {
+     "n": "~70%",
+     "l": "of change initiatives fail to fully deliver their intended benefits"
+    },
+    {
+     "n": "1 in 6",
+     "l": "large IT projects overruns cost by more than 100%"
+    },
+    {
+     "n": "≈ 2×",
+     "l": "delivery success rate with mature PM practice"
+    },
+    {
+     "n": "40–80",
+     "l": "concurrent change initiatives in a mid-sized bank"
+    },
+    {
+     "n": "8–12%",
+     "l": "of operating cost is technology and change spend"
+    }
+   ],
+   "slide": 10
+  },
+  {
+   "kind": "compare",
+   "title": "Project vs operations",
+   "sub": "Slide 9",
+   "cols": [
+    {
+     "t": "Project",
+     "items": [
+      "Defined start and a defined end",
+      "Produces a unique output",
+      "Funded from a capital or change budget",
+      "Team pulled together temporarily",
+      "Measured against scope, time, cost and benefit"
+     ]
+    },
+    {
+     "t": "Operations",
+     "tone": "warn",
+     "items": [
+      "Ongoing and repetitive, no planned end date",
+      "Same output again and again",
+      "Funded from the operating budget",
+      "Permanent team in a fixed structure",
+      "Measured against service levels and efficiency"
+     ]
+    }
+   ],
+   "slide": 9
+  },
+  {
+   "kind": "grid",
+   "title": "The triple constraint, and two more",
+   "sub": "Slide 11: you cannot fix all three",
+   "items": [
+    {
+     "t": "Scope",
+     "d": "Pull one lever, another moves"
+    },
+    {
+     "t": "Time",
+     "d": "For a regulatory deadline, time is fixed and scope must flex"
+    },
+    {
+     "t": "Cost",
+     "d": "For a fixed-price vendor build, cost is fixed"
+    },
+    {
+     "t": "Quality",
+     "d": "Sits in the middle: it is what you sacrifice first"
+    },
+    {
+     "t": "Risk and resources",
+     "d": "The fourth and fifth: risk appetite and resource availability"
+    }
+   ],
+   "note": "Name the fixed constraint early, out loud, in the charter.",
+   "slide": 11
+  },
+  {
+   "kind": "flow",
+   "title": "Five process groups, five exit deliverables",
+   "sub": "Slide 12",
+   "steps": [
+    {
+     "t": "Initiating",
+     "d": "Is this worth doing? → Approved charter"
+    },
+    {
+     "t": "Planning",
+     "d": "How will we do it? → Baselined plan"
+    },
+    {
+     "t": "Executing",
+     "d": "Do the work → Deliverables built"
+    },
+    {
+     "t": "Monitoring & Controlling",
+     "d": "Are we on track? → Status + change log"
+    },
+    {
+     "t": "Closing",
+     "d": "Hand over and learn → Sign-off + lessons"
+    }
+   ],
+   "note": "Monitoring and Controlling is not a phase: it runs across all the others.",
+   "slide": 12
+  },
+  {
+   "kind": "matrix",
+   "title": "Waterfall, Agile or Hybrid",
+   "sub": "Slide 13: choose by risk, not by fashion",
+   "header": [
+    "Approach",
+    "How it works",
+    "Best for",
+    "Watch out"
+   ],
+   "rows": [
+    [
+     "Waterfall (predictive)",
+     "Sequential phases, scope fixed up front, formal change control",
+     "Core banking migration, regulatory reporting builds, branch construction",
+     "Late discovery of a wrong assumption is very expensive"
+    ],
+    [
+     "Agile (adaptive)",
+     "Short iterations, working output every 2–4 weeks",
+     "Mobile and internet banking features, customer journey redesign",
+     "Without discipline: no plan and no budget control"
+    ],
+    [
+     "Hybrid",
+     "Plan-driven governance at programme level, iterative delivery inside workstreams",
+     "Most real bank programmes",
+     "Be explicit about which decisions are locked"
+    ]
+   ],
+   "slide": 13
+  },
+  {
+   "kind": "grid",
+   "title": "Who does what in project governance",
+   "sub": "Slide 15",
+   "items": [
+    {
+     "t": "Steering Committee",
+     "d": "Approves funding, resolves escalations, decides at stage gates. Meets monthly"
+    },
+    {
+     "t": "Sponsor",
+     "d": "One accountable executive who owns the business case and the benefits"
+    },
+    {
+     "t": "Project Manager",
+     "d": "Plans, coordinates, reports, manages risk and change"
+    },
+    {
+     "t": "Business Analyst",
+     "d": "Elicits and documents requirements, supports UAT"
+    },
+    {
+     "t": "Product / Process Owner",
+     "d": "The business voice. Signs off requirements, owns the process after go-live"
+    },
+    {
+     "t": "Technical Lead & Team",
+     "d": "Builds, configures and tests"
+    },
+    {
+     "t": "Risk & Compliance",
+     "d": "Reviews regulatory, operational and infosec implications"
+    },
+    {
+     "t": "PMO",
+     "d": "Sets standards, keeps the portfolio view, challenges your numbers"
+    }
+   ],
+   "note": "Golden rule: accountability sits with one named person per role.",
+   "slide": 15
+  },
+  {
+   "kind": "grid",
+   "title": "The one-page project charter",
+   "sub": "Slide 21: one page that authorizes everything",
+   "items": [
+    {
+     "t": "Project name & sponsor",
+     "d": "Who is accountable, in one name"
+    },
+    {
+     "t": "Business need",
+     "d": "Two sentences, linked to the business case"
+    },
+    {
+     "t": "Objectives (SMART)",
+     "d": "Specific, measurable, achievable, relevant, time-bound"
+    },
+    {
+     "t": "Scope — in",
+     "d": "What this project will deliver"
+    },
+    {
+     "t": "Scope — out",
+     "d": "What it will not. This line saves you later"
+    },
+    {
+     "t": "Key deliverables",
+     "d": "The tangible outputs"
+    },
+    {
+     "t": "Milestones",
+     "d": "Five to eight dated checkpoints, no more"
+    },
+    {
+     "t": "Budget",
+     "d": "Approved amount and funding source"
+    },
+    {
+     "t": "Team & governance",
+     "d": "PM, core team, steering committee, cadence"
+    },
+    {
+     "t": "Assumptions & constraints",
+     "d": "What you take on trust; what boxes you in"
+    },
+    {
+     "t": "High-level risks",
+     "d": "The three that could kill it"
+    }
+   ],
+   "slide": 21
+  },
+  {
+   "kind": "quad",
+   "title": "Stakeholder map: power vs interest",
+   "sub": "Slide 23: map before you plan",
+   "x": "Interest",
+   "y": "Power",
+   "cells": [
+    {
+     "t": "Keep satisfied",
+     "d": "Risk & Compliance, Internal Audit, CFO",
+     "tone": "warn"
+    },
+    {
+     "t": "Manage closely",
+     "d": "Sponsor, Steering Committee, Head of Ops",
+     "tone": "bad"
+    },
+    {
+     "t": "Monitor",
+     "d": "Other departments, future users",
+     "tone": "muted"
+    },
+    {
+     "t": "Keep informed",
+     "d": "Branch staff, contact centre, pilot customers",
+     "tone": "good"
+    }
+   ],
+   "note": "A stakeholder discovered in month four is a change request. Re-map at each stage gate.",
+   "slide": 23
+  },
+  {
+   "kind": "grid",
+   "title": "Four ways to estimate",
+   "sub": "Slide 29: estimates are ranges, not promises",
+   "items": [
+    {
+     "t": "Analogous",
+     "d": "Compare to a similar past project. Fast, cheap, low accuracy"
+    },
+    {
+     "t": "Parametric",
+     "d": "A rate per unit, e.g. N180,000 per branch × 25 branches"
+    },
+    {
+     "t": "Bottom-up",
+     "d": "Estimate every WBS work package and sum. Slowest, most accurate"
+    },
+    {
+     "t": "Three-point (PERT)",
+     "d": "(Optimistic + 4×Most likely + Pessimistic) ÷ 6"
+    }
+   ],
+   "note": "Early estimates can be off by ±50%. Contingency is typically 10–15%.",
+   "slide": 29
+  },
+  {
+   "kind": "stats",
+   "title": "The RACI matrix",
+   "sub": "Slide 31: one A per row, always",
+   "items": [
+    {
+     "n": "R",
+     "l": "Responsible: does the work"
+    },
+    {
+     "n": "A",
+     "l": "Accountable: owns the outcome, only one per row"
+    },
+    {
+     "n": "C",
+     "l": "Consulted: two-way input before the decision"
+    },
+    {
+     "n": "I",
+     "l": "Informed: told after the decision"
+    }
+   ],
+   "slide": 31
+  },
+  {
+   "kind": "grid",
+   "title": "Four risk responses",
+   "sub": "Slide 32: identify, assess, respond, monitor",
+   "items": [
+    {
+     "t": "Avoid",
+     "d": "Change the plan so the risk cannot occur"
+    },
+    {
+     "t": "Transfer",
+     "d": "Move the impact: penalty clauses, insurance, fixed-price contracts"
+    },
+    {
+     "t": "Mitigate",
+     "d": "Reduce probability or impact, e.g. run the security review earlier"
+    },
+    {
+     "t": "Accept",
+     "d": "Live with it, with a contingency reserve and a named trigger"
+    }
+   ],
+   "slide": 32
+  },
+  {
+   "kind": "matrix",
+   "title": "The communication plan",
+   "sub": "Slide 33: the plan nobody writes and everybody needs",
+   "header": [
+    "Audience",
+    "Frequency",
+    "Channel",
+    "Content"
+   ],
+   "rows": [
+    [
+     "Steering Committee",
+     "Monthly",
+     "One-page status report + 20-min meeting",
+     "Decisions, escalations, budget"
+    ],
+    [
+     "Sponsor",
+     "Weekly",
+     "15-minute call or walk-in",
+     "Risks, blockers, anything about to go red"
+    ],
+    [
+     "Project team",
+     "Daily / weekly",
+     "Stand-up 15 min; weekly working session",
+     "Progress, impediments, next actions"
+    ],
+    [
+     "Risk & Compliance",
+     "At each gate",
+     "Formal review pack",
+     "Regulatory and control implications"
+    ],
+    [
+     "Branch & operations staff",
+     "Fortnightly",
+     "Email brief, intranet post, team huddle",
+     "What is changing and when"
+    ],
+    [
+     "Whole bank",
+     "At milestones",
+     "Town hall, internal newsletter",
+     "Why this matters, what to expect"
+    ]
+   ],
+   "slide": 33
+  },
+  {
+   "kind": "compare",
+   "title": "RAG status, used honestly",
+   "sub": "Slide 37",
+   "cols": [
+    {
+     "t": "Green",
+     "tone": "good",
+     "items": [
+      "On track",
+      "Will deliver to scope, time and cost with no help needed"
+     ]
+    },
+    {
+     "t": "Amber",
+     "tone": "warn",
+     "items": [
+      "At risk",
+      "A specific issue and a specific recovery plan. Name both"
+     ]
+    },
+    {
+     "t": "Red",
+     "tone": "bad",
+     "items": [
+      "Off track",
+      "Cannot recover without a sponsor or steering committee decision"
+     ]
+    }
+   ],
+   "note": "The watermelon project: green on the outside, red on the inside.",
+   "slide": 37
+  },
+  {
+   "kind": "stats",
+   "title": "Earned value: the worked example",
+   "sub": "Slide 37: budget N100m, month 5",
+   "items": [
+    {
+     "n": "N50m",
+     "l": "Planned Value (PV): planned 50% done"
+    },
+    {
+     "n": "N40m",
+     "l": "Earned Value (EV): actually 40% done"
+    },
+    {
+     "n": "N55m",
+     "l": "Actual Cost (AC): spent so far"
+    },
+    {
+     "n": "0.80",
+     "l": "SPI = EV ÷ PV: 20% behind schedule"
+    },
+    {
+     "n": "0.73",
+     "l": "CPI = EV ÷ AC: N1.37 spent per N1 of value"
+    }
+   ],
+   "note": "Below 1.0 = behind schedule (SPI) or over budget (CPI).",
+   "slide": 37
+  },
+  {
+   "kind": "flow",
+   "title": "Change control",
+   "sub": "Slide 38: scope creep is caused by unmanaged change",
+   "steps": [
+    {
+     "t": "Request raised",
+     "d": "Number, date and requester"
+    },
+    {
+     "t": "Impact assessed",
+     "d": "Cost, time, risk, what must be dropped"
+    },
+    {
+     "t": "Decision made",
+     "d": "PM within tolerance; sponsor or SteerCo beyond"
+    },
+    {
+     "t": "Baseline updated",
+     "d": "Plan, budget and schedule all updated"
+    },
+    {
+     "t": "Everyone informed",
+     "d": ""
+    }
+   ],
+   "slide": 38
+  },
+  {
+   "kind": "compare",
+   "title": "Risk, issue or dependency?",
+   "sub": "Slide 39: a risk that happened is an issue",
+   "cols": [
+    {
+     "t": "Risk",
+     "items": [
+      "Might happen",
+      "Lives in the risk register",
+      "Reviewed weekly",
+      "“The vendor may not deliver the API on time.”"
+     ]
+    },
+    {
+     "t": "Issue",
+     "tone": "bad",
+     "items": [
+      "Has happened",
+      "Lives in the issue log",
+      "Reviewed daily if critical",
+      "“The vendor missed the API deadline by three weeks.”"
+     ]
+    },
+    {
+     "t": "Dependency",
+     "tone": "warn",
+     "items": [
+      "Outside your control, but you need it",
+      "Lives in the dependency log",
+      "Named external owner",
+      "“We need the core upgrade team's test environment in March.”"
+     ]
+    }
+   ],
+   "slide": 39
+  },
+  {
+   "kind": "grid",
+   "title": "When to escalate: the four triggers",
+   "sub": "Slide 39",
+   "items": [
+    {
+     "t": "Beyond your authority",
+     "d": "Needs a budget, a policy exception or a decision you cannot make"
+    },
+    {
+     "t": "Beyond your tolerance",
+     "d": "Will breach the agreed time, cost or scope tolerance"
+    },
+    {
+     "t": "Stuck after two attempts",
+     "d": "You tried twice at your level and failed"
+    },
+    {
+     "t": "Material risk emerging",
+     "d": "Regulatory, reputational, security or customer impact is credible"
+    }
+   ],
+   "slide": 39
+  },
+  {
+   "kind": "grid",
+   "title": "Closing properly: six steps",
+   "sub": "Slide 43: a project is not finished when the work stops",
+   "items": [
+    {
+     "t": "Confirm deliverables",
+     "d": "Formally accepted by the named owner in writing"
+    },
+    {
+     "t": "Hand over to operations",
+     "d": "Support model, runbooks, service levels, trained team"
+    },
+    {
+     "t": "Close contracts",
+     "d": "Vendor obligations met, final invoices settled"
+    },
+    {
+     "t": "Release the team",
+     "d": "People returned, feedback given, contributions recognised"
+    },
+    {
+     "t": "Close the finances",
+     "d": "Final cost vs budget, remaining budget returned"
+    },
+    {
+     "t": "Archive and learn",
+     "d": "Documents stored, lessons shared with the PMO"
+    }
+   ],
+   "slide": 43
+  },
+  {
+   "kind": "flow",
+   "title": "Benefits realisation timeline",
+   "sub": "Slide 44: go-live is not success. Benefit is success.",
+   "steps": [
+    {
+     "t": "Business case",
+     "d": "Benefits defined, owner named"
+    },
+    {
+     "t": "Go-live",
+     "d": "Capability delivered"
+    },
+    {
+     "t": "+3 months",
+     "d": "Post-implementation review"
+    },
+    {
+     "t": "+6 to 12 months",
+     "d": "Benefits measured against baseline"
+    },
+    {
+     "t": "Ongoing",
+     "d": "Owned by the business, not the PM"
+    }
+   ],
+   "slide": 44
+  },
+  {
+   "kind": "compare",
+   "title": "Case Study C: Project Reach",
+   "sub": "Slide 46: was it a success?",
+   "cols": [
+    {
+     "t": "What was promised",
+     "items": [
+      "500 agent locations in twelve months",
+      "180,000 new low-value accounts",
+      "22% less branch counter traffic",
+      "N2.1bn more deposits by month 18"
+     ]
+    },
+    {
+     "t": "What was delivered",
+     "tone": "good",
+     "items": [
+      "512 agents live",
+      "Two weeks early",
+      "4% under budget",
+      "PM promoted"
+     ]
+    },
+    {
+     "t": "What the numbers show now",
+     "tone": "bad",
+     "items": [
+      "41% of agents: fewer than ten transactions",
+      "63,000 new accounts",
+      "Branch traffic unchanged",
+      "Agent attrition 28%"
+     ]
+    }
+   ],
+   "note": "Nobody measured the baseline for counter traffic before launch.",
+   "slide": 46
+  },
+  {
+   "kind": "compare",
+   "title": "Why projects fail, and what good ones do",
+   "sub": "Slide 30",
+   "cols": [
+    {
+     "t": "Usual causes of failure",
+     "tone": "bad",
+     "items": [
+      "Unclear or shifting objectives",
+      "No engaged sponsor",
+      "Unrealistic timeline set before estimating",
+      "Stakeholders discovered late",
+      "Risks logged but never managed",
+      "Status reported optimistically",
+      "Change accepted without impact assessment",
+      "Benefits never measured"
+     ]
+    },
+    {
+     "t": "What the good ones do",
+     "tone": "good",
+     "items": [
+      "One named, visible, engaged sponsor",
+      "Written scope with an out-of-scope list",
+      "Estimates built bottom-up and openly ranged",
+      "Stakeholders mapped and re-mapped at each gate",
+      "Risks reviewed weekly and actually closed",
+      "Honest status, escalated early",
+      "Change controlled and re-baselined",
+      "Benefits owned by the business and measured"
+     ]
+    }
+   ],
+   "slide": 30
+  },
+  {
+   "kind": "grid",
+   "title": "Where to take this next",
+   "sub": "Slide 52",
+   "items": [
+    {
+     "t": "CAPM",
+     "d": "PMI. For little or no project experience. The right first certification"
+    },
+    {
+     "t": "PMP",
+     "d": "PMI. The global standard; needs documented experience. Target in two to three years"
+    },
+    {
+     "t": "PRINCE2 Foundation",
+     "d": "Process- and governance-heavy; strong fit for regulated environments"
+    },
+    {
+     "t": "Scrum & Agile",
+     "d": "Professional Scrum Master or Certified ScrumMaster"
+    }
+   ],
+   "note": "Nothing on this list matters as much as one real project.",
+   "slide": 52
+  }
  ]
 }

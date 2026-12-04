@@ -5074,5 +5074,321 @@
    "answer": "Myth.",
    "why": "Myth vs fact slide."
   }
+ ],
+ "infographics": [
+  {
+   "kind": "flow",
+   "title": "How banking technology evolved",
+   "sub": "Slide 4",
+   "steps": [
+    {
+     "t": "Paper ledgers",
+     "d": "Manual, slow and error-prone"
+    },
+    {
+     "t": "Mainframes",
+     "d": "1960s–70s batch processing; balances updated overnight"
+    },
+    {
+     "t": "ATMs",
+     "d": "1980s: cash 24/7, real-time validation"
+    },
+    {
+     "t": "APIs and cloud",
+     "d": "Open banking, composable, cloud-native systems"
+    }
+   ],
+   "slide": 4
+  },
+  {
+   "kind": "grid",
+   "title": "Four pressures driving bank technology",
+   "sub": "Slide 6",
+   "items": [
+    {
+     "t": "Customer expectations",
+     "d": "Speed, personalization and convenience"
+    },
+    {
+     "t": "Competition",
+     "d": "Fintechs and Big Tech offer payments and lending"
+    },
+    {
+     "t": "Regulation",
+     "d": "PSD2, GDPR and Basel demand automation and security"
+    },
+    {
+     "t": "Cost pressure",
+     "d": "Automation, AI and analytics for efficiency"
+    }
+   ],
+   "slide": 6
+  },
+  {
+   "kind": "flow",
+   "title": "How it all fits together",
+   "sub": "Slides 7 and 40: Ife's N5,000 transfer",
+   "steps": [
+    {
+     "t": "Channel",
+     "d": "Customer starts in the app"
+    },
+    {
+     "t": "Middleware",
+     "d": "Request routed securely"
+    },
+    {
+     "t": "Core",
+     "d": "Accounts debited and credited"
+    },
+    {
+     "t": "Switch",
+     "d": "Other bank is reached"
+    },
+    {
+     "t": "Reports",
+     "d": "Data and alerts update"
+    }
+   ],
+   "slide": 40
+  },
+  {
+   "kind": "compare",
+   "title": "Legacy vs modern core",
+   "sub": "Slide 11",
+   "cols": [
+    {
+     "t": "Legacy core",
+     "tone": "warn",
+     "items": [
+      "Designed for stability, not agility",
+      "Mainframes and COBOL",
+      "Monolithic: one tightly coupled block",
+      "Consumes 70% of IT budgets just to maintain"
+     ]
+    },
+    {
+     "t": "Modern core",
+     "tone": "good",
+     "items": [
+      "Designed for speed and innovation",
+      "Microservices, APIs, cloud-native",
+      "Modular: services upgraded separately",
+      "Flexible OPEX; new products in weeks"
+     ]
+    }
+   ],
+   "slide": 11
+  },
+  {
+   "kind": "pyramid",
+   "title": "Core banking architecture in layers",
+   "sub": "Slide 13",
+   "levels": [
+    {
+     "t": "Presentation layer",
+     "d": "Mobile apps, ATMs, web portals, wearables"
+    },
+    {
+     "t": "Middleware layer",
+     "d": "Authentication, integration and orchestration"
+    },
+    {
+     "t": "Backend layer",
+     "d": "Core ledgers, payment engines, risk systems, ERP, APIs, analytics"
+    }
+   ],
+   "keys": [
+    "▲ where the bank meets the customer",
+    "▼ the true heart of banking"
+   ],
+   "slide": 13
+  },
+  {
+   "kind": "flow",
+   "title": "Life of a card transaction through the switch",
+   "sub": "Slide 20",
+   "steps": [
+    {
+     "t": "Initiation",
+     "d": "Card inserted with PIN"
+    },
+    {
+     "t": "Message",
+     "d": "Authorization request (ISO 8583)"
+    },
+    {
+     "t": "Validation",
+     "d": "Format, terminal ID, card number"
+    },
+    {
+     "t": "Routing",
+     "d": "Switch reads the BIN, finds the issuer"
+    },
+    {
+     "t": "Authorization",
+     "d": "Issuer approves (00) or declines (51, 55)"
+    },
+    {
+     "t": "Return & fulfilment",
+     "d": "ATM dispenses cash"
+    },
+    {
+     "t": "Logging",
+     "d": "Every leg logged (STAN)"
+    },
+    {
+     "t": "Settlement",
+     "d": "Usually at end of day"
+    }
+   ],
+   "slide": 20
+  },
+  {
+   "kind": "stats",
+   "title": "Switch response codes",
+   "sub": "Slide 20",
+   "items": [
+    {
+     "n": "00",
+     "l": "Approved"
+    },
+    {
+     "n": "51",
+     "l": "Insufficient funds"
+    },
+    {
+     "n": "55",
+     "l": "Incorrect PIN"
+    }
+   ],
+   "slide": 20
+  },
+  {
+   "kind": "flow",
+   "title": "Loading the data warehouse",
+   "sub": "Slide 24",
+   "steps": [
+    {
+     "t": "End of day",
+     "d": "Core posts interest, rolls the date, balances the GL"
+    },
+    {
+     "t": "Extraction",
+     "d": "Full, incremental, or change data capture"
+    },
+    {
+     "t": "Staging",
+     "d": "Safe copy, audit trail, isolation"
+    },
+    {
+     "t": "Transformation",
+     "d": "Standardize, cleanse, deduplicate, apply rules"
+    },
+    {
+     "t": "Loading",
+     "d": "Fact tables and dimension tables"
+    }
+   ],
+   "slide": 24
+  },
+  {
+   "kind": "grid",
+   "title": "Sixteen concepts, sixteen analogies",
+   "sub": "Slides 9 to 38",
+   "items": [
+    {
+     "t": "Core Banking System",
+     "d": "Engine room of a ship"
+    },
+    {
+     "t": "Digital Channels",
+     "d": "Shop windows and doors of the bank"
+    },
+    {
+     "t": "Payment Switch",
+     "d": "Sorting centre routing letters"
+    },
+    {
+     "t": "ATM and POS",
+     "d": "Cash machines and shop tills"
+    },
+    {
+     "t": "Data Warehouse",
+     "d": "Archive room organised for research"
+    },
+    {
+     "t": "CRM",
+     "d": "A shopkeeper's notebook about each customer"
+    },
+    {
+     "t": "Middleware",
+     "d": "Interpreters at a conference"
+    },
+    {
+     "t": "Cloud Computing",
+     "d": "Renting a flat instead of buying"
+    },
+    {
+     "t": "Cybersecurity",
+     "d": "Locks, alarms and guards"
+    },
+    {
+     "t": "Fraud Management",
+     "d": "A security camera"
+    },
+    {
+     "t": "RegTech",
+     "d": "A tax return that fills itself in"
+    },
+    {
+     "t": "Legacy Systems",
+     "d": "An old, sturdy bridge"
+    },
+    {
+     "t": "Microservices",
+     "d": "A food court of small stalls"
+    },
+    {
+     "t": "Disaster Recovery",
+     "d": "A spare generator"
+    },
+    {
+     "t": "Fintech",
+     "d": "Nimble start-ups on the bank's street"
+    },
+    {
+     "t": "Core Modernisation",
+     "d": "Renovating a house room by room"
+    }
+   ],
+   "slide": 9
+  },
+  {
+   "kind": "compare",
+   "title": "Myth vs fact",
+   "sub": "Slide 41",
+   "cols": [
+    {
+     "t": "Myth",
+     "tone": "bad",
+     "items": [
+      "The app is the bank",
+      "Legacy means useless",
+      "Cloud is less secure"
+     ]
+    },
+    {
+     "t": "Fact",
+     "tone": "good",
+     "items": [
+      "The app is only the front door; the core and many systems do the work",
+      "Legacy cores are reliable, so banks wrap them with APIs first",
+      "Well-governed cloud can exceed on-site security"
+     ]
+    }
+   ],
+   "slide": 41
+  }
  ]
 }
