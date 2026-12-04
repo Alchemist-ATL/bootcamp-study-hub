@@ -520,7 +520,7 @@
   }
 
   /* ---------------- Course ---------------- */
-  var TABS = [['overview', 'Overview'], ['keypoints', 'Key points'], ['notes', 'Summary'], ['slides', 'Lecture slides'], ['glossary', 'Glossary'], ['flashcards', 'Flashcards'], ['match', 'Match game'], ['quiz', 'Quiz'], ['mistakes', 'Mistakes'], ['examples', 'Worked examples'], ['cheatsheet', 'Cheat sheet']];
+  var TABS = [['overview', 'Overview'], ['keypoints', 'Key points'], ['notes', 'Summary'], ['visual', 'Infographics'], ['slides', 'Lecture slides'], ['glossary', 'Glossary'], ['flashcards', 'Flashcards'], ['match', 'Match game'], ['quiz', 'Quiz'], ['mistakes', 'Mistakes'], ['examples', 'Worked examples'], ['cheatsheet', 'Cheat sheet']];
   function course(c, tab, q) {
     GL = c._gl || (c._gl = buildGloss(c)); GU = {};
     document.documentElement.setAttribute('style', tint(c.color));
@@ -528,12 +528,39 @@
     view('<div class="crumbs"><a href="#/">← Dashboard</a> · Day ' + esc(c.day) + '</div>' +
       '<div class="course-head"><div class="mastery"><div class="ring" style="--p:' + s.mastery + '"><span>' + s.mastery + '%</span></div><small>mastery</small></div>' +
       '<div><h1 class="display" style="margin:0 0 4px">' + esc(c.title) + '</h1><p style="margin:0">' + esc(c.subtitle) + ' · ' + esc(c.facilitator) + '</p></div>' + art(c) + '</div>' +
-      '<nav class="tabs" aria-label="Course">' + TABS.map(function (t) {
+      '<nav class="tabs" aria-label="Course">' + TABS.filter(function (t) { return t[0] !== 'visual' || (c.infographics && c.infographics.length); }).map(function (t) {
         return '<a href="#/course/' + c.id + '/' + t[0] + '" class="' + (t[0] === tab ? 'active' : '') + '">' + t[1] + (t[0] === 'mistakes' && s.mistakes ? '<span class="count">' + s.mistakes + '</span>' : '') + (t[0] === 'quiz' && S.session[c.id] ? '<span class="count">•</span>' : '') + '</a>';
       }).join('') + '</nav><div id="tab"></div>');
     var a = $('.tabs a.active'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
     var el = $('#tab');
-    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, slides: slides, glossary: glossary, match: match }[tab] || overview)(c, el, q, s);
+    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, visual: infographics, slides: slides, glossary: glossary, match: match }[tab] || overview)(c, el, q, s);
+  }
+
+  /* ---------------- Infographics ---------------- */
+  function infographics(c, el) {
+    var G = c.infographics || [];
+    if (!G.length) { el.innerHTML = '<div class="empty">' + mascot('sad', 'sm') + '<p class="h2">No infographics for this course yet</p></div>'; return; }
+    function two(n) { return n < 10 ? '0' + n : '' + n; }
+    function tone(t) { return t ? ' tone-' + t : ''; }
+    function body(g) {
+      if (g.kind === 'stats') return '<div class="ig-stats">' + g.items.map(function (x, i) { return '<div class="ig-stat" style="--i:' + i + '"><b>' + esc(x.n) + '</b><span>' + esc(x.l) + '</span></div>'; }).join('') + '</div>';
+      if (g.kind === 'flow') return '<ol class="ig-flow">' + g.steps.map(function (x, i) { return '<li style="--i:' + i + '"><span class="ig-n">' + (i + 1) + '</span><b>' + esc(x.t) + '</b>' + (x.d ? '<small>' + esc(x.d) + '</small>' : '') + '</li>'; }).join('') + '</ol>' + (g.loop ? '<div class="ig-loop">↺ then round again</div>' : '');
+      if (g.kind === 'grid') return '<div class="ig-grid">' + g.items.map(function (x, i) { return '<div class="ig-tile" style="--i:' + i + '"><span class="ig-n">' + two(i + 1) + '</span><b>' + esc(x.t) + '</b><small>' + esc(x.d) + '</small></div>'; }).join('') + '</div>';
+      if (g.kind === 'compare') return '<div class="ig-compare">' + g.cols.map(function (col) { return '<div class="ig-col' + tone(col.tone) + '"><h4>' + esc(col.t) + '</h4><ul>' + col.items.map(function (it) { return '<li>' + esc(it) + '</li>'; }).join('') + '</ul></div>'; }).join('') + '</div>';
+      if (g.kind === 'lanes') return '<div class="ig-lanes">' + g.lanes.map(function (x, i) { return '<div class="ig-lane lane-' + i + '"><div class="ig-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div><b>' + esc(x.t) + '</b><p>' + esc(x.d) + '</p><small>Watch out: ' + esc(x.con) + '</small></div></div>'; }).join('') + '</div>';
+      if (g.kind === 'matrix') return '<div class="ig-matrix"><table><thead><tr>' + g.header.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>' + g.rows.map(function (r) { return '<tr>' + r.map(function (x, j) { return j ? '<td>' + esc(x) + '</td>' : '<th scope="row">' + esc(x) + '</th>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+      if (g.kind === 'pyramid') return '<div class="ig-pyr">' + g.levels.map(function (x, i) { return '<div class="ig-pl" style="--w:' + (46 + i * 18) + '%;--i:' + i + '"><b>' + esc(x.t) + '</b><small>' + esc(x.d) + '</small></div>'; }).join('') + '<div class="ig-pyr-key"><span>▲ fewer, slower tests</span><span>▼ many, fast tests</span></div></div>';
+      if (g.kind === 'scale') return '<div class="ig-scale"><div class="ig-zones">' + g.zones.map(function (z) { return '<div class="ig-zone' + tone(z.tone) + '"><b>' + esc(z.t) + '</b><small>' + esc(z.r) + '</small></div>'; }).join('') + '</div><div class="ig-marks"><span class="lbl">Boundary tests</span>' + g.marks.map(function (m) { return '<span class="m">' + esc(m) + '</span>'; }).join('') + '</div></div>';
+      if (g.kind === 'quad') return '<div class="ig-quad"><div class="ig-qgrid">' + g.cells.map(function (x) { return '<div class="ig-q' + tone(x.tone) + '"><b>' + esc(x.t) + '</b><small>' + esc(x.d) + '</small></div>'; }).join('') + '</div><div class="ig-axes"><span>' + esc(g.y) + ': top row high, bottom row low</span><span>' + esc(g.x) + ': left low, right high</span></div></div>';
+      return '';
+    }
+    el.innerHTML = '<div class="ig-intro"><b>' + G.length + ' infographics</b><span>One-glance pictures of the whole course, built only from the slides. Each one links to its slide.</span></div>' +
+      '<div class="chips toc">' + G.map(function (g, i) { return '<a class="chip" href="#" data-jump="ig-' + i + '">' + two(i + 1) + ' · ' + esc(g.title) + '</a>'; }).join('') + '</div>' +
+      G.map(function (g, i) {
+        return '<section class="ig kind-' + g.kind + '" id="ig-' + i + '"><header><span class="ig-k">' + two(i + 1) + '</span><div class="ig-h"><h3>' + esc(g.title) + '</h3>' + (g.sub ? '<p>' + esc(g.sub) + '</p>' : '') + '</div>' +
+          (g.slide ? '<a class="btn btn-sm" href="#/course/' + c.id + '/slides?s=' + g.slide + '">Slide ' + g.slide + '</a>' : '') + '</header>' + body(g) + (g.note ? '<p class="ig-note">' + esc(g.note) + '</p>' : '') + '</section>';
+      }).join('');
+    Array.prototype.forEach.call(el.querySelectorAll('[data-jump]'), function (a) { a.onclick = function (e) { e.preventDefault(); var t = document.getElementById(a.getAttribute('data-jump')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; });
   }
 
   function overview(c, el, q, s) {

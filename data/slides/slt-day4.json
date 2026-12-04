@@ -13,45 +13,57 @@
    "section": "B"
   },
   {
-   "title": "UML and architecture",
+   "title": "Activity 1: name the dev type",
    "from": 22,
-   "to": 26,
+   "to": 23,
+   "section": "B"
+  },
+  {
+   "title": "UML: why, types and diagrams",
+   "from": 24,
+   "to": 31,
    "section": "C"
   },
   {
-   "title": "Version control, environments, versioning",
-   "from": 27,
-   "to": 36,
+   "title": "Activity 2: pick and draw the diagram",
+   "from": 32,
+   "to": 34,
+   "section": "C"
+  },
+  {
+   "title": "Architecture, version control, environments, versioning",
+   "from": 35,
+   "to": 45,
    "section": "C"
   },
   {
    "title": "Testing phase, Agile, models, levels, types",
-   "from": 37,
-   "to": 44,
+   "from": 46,
+   "to": 53,
    "section": "D"
   },
   {
    "title": "Test design, cases, automation, STLC, defects",
-   "from": 45,
-   "to": 51,
+   "from": 54,
+   "to": 60,
    "section": "E"
   },
   {
    "title": "Performance, shift left, metrics, best practices",
-   "from": 52,
-   "to": 55,
-   "section": "F"
-  },
-  {
-   "title": "Practical labs and answer keys",
-   "from": 56,
+   "from": 61,
    "to": 64,
    "section": "F"
   },
   {
-   "title": "Knowledge check, glossary and close",
+   "title": "Practical labs and answer keys",
    "from": 65,
-   "to": 68,
+   "to": 73,
+   "section": "F"
+  },
+  {
+   "title": "Knowledge check, glossary and close",
+   "from": 74,
+   "to": 77,
    "section": "F"
   }
  ],
@@ -73,6 +85,7 @@
    "title": "The Software Development Life Cycle",
    "text": [
     "75% of the Business or IT feels that their projects are doomed at the initial phase",
+    "Report from  standard Organization",
     "New software Application is challenged 47% of the cases successful in only 4% of the cases and fails 49% of the time",
     "Trainer's note: SDLC is a structured framework. Every model reorders or overlaps these phases, but the activities stay the same."
    ]
@@ -395,7 +408,8 @@
     "Difficulty in discovery and installation",
     "High cost of development and maintenance",
     "Limited Reach",
-    "Technologies (Service Workers, Web Apis)"
+    "Technologies (Service Workers, Web Apps, HTTPS)",
+    "PWAs: websites that behave like native mobile or desktop apps. They are built with ordinary web technologies (HTML, CSS, JavaScript) but can be installed, work offline, and send notifications."
    ]
   },
   {
@@ -415,7 +429,7 @@
     "Like development of Wordpress Wordpress is an open source software that powers millions of  website around the world",
     "Programming Language",
     "Version control",
-    "Debugginging & testing",
+    "Debugging & testing",
     "Open Source tools and frameworks",
     "Skills"
    ]
@@ -461,9 +475,9 @@
     "problem",
     "Previously businesses rely on paper and pen",
     "Types of Databases",
-    "Relational Databases: are the most widely use databases they organize datas in two tables which,  are linked by relationship based on common fields, this allows equivalent storage and retrieval of data",
+    "Relational Databases: are the most widely use databases they organize datas in two tables which  are linked by relationship based on common fields, this allows equivalent storage and retrieval of data",
     "Popular relational databases include: MySQL, Oracle,",
-    "MS-SQL, PostgresSQL,SQLite",
+    "MS-SQL, PostgresSQL, SQLite",
     "NoSQL Databases: are non-relational databases are designed to handle unstructured and semi-structured data. They are used for big data application and real time web application. They can be faster and more flexible popular Nosql databases include MongoDB, Cassandra, Redis and DynamoDB",
     "Object Oriented Databases: are designed to work with object oriented programming languages. It stores datas in form of objects. It is easily manipulated and updated. And example is objectivityDB",
     "Graph Databases: are designed to work with data that has a complex relationship such as social networks or recommendation engines e.g Neo4j, OrientDb and ArangoDb",
@@ -474,6 +488,49 @@
   {
    "n": 22,
    "img": "slides/slt-day4/022.jpg",
+   "title": "Activity 1 (30 min): Name the Dev Type",
+   "text": [
+    "Every project type needs different skills and tools. Can you recognise them?",
+    "# · Project · Your pick",
+    "1 · Product page that loads fast and looks great · ",
+    "2 · Weather service other apps call for forecasts · ",
+    "3 · Server logic and data behind a booking system · ",
+    "4 · One codebase running on both iOS and Android · ",
+    "5 · A console game built with Unity · ",
+    "6 · Smart thermostat firmware written in C · ",
+    "7 · Company-wide HR and payroll system · ",
+    "8 · Website that installs and works offline · ",
+    "Your tasks",
+    "Work in pairs",
+    "Match each project to the best type",
+    "Name one language or tool you would use",
+    "Share one answer with the class",
+    "Choose from",
+    "Front-end, API, Back-end, Hybrid mobile, Game, Embedded, Enterprise, Progressive web app",
+    "Trainer's note: Facilitation: pairs, 15 minutes. Link back to the previous slides: front-end, API, back-end, mobile, desktop, cloud, game, embedded, PWA, open source, enterprise and database development. Pairs match each project to one type and name a language or tool. Some projects involve several types, so ask pairs to justify the best fit. Answer key on the next slide."
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/slt-day4/023.jpg",
+   "title": "Answer Key: Activity 1",
+   "text": [
+    "Check each answer, then discuss any project that could fit two types.",
+    "# · Project · Answer · Why",
+    "1 · Product page that loads fast and looks great · Front-end · Visible, usable, fast UI",
+    "2 · Weather service other apps call for forecasts · API · The digital glue between systems",
+    "3 · Server logic and data behind a booking system · Back-end · Server-side logic, database, security",
+    "4 · One codebase running on both iOS and Android · Hybrid mobile · One app, lower cost, less OS-optimized",
+    "5 · A console game built with Unity · Game · Unity or Unreal, designers + programmers",
+    "6 · Smart thermostat firmware written in C · Embedded · Computer inside a device, C or C++",
+    "7 · Company-wide HR and payroll system · Enterprise · Built for business needs such as HR, CRM",
+    "8 · Website that installs and works offline · Progressive web app · Service workers and caching",
+    "Trainer's note: Walk through each row. Common debate: item 3 and item 2 overlap because back-end systems often expose APIs. Accept either with a good reason."
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/slt-day4/024.jpg",
    "title": "Unified Modeling Language",
    "text": [
     "Problem 2: communication and collaboration",
@@ -488,8 +545,8 @@
    ]
   },
   {
-   "n": 23,
-   "img": "slides/slt-day4/023.jpg",
+   "n": 25,
+   "img": "slides/slt-day4/025.jpg",
    "title": "Unified Modeling Language",
    "text": [
     "Model – Final version of the product which is made prior the actual work getting start. Build to better understand existing or future systems",
@@ -498,13 +555,13 @@
    ]
   },
   {
-   "n": 24,
-   "img": "slides/slt-day4/024.jpg",
+   "n": 26,
+   "img": "slides/slt-day4/026.jpg",
    "title": "Types of UML",
    "text": [
     "Structural Diagrams – represent the static aspects of the system and emphasizes the things must be present in the system being modeled",
     "Class diagram – blueprint of the code",
-    "Object diagram – this gives us the snapshot of the details of the system",
+    "Object diagram – this gives us the snapshot of the details of the system(class diagram)",
     "Component diagram – visualizes the implementation view of the system",
     "Composite Structure diagram - To describe the internal part of the system",
     "Deployment Diagram – this explains the deployment",
@@ -513,8 +570,72 @@
    ]
   },
   {
-   "n": 25,
-   "img": "slides/slt-day4/025.jpg",
+   "n": 27,
+   "img": "slides/slt-day4/027.jpg",
+   "title": "Class Diagrams",
+   "text": [
+    "Structural Diagrams – represent the static aspects of the system and emphasizes the things must be present in the system being modeled",
+    "Class diagram – blueprint of the code",
+    "Object diagram – this gives us the snapshot of the details of the system",
+    "Component diagram – visualizes the implementation view of the system",
+    "Composite Structure diagram - To describe the internal part of the system",
+    "Deployment Diagram – this explains the deployment",
+    "Package diagram – used to organize the dependencies between different packages or modules in a system",
+    "profile diagram – used to represent different types of profiles",
+    "Abstract Model  & their relationship"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/slt-day4/028.jpg",
+   "title": "Object Diagram",
+   "text": [
+    "represent concrete instances of classes at a particular moment",
+    "Class diagram – blueprint of the code",
+    "Object diagram – this gives us the snapshot of the details of the system",
+    "Component diagram – visualizes the implementation view of the system",
+    "Composite Structure diagram - To describe the internal part of the system",
+    "Deployment Diagram – this explains the deployment",
+    "Visualization",
+    "Communication",
+    "Testing",
+    "Design",
+    "Documentation"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/slt-day4/029.jpg",
+   "title": "Component Diagram",
+   "text": [
+    "Represent static implementation view of the system, it helps us understand the main component of the system",
+    "Class diagram – blueprint of the code",
+    "Object diagram – this gives us the snapshot of the details of the system",
+    "Component diagram – visualizes the implementation view of the system",
+    "Composite Structure diagram - To describe the internal part of the system",
+    "Deployment Diagram – this explains the deployment",
+    "Interfaces: set of operations or services that the components or system provides to its clients",
+    "Port: point of interaction between the component and its environment"
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/slt-day4/030.jpg",
+   "title": "Composite Structure Diagram",
+   "text": [
+    "To describe the internal part of the system",
+    "Class diagram – blueprint of the code",
+    "Object diagram – this gives us the snapshot of the details of the system",
+    "Component diagram – visualizes the implementation view of the system",
+    "Composite Structure diagram - To describe the internal part of the system",
+    "Deployment Diagram – this explains the deployment",
+    "Interfaces: set of operations or services that the components or system provides to its clients",
+    "Port: point of interaction between the component and its environment"
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/slt-day4/031.jpg",
    "title": "Types of UML",
    "text": [
     "Behavioral Diagrams – shows how the systems works in motion",
@@ -522,7 +643,7 @@
     "Activity diagram – used to describe the behaviour of a system as a sequence of activity",
     "Interaction Diagram– is used to capture the interactive behaviour of a system e.g sequence diagram, communication diagram, timing diagram, intermediate overview diagram",
     "Tools:",
-    "startUML",
+    "starUML",
     "DRAW.IO",
     "Plantuml",
     "Lucidchart",
@@ -530,8 +651,79 @@
    ]
   },
   {
-   "n": 26,
-   "img": "slides/slt-day4/026.jpg",
+   "n": 32,
+   "img": "slides/slt-day4/032.jpg",
+   "title": "Activity 2A (10 min): Pick the Diagram",
+   "text": [
+    "UML is how teams share a design before coding. Choose the diagram that fits each question.",
+    "# · Question · Diagram · Type",
+    "1 · What can a customer do with the ATM? ·  · ",
+    "2 · Steps from placing an order to delivery, with decisions ·  · ",
+    "3 · Messages between browser, server and database during login, in order ·  · ",
+    "4 · The classes in the code and how they relate ·  · ",
+    "5 · Which servers and devices the app runs on ·  · ",
+    "6 · How modules depend on each other ·  · ",
+    "Your tasks",
+    "Work in pairs",
+    "Pick a diagram for each question",
+    "Mark it Structural or Behavioral",
+    "Choose from",
+    "Use case, Activity, Sequence, Class, Deployment, Package",
+    "Hint: Structural = what exists. Behavioral = what happens.",
+    "Trainer's note: Bridge: we have seen the kinds of software teams build; UML is the common language they use to plan and explain it. Pairs pick a diagram for each question and mark it Structural (what exists) or Behavioral (what happens). Answer key follows Activity 2B."
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/slt-day4/033.jpg",
+   "title": "Activity 2B (15 min): Draw It",
+   "text": [
+    "Now apply it: model a small system from a short description.",
+    "Scenario: Online library",
+    "Members search for books",
+    "Members borrow and return books",
+    "Librarians add new books",
+    "Late returns are charged a fine",
+    "Checklist",
+    "Actors sit outside the boundary",
+    "Use cases are short verbs",
+    "Every use case links to an actor",
+    "Your tasks",
+    "Draw a use case diagram: actors, use cases, system boundary",
+    "Draw an activity diagram for Borrow a book, with at least one decision",
+    "Use draw.io, PlantUML or StarUML",
+    "Swap with another pair and review",
+    "Trainer's note: Pairs draw on paper or in draw.io, PlantUML or StarUML (tools from the UML slide). Walk around and check actors sit outside the system boundary and use cases are short verbs. Pairs then swap and review. Model answer on the next slide."
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/slt-day4/034.jpg",
+   "title": "Answer Key: Activity 2",
+   "text": [
+    "Compare your diagrams with the model answer.",
+    "# · Question · Diagram · Type",
+    "1 · What a customer can do · Use case · Behavioral",
+    "2 · Order-to-delivery steps · Activity · Behavioral",
+    "3 · Login messages in order · Sequence · Behavioral",
+    "4 · Classes and relations · Class · Structural",
+    "5 · Servers and devices · Deployment · Structural",
+    "6 · Module dependencies · Package · Structural",
+    "Part B: model answer",
+    "Use case",
+    "Actors: Member, Librarian",
+    "Search book, Borrow book, Return book, Add book",
+    "Charge fine extends Return book",
+    "Activity: Borrow a book",
+    "Select book, then Available?",
+    "Yes: check limit, issue book",
+    "No: offer reservation",
+    "Trainer's note: Part A answers are on the left. For item 6, Component diagram is also acceptable. Part B is a model answer; any reasonable variation that follows the checklist is fine."
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/slt-day4/035.jpg",
    "title": "Software Architecture",
    "text": [
     "This refers to the blueprint for a system, it is the highest-level framework, the skeleton of the software system.",
@@ -549,8 +741,8 @@
    ]
   },
   {
-   "n": 27,
-   "img": "slides/slt-day4/027.jpg",
+   "n": 36,
+   "img": "slides/slt-day4/036.jpg",
    "title": "Version Control System",
    "text": [
     "Problem",
@@ -577,8 +769,8 @@
    ]
   },
   {
-   "n": 28,
-   "img": "slides/slt-day4/028.jpg",
+   "n": 37,
+   "img": "slides/slt-day4/037.jpg",
    "title": "Source Code Management",
    "text": [
     "Problem",
@@ -604,8 +796,8 @@
    ]
   },
   {
-   "n": 29,
-   "img": "slides/slt-day4/029.jpg",
+   "n": 38,
+   "img": "slides/slt-day4/038.jpg",
    "title": "Git Branching Changes",
    "text": [
     "Trunk-Based Development: all development happens on the main branch. In this we use feature flag",
@@ -634,16 +826,16 @@
    ]
   },
   {
-   "n": 30,
-   "img": "slides/slt-day4/030.jpg",
+   "n": 39,
+   "img": "slides/slt-day4/039.jpg",
    "title": "Git Branching Changes",
    "text": [
     "Trunk-Based Development"
    ]
   },
   {
-   "n": 31,
-   "img": "slides/slt-day4/031.jpg",
+   "n": 40,
+   "img": "slides/slt-day4/040.jpg",
    "title": "Git Branching Changes",
    "text": [
     "Featuring Branching: Each feature or task is developed in a different branches and we can merge them using pull request",
@@ -664,16 +856,16 @@
    ]
   },
   {
-   "n": 32,
-   "img": "slides/slt-day4/032.jpg",
+   "n": 41,
+   "img": "slides/slt-day4/041.jpg",
    "title": "Git Branching Changes",
    "text": [
     "Featuring Branching"
    ]
   },
   {
-   "n": 33,
-   "img": "slides/slt-day4/033.jpg",
+   "n": 42,
+   "img": "slides/slt-day4/042.jpg",
    "title": "Git Branching Changes",
    "text": [
     "Gitlow branching strategies: is a branches that uses two main long branches that is the main branches and the develop branches that remain in the project during the entire life time",
@@ -692,16 +884,16 @@
    ]
   },
   {
-   "n": 34,
-   "img": "slides/slt-day4/034.jpg",
+   "n": 43,
+   "img": "slides/slt-day4/043.jpg",
    "title": "Git Branching Changes",
    "text": [
     "Gitlow"
    ]
   },
   {
-   "n": 35,
-   "img": "slides/slt-day4/035.jpg",
+   "n": 44,
+   "img": "slides/slt-day4/044.jpg",
    "title": "Application Environment",
    "text": [
     "Development",
@@ -721,8 +913,8 @@
    ]
   },
   {
-   "n": 36,
-   "img": "slides/slt-day4/036.jpg",
+   "n": 45,
+   "img": "slides/slt-day4/045.jpg",
    "title": "Application Versioning",
    "text": [
     "This helps in managing and tracking changes to our software application and provide reference for support and troubleshooting",
@@ -734,8 +926,8 @@
    ]
   },
   {
-   "n": 37,
-   "img": "slides/slt-day4/037.jpg",
+   "n": 46,
+   "img": "slides/slt-day4/046.jpg",
    "title": "Testing Phase",
    "text": [
     "Test planning: this involves defining the testing objectives, scope, test strategy and test plan. Identifying what needs to be tested, selecting appropriate testing techniques and allocating resources",
@@ -749,8 +941,8 @@
    ]
   },
   {
-   "n": 38,
-   "img": "slides/slt-day4/038.jpg",
+   "n": 47,
+   "img": "slides/slt-day4/047.jpg",
    "title": "Why Testing Matters",
    "text": [
     "Testing goals",
@@ -763,8 +955,8 @@
    ]
   },
   {
-   "n": 39,
-   "img": "slides/slt-day4/039.jpg",
+   "n": 48,
+   "img": "slides/slt-day4/048.jpg",
    "title": "Agile & Scrum in Practice",
    "text": [
     "Product Backlog",
@@ -791,8 +983,8 @@
    ]
   },
   {
-   "n": 40,
-   "img": "slides/slt-day4/040.jpg",
+   "n": 49,
+   "img": "slides/slt-day4/049.jpg",
    "title": "Lifecycle Models Compared",
    "text": [
     "Model · How it works · Best for · Watch out for",
@@ -804,8 +996,8 @@
    ]
   },
   {
-   "n": 41,
-   "img": "slides/slt-day4/041.jpg",
+   "n": 50,
+   "img": "slides/slt-day4/050.jpg",
    "title": "Levels of Testing",
    "text": [
     "Acceptance / UAT",
@@ -820,8 +1012,8 @@
    ]
   },
   {
-   "n": 42,
-   "img": "slides/slt-day4/042.jpg",
+   "n": 51,
+   "img": "slides/slt-day4/051.jpg",
    "title": "Unit Testing: Arrange–Act–Assert",
    "text": [
     "def test_discount_at_boundary():",
@@ -841,8 +1033,8 @@
    ]
   },
   {
-   "n": 43,
-   "img": "slides/slt-day4/043.jpg",
+   "n": 52,
+   "img": "slides/slt-day4/052.jpg",
    "title": "Types of Testing",
    "text": [
     "Functional",
@@ -861,8 +1053,8 @@
    ]
   },
   {
-   "n": 44,
-   "img": "slides/slt-day4/044.jpg",
+   "n": 53,
+   "img": "slides/slt-day4/053.jpg",
    "title": "Smoke vs Sanity vs Regression",
    "text": [
     "Type · When · Scope · Example",
@@ -874,8 +1066,8 @@
    ]
   },
   {
-   "n": 45,
-   "img": "slides/slt-day4/045.jpg",
+   "n": 54,
+   "img": "slides/slt-day4/054.jpg",
    "title": "Test Design Techniques",
    "text": [
     "Equivalence Partitioning",
@@ -890,8 +1082,8 @@
    ]
   },
   {
-   "n": 46,
-   "img": "slides/slt-day4/046.jpg",
+   "n": 55,
+   "img": "slides/slt-day4/055.jpg",
    "title": "Anatomy of a Good Test Case",
    "text": [
     "Field · Example",
@@ -911,8 +1103,8 @@
    ]
   },
   {
-   "n": 47,
-   "img": "slides/slt-day4/047.jpg",
+   "n": 56,
+   "img": "slides/slt-day4/056.jpg",
    "title": "Manual vs Automated Testing",
    "text": [
     "Manual",
@@ -929,8 +1121,8 @@
    ]
   },
   {
-   "n": 48,
-   "img": "slides/slt-day4/048.jpg",
+   "n": 57,
+   "img": "slides/slt-day4/057.jpg",
    "title": "Test Automation Toolbox",
    "text": [
     "Layer · Common tools · Used for",
@@ -944,8 +1136,8 @@
    ]
   },
   {
-   "n": 49,
-   "img": "slides/slt-day4/049.jpg",
+   "n": 58,
+   "img": "slides/slt-day4/058.jpg",
    "title": "The Software Testing Life Cycle (STLC)",
    "text": [
     "Requirement Analysis",
@@ -964,8 +1156,8 @@
    ]
   },
   {
-   "n": 50,
-   "img": "slides/slt-day4/050.jpg",
+   "n": 59,
+   "img": "slides/slt-day4/059.jpg",
    "title": "Defect Life Cycle & Triage",
    "text": [
     "New",
@@ -993,8 +1185,8 @@
    ]
   },
   {
-   "n": 51,
-   "img": "slides/slt-day4/051.jpg",
+   "n": 60,
+   "img": "slides/slt-day4/060.jpg",
    "title": "Writing a Great Bug Report",
    "text": [
     "Title: Coupon applies twice to one cart",
@@ -1015,8 +1207,8 @@
    ]
   },
   {
-   "n": 52,
-   "img": "slides/slt-day4/052.jpg",
+   "n": 61,
+   "img": "slides/slt-day4/061.jpg",
    "title": "Performance & Security Testing",
    "text": [
     "Performance",
@@ -1031,8 +1223,8 @@
    ]
   },
   {
-   "n": 53,
-   "img": "slides/slt-day4/053.jpg",
+   "n": 62,
+   "img": "slides/slt-day4/062.jpg",
    "title": "Shift Left: Testing in CI/CD",
    "text": [
     "Commit",
@@ -1058,8 +1250,8 @@
    ]
   },
   {
-   "n": 54,
-   "img": "slides/slt-day4/054.jpg",
+   "n": 63,
+   "img": "slides/slt-day4/063.jpg",
    "title": "Measuring Quality",
    "text": [
     "Test Coverage",
@@ -1074,8 +1266,8 @@
    ]
   },
   {
-   "n": 55,
-   "img": "slides/slt-day4/055.jpg",
+   "n": 64,
+   "img": "slides/slt-day4/064.jpg",
    "title": "Best Practices",
    "text": [
     "Involve QA early",
@@ -1094,8 +1286,8 @@
    ]
   },
   {
-   "n": 56,
-   "img": "slides/slt-day4/056.jpg",
+   "n": 65,
+   "img": "slides/slt-day4/065.jpg",
    "title": "Practical Session",
    "text": [
     "Five hands-on labs, about 2 hours",
@@ -1104,8 +1296,8 @@
    ]
   },
   {
-   "n": 57,
-   "img": "slides/slt-day4/057.jpg",
+   "n": 66,
+   "img": "slides/slt-day4/066.jpg",
    "title": "Practical Session: Overview",
    "text": [
     "Lab · Topic · Time · Output",
@@ -1119,8 +1311,8 @@
    ]
   },
   {
-   "n": 58,
-   "img": "slides/slt-day4/058.jpg",
+   "n": 67,
+   "img": "slides/slt-day4/067.jpg",
    "title": "Lab 1 (20 min): Requirement to Tests",
    "text": [
     "Scenario",
@@ -1136,8 +1328,8 @@
    ]
   },
   {
-   "n": 59,
-   "img": "slides/slt-day4/059.jpg",
+   "n": 68,
+   "img": "slides/slt-day4/068.jpg",
    "title": "Lab 2 (20 min): Boundary Analysis",
    "text": [
     "Partition · Range · Test values",
@@ -1153,8 +1345,8 @@
    ]
   },
   {
-   "n": 60,
-   "img": "slides/slt-day4/060.jpg",
+   "n": 69,
+   "img": "slides/slt-day4/069.jpg",
    "title": "Lab 3 (30 min): Write Unit Tests",
    "text": [
     "def apply_discount(total):",
@@ -1175,8 +1367,8 @@
    ]
   },
   {
-   "n": 61,
-   "img": "slides/slt-day4/061.jpg",
+   "n": 70,
+   "img": "slides/slt-day4/070.jpg",
    "title": "Lab 4 (25 min): Bug Hunt & Report",
    "text": [
     "Exploratory charters (15 min)",
@@ -1191,8 +1383,8 @@
    ]
   },
   {
-   "n": 62,
-   "img": "slides/slt-day4/062.jpg",
+   "n": 71,
+   "img": "slides/slt-day4/071.jpg",
    "title": "Lab 5 (30 min): Build a CI Pipeline",
    "text": [
     "name: CI",
@@ -1215,8 +1407,8 @@
    ]
   },
   {
-   "n": 63,
-   "img": "slides/slt-day4/063.jpg",
+   "n": 72,
+   "img": "slides/slt-day4/072.jpg",
    "title": "Answer Key: Lab 1 Test Cases",
    "text": [
     "ID · Scenario · Expected",
@@ -1232,8 +1424,8 @@
    ]
   },
   {
-   "n": 64,
-   "img": "slides/slt-day4/064.jpg",
+   "n": 73,
+   "img": "slides/slt-day4/073.jpg",
    "title": "Answer Key: Lab 2 Test Data",
    "text": [
     "Partition · Boundary values · Expected",
@@ -1248,8 +1440,8 @@
    ]
   },
   {
-   "n": 65,
-   "img": "slides/slt-day4/065.jpg",
+   "n": 74,
+   "img": "slides/slt-day4/074.jpg",
    "title": "Knowledge Check",
    "text": [
     "Basics",
@@ -1268,8 +1460,8 @@
    ]
   },
   {
-   "n": 66,
-   "img": "slides/slt-day4/066.jpg",
+   "n": 75,
+   "img": "slides/slt-day4/075.jpg",
    "title": "Glossary",
    "text": [
     "Term · Meaning · Term · Meaning",
@@ -1281,8 +1473,8 @@
    ]
   },
   {
-   "n": 67,
-   "img": "slides/slt-day4/067.jpg",
+   "n": 76,
+   "img": "slides/slt-day4/076.jpg",
    "title": "Key Takeaways & Q&A",
    "text": [
     "Quality is built into every phase, not inspected at the end.",
@@ -1292,8 +1484,8 @@
    ]
   },
   {
-   "n": 68,
-   "img": "slides/slt-day4/068.jpg",
+   "n": 77,
+   "img": "slides/slt-day4/077.jpg",
    "title": "Quality is built into every phase, not inspected at the end.",
    "text": [
     "Test early, automate smartly, measure honestly.",
