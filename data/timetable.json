@@ -1,5 +1,5 @@
 {
- "title": "Union Bank Bootcamp – Cohort 1 Calendar",
+ "title": "Bootcamp – Cohort 1 Calendar",
  "range": "1 December 2026 – 24 February 2027",
  "tz": "Africa/Lagos",
  "weeks": [
@@ -15,7 +15,7 @@
       {
        "slot": "Session 1",
        "topic": "",
-       "course": "UBN Vision, Mission & Culture",
+       "course": "Vision, Mission & Culture",
        "faculty": [],
        "supervisor": ""
       },
@@ -106,7 +106,8 @@
         "Ibrahim Qomorudeen",
         "Finomo Awajiogak"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "slt-day4"
       }
      ]
     },

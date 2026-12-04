@@ -1,0 +1,1305 @@
+{
+ "groups": [
+  {
+   "title": "Welcome, SDLC and engineering basics",
+   "from": 1,
+   "to": 9,
+   "section": "A"
+  },
+  {
+   "title": "Types of software development",
+   "from": 10,
+   "to": 21,
+   "section": "B"
+  },
+  {
+   "title": "UML and architecture",
+   "from": 22,
+   "to": 26,
+   "section": "C"
+  },
+  {
+   "title": "Version control, environments, versioning",
+   "from": 27,
+   "to": 36,
+   "section": "C"
+  },
+  {
+   "title": "Testing phase, Agile, models, levels, types",
+   "from": 37,
+   "to": 44,
+   "section": "D"
+  },
+  {
+   "title": "Test design, cases, automation, STLC, defects",
+   "from": 45,
+   "to": 51,
+   "section": "E"
+  },
+  {
+   "title": "Performance, shift left, metrics, best practices",
+   "from": 52,
+   "to": 55,
+   "section": "F"
+  },
+  {
+   "title": "Practical labs and answer keys",
+   "from": 56,
+   "to": 64,
+   "section": "F"
+  },
+  {
+   "title": "Knowledge check, glossary and close",
+   "from": 65,
+   "to": 68,
+   "section": "F"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/slt-day4/001.jpg",
+   "title": "Software Development Lifecycle",
+   "text": [
+    "A practical training on how software is planned, built, verified and delivered",
+    "Widgets, layouts & Material Design",
+    "Audience: developers, QA engineers, analysts and team leads",
+    "Trainer's note: Welcome back. Quick recap of Day 1 (CALMS, Git lab), then bridge: today every push gets automated feedback instead of manual review only."
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/slt-day4/002.jpg",
+   "title": "The Software Development Life Cycle",
+   "text": [
+    "75% of the Business or IT feels that their projects are doomed at the initial phase",
+    "New software Application is challenged 47% of the cases successful in only 4% of the cases and fails 49% of the time",
+    "Trainer's note: SDLC is a structured framework. Every model reorders or overlaps these phases, but the activities stay the same."
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/slt-day4/003.jpg",
+   "title": "Software Development Lifecycle",
+   "text": [
+    "Lack the overall Understanding of SDLC",
+    "Feeling of stuck at the same role in team",
+    "Lack of Communication and Collaborations",
+    "Lack of understanding of best practice of software development",
+    "Bad project development",
+    "Challenges people Encounter",
+    "Trainer's note: Emphasize that testers should join at requirements: testable requirements prevent defects."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/slt-day4/004.jpg",
+   "title": "Software Development Lifecycle",
+   "text": [
+    "Understands everyone's role, workflows and best practices and can provide quick solutions that pleasantly surprise others",
+    "Key objectives"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/slt-day4/005.jpg",
+   "title": "Software Development Lifecycle",
+   "text": [
+    "Project Inception",
+    "Variety of Software Projects",
+    "In-Depth SDLC Phases",
+    "The Language of Software Projects(UML)",
+    "SDLC Models",
+    "SSDLC",
+    "The power of Agile(SCRUM, KANBAN, XP, LEAN).",
+    "Software Development Lifecycle"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/slt-day4/006.jpg",
+   "title": "Basics of Software Development",
+   "text": [
+    "Software development",
+    "Software development /= coding",
+    "Understand problem",
+    "Propose Software Solution",
+    "Problem solving and Automating the work",
+    "Software development is a cooperative game played between human and computer",
+    "Grady Booch",
+    "Requirements Gathering",
+    "Design solution",
+    "Implement Solution",
+    "Testing",
+    "Deployment",
+    "Maintenance and support",
+    "Change is constant"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/slt-day4/007.jpg",
+   "title": "Software Engineering",
+   "text": [
+    "Process of Designing, Creating, Testing and Maintaining Software",
+    "Systematic and Disciplined Approach to the Development operation and Maintenance of software",
+    "This includes the use of technologies and practices such as software design, programming, version control, testing and project management",
+    "Design",
+    "Requirements Analysis",
+    "Maintenance  \tTesting",
+    "Software Development",
+    "Project Management",
+    "Methodologies",
+    "SCRUM",
+    "Agile",
+    "Devops",
+    "Frameworks",
+    "Goal:",
+    "It aim to make the development process as efficient as possible and minimize the cost and minimize the time to the market"
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/slt-day4/008.jpg",
+   "title": "Project Management",
+   "text": [
+    "This is the process of planning, coordinating and overseeing the development of software products",
+    "Project’s scope",
+    "Scope",
+    "time",
+    "cost",
+    "Schedule",
+    "Budget",
+    "While it must meet the requirements of the stakeholders and users",
+    "Tracking progress",
+    "Creating a Project Plan (tasks and timelines)",
+    "Managing resources",
+    "Defining project Goals and objectives",
+    "Managing Risks",
+    "Communicating with stakeholders",
+    "Closing the project",
+    "Managing change"
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/slt-day4/009.jpg",
+   "title": "How Software Development Emerges",
+   "text": [
+    "Need",
+    "Gap in the market",
+    "Personal Interetest",
+    "Brainstorming Sessions, Hackathons and Customer Feedback"
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/slt-day4/010.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Front-End Development",
+    "Visible",
+    "Accessible",
+    "Useable",
+    "Programming Languages",
+    "Javascript",
+    "CSS",
+    "HTML(boostrap, semantic UI, BULMA)",
+    "Efficient Frontend requires more works done with less Time and less Clicks",
+    "“The purpose of front-end development is to make things that are easy to use and good to look at.",
+    "Rebecca Murphey",
+    "Frameworks",
+    "React",
+    "Angular",
+    "Vue"
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/slt-day4/011.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "API Development",
+    "APIS are the digital glue that connects the modern web",
+    "Adam Preser DOP postman",
+    "Google Maps for Zomato",
+    "IRCTC for Stocks Exchange",
+    "API Technologies/Architectural Styles",
+    "REST framework – HTTPS (request method)",
+    "SOAP – simple object access protocol (Uses XML) (known for reliability and security)",
+    "GraphQL –Api developed by facebook to request exact data they need known for efficiency and flexibility",
+    "gRPC(open source RPC) -",
+    "remote protocol calls framework",
+    "Websockets – protocol for bidirectional messages between client and the server",
+    "Programming Languages",
+    "Python",
+    "Javascript",
+    "C#",
+    "Java",
+    "GO",
+    "PHP"
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/slt-day4/012.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Back-End Development",
+    "Creation and maintenance of server-side logic that operates behind the scenes of web Applications, API and other software system.",
+    "APPLICATION SERVERS",
+    "DATABASE",
+    "APIS",
+    "It requires the understanding of:",
+    "Server-Side Programming",
+    "Security & Database Management",
+    "Efficiency",
+    "Scalability",
+    "Security",
+    "Programming Languages",
+    "Javascript (Node.js)",
+    "Python",
+    "Ruby",
+    "Java",
+    "C#",
+    "Frameworks",
+    "Express",
+    "Ruby on Rails",
+    "Django",
+    "Spring",
+    ".Net",
+    "Database",
+    "MySQL",
+    "PostreSQL",
+    "MongoDB"
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/slt-day4/013.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Mobile Application Development",
+    "Build for ios or android",
+    "Use Device capabilities",
+    "Optimized for OS",
+    "“The mobile phone has become the lifeline of 21st century living”. CEO (Apple)",
+    "Android",
+    "iOS",
+    "JAVA",
+    "Kotline",
+    "C++",
+    "Flutter",
+    "Objective C",
+    "swift",
+    "Native App",
+    "Hybrid or cross platform",
+    "Single App for iOS and Android",
+    "Cost & Time Effective",
+    "Not optimized for OS",
+    "Languages  used are javascript, Dart, C#"
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/slt-day4/014.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Desktop Development",
+    "Security",
+    "Programming Languages",
+    "C++",
+    "JAVA",
+    "C#",
+    "Python",
+    "Visual Basic",
+    "Frameworks",
+    "QT",
+    "JavaFX",
+    ".NET",
+    "PyQT",
+    "WPF"
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/slt-day4/015.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Cloud Computing Development",
+    "Security",
+    "Cloud computing is essentially renting computing power, storage and other capabilities over the internet. This helps to expand computing power, storage and capabilities",
+    "Cloud Technologies",
+    "AWS\tAZURE\tKubernetes",
+    "GCP\tDocker",
+    "Serverless- Lambda function, Azure function",
+    "MicroServices, IAC, Database",
+    "Multi-Cloud and Hybrid Cloud",
+    "Artificial Intelligence and Machine Lerani..",
+    "Serverless Computing",
+    "Internet of Things",
+    "Edge Computing"
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/slt-day4/016.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Game Development",
+    "Security",
+    "Game Development is the process of designing, creating, programming, and testing video games for computers, mobile devices, or gaming consoles.",
+    "Programming Languages & Frameworks",
+    "C++ -  (speed and ability to handle a large amount of data)",
+    "C# -high level language available on Microsoft platform",
+    "Unity - cross platform application used for game development",
+    "Unreal Engine-it uses c++ a primarily programming language",
+    "Artists",
+    "Designers",
+    "Programmers",
+    "Producers"
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/slt-day4/017.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Embedded System Development",
+    "Security",
+    "Process of designing and creating these components and integrating them into a device to perform a specific function",
+    "Embedded system is a computer system that is integrated into another device or product to perform a specific function",
+    "Assembly language",
+    "C++",
+    "Python",
+    "Programming Languages",
+    "Java"
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/slt-day4/018.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Progressive Web Development",
+    "Security",
+    "Assembly language",
+    "C++",
+    "Python",
+    "Programming Languages",
+    "Java",
+    "Problems of Traditional Apps",
+    "Slow internet speed – uses CACHE optimally",
+    "No internet connection",
+    "Limited functionality on low-end devices",
+    "Difficulty in discovery and installation",
+    "High cost of development and maintenance",
+    "Limited Reach",
+    "Technologies (Service Workers, Web Apis)"
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/slt-day4/019.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Open Source Software Development",
+    "Security",
+    "coding",
+    "Designing",
+    "Extending",
+    "Testing",
+    "Programming Languages",
+    "Documenting",
+    "Practice of creating and sharing software in an open and collaborative manner, modify and distribute the source code of the software",
+    "Like development of Wordpress Wordpress is an open source software that powers millions of  website around the world",
+    "Programming Language",
+    "Version control",
+    "Debugginging & testing",
+    "Open Source tools and frameworks",
+    "Skills"
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/slt-day4/020.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Enterprise App Development",
+    "Security",
+    "salesforce",
+    "workday",
+    "Extending",
+    "Programming Languages",
+    "Javascript",
+    "Java",
+    "Python",
+    "C#",
+    "Process of creating application that are design for specific need of businesses",
+    "Previously businesses rely on paper and pen",
+    "Customer Relationship Management (CRM)",
+    "Project Management",
+    "Inventory Management systems",
+    "Employee Portal",
+    "HR tools",
+    "This include",
+    "Frameworks",
+    "Angular",
+    "React",
+    "Node.js",
+    ".Net"
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/slt-day4/021.jpg",
+   "title": "Types of Software Development",
+   "text": [
+    "Database Development",
+    "Security",
+    "Process of designing creating and maintaining database that can store and manage a lot of data. It can ranges from simple to complex",
+    "problem",
+    "Previously businesses rely on paper and pen",
+    "Types of Databases",
+    "Relational Databases: are the most widely use databases they organize datas in two tables which,  are linked by relationship based on common fields, this allows equivalent storage and retrieval of data",
+    "Popular relational databases include: MySQL, Oracle,",
+    "MS-SQL, PostgresSQL,SQLite",
+    "NoSQL Databases: are non-relational databases are designed to handle unstructured and semi-structured data. They are used for big data application and real time web application. They can be faster and more flexible popular Nosql databases include MongoDB, Cassandra, Redis and DynamoDB",
+    "Object Oriented Databases: are designed to work with object oriented programming languages. It stores datas in form of objects. It is easily manipulated and updated. And example is objectivityDB",
+    "Graph Databases: are designed to work with data that has a complex relationship such as social networks or recommendation engines e.g Neo4j, OrientDb and ArangoDb",
+    "Time-Series Databases: are designed to handle data that changes all time such as stock prices or sensor reading, used for fast and efficient storage e.g InfluxDB, TimescaleDB, OpenTSDB",
+    "Document  Databases: to manage unstructured database basically used with CMS(MongoDb,Cdb)"
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/slt-day4/022.jpg",
+   "title": "Unified Modeling Language",
+   "text": [
+    "Problem 2: communication and collaboration",
+    "Problem3 : new Joinee – Project Understanding",
+    "Why UML",
+    "Problem 4: Product Owners Communication of Requirements",
+    "Not been able to visualize the data",
+    "Problem1: communication",
+    "Problem 5: getting Opinions and Biews",
+    "Avoiding coding something else",
+    "Trainer's note: Maintenance often costs more over time than initial development."
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/slt-day4/023.jpg",
+   "title": "Unified Modeling Language",
+   "text": [
+    "Model – Final version of the product which is made prior the actual work getting start. Build to better understand existing or future systems",
+    "Unified Modelling Language – it is a language that is used to create visual representation of the software system. It helps business analyst, software developers.",
+    "Starting from OMG – Object Management Group"
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/slt-day4/024.jpg",
+   "title": "Types of UML",
+   "text": [
+    "Structural Diagrams – represent the static aspects of the system and emphasizes the things must be present in the system being modeled",
+    "Class diagram – blueprint of the code",
+    "Object diagram – this gives us the snapshot of the details of the system",
+    "Component diagram – visualizes the implementation view of the system",
+    "Composite Structure diagram - To describe the internal part of the system",
+    "Deployment Diagram – this explains the deployment",
+    "Package diagram – used to organize the dependencies between different packages or modules in a system",
+    "profile diagram – used to represent different types of profiles"
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/slt-day4/025.jpg",
+   "title": "Types of UML",
+   "text": [
+    "Behavioral Diagrams – shows how the systems works in motion",
+    "Use Case Diagram – this is  used to describe he behaviour of a system from users perspective",
+    "Activity diagram – used to describe the behaviour of a system as a sequence of activity",
+    "Interaction Diagram– is used to capture the interactive behaviour of a system e.g sequence diagram, communication diagram, timing diagram, intermediate overview diagram",
+    "Tools:",
+    "startUML",
+    "DRAW.IO",
+    "Plantuml",
+    "Lucidchart",
+    "Visual paradigm"
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/slt-day4/026.jpg",
+   "title": "Software Architecture",
+   "text": [
+    "This refers to the blueprint for a system, it is the highest-level framework, the skeleton of the software system.",
+    "Modularity",
+    "Scalability",
+    "Flexibility",
+    "Separations of Concerns",
+    "Performance",
+    "Testability",
+    "Understandability",
+    "security",
+    "maintainability",
+    "security",
+    "Algnment with business Goals"
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/slt-day4/027.jpg",
+   "title": "Version Control System",
+   "text": [
+    "Problem",
+    "Who is doing what",
+    "How to identify?",
+    "Version control system",
+    "It is the system that will manage and tracks changes made to coding files",
+    "Benefits of version Control System",
+    "Complete History of changes",
+    "Branching- to give some features in one branch",
+    "Bug-Free Code",
+    "Prevent errors",
+    "Back up your code",
+    "Document your code",
+    "Manage your code",
+    "VCS",
+    "Git",
+    "Subversion( SVN)",
+    "Mercurial",
+    "CVS(Concurrent versions System)",
+    "Perforce",
+    "Apache Subversion",
+    "Trainer's note: Testers should review requirements; ambiguity found here is the cheapest defect to fix."
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/slt-day4/028.jpg",
+   "title": "Source Code Management",
+   "text": [
+    "Problem",
+    "Who is doing what",
+    "How to identify?",
+    "Version control system",
+    "It is the system that will manage and tracks changes made to coding files",
+    "Benefits of version Control System",
+    "Complete History of changes",
+    "Branching- to give some features in one branch",
+    "Bug-Free Code",
+    "Prevent errors",
+    "Back up your code",
+    "Document your code",
+    "Manage your code",
+    "VCS",
+    "Git",
+    "Subversion( SVN)",
+    "Mercurial",
+    "CVS(Concurrent versions System)",
+    "Perforce",
+    "Apache Subversion"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/slt-day4/029.jpg",
+   "title": "Git Branching Changes",
+   "text": [
+    "Trunk-Based Development: all development happens on the main branch. In this we use feature flag",
+    "Version control system",
+    "It is the system that will manage and tracks changes made to coding files",
+    "Benefits of version Control System",
+    "Complete History of changes",
+    "Branching- to give some features in one branch",
+    "Bug-Free Code",
+    "Prevent errors",
+    "Back up your code",
+    "Document your code",
+    "Manage your code",
+    "Disadvantages",
+    "Space for conflicts",
+    "Difficult to roll back",
+    "Suitable for small projects",
+    "Single point of failure",
+    "VCS",
+    "Git",
+    "Subversion( SVN)",
+    "Mercurial",
+    "CVS(Concurrent versions System)",
+    "Perforce",
+    "Apache Subversion"
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/slt-day4/030.jpg",
+   "title": "Git Branching Changes",
+   "text": [
+    "Trunk-Based Development"
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/slt-day4/031.jpg",
+   "title": "Git Branching Changes",
+   "text": [
+    "Featuring Branching: Each feature or task is developed in a different branches and we can merge them using pull request",
+    "Version control system",
+    "It is the system that will manage and tracks changes made to coding files",
+    "Disadvantages",
+    "A large number of branches",
+    "Expect conflict doing merging",
+    "Additional efforts for managing branches",
+    "Single point of failure",
+    "VCS",
+    "Git",
+    "Subversion( SVN)",
+    "Mercurial",
+    "CVS(Concurrent versions System)",
+    "Perforce",
+    "Apache Subversion"
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/slt-day4/032.jpg",
+   "title": "Git Branching Changes",
+   "text": [
+    "Featuring Branching"
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/slt-day4/033.jpg",
+   "title": "Git Branching Changes",
+   "text": [
+    "Gitlow branching strategies: is a branches that uses two main long branches that is the main branches and the develop branches that remain in the project during the entire life time",
+    "NB",
+    "Main Branch: is the stable production ready code",
+    "Develop branch: where all development takes place",
+    "It employ several branches like:",
+    "Feature branch: to develop new features or changes",
+    "Hotfix Branch: Used to quickly address critical issues in the production code",
+    "Release Branch: used to prepare for a new releases",
+    "Develop Branch",
+    "Disadvantages:",
+    "Complex one",
+    "Large number of branches",
+    "Possible merge issue"
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/slt-day4/034.jpg",
+   "title": "Git Branching Changes",
+   "text": [
+    "Gitlow"
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/slt-day4/035.jpg",
+   "title": "Application Environment",
+   "text": [
+    "Development",
+    "›",
+    "QA",
+    "›",
+    "Stage/UAT",
+    "UAT SIGN OFF",
+    "Business logic",
+    "›",
+    "production",
+    "›",
+    "Integration",
+    "›",
+    "Automation",
+    "Trainer's note: Testing happens inside every sprint; the definition of done includes tested."
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/slt-day4/036.jpg",
+   "title": "Application Versioning",
+   "text": [
+    "This helps in managing and tracking changes to our software application and provide reference for support and troubleshooting",
+    "Major version: significant changes in the application that may introduce backward-incompatible features with other components",
+    "Minor version: addition of new features or functionality to the application while maintaining backward compatibility with the existing features",
+    "Patch Version: Used for small updates, bug fixes or patches that address issues found in the application",
+    "Prerelease: to indicate version that are not yet considered stable or ready for production use.",
+    "Chatify"
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/slt-day4/037.jpg",
+   "title": "Testing Phase",
+   "text": [
+    "Test planning: this involves defining the testing objectives, scope, test strategy and test plan. Identifying what needs to be tested, selecting appropriate testing techniques and allocating resources",
+    "Test Case Development:  test cases are created based on the requirements and design documents",
+    "Test Environment setup: This involves configuring the hardware, software and network infrastructure necessary for testing",
+    "Test Execution: Developed test cases are executed on the software. Results are compared with the expected results to identify discrepancies or defects",
+    "Defect Management and Retesting: when defects are discovered during test execution, they are reported, assigned and tracked through the defect management pricess",
+    "Regression Testing: whenever changes or fixes are made to the software, regression testing is performed to ensure that the modfications have not introsuced new defects or caused any existing functionality to break",
+    "Test Reporting: Generates reports summarizing the testing activities, including test coverage, defects found and their resolution status",
+    "Test Closure: involves evaluating the testing process and deliverables against the defined objectives. Tester assess the test coverage, test completion criteria and the overall effectiveness of the testing effort"
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/slt-day4/038.jpg",
+   "title": "Why Testing Matters",
+   "text": [
+    "Testing goals",
+    "Find defects early",
+    "Build confidence in quality",
+    "Prevent regressions",
+    "Reduce business and safety risk",
+    "Validate user needs",
+    "Trainer's note: Relative costs are illustrative of the widely observed trend: the later a defect is found, the more it costs."
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/slt-day4/039.jpg",
+   "title": "Agile & Scrum in Practice",
+   "text": [
+    "Product Backlog",
+    "›",
+    "Sprint Planning",
+    "›",
+    "Sprint (1–4 wks)",
+    "›",
+    "Review",
+    "›",
+    "Retro",
+    "Roles",
+    "Product Owner: priorities",
+    "Scrum Master: process",
+    "Team: build and test",
+    "Events",
+    "Daily stand-up",
+    "Sprint review and retro",
+    "Backlog refinement",
+    "Quality hooks",
+    "Definition of Done",
+    "Acceptance criteria",
+    "Test automation in-sprint"
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/slt-day4/040.jpg",
+   "title": "Lifecycle Models Compared",
+   "text": [
+    "Model · How it works · Best for · Watch out for",
+    "Waterfall · Sequential phases, no overlap · Stable, well-known requirements · Late feedback, costly change",
+    "V-Model · Each build phase paired with a test phase · Regulated or safety-critical systems · Rigid, little flexibility",
+    "Agile / Scrum · Short iterations, continuous feedback · Evolving requirements · Needs engaged stakeholders",
+    "DevOps · Dev and Ops share automated CI/CD · Frequent, low-risk releases · Tooling and culture investment",
+    "Trainer's note: No model is best everywhere. Pick based on requirement stability, risk and delivery cadence."
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/slt-day4/041.jpg",
+   "title": "Levels of Testing",
+   "text": [
+    "Acceptance / UAT",
+    "Business users confirm it meets needs",
+    "System / E2E",
+    "Whole product, real user flows",
+    "Integration",
+    "Modules, APIs, databases together",
+    "Unit",
+    "Functions and classes, by developers",
+    "Trainer's note: Follow the test pyramid: many fast unit tests, fewer slow end-to-end tests."
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/slt-day4/042.jpg",
+   "title": "Unit Testing: Arrange–Act–Assert",
+   "text": [
+    "def test_discount_at_boundary():",
+    "# Arrange",
+    "total = 100",
+    "# Act",
+    "result = apply_discount(total)",
+    "# Assert",
+    "assert result == 95",
+    "Good unit tests",
+    "Test one behaviour each",
+    "Fast and independent",
+    "Descriptive names",
+    "Mock external services",
+    "Run on every commit",
+    "Trainer's note: Show the pattern live. Unit tests are the cheapest, fastest safety net."
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/slt-day4/043.jpg",
+   "title": "Types of Testing",
+   "text": [
+    "Functional",
+    "Smoke and sanity checks",
+    "Regression testing",
+    "API and UI testing",
+    "Exploratory testing",
+    "User acceptance testing",
+    "Non-functional",
+    "Performance, load and stress",
+    "Security and penetration",
+    "Usability and accessibility",
+    "Compatibility and localization",
+    "Reliability and recovery",
+    "Trainer's note: Functional asks \"does it do the right thing?\"; non-functional asks \"how well does it do it?\""
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/slt-day4/044.jpg",
+   "title": "Smoke vs Sanity vs Regression",
+   "text": [
+    "Type · When · Scope · Example",
+    "Smoke · After every new build · Broad and shallow · App starts, login works",
+    "Sanity · After a small fix · Narrow and deep · Fixed bug and nearby flow",
+    "Regression · Before a release · Wide, existing features · Re-run suite: nothing broke",
+    "Retest · After a defect is fixed · The failed test only · Re-run TC-42",
+    "Trainer's note: These terms are often confused. Ask the group to give an example from their project."
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/slt-day4/045.jpg",
+   "title": "Test Design Techniques",
+   "text": [
+    "Equivalence Partitioning",
+    "Group inputs into classes that behave the same; test one value per class.",
+    "Boundary Value Analysis",
+    "Test at and around edges, where defects cluster: min, max, just inside and outside.",
+    "Decision Tables",
+    "Map combinations of conditions to expected actions for complex business rules.",
+    "State Transition",
+    "Model states and events, e.g. order: New, Paid, Shipped; test valid and invalid moves.",
+    "Trainer's note: Example: an age field accepting 18–60. Partitions: <18, 18–60, >60. Boundary tests: 17, 18, 60, 61."
+   ]
+  },
+  {
+   "n": 46,
+   "img": "slides/slt-day4/046.jpg",
+   "title": "Anatomy of a Good Test Case",
+   "text": [
+    "Field · Example",
+    "ID · TC-LOGIN-005",
+    "Title · Account locks after 3 failed logins",
+    "Preconditions · Registered user, 0 failed attempts",
+    "Steps · 1. Open login  2. Enter valid email  3. Enter wrong password 3 times",
+    "Expected · Message: \"Account locked for 15 minutes\"",
+    "Priority · High",
+    "Traits",
+    "Atomic",
+    "Repeatable",
+    "Traceable",
+    "Clear expected result",
+    "Independent",
+    "Trainer's note: A stranger should be able to run the test and reach the same verdict."
+   ]
+  },
+  {
+   "n": 47,
+   "img": "slides/slt-day4/047.jpg",
+   "title": "Manual vs Automated Testing",
+   "text": [
+    "Manual",
+    "Exploratory and usability checks",
+    "New or rapidly changing features",
+    "One-off scenarios",
+    "Needs human judgment",
+    "Automated",
+    "Regression suites",
+    "Data-heavy and cross-browser runs",
+    "CI/CD gates on every commit",
+    "Tools: Selenium, Playwright, Cypress, JUnit, pytest",
+    "Trainer's note: Rule of thumb: automate what is repetitive, stable and high-risk; keep humans for judgment."
+   ]
+  },
+  {
+   "n": 48,
+   "img": "slides/slt-day4/048.jpg",
+   "title": "Test Automation Toolbox",
+   "text": [
+    "Layer · Common tools · Used for",
+    "Unit · JUnit, pytest, Jest, NUnit · Logic in isolation",
+    "API · Postman, REST Assured · Contracts and services",
+    "UI / E2E · Selenium, Playwright, Cypress · Real user journeys",
+    "Performance · JMeter, k6, Gatling · Load and stress",
+    "CI/CD · GitHub Actions, Jenkins, GitLab CI · Automated pipelines",
+    "Management · Jira, TestRail · Tracking tests and bugs",
+    "Trainer's note: Tools change; the principles do not. Choose by team skills and the layer being tested."
+   ]
+  },
+  {
+   "n": 49,
+   "img": "slides/slt-day4/049.jpg",
+   "title": "The Software Testing Life Cycle (STLC)",
+   "text": [
+    "Requirement Analysis",
+    "Identify testable requirements and risks.",
+    "Test Planning",
+    "Scope, strategy, effort, tools and schedule.",
+    "Test Case Design",
+    "Write cases, scripts and prepare test data.",
+    "Environment Setup",
+    "Build and smoke-test the test environment.",
+    "Test Execution",
+    "Run tests, log results, report defects.",
+    "Test Closure",
+    "Summarize metrics, lessons learned, sign-off.",
+    "Trainer's note: STLC runs alongside the SDLC; each phase has entry and exit criteria."
+   ]
+  },
+  {
+   "n": 50,
+   "img": "slides/slt-day4/050.jpg",
+   "title": "Defect Life Cycle & Triage",
+   "text": [
+    "New",
+    "›",
+    "Assigned",
+    "›",
+    "In Progress",
+    "›",
+    "Fixed",
+    "›",
+    "Retest",
+    "›",
+    "Closed",
+    "Severity",
+    "Critical: crash, data loss",
+    "Major: key feature broken",
+    "Minor: workaround exists",
+    "Trivial: cosmetic",
+    "Priority",
+    "High: fix immediately",
+    "Medium: next release",
+    "Low: when capacity allows",
+    "Reopened if retest fails",
+    "Trainer's note: Severity is technical impact; priority is business urgency. They can differ: a typo on the homepage is low severity but may be high priority."
+   ]
+  },
+  {
+   "n": 51,
+   "img": "slides/slt-day4/051.jpg",
+   "title": "Writing a Great Bug Report",
+   "text": [
+    "Title: Coupon applies twice to one cart",
+    "Environment: Chrome 126, Windows 11, v2.4.1",
+    "Steps:",
+    "1. Add any item to the cart",
+    "2. Apply coupon SAVE10 twice",
+    "Expected: 10% discount applied once",
+    "Actual:   19% discount applied",
+    "Severity: Major   Priority: High",
+    "Evidence: screenshot, console log",
+    "Good reports are",
+    "Reproducible",
+    "One bug per report",
+    "Objective and neutral",
+    "Backed by evidence",
+    "Trainer's note: A developer should reproduce the bug without asking you a single question."
+   ]
+  },
+  {
+   "n": 52,
+   "img": "slides/slt-day4/052.jpg",
+   "title": "Performance & Security Testing",
+   "text": [
+    "Performance",
+    "Load, stress, spike, soak",
+    "Response time, throughput, errors",
+    "Tools: JMeter, k6",
+    "Security",
+    "OWASP Top 10 checks",
+    "Injection, auth and access control",
+    "SAST, DAST, dependency scans",
+    "Trainer's note: Non-functional defects are often the most expensive. Plan them early."
+   ]
+  },
+  {
+   "n": 53,
+   "img": "slides/slt-day4/053.jpg",
+   "title": "Shift Left: Testing in CI/CD",
+   "text": [
+    "Commit",
+    "›",
+    "Build",
+    "›",
+    "Unit Tests",
+    "›",
+    "Security Scan",
+    "›",
+    "Deploy to Staging",
+    "›",
+    "Monitor",
+    "Shift-left",
+    "Test early, from requirements",
+    "Static analysis and code review",
+    "Developers own quality",
+    "Continuous testing",
+    "Automated gates in pipeline",
+    "Fast suites on commit, full on merge",
+    "Monitor production and feed back",
+    "Trainer's note: Fast feedback on every commit is the heart of continuous testing."
+   ]
+  },
+  {
+   "n": 54,
+   "img": "slides/slt-day4/054.jpg",
+   "title": "Measuring Quality",
+   "text": [
+    "Test Coverage",
+    "Share of requirements or code exercised by tests.",
+    "Defect Density",
+    "Defects per size unit, e.g. per 1,000 lines of code.",
+    "Defect Escape Rate",
+    "Defects found in production versus total found.",
+    "Pass Rate & Flakiness",
+    "Percent passing; unstable tests erode trust.",
+    "Trainer's note: Metrics guide decisions; avoid using them to compare individuals."
+   ]
+  },
+  {
+   "n": 55,
+   "img": "slides/slt-day4/055.jpg",
+   "title": "Best Practices",
+   "text": [
+    "Involve QA early",
+    "Review requirements and acceptance criteria together.",
+    "Automate wisely",
+    "Follow the pyramid; keep suites fast and reliable.",
+    "Risk-based testing",
+    "Spend effort where failure hurts most.",
+    "Clear bug reports",
+    "Steps, expected vs actual, environment, evidence.",
+    "Review & refactor",
+    "Peer reviews and tests as living documentation.",
+    "Learn from escapes",
+    "Run blameless retros on production defects.",
+    "Trainer's note: Pick two practices to adopt in your team this month."
+   ]
+  },
+  {
+   "n": 56,
+   "img": "slides/slt-day4/056.jpg",
+   "title": "Practical Session",
+   "text": [
+    "Five hands-on labs, about 2 hours",
+    "Work in pairs. Answer keys follow the labs.",
+    "Trainer's note: Introduce the format: short brief, work time, debrief. Encourage pairs of one developer and one tester."
+   ]
+  },
+  {
+   "n": 57,
+   "img": "slides/slt-day4/057.jpg",
+   "title": "Practical Session: Overview",
+   "text": [
+    "Lab · Topic · Time · Output",
+    "1 · Requirement to test cases · 20 min · 8 test cases",
+    "2 · Partitions and boundaries · 20 min · Test data table",
+    "3 · Write unit tests (pytest) · 30 min · Passing test file",
+    "4 · Exploratory bug hunt · 25 min · 3 bug reports",
+    "5 · Build a CI pipeline · 30 min · Green pipeline",
+    "Prerequisites: Python 3.10+, pytest, Git, a GitHub account and a browser.",
+    "Trainer's note: Check prerequisites before starting. Share the sample repo and shared sheet links in chat."
+   ]
+  },
+  {
+   "n": 58,
+   "img": "slides/slt-day4/058.jpg",
+   "title": "Lab 1 (20 min): Requirement to Tests",
+   "text": [
+    "Scenario",
+    "Login with email and password",
+    "3 failed attempts lock the account",
+    "The lock lasts 15 minutes",
+    "Your tasks",
+    "Work in pairs",
+    "Write 8 test cases: positive, negative, boundary",
+    "Use the test case template",
+    "Compare with another pair",
+    "Trainer's note: Pairs write test cases first, then compare with another pair. Answer key follows the labs."
+   ]
+  },
+  {
+   "n": 59,
+   "img": "slides/slt-day4/059.jpg",
+   "title": "Lab 2 (20 min): Boundary Analysis",
+   "text": [
+    "Partition · Range · Test values",
+    "Invalid · below 0 · ?",
+    "No discount · 0 – 99.99 · ?",
+    "5% discount · 100 – 499.99 · ?",
+    "10% discount · 500 and above · ?",
+    "Your tasks",
+    "Rule: under 100 none, 100–499.99 gets 5%, 500+ gets 10%",
+    "Fill the test values",
+    "Test both sides of each edge",
+    "Trainer's note: Rule: orders under 100 get no discount, 100–499.99 get 5%, 500 or more get 10%, negative totals are invalid."
+   ]
+  },
+  {
+   "n": 60,
+   "img": "slides/slt-day4/060.jpg",
+   "title": "Lab 3 (30 min): Write Unit Tests",
+   "text": [
+    "def apply_discount(total):",
+    "if total < 0:",
+    "raise ValueError(\"negative\")",
+    "if total >= 500:",
+    "return total * 0.90",
+    "if total >= 100:",
+    "return total * 0.95",
+    "return total",
+    "Your tasks",
+    "Create test_discount.py",
+    "Cover every Lab 2 value",
+    "Follow Arrange–Act–Assert",
+    "Run: pytest -v",
+    "Check: pytest --cov",
+    "Trainer's note: Use the Lab 2 test data. Encourage pytest.approx for float comparisons."
+   ]
+  },
+  {
+   "n": 61,
+   "img": "slides/slt-day4/061.jpg",
+   "title": "Lab 4 (25 min): Bug Hunt & Report",
+   "text": [
+    "Exploratory charters (15 min)",
+    "Quantity field: limits, bad input",
+    "Coupons: valid, expired, repeated",
+    "Cart totals: add, edit, remove",
+    "Reporting (10 min)",
+    "Write 3 bug reports",
+    "Set severity and priority",
+    "Swap and reproduce a peer’s bug",
+    "Trainer's note: Give testers a demo shopping cart with seeded defects (zero quantity, double coupon, stale total)."
+   ]
+  },
+  {
+   "n": 62,
+   "img": "slides/slt-day4/062.jpg",
+   "title": "Lab 5 (30 min): Build a CI Pipeline",
+   "text": [
+    "name: CI",
+    "on: [push, pull_request]",
+    "jobs:",
+    "test:",
+    "runs-on: ubuntu-latest",
+    "steps:",
+    "- uses: actions/checkout@v4",
+    "- uses: actions/setup-python@v5",
+    "with: { python-version: \"3.12\" }",
+    "- run: pip install pytest pytest-cov",
+    "- run: pytest --cov --cov-fail-under=80",
+    "Your tasks",
+    "Push the repo",
+    "Watch the run go green",
+    "Break a test: see red",
+    "Fix it, go green again",
+    "Trainer's note: Save as .github/workflows/ci.yml. Break a test on purpose to see the pipeline fail."
+   ]
+  },
+  {
+   "n": 63,
+   "img": "slides/slt-day4/063.jpg",
+   "title": "Answer Key: Lab 1 Test Cases",
+   "text": [
+    "ID · Scenario · Expected",
+    "TC1 · Valid email and password · Login succeeds",
+    "TC2 · Valid email, wrong password · Error; failed count = 1",
+    "TC3 · Unregistered email · Generic error, no account hint",
+    "TC4 · Empty email or password · Validation message",
+    "TC5 · Third wrong password in a row · Account locks for 15 min",
+    "TC6 · Correct password while locked · Rejected with lock message",
+    "TC7 · Retry at 14:59 of the lock · Still locked",
+    "TC8 · Retry at 15:00 or later · Login succeeds",
+    "Trainer's note: Accept equivalent wording. Discuss the unstated assumptions (does the counter reset after a success?)."
+   ]
+  },
+  {
+   "n": 64,
+   "img": "slides/slt-day4/064.jpg",
+   "title": "Answer Key: Lab 2 Test Data",
+   "text": [
+    "Partition · Boundary values · Expected",
+    "Invalid · -0.01 · ValueError",
+    "No discount · 0, 0.01, 99.99 · Unchanged",
+    "5% discount · 100, 100.01, 499.99 · Total × 0.95",
+    "10% discount · 500, 500.01 · Total × 0.90",
+    "Tip",
+    "Test both sides of every edge",
+    "One assert per test",
+    "Trainer's note: Floating point: compare with pytest.approx. Ask what happens if total is None."
+   ]
+  },
+  {
+   "n": 65,
+   "img": "slides/slt-day4/065.jpg",
+   "title": "Knowledge Check",
+   "text": [
+    "Basics",
+    "Verification vs validation: what is the difference?",
+    "Pyramid",
+    "Which level should have the most automated tests?",
+    "Boundaries",
+    "A field accepts 1–100. List the boundary tests.",
+    "Defects",
+    "Give an example of high priority, low severity.",
+    "Smoke",
+    "When do you run a smoke test?",
+    "Shift-left",
+    "What does shift-left testing mean?",
+    "Trainer's note: Answers: 1 Verification checks it was built to spec, validation checks it meets user needs. 2 Unit. 3 0, 1, 2, 99, 100, 101. 4 A typo in the company name on the homepage. 5 After each new build. 6 Moving testing earlier in the lifecycle."
+   ]
+  },
+  {
+   "n": 66,
+   "img": "slides/slt-day4/066.jpg",
+   "title": "Glossary",
+   "text": [
+    "Term · Meaning · Term · Meaning",
+    "Verification · Built right? Meets the spec · Validation · Built the right thing?",
+    "Regression · A change breaks old behaviour · Flaky test · Passes and fails randomly",
+    "Coverage · Share of code or needs tested · Test oracle · Source of expected result",
+    "Mock · Test double for a dependency · Exit criteria · Conditions to end a phase",
+    "Trainer's note: Share this slide as a handout."
+   ]
+  },
+  {
+   "n": 67,
+   "img": "slides/slt-day4/067.jpg",
+   "title": "Key Takeaways & Q&A",
+   "text": [
+    "Quality is built into every phase, not inspected at the end.",
+    "Test early, automate smartly, measure honestly.",
+    "Questions?",
+    "Trainer's note: Close with the exercise: take a recent feature and map where each test level applies."
+   ]
+  },
+  {
+   "n": 68,
+   "img": "slides/slt-day4/068.jpg",
+   "title": "Quality is built into every phase, not inspected at the end.",
+   "text": [
+    "Test early, automate smartly, measure honestly.",
+    "Thank you  |  Questions?",
+    "Trainer's note: CLOSE Thank the group. Ask each person for one thing they will try at work this week. Share the slides, the 30-question file and the trainer notes. Collect feedback."
+   ]
+  }
+ ]
+}

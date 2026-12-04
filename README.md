@@ -1,6 +1,6 @@
 # Bootcamp Study Hub
 
-A study website for the Union Tech Bootcamp. Courses so far: Day 2 Project Management and Personal Effectiveness; Day 3 Bank Technology Landscape and Technology Governance, Risk & Compliance. Each course has:
+A study website for the Tech Bootcamp. Courses so far: Day 2 Project Management and Personal Effectiveness; Day 3 Bank Technology Landscape and Technology Governance, Risk & Compliance; Day 4 Software Lifecycle and Testing. Each course has:
 
 - **Key points**: the few lines per module worth remembering, with a "mark as done" tracker (full notes are one tab away)
 - **Flashcards both ways**: term first or meaning first, with New / Learning / Known piles, shuffle, and keyboard shortcuts (space, 1, 2, arrows)

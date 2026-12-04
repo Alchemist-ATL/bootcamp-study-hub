@@ -1,5 +1,5 @@
 {
-  "title": "Union Tech Bootcamp",
+  "title": "Tech Bootcamp",
   "student": "Harold",
   "courses": [
     {
@@ -61,6 +61,21 @@
         "questions": 163
       },
       "slides": "data/slides/grc-day3.json"
+    },
+    {
+      "id": "slt-day4",
+      "day": 4,
+      "title": "Software Lifecycle and Testing",
+      "short": "SLT",
+      "subtitle": "How software is planned, built, tested and delivered, from SDLC to CI pipelines.",
+      "facilitator": "Ibrahim Qomorudeen",
+      "color": "#6d4bd8",
+      "file": "data/courses/slt-day4.json",
+      "counts": {
+        "flashcards": 132,
+        "questions": 595
+      },
+      "slides": "data/slides/slt-day4.json"
     }
   ]
 }

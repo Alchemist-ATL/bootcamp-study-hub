@@ -589,6 +589,82 @@
      "meaning": "IT service management framework"
     }
    ]
+  },
+  {
+   "course": "slt-day4",
+   "topic": "Spelled out on the slides",
+   "items": [
+    {
+     "term": "SDLC",
+     "meaning": "Software Development Life Cycle"
+    },
+    {
+     "term": "STLC",
+     "meaning": "Software Testing Life Cycle"
+    },
+    {
+     "term": "UML",
+     "meaning": "Unified Modeling Language"
+    },
+    {
+     "term": "OMG",
+     "meaning": "Object Management Group"
+    },
+    {
+     "term": "SOAP",
+     "meaning": "Simple Object Access Protocol"
+    },
+    {
+     "term": "VCS",
+     "meaning": "Version control system"
+    },
+    {
+     "term": "SVN",
+     "meaning": "Subversion"
+    },
+    {
+     "term": "CVS",
+     "meaning": "Concurrent Versions System"
+    },
+    {
+     "term": "CRM",
+     "meaning": "Customer Relationship Management"
+    }
+   ]
+  },
+  {
+   "course": "slt-day4",
+   "topic": "Named on the slides (as the slides describe them)",
+   "items": [
+    {
+     "term": "UAT",
+     "meaning": "Acceptance testing: business users confirm it meets needs; Stage/UAT needs sign-off"
+    },
+    {
+     "term": "E2E",
+     "meaning": "System testing: the whole product, real user flows"
+    },
+    {
+     "term": "CI/CD",
+     "meaning": "Automated pipelines (GitHub Actions, Jenkins, GitLab CI)"
+    },
+    {
+     "term": "QA",
+     "meaning": "Environment after Development; 'involve QA early'"
+    },
+    {
+     "term": "OWASP Top 10",
+     "meaning": "Security checks"
+    },
+    {
+     "term": "SAST, DAST",
+     "meaning": "Security scans, with dependency scans"
+    },
+    {
+     "term": "gRPC",
+     "meaning": "Open-source remote procedure call framework"
+    }
+   ]
   }
  ]
 }
