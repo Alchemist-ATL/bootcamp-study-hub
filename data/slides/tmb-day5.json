@@ -1,0 +1,780 @@
+{
+ "groups": [
+  {
+   "title": "Welcome, plan, story and roadmap",
+   "from": 1,
+   "to": 4,
+   "section": "A"
+  },
+  {
+   "title": "Part 1: channels and payments",
+   "from": 5,
+   "to": 9,
+   "section": "B"
+  },
+  {
+   "title": "Part 2: AI, chatbots, biometrics, blockchain",
+   "from": 10,
+   "to": 14,
+   "section": "C"
+  },
+  {
+   "title": "Part 3: CBDC, RPA, neobank, inclusion",
+   "from": 15,
+   "to": 19,
+   "section": "D"
+  },
+  {
+   "title": "Part 4: KYC, personalisation, cloud, cyber",
+   "from": 20,
+   "to": 24,
+   "section": "E"
+  },
+  {
+   "title": "How it fits together and myth vs fact",
+   "from": 25,
+   "to": 26,
+   "section": "F"
+  },
+  {
+   "title": "Hands-on lab and exercise",
+   "from": 27,
+   "to": 28,
+   "section": "F"
+  },
+  {
+   "title": "Concept quiz and answer key",
+   "from": 29,
+   "to": 44,
+   "section": null
+  },
+  {
+   "title": "Takeaways and close",
+   "from": 45,
+   "to": 46,
+   "section": "F"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/tmb-day5/001.jpg",
+   "title": "Technology in Modern Banking",
+   "text": [
+    "How technology is reshaping customer experience and operations",
+    "Half-day workshop (about 3.8 hours with breaks)",
+    "Trainer's note: TRAINER GUIDE: Technology in Modern Banking Format: Half-day workshop (about 3.8 hours with breaks). WELCOME: Greet the group warmly, share the goal of the session and what they will do, not only hear. By the end learners can explain all 16 concepts in plain words using analogies, and complete the hands-on lab. ICEBREAKER (3 to 5 min): Ask: What was your last banking task that you did on your phone, and what annoyed you? Take three or four answers and link them to the story. MATERIALS: Phones with any digital bank or wallet app (demo or screenshots), paper for sketches, sticky notes. PREPARE BEFORE CLASS: Collect three screenshots of onboarding flows. Prepare persona cards (market trader, st…"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/tmb-day5/002.jpg",
+   "title": "Today's plan",
+   "text": [
+    "Half-day workshop (about 3.8 hours with breaks)",
+    "09:00-09:15",
+    "Welcome, icebreaker and story",
+    "09:15-09:45",
+    "Part 1: concepts 1 to 4",
+    "09:45-10:15",
+    "Part 2: concepts 5 to 8",
+    "10:15-10:25",
+    "Break",
+    "10:25-10:55",
+    "Part 3: concepts 9 to 12",
+    "10:55-11:25",
+    "Part 4: concepts 13 to 16",
+    "11:25-11:40",
+    "How it fits together and myth vs fact",
+    "11:40-12:20",
+    "Hands-on lab",
+    "12:20-12:35",
+    "Exercise",
+    "12:35-12:45",
+    "Quiz and wrap-up",
+    "Trainer's note: TODAY'S PLAN (2 min) Walk through the timetable. Mention breaks and the practical lab so learners know what to expect. 09:00-09:15 Welcome, icebreaker and story (15 min) - Talk and discuss 09:15-09:45 Part 1: concepts 1 to 4 (30 min) - Teach, activity 09:45-10:15 Part 2: concepts 5 to 8 (30 min) - Teach, activity 10:15-10:25 Break (10 min) 10:25-10:55 Part 3: concepts 9 to 12 (30 min) - Teach, activity 10:55-11:25 Part 4: concepts 13 to 16 (30 min) - Teach, activity 11:25-11:40 How it fits together and myth vs fact (15 min) - Retell and vote 11:40-12:20 Hands-on lab (40 min) - Practical 12:20-12:35 Exercise (15 min) - Practical 12:35-12:45 Quiz and wrap-up (10 min) - Quiz TIP: Times are a gu…"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/tmb-day5/003.jpg",
+   "title": "The story",
+   "text": [
+    "Bisi is a market trader opening her first bank account on a phone.",
+    "The Problem",
+    "Bisi sells vegetables at the market. The nearest branch is far, queues are long and she keeps her savings in cash.",
+    "The Turning Point",
+    "She opens an account on her phone with a selfie and ID, using digital KYC, and receives payments by instant transfer.",
+    "The Outcome",
+    "Her sales are recorded, she qualifies for a small loan and her savings are safe and growing.",
+    "Trainer's note: THE STORY (5 min) Setting: Bisi is a market trader opening her first bank account on a phone. Tell it like a short tale, one panel at a time: - The Problem: Bisi sells vegetables at the market. The nearest branch is far, queues are long and she keeps her savings in cash. - The Turning Point: She opens an account on her phone with a selfie and ID, using digital KYC, and receives payments by instant transfer. - The Outcome: Her sales are recorded, she qualifies for a small loan and her savings are safe and growing. PAUSE after The Problem and ask: What would you do? Collect ideas. Then say: every concept today is one piece of the solution. We will keep returning to this story."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/tmb-day5/004.jpg",
+   "title": "Your roadmap",
+   "text": [
+    "Part 1",
+    "30 minutes",
+    "Digital Banking  ·  Mobile Banking  ·  Instant Payments  ·  Mobile Money",
+    "Part 2",
+    "30 minutes",
+    "Artificial Intelligence  ·  Chatbot  ·  Biometrics  ·  Blockchain",
+    "Part 3",
+    "30 minutes",
+    "CBDC  ·  Robotic Process Automation  ·  Neobank  ·  Financial Inclusion",
+    "Part 4",
+    "30 minutes",
+    "Digital KYC  ·  Personalisation  ·  Cloud Banking  ·  Cyber Resilience",
+    "Trainer's note: ROADMAP (2 min) Four parts of four concepts each. After every part there is a short activity so learners practise straight away. Say: Do not worry about memorising. Use the analogy to remember, and the story to understand."
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/tmb-day5/005.jpg",
+   "title": "Digital Banking",
+   "text": [
+    "Delivering banking services through online and mobile channels.",
+    "Online and mobile services",
+    "Available 24/7",
+    "Lower cost per transaction",
+    "Like a branch that is open on every phone.",
+    "Bisi manages money from her phone without visiting a branch.",
+    "Trainer's note: CONCEPT 1 OF 16: Digital Banking (about 7 min) SAY (open with the analogy): \"Like a branch that is open on every phone.\" EXPLAIN: Delivering banking services through online and mobile channels. HOW IT WORKS, point by point: 1. Online and mobile services 2. Available 24/7 3. Lower cost per transaction TELL THE STORY: Bisi manages money from her phone without visiting a branch. ASK: Where would you meet Digital Banking in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Digital Banking using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/tmb-day5/006.jpg",
+   "title": "Mobile Banking",
+   "text": [
+    "Banking through a smartphone app, anytime and anywhere.",
+    "An app on the smartphone",
+    "Biometric login",
+    "Real-time notifications",
+    "Like having a bank teller in your pocket.",
+    "She checks her balance and pays suppliers from the app between customers.",
+    "Trainer's note: CONCEPT 2 OF 16: Mobile Banking (about 7 min) SAY (open with the analogy): \"Like having a bank teller in your pocket.\" EXPLAIN: Banking through a smartphone app, anytime and anywhere. HOW IT WORKS, point by point: 1. An app on the smartphone 2. Biometric login 3. Real-time notifications TELL THE STORY: She checks her balance and pays suppliers from the app between customers. ASK: Where would you meet Mobile Banking in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Mobile Banking using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/tmb-day5/007.jpg",
+   "title": "Instant Payments",
+   "text": [
+    "Transfers that settle within seconds, around the clock.",
+    "Settles in seconds",
+    "Works 24/7/365",
+    "Hard to reverse, so verify the recipient",
+    "Like handing cash to a friend, but over the network.",
+    "Buyers pay by transfer and the money arrives in seconds, day or night.",
+    "Trainer's note: CONCEPT 3 OF 16: Instant Payments (about 7 min) SAY (open with the analogy): \"Like handing cash to a friend, but over the network.\" EXPLAIN: Transfers that settle within seconds, around the clock. HOW IT WORKS, point by point: 1. Settles in seconds 2. Works 24/7/365 3. Hard to reverse, so verify the recipient TELL THE STORY: Buyers pay by transfer and the money arrives in seconds, day or night. ASK: Where would you meet Instant Payments in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Instant Payments using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/tmb-day5/008.jpg",
+   "title": "Mobile Money",
+   "text": [
+    "Financial services delivered through mobile phones, expanding inclusion.",
+    "Agents cash in and out",
+    "Works on basic phones",
+    "Drives inclusion",
+    "Like a wallet that lives on a phone number.",
+    "Agents near the market let her deposit and withdraw cash in her community.",
+    "Trainer's note: CONCEPT 4 OF 16: Mobile Money (about 7 min) SAY (open with the analogy): \"Like a wallet that lives on a phone number.\" EXPLAIN: Financial services delivered through mobile phones, expanding inclusion. HOW IT WORKS, point by point: 1. Agents cash in and out 2. Works on basic phones 3. Drives inclusion TELL THE STORY: Agents near the market let her deposit and withdraw cash in her community. ASK: Where would you meet Mobile Money in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Mobile Money using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/tmb-day5/009.jpg",
+   "title": "Part 1 activity",
+   "text": [
+    "Ask: which channel do customers prefer for each task, and why?",
+    "Time: 5 minutes  |  Recap: Digital Banking, Mobile Banking, Instant Payments, Mobile Money",
+    "Trainer's note: PART 1 ACTIVITY (5 min) Activity: Ask: which channel do customers prefer for each task, and why? HOW TO RUN: Read the task aloud, give 2 minutes to think or work in pairs, then take 3 or 4 answers. Praise effort, correct gently and link answers back to the analogies. RECAP: Ask the group to name the four concepts of this part (Digital Banking, Mobile Banking, Instant Payments, Mobile Money) and give one-line explanations. This is also your chance to see who needs help before the lab."
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/tmb-day5/010.jpg",
+   "title": "Artificial Intelligence",
+   "text": [
+    "Systems that learn from data to predict, recommend or automate.",
+    "Learns patterns from data",
+    "Predicts and recommends",
+    "Needs human oversight",
+    "Like a trainee who learns from many examples.",
+    "AI studies her sales pattern and suggests a loan limit she can afford.",
+    "Trainer's note: CONCEPT 5 OF 16: Artificial Intelligence (about 7 min) SAY (open with the analogy): \"Like a trainee who learns from many examples.\" EXPLAIN: Systems that learn from data to predict, recommend or automate. HOW IT WORKS, point by point: 1. Learns patterns from data 2. Predicts and recommends 3. Needs human oversight TELL THE STORY: AI studies her sales pattern and suggests a loan limit she can afford. ASK: Where would you meet Artificial Intelligence in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Artificial Intelligence using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/tmb-day5/011.jpg",
+   "title": "Chatbot",
+   "text": [
+    "An automated assistant that answers customer questions in chat.",
+    "Answers common questions",
+    "Hands over to humans",
+    "Improves from conversations",
+    "Like a receptionist who never sleeps.",
+    "At 10pm she asks the chatbot how to raise her limit and gets an answer.",
+    "Trainer's note: CONCEPT 6 OF 16: Chatbot (about 7 min) SAY (open with the analogy): \"Like a receptionist who never sleeps.\" EXPLAIN: An automated assistant that answers customer questions in chat. HOW IT WORKS, point by point: 1. Answers common questions 2. Hands over to humans 3. Improves from conversations TELL THE STORY: At 10pm she asks the chatbot how to raise her limit and gets an answer. ASK: Where would you meet Chatbot in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Chatbot using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/tmb-day5/012.jpg",
+   "title": "Biometrics",
+   "text": [
+    "Authentication using fingerprints, face or voice.",
+    "Fingerprint, face or voice",
+    "Harder to steal",
+    "Needs liveness checks",
+    "Like a lock that opens to you, not to a key.",
+    "Fingerprint login keeps her account safe even if the phone is lost.",
+    "Trainer's note: CONCEPT 7 OF 16: Biometrics (about 7 min) SAY (open with the analogy): \"Like a lock that opens to you, not to a key.\" EXPLAIN: Authentication using fingerprints, face or voice. HOW IT WORKS, point by point: 1. Fingerprint, face or voice 2. Harder to steal 3. Needs liveness checks TELL THE STORY: Fingerprint login keeps her account safe even if the phone is lost. ASK: Where would you meet Biometrics in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Biometrics using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/tmb-day5/013.jpg",
+   "title": "Blockchain",
+   "text": [
+    "A shared, tamper-resistant ledger of transactions.",
+    "Linked blocks of records",
+    "Parties agree by consensus",
+    "Used in settlement and trade",
+    "Like a shared notebook everyone can read but no one can erase.",
+    "Her cross-border supplier payments settle on a shared ledger, cutting costs.",
+    "Trainer's note: CONCEPT 8 OF 16: Blockchain (about 7 min) SAY (open with the analogy): \"Like a shared notebook everyone can read but no one can erase.\" EXPLAIN: A shared, tamper-resistant ledger of transactions. HOW IT WORKS, point by point: 1. Linked blocks of records 2. Parties agree by consensus 3. Used in settlement and trade TELL THE STORY: Her cross-border supplier payments settle on a shared ledger, cutting costs. ASK: Where would you meet Blockchain in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Blockchain using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/tmb-day5/014.jpg",
+   "title": "Part 2 activity",
+   "text": [
+    "Compare mobile banking and mobile money for someone with a basic phone.",
+    "Time: 5 minutes  |  Recap: Artificial Intelligence, Chatbot, Biometrics, Blockchain",
+    "Trainer's note: PART 2 ACTIVITY (5 min) Activity: Compare mobile banking and mobile money for someone with a basic phone. HOW TO RUN: Read the task aloud, give 2 minutes to think or work in pairs, then take 3 or 4 answers. Praise effort, correct gently and link answers back to the analogies. RECAP: Ask the group to name the four concepts of this part (Artificial Intelligence, Chatbot, Biometrics, Blockchain) and give one-line explanations. This is also your chance to see who needs help before the lab."
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/tmb-day5/015.jpg",
+   "title": "CBDC",
+   "text": [
+    "A Central Bank Digital Currency, a digital form of national money.",
+    "A liability of the central bank",
+    "Retail or wholesale",
+    "Must be designed for privacy",
+    "Like a digital version of the banknote issued by the central bank.",
+    "A digital naira could let her receive payments directly in a central bank wallet.",
+    "Trainer's note: CONCEPT 9 OF 16: CBDC (about 7 min) SAY (open with the analogy): \"Like a digital version of the banknote issued by the central bank.\" EXPLAIN: A Central Bank Digital Currency, a digital form of national money. HOW IT WORKS, point by point: 1. A liability of the central bank 2. Retail or wholesale 3. Must be designed for privacy TELL THE STORY: A digital naira could let her receive payments directly in a central bank wallet. ASK: Where would you meet CBDC in your own work or daily life? Take two answers. CHECK: Ask one learner to explain CBDC using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/tmb-day5/016.jpg",
+   "title": "Robotic Process Automation",
+   "text": [
+    "Software bots that perform repetitive rule-based tasks.",
+    "Bots mimic clicks and keystrokes",
+    "Handle rule-based tasks",
+    "Free staff for judgement work",
+    "Like a robot arm on a factory line.",
+    "A bot, not a clerk, matches her loan documents behind the scenes.",
+    "Trainer's note: CONCEPT 10 OF 16: Robotic Process Automation (about 7 min) SAY (open with the analogy): \"Like a robot arm on a factory line.\" EXPLAIN: Software bots that perform repetitive rule-based tasks. HOW IT WORKS, point by point: 1. Bots mimic clicks and keystrokes 2. Handle rule-based tasks 3. Free staff for judgement work TELL THE STORY: A bot, not a clerk, matches her loan documents behind the scenes. ASK: Where would you meet Robotic Process Automation in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Robotic Process Automation using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/tmb-day5/017.jpg",
+   "title": "Neobank",
+   "text": [
+    "A digital-only bank with no physical branches.",
+    "App only, no branches",
+    "Low fees",
+    "Often partners for the licence",
+    "Like a restaurant that only does delivery.",
+    "She chose a digital-only bank because it has no branch fees.",
+    "Trainer's note: CONCEPT 11 OF 16: Neobank (about 7 min) SAY (open with the analogy): \"Like a restaurant that only does delivery.\" EXPLAIN: A digital-only bank with no physical branches. HOW IT WORKS, point by point: 1. App only, no branches 2. Low fees 3. Often partners for the licence TELL THE STORY: She chose a digital-only bank because it has no branch fees. ASK: Where would you meet Neobank in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Neobank using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/tmb-day5/018.jpg",
+   "title": "Financial Inclusion",
+   "text": [
+    "Giving people access to affordable financial services.",
+    "Access for the unbanked",
+    "Affordable products",
+    "Needs trust and financial literacy",
+    "Like building a road to a village.",
+    "Bisi was unbanked last year; now she saves, pays and borrows formally.",
+    "Trainer's note: CONCEPT 12 OF 16: Financial Inclusion (about 7 min) SAY (open with the analogy): \"Like building a road to a village.\" EXPLAIN: Giving people access to affordable financial services. HOW IT WORKS, point by point: 1. Access for the unbanked 2. Affordable products 3. Needs trust and financial literacy TELL THE STORY: Bisi was unbanked last year; now she saves, pays and borrows formally. ASK: Where would you meet Financial Inclusion in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Financial Inclusion using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/tmb-day5/019.jpg",
+   "title": "Part 3 activity",
+   "text": [
+    "Ask: where would AI help a customer and where must a human stay?",
+    "Time: 5 minutes  |  Recap: CBDC, Robotic Process Automation, Neobank, Financial Inclusion",
+    "Trainer's note: PART 3 ACTIVITY (5 min) Activity: Ask: where would AI help a customer and where must a human stay? HOW TO RUN: Read the task aloud, give 2 minutes to think or work in pairs, then take 3 or 4 answers. Praise effort, correct gently and link answers back to the analogies. RECAP: Ask the group to name the four concepts of this part (CBDC, Robotic Process Automation, Neobank, Financial Inclusion) and give one-line explanations. This is also your chance to see who needs help before the lab."
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/tmb-day5/020.jpg",
+   "title": "Digital KYC",
+   "text": [
+    "Verifying customer identity electronically during onboarding.",
+    "Capture the ID and a selfie",
+    "Verify against databases",
+    "Detect liveness",
+    "Like showing your ID through your phone camera.",
+    "A selfie and national ID verified her identity in four minutes.",
+    "Trainer's note: CONCEPT 13 OF 16: Digital KYC (about 7 min) SAY (open with the analogy): \"Like showing your ID through your phone camera.\" EXPLAIN: Verifying customer identity electronically during onboarding. HOW IT WORKS, point by point: 1. Capture the ID and a selfie 2. Verify against databases 3. Detect liveness TELL THE STORY: A selfie and national ID verified her identity in four minutes. ASK: Where would you meet Digital KYC in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Digital KYC using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/tmb-day5/021.jpg",
+   "title": "Personalisation",
+   "text": [
+    "Tailoring offers and experiences to each customer's data.",
+    "Uses customer data",
+    "Offers relevant products",
+    "Respects consent",
+    "Like a tailor who knows your size.",
+    "The app offers her a business savings goal based on her income pattern.",
+    "Trainer's note: CONCEPT 14 OF 16: Personalisation (about 7 min) SAY (open with the analogy): \"Like a tailor who knows your size.\" EXPLAIN: Tailoring offers and experiences to each customer's data. HOW IT WORKS, point by point: 1. Uses customer data 2. Offers relevant products 3. Respects consent TELL THE STORY: The app offers her a business savings goal based on her income pattern. ASK: Where would you meet Personalisation in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Personalisation using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/tmb-day5/022.jpg",
+   "title": "Cloud Banking",
+   "text": [
+    "Running banking platforms on cloud infrastructure for agility and scale.",
+    "Scale on demand",
+    "Faster releases",
+    "Needs governance and resilience",
+    "Like leasing space in a big, secure warehouse.",
+    "The bank scales its platform in the cloud when thousands onboard at once.",
+    "Trainer's note: CONCEPT 15 OF 16: Cloud Banking (about 7 min) SAY (open with the analogy): \"Like leasing space in a big, secure warehouse.\" EXPLAIN: Running banking platforms on cloud infrastructure for agility and scale. HOW IT WORKS, point by point: 1. Scale on demand 2. Faster releases 3. Needs governance and resilience TELL THE STORY: The bank scales its platform in the cloud when thousands onboard at once. ASK: Where would you meet Cloud Banking in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Cloud Banking using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/tmb-day5/023.jpg",
+   "title": "Cyber Resilience",
+   "text": [
+    "The ability to prevent, withstand and recover from cyber attacks.",
+    "Prevent and detect",
+    "Respond and recover",
+    "Test regularly",
+    "Like having locks, alarms and an evacuation plan.",
+    "Alerts, backups and tested response plans keep her money safe from attackers.",
+    "Trainer's note: CONCEPT 16 OF 16: Cyber Resilience (about 7 min) SAY (open with the analogy): \"Like having locks, alarms and an evacuation plan.\" EXPLAIN: The ability to prevent, withstand and recover from cyber attacks. HOW IT WORKS, point by point: 1. Prevent and detect 2. Respond and recover 3. Test regularly TELL THE STORY: Alerts, backups and tested response plans keep her money safe from attackers. ASK: Where would you meet Cyber Resilience in your own work or daily life? Take two answers. CHECK: Ask one learner to explain Cyber Resilience using the analogy in their own words. BOARD TIP: Write the term and the analogy keyword on the board and leave it up for the recap."
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/tmb-day5/024.jpg",
+   "title": "Part 4 activity",
+   "text": [
+    "Show a fingerprint login and ask what could go wrong.",
+    "Time: 5 minutes  |  Recap: Digital KYC, Personalisation, Cloud Banking, Cyber Resilience",
+    "Trainer's note: PART 4 ACTIVITY (5 min) Activity: Show a fingerprint login and ask what could go wrong. HOW TO RUN: Read the task aloud, give 2 minutes to think or work in pairs, then take 3 or 4 answers. Praise effort, correct gently and link answers back to the analogies. RECAP: Ask the group to name the four concepts of this part (Digital KYC, Personalisation, Cloud Banking, Cyber Resilience) and give one-line explanations. This is also your chance to see who needs help before the lab."
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/tmb-day5/025.jpg",
+   "title": "How it all fits together",
+   "text": [
+    "1. Onboard",
+    "Digital KYC in minutes",
+    "2. Transact",
+    "Instant payments and QR",
+    "3. Understand",
+    "AI reads her patterns",
+    "4. Offer",
+    "Personalised savings and loan",
+    "5. Protect",
+    "Biometrics and fraud checks",
+    "Trainer's note: HOW IT ALL FITS TOGETHER (10 min) Walk the five steps left to right: Onboard (Digital KYC in minutes), Transact (Instant payments and QR), Understand (AI reads her patterns), Offer (Personalised savings and loan), Protect (Biometrics and fraud checks). ACTIVITY: Ask one learner to retell the story using the five steps. Then ask the group which of the 16 concepts belong to each step. Write their answers on the board. This turns vocabulary into one picture."
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/tmb-day5/026.jpg",
+   "title": "Myth vs fact",
+   "text": [
+    "MYTH",
+    "Digital banking replaces all human service",
+    "FACT",
+    "Digital and human support work together, especially for complex needs.",
+    "MYTH",
+    "AI decisions need no oversight",
+    "FACT",
+    "Banks govern models for fairness, accuracy and explainability.",
+    "MYTH",
+    "Innovation comes before security",
+    "FACT",
+    "Trust is the foundation; security is designed in from the start.",
+    "Trainer's note: MYTH VS FACT (10 min) Run it as a vote. Read each myth, ask learners to stand if they agree, then reveal the fact and explain with an analogy. - Myth: Digital banking replaces all human service Fact: Digital and human support work together, especially for complex needs. - Myth: AI decisions need no oversight Fact: Banks govern models for fairness, accuracy and explainability. - Myth: Innovation comes before security Fact: Trust is the foundation; security is designed in from the start. Follow up: Which myth did you believe before today?"
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/tmb-day5/027.jpg",
+   "title": "Hands-on lab: step by step",
+   "text": [
+    "You need: Phones with any digital bank or wallet app (demo or screenshots), paper for sketches, sticky notes",
+    "Choose a persona",
+    "Map the journey",
+    "Pick the technologies",
+    "Add risks and controls",
+    "Sketch five screens",
+    "Pitch in 90 seconds",
+    "Trainer's note: HANDS-ON LAB (40 min) You need: Phones with any digital bank or wallet app (demo or screenshots), paper for sketches, sticky notes. Before class: Collect three screenshots of onboarding flows. Prepare persona cards (market trader, student, retiree). Print a risk and control card set. HOW TO TEACH A PRACTICAL: Show it (demo once on the projector), do it together (learners copy you), then do it alone (they repeat without help). PROCEDURE: Step 1: Choose a persona Each group takes a persona card, for example Bisi the market trader. Note her needs, device and limits. Step 2: Map the journey On sticky notes map: discover, download, sign up, verify, first deposit, first payment. Step 3: Pick the t…"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/tmb-day5/028.jpg",
+   "title": "Hands-on exercise",
+   "text": [
+    "YOUR CHALLENGE",
+    "Design a digital onboarding journey for a market trader.",
+    "Step 1",
+    "List the minimum documents and checks",
+    "Step 2",
+    "Sketch the five screens from download to first deposit",
+    "Step 3",
+    "Add two fraud controls and one accessibility feature",
+    "Trainer's note: EXERCISE (15 min) Challenge: Design a digital onboarding journey for a market trader. Steps: List the minimum documents and checks; Sketch the five screens from download to first deposit; Add two fraud controls and one accessibility feature. HOW TO RUN: Pairs work for about half of the time. Two or three pairs present for two minutes each. MARKING GUIDE: Strong answers complete all three steps and explain one decision using a concept from today. Give feedback as: what worked, and what could be even better."
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/tmb-day5/029.jpg",
+   "title": "Quiz time: questions 1 and 2",
+   "text": [
+    "Which of the following best describes “Robotic Process Automation”?",
+    "Systems that learn from data to predict, recommend or automate.",
+    "Tailoring offers and experiences to each customer's data.",
+    "An automated assistant that answers customer questions in chat.",
+    "Software bots that perform repetitive rule-based tasks.",
+    "Which term matches this description: “Authentication using fingerprints, face or voice.”",
+    "Cyber Resilience",
+    "Biometrics",
+    "Financial Inclusion",
+    "Cloud Banking",
+    "Trainer's note: QUIZ (2 questions, about 4 minutes) HOW TO RUN: Read the question aloud. Learners vote by holding up A, B, C or D. Reveal the answer, then ask one learner to explain why using the analogy."
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/tmb-day5/030.jpg",
+   "title": "Quiz time: questions 3 and 4",
+   "text": [
+    "Which of the following best describes “Mobile Banking”?",
+    "Tailoring offers and experiences to each customer's data.",
+    "Software bots that perform repetitive rule-based tasks.",
+    "Banking through a smartphone app, anytime and anywhere.",
+    "Giving people access to affordable financial services.",
+    "Which term matches this description: “A Central Bank Digital Currency, a digital form of national money.”",
+    "Neobank",
+    "Cloud Banking",
+    "Financial Inclusion",
+    "CBDC"
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/tmb-day5/031.jpg",
+   "title": "Quiz time: questions 5 and 6",
+   "text": [
+    "Which term matches this description: “An automated assistant that answers customer questions in chat.”",
+    "Cyber Resilience",
+    "Chatbot",
+    "Mobile Banking",
+    "Neobank",
+    "Which term matches this description: “Verifying customer identity electronically during onboarding.”",
+    "Artificial Intelligence",
+    "Blockchain",
+    "Digital KYC",
+    "Robotic Process Automation"
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/tmb-day5/032.jpg",
+   "title": "Quiz time: questions 7 and 8",
+   "text": [
+    "Which of the following best describes “Financial Inclusion”?",
+    "Transfers that settle within seconds, around the clock.",
+    "Giving people access to affordable financial services.",
+    "A digital-only bank with no physical branches.",
+    "A Central Bank Digital Currency, a digital form of national money.",
+    "Which of the following best describes “Cloud Banking”?",
+    "Delivering banking services through online and mobile channels.",
+    "Running banking platforms on cloud infrastructure for agility and scale.",
+    "A digital-only bank with no physical branches.",
+    "Banking through a smartphone app, anytime and anywhere."
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/tmb-day5/033.jpg",
+   "title": "Quiz time: questions 9 and 10",
+   "text": [
+    "Which term matches this description: “Financial services delivered through mobile phones, expanding inclusion.”",
+    "Mobile Money",
+    "Blockchain",
+    "Cloud Banking",
+    "Artificial Intelligence",
+    "Which of the following best describes “Neobank”?",
+    "Tailoring offers and experiences to each customer's data.",
+    "A digital-only bank with no physical branches.",
+    "An automated assistant that answers customer questions in chat.",
+    "Giving people access to affordable financial services."
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/tmb-day5/034.jpg",
+   "title": "Quiz time: questions 11 and 12",
+   "text": [
+    "Which of the following best describes “Digital KYC”?",
+    "A Central Bank Digital Currency, a digital form of national money.",
+    "A digital-only bank with no physical branches.",
+    "Transfers that settle within seconds, around the clock.",
+    "Verifying customer identity electronically during onboarding.",
+    "Which of the following best describes “Artificial Intelligence”?",
+    "Systems that learn from data to predict, recommend or automate.",
+    "Giving people access to affordable financial services.",
+    "A Central Bank Digital Currency, a digital form of national money.",
+    "Banking through a smartphone app, anytime and anywhere."
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/tmb-day5/035.jpg",
+   "title": "Quiz time: questions 13 and 14",
+   "text": [
+    "Which of the following best describes “Blockchain”?",
+    "Banking through a smartphone app, anytime and anywhere.",
+    "A shared, tamper-resistant ledger of transactions.",
+    "Systems that learn from data to predict, recommend or automate.",
+    "Tailoring offers and experiences to each customer's data.",
+    "Which of the following best describes “Biometrics”?",
+    "Running banking platforms on cloud infrastructure for agility and scale.",
+    "Authentication using fingerprints, face or voice.",
+    "A shared, tamper-resistant ledger of transactions.",
+    "The ability to prevent, withstand and recover from cyber attacks."
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/tmb-day5/036.jpg",
+   "title": "Quiz time: questions 15 and 16",
+   "text": [
+    "Which term matches this description: “Running banking platforms on cloud infrastructure for agility and scale.”",
+    "Artificial Intelligence",
+    "Cloud Banking",
+    "CBDC",
+    "Cyber Resilience",
+    "Which term matches this description: “Giving people access to affordable financial services.”",
+    "Neobank",
+    "Mobile Money",
+    "CBDC",
+    "Financial Inclusion"
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/tmb-day5/037.jpg",
+   "title": "Quiz time: questions 17 and 18",
+   "text": [
+    "Which term matches this description: “Banking through a smartphone app, anytime and anywhere.”",
+    "Biometrics",
+    "Instant Payments",
+    "Mobile Banking",
+    "Neobank",
+    "Which term matches this description: “A digital-only bank with no physical branches.”",
+    "Neobank",
+    "Blockchain",
+    "Digital KYC",
+    "Cloud Banking"
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/tmb-day5/038.jpg",
+   "title": "Quiz time: questions 19 and 20",
+   "text": [
+    "Which of the following best describes “Instant Payments”?",
+    "An automated assistant that answers customer questions in chat.",
+    "Systems that learn from data to predict, recommend or automate.",
+    "Transfers that settle within seconds, around the clock.",
+    "Verifying customer identity electronically during onboarding.",
+    "Which term matches this description: “Systems that learn from data to predict, recommend or automate.”",
+    "Blockchain",
+    "CBDC",
+    "Artificial Intelligence",
+    "Neobank"
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/tmb-day5/039.jpg",
+   "title": "Quiz time: questions 21 and 22",
+   "text": [
+    "Which term matches this description: “Transfers that settle within seconds, around the clock.”",
+    "Digital Banking",
+    "Instant Payments",
+    "Chatbot",
+    "Mobile Banking",
+    "Which term matches this description: “A shared, tamper-resistant ledger of transactions.”",
+    "Cyber Resilience",
+    "Mobile Banking",
+    "Neobank",
+    "Blockchain"
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/tmb-day5/040.jpg",
+   "title": "Quiz time: questions 23 and 24",
+   "text": [
+    "Which term matches this description: “Tailoring offers and experiences to each customer's data.”",
+    "Mobile Money",
+    "Personalisation",
+    "Digital KYC",
+    "Blockchain",
+    "Which of the following best describes “Personalisation”?",
+    "A digital-only bank with no physical branches.",
+    "Tailoring offers and experiences to each customer's data.",
+    "Transfers that settle within seconds, around the clock.",
+    "Systems that learn from data to predict, recommend or automate."
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/tmb-day5/041.jpg",
+   "title": "Quiz time: questions 25 and 26",
+   "text": [
+    "Which term matches this description: “Software bots that perform repetitive rule-based tasks.”",
+    "Chatbot",
+    "Instant Payments",
+    "Mobile Banking",
+    "Robotic Process Automation",
+    "Which of the following best describes “Chatbot”?",
+    "An automated assistant that answers customer questions in chat.",
+    "Giving people access to affordable financial services.",
+    "Systems that learn from data to predict, recommend or automate.",
+    "A Central Bank Digital Currency, a digital form of national money."
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/tmb-day5/042.jpg",
+   "title": "Quiz time: questions 27 and 28",
+   "text": [
+    "Which of the following best describes “Digital Banking”?",
+    "A digital-only bank with no physical branches.",
+    "Transfers that settle within seconds, around the clock.",
+    "Delivering banking services through online and mobile channels.",
+    "Verifying customer identity electronically during onboarding.",
+    "Which of the following best describes “Mobile Money”?",
+    "Financial services delivered through mobile phones, expanding inclusion.",
+    "The ability to prevent, withstand and recover from cyber attacks.",
+    "Verifying customer identity electronically during onboarding.",
+    "An automated assistant that answers customer questions in chat."
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/tmb-day5/043.jpg",
+   "title": "Quiz time: questions 29 and 30",
+   "text": [
+    "Which term matches this description: “The ability to prevent, withstand and recover from cyber attacks.”",
+    "Cloud Banking",
+    "Mobile Banking",
+    "Personalisation",
+    "Cyber Resilience",
+    "Which of the following best describes “CBDC”?",
+    "Running banking platforms on cloud infrastructure for agility and scale.",
+    "An automated assistant that answers customer questions in chat.",
+    "A Central Bank Digital Currency, a digital form of national money.",
+    "Financial services delivered through mobile phones, expanding inclusion."
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/tmb-day5/044.jpg",
+   "title": "Quiz answer key",
+   "text": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q8",
+    "Q9",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20",
+    "Q21",
+    "Q22",
+    "Q23",
+    "Q24",
+    "Q25",
+    "Q26",
+    "Q27",
+    "Q28",
+    "Q29",
+    "Q30",
+    "Trainer's note: QUIZ ANSWER KEY Show this only after learners have attempted all questions. Use it for self-marking: 27 to 30 excellent, 24 to 26 good, below 24 revisit the concepts they missed. Q1: D. Software bots that perform repetitive rule-based tasks. (concept: Robotic Process Automation, slide 16) Q2: B. Biometrics (concept: Biometrics, slide 12) Q3: C. Banking through a smartphone app, anytime and anywhere. (concept: Mobile Banking, slide 6) Q4: D. CBDC (concept: CBDC, slide 15) Q5: B. Chatbot (concept: Chatbot, slide 11) Q6: C. Digital KYC (concept: Digital KYC, slide 20) Q7: B. Giving people access to affordable financial services. (concept: Financial Inclusion, slide 18) Q8: B. Running banking pl…"
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/tmb-day5/045.jpg",
+   "title": "Key takeaways",
+   "text": [
+    "Customers expect instant, secure and personal digital service.",
+    "AI, automation and cloud raise efficiency and insight.",
+    "Security and trust remain the foundation of every innovation.",
+    "Trainer's note: KEY TAKEAWAYS AND QUIZ (10 to 20 min) Read the three takeaways and ask learners to say each in their own words. - Customers expect instant, secure and personal digital service. - AI, automation and cloud raise efficiency and insight. - Security and trust remain the foundation of every innovation. QUIZ: Read five questions from the 30-question file aloud and let learners answer by show of hands (A, B, C or D). Give the full file as homework. The answer key is on its last page."
+   ]
+  },
+  {
+   "n": 46,
+   "img": "slides/tmb-day5/046.jpg",
+   "title": "Thank you  |  Questions?",
+   "text": [
+    "Trainer's note: CLOSE Thank the group. Ask each person for one thing they will try at work this week. Share the slides, the 30-question file and the trainer notes. Collect feedback."
+   ]
+  }
+ ]
+}

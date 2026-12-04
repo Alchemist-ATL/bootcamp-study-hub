@@ -1,0 +1,570 @@
+{
+ "groups": [
+  {
+   "title": "Welcome, the day and icebreaker",
+   "from": 1,
+   "to": 3,
+   "section": null
+  },
+  {
+   "title": "What a bank is and the money flow",
+   "from": 4,
+   "to": 6,
+   "section": "A"
+  },
+  {
+   "title": "History, who is who, licences and ecosystem",
+   "from": 7,
+   "to": 10,
+   "section": "B"
+  },
+  {
+   "title": "Laws, regulators and KYC",
+   "from": 11,
+   "to": 12,
+   "section": "C"
+  },
+  {
+   "title": "Three Nigerian case studies and the Case Clinic",
+   "from": 13,
+   "to": 16,
+   "section": "D"
+  },
+  {
+   "title": "Customers, earnings and the profit lab",
+   "from": 17,
+   "to": 19,
+   "section": "E"
+  },
+  {
+   "title": "Inside a bank, core banking, payments, products",
+   "from": 20,
+   "to": 23,
+   "section": "E"
+  },
+  {
+   "title": "Economy, rates, risk and cyber",
+   "from": 24,
+   "to": 28,
+   "section": "F"
+  },
+  {
+   "title": "Labs: Loan Committee, IT bridge, requirements",
+   "from": 29,
+   "to": 31,
+   "section": "F"
+  },
+  {
+   "title": "Takeaways, references and close",
+   "from": 32,
+   "to": 35,
+   "section": "F"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/ub-day5/001.jpg",
+   "title": "ONE-DAY BOOTCAMP FOR NEW IT HIRES",
+   "text": [
+    "Understanding Banking",
+    "The Nigerian banking enterprise: its purpose, people, money and trust",
+    "Trainer's note: WELCOME (15 min). Purpose of the day: before you build or support anything here, appreciate the business you now work for. Technology gets its own sessions in this bootcamp, so today we deliberately stay on the enterprise: what a bank is for, how it earns, who it serves, who regulates it and why trust is its real asset. Icebreaker: each person says one thing a bank did for them or their family (first salary account, a loan for school fees, a domiciliary account) and one frustration; capture on two flipcharts, Why Banks Matter and Customer Pain Points. Ground rules: curiosity first, no real customer data, technical questions go on the Tech Parking Lot flipchart for the technology sessions. Fa…"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/ub-day5/002.jpg",
+   "title": "THE DAY",
+   "text": [
+    "One day, one thread: trust",
+    "08:30 Foundations",
+    "What a bank is; theory; history; ecosystem",
+    "11:30 Rules and cases",
+    "Regulation, KYC, three Nigerian cases, case clinic",
+    "15:30 The business",
+    "How banks earn; inside a bank; core banking and payments",
+    "17:00 Close",
+    "Quiz, takeaways, next steps",
+    "Trainer's note: ONE-DAY CORE PATH (08:30 to 17:30; slide names in brackets). 08:30 Welcome and icebreaker (cover, 15). 08:45 What is a bank and the money flow (what, flow; 30). 09:15 Theory and Bank Run game (theory; 45). 10:00 break (15). 10:15 Timeline game (history; 30). 10:45 Who is who and ecosystem exercise (land, players; 45). 11:30 Regulation and KYC (regs, kyc; 45). 12:15 lunch (60). 13:15 Case studies 1 to 3 (case1, case2, case3; 75). 14:30 Case Clinic lab (clinic; 45). 15:15 break (15). 15:30 How banks earn (makes; 30). 16:00 Inside a bank (core; 25). 16:25 Core banking and payments with Journey Mapping (cbs, payments; 35). 17:00 Quiz, takeaways and close (quiz, takeaways, close; 30). EXTENSION M…"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/ub-day5/003.jpg",
+   "title": "Icebreaker",
+   "text": [
+    "In pairs or threes:",
+    "Share one banking experience you had as a customer that was either excellent or frustrating. What role do you think technology played?",
+    "Trainer's note: Circulate, listen for themes (app downtime, instant transfer success, KYC friction, fraud SMS). Capture 2–3 examples on flip chart. Link later: “Your team will be the ones preventing or enabling those experiences.”"
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/ub-day5/004.jpg",
+   "title": "A bank is a licensed financial institution that accepts deposits from the public, provides loans and other financial services, and facilitates payments — all under strict regulation to maintain public confidence and financial stability.",
+   "text": [
+    "Nigerian context: Banks operate under BOFIA 2020 and CBN oversight. They are critical to economic growth, financial inclusion and monetary policy transmission.",
+    "What is a bank?",
+    "Takes deposits",
+    "Safe keeping of savings and current balances",
+    "Lends and invests",
+    "Loans, overdrafts, treasury bills, bonds",
+    "Moves money",
+    "Transfers, cards, POS, cheques, collections",
+    "Trainer's note: TEACH (20 min). Definition: a bank is a licensed financial intermediary that accepts deposits from the public and uses them to lend, invest and provide payment services, earning a margin and fees. In Nigeria the legal basis is the Banks and Other Financial Institutions Act (BOFIA 2020) and the CBN Act (2007). Intermediation example: a salary earner at a Lagos bank saves; the bank lends to an SME in Aba. Fee example: transfer charges, card maintenance, SMS alerts. Ask the room: which function does a failed NIP transfer break? EXERCISE Follow the N10,000 (30 min): teams trace ten thousand naira from a trader's POS sale to deposit, interbank settlement, a loan and a fee, drawing on a flipchart.…"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/ub-day5/005.jpg",
+   "title": "The money flow",
+   "text": [
+    "Trainer's note: INFOGRAPHIC (15 min). Walk left to right: deposits fund loans; the margin between the interest earned on loans and paid on deposits is net interest income. Stress that only a fraction of deposits can be lent: banks hold cash reserve and liquid assets as required by the CBN (check the current CRR and liquidity ratio on the CBN website, as they change). Nigerian example: banks also buy FGN treasury bills and bonds with deposits, so government borrowing competes with private lending. Ask: where does IT sit in this picture? Answer: every arrow is a system (core banking, loan origination, payments). Quick pair-share (3 min): name one failure for each arrow."
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/ub-day5/006.jpg",
+   "title": "Why banks exist: the theory",
+   "text": [
+    "Delegated monitoring",
+    "Savers cannot monitor every borrower; a bank does it once on their behalf (Diamond, 1984)",
+    "Maturity transformation",
+    "Short-term deposits fund long-term loans, which creates liquidity and fragility (Diamond and Dybvig, 1983)",
+    "Safety nets and capital",
+    "Deposit insurance, a lender of last resort and capital rules reduce the risk of runs (Basel III; NDIC Act 2023)",
+    "Trainer's note: TEACH (30 min) and GAME Bank Run Simulation (20 min). Academic grounding: banks exist because information and monitoring costs make direct lending expensive (Diamond, 1984) and because they transform liquid deposits into illiquid loans, which makes them useful and vulnerable to runs (Diamond and Dybvig, 1983). Textbook reading: Mishkin, The Economics of Money, Banking and Financial Markets; Saunders and Cornett, Financial Institutions Management. GAME: ten players each deposit ₦100 in tokens; the 'bank' keeps ₦20 in cash and lends ₦80 on a 'long-term loan card' that cannot be recalled. Round 1: no rumour; everyone is paid normally. Round 2: a rumour card says the bank is in trouble; players …"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/ub-day5/007.jpg",
+   "title": "BLOCK 1",
+   "text": [
+    "A short history of Nigerian banking",
+    "Trainer's note: INFOGRAPHIC AND GAME (30 min). Story: 1892 African Banking Corporation opens in Lagos; 1894 Bank of British West Africa begins (it became First Bank, the oldest of today's banks); 1933 National Bank of Nigeria, the first indigenous bank; the CBN began operations in 1959 and the naira replaced the pound in 1973; 1986 structural adjustment and liberalisation brought many new banks; 2005 consolidation lifted minimum capital to ₦25bn and cut about 89 banks to 25; the 2009 distress led to the creation of AMCON in 2010; BVN launched in 2014; the 2024 to 2026 recapitalisation programme closed on 31 March 2026. Verify exact dates against the CBN and bank websites before delivery. GAME Order the Time…"
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/ub-day5/008.jpg",
+   "title": "BLOCK 2",
+   "text": [
+    "Who is who in Nigerian banking",
+    "CBN",
+    "Regulator and monetary authority; licenses banks; sets MPR via the MPC",
+    "price and monetary stability, issuing legal tender, managing external reserves, promoting a sound financial system, acting as banker to government and lender of last resort.",
+    "NDIC",
+    "Deposit insurance: up to ₦5m per depositor in a bank, ₦2m for MFBs, PMBs, PSBs",
+    "It sets a distinct resolution regime. Deposit liabilities have priority over other liabilities of a failed bank; NDIC can set off a debtor's debt against their deposit; and as liquidator it succeeds to shareholders' rights and can take over and dispose of assets",
+    "NIBSS",
+    "Shared infrastructure: NIP instant transfers, BVN, direct debit",
+    "Banks",
+    "Licensed institutions that serve customers and report to CBN",
+    "Trainer's note: TEACH (30 min). CBN: established under the CBN Act 2007; MPC meets about five times a year; MPR stood at 23 percent after the September 2026 meeting (cut from 26.5 percent), with the 308th meeting held 23 to 24 November 2026: check the latest decision. NDIC: coverage raised in 2024 from ₦500,000 to ₦5m for deposit money banks, mobile money operators and non-interest banks; ₦2m for microfinance, primary mortgage and payment service banks; coverage applies to total eligible deposits in one bank, not each account. NDIC uses BVN to locate depositors during payouts after a failure such as Heritage Bank (2024). NIBSS: owned by the CBN and banks; runs NIP, BVN and NQR. GAME Who Am I? (15 min): card…"
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/ub-day5/009.jpg",
+   "title": "BLOCK 2",
+   "text": [
+    "Licence types and recapitalisation",
+    "Commercial",
+    "International ₦500bn, national ₦200bn, regional ₦50bn minimum capital",
+    "Merchant and non-interest",
+    "Merchant ₦50bn; non-interest banks ₦20bn minimum (as reported)",
+    "Other deposit takers",
+    "Microfinance, mortgage and payment service banks; deadline 31 March 2026",
+    "Trainer's note: TEACH (30 min). The CBN announced the recapitalisation on 28 March 2024 with 24 months to comply, ending 31 March 2026. By March 2026 press reports said about 30 of the 35 banks had met their category threshold, with others in merger or final verification. Examples: Access, Zenith, GTBank, UBA and First Bank at the international tier; Wema, Sterling and Fidelity at national or higher as reported. Confirm the final outcome and each bank's licence category on the CBN site before teaching. Why it matters to IT: capital is the buffer against losses; a bigger balance sheet needs systems that scale (more transactions, more regulatory reports). DISCUSSION (15 min): wha…"
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/ub-day5/010.jpg",
+   "title": "BLOCK 2",
+   "text": [
+    "The ecosystem: who plays what",
+    "Trainer's note: INFOGRAPHIC (15 min) and EXERCISE Follow the Money, Lagos to Kano (25 min). Walk each node: CBN is the primary regulator and monetary authority; NDIC insures deposits and resolves failed banks; NIBSS is shared payment infrastructure owned by the CBN and banks; SEC regulates capital markets where banks operate in them; NFIU receives suspicious transaction reports; banks serve customers; fintechs (payment service providers, mobile money operators) compete and partner with banks; government is a regulator-maker and also a large depositor and borrower. Institution types to name with examples: deposit money banks (Access, Zenith, GTBank, UBA, First Bank); merchant banks; non-interest banks (Jaiz,…"
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/ub-day5/011.jpg",
+   "title": "BLOCK 2",
+   "text": [
+    "The rulebook: laws and regulators' expectations",
+    "Primary laws",
+    "CBN Act 2007; Banks and Other Financial Institutions Act (BOFIA) 2020 on licensing, operation and resolution; NDIC Act 2023",
+    "Conduct and data laws",
+    "Money Laundering (Prevention and Prohibition) Act 2022; Nigeria Data Protection Act (NDPA) 2023; Cybercrimes Act (amended 2024)",
+    "CBN rules",
+    "Prudential and capital adequacy, liquidity, governance, consumer protection, cybersecurity (2024), automated AML standards (2026)",
+    "Trainer's note: TEACH (25 min) and GAME Regulator Says (15 min). Message: regulation is not optional; non-compliance brings fines, restrictions, reputational harm and personal liability for officers. Academic link: regulation exists because of information asymmetry, run risk and systemic spillovers (Diamond and Dybvig, 1983; Basel Committee, 2011). BOFIA 2020 is the licensing and resolution statute (the Heritage Bank licence was revoked under its section 12); the NDIC Act 2023 governs deposit insurance and liquidation. GAME: the facilitator reads ten short scenarios (a bank refuses to onboard a customer with no ID; a manager shares a customer's balance; a bank fails to report a cyber incident) and teams hol…"
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/ub-day5/012.jpg",
+   "title": "Know your customer, and why it matters",
+   "text": [
+    "Key terms",
+    "KYC: identify and verify the customer. CDD and EDD: customer due diligence, enhanced for higher risk. AML/CFT: anti-money laundering and combating terrorist financing",
+    "Tiered KYC",
+    "Tier 1, 2 and 3 accounts with progressive limits and verification; BVN and NIN are central to identity",
+    "2026 standard",
+    "CBN issued Baseline Standards for Automated AML solutions on 10 March 2026; roadmaps were due 10 June 2026; banks must comply by 10 September 2027",
+    "Trainer's note: TEACH (25 min) and ACTIVITY Red Flag Detective (20 min). Money laundering stages: placement, layering, integration. Why KYC matters to the enterprise: it protects customers, the bank's licence and the financial system, and supports reports to the NFIU (suspicious transaction reports). Verified facts: the CBN circular of 10 March 2026 requires automated AML/CFT/CPF solutions; roadmap submission was due 10 June 2026; full compliance for deposit money banks falls on 10 September 2027 (18 months) and 10 March 2028 for other financial institutions (sources: the CBN circular as reported by KPMG Nigeria, Templars and BusinessDay). Tier limits change, so check the current CBN schedule. ACTIVITY: han…"
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/ub-day5/013.jpg",
+   "title": "CASE STUDY 1",
+   "text": [
+    "2005 consolidation: bigger and stronger?",
+    "What happened",
+    "The CBN raised minimum capital from ₦2bn to ₦25bn, giving banks until the end of 2005; about 89 banks became 25 through mergers and acquisitions",
+    "Why",
+    "Many banks were small and weak, with limited ability to finance the economy",
+    "Lessons",
+    "Scale improved capital, but rapid growth, weak governance and risky lending later left some banks vulnerable",
+    "Trainer's note: CASE (25 min). Source: Soludo (2004) address to the Bankers' Committee, and the CBN's own consolidation reports. Sequence: 2004 announcement, mergers and acquisitions, share offers that mobilised large amounts of capital, and the 2005 deadline outcome. Guide questions: which problem was the CBN trying to solve? Which risks did consolidation reduce, and which did it create (concentration, rapid expansion, margin lending, governance)? Link forward to Case 2. Verify the exact figures from CBN publications before quoting. Student task: write a 100-word summary of the policy logic and one unintended consequence."
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/ub-day5/014.jpg",
+   "title": "CASE STUDY 2",
+   "text": [
+    "2009 distress and the creation of AMCON",
+    "What happened",
+    "A 2009 joint CBN and NDIC examination found eight of 24 banks in grave condition; management was replaced on 14 August 2009 and ₦620bn was injected",
+    "Response",
+    "AMCON was established in 2010 to buy non-performing loans and recapitalise banks; bridge banks followed in 2011",
+    "Lessons",
+    "Governance, margin lending and concentration risk; the cost to the public was large, which raised the moral hazard debate",
+    "Trainer's note: CASE (35 min). Sources: Sanusi (2010) convocation lecture on what went wrong and the way forward, BIS central bankers' speeches; CBN and NDIC press releases (2011); IMF and World Bank reviews. Facts to teach: the special examination; replacement of management in eight banks; ₦620bn Tier 2 injection; AMCON Act 2010; a reported fall in the industry NPL ratio after AMCON bought bad loans (34.4 percent in November 2010 to 4.95 percent in December 2011, per a law-firm report, so cross-check). In 2011 the CBN revoked three licences (Afribank, Bank PHB, Spring Bank) and created bridge banks. DEBATE (15 min): 'Regulators were right to rescue the banks.' Two teams argue for and against, using moral h…"
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/ub-day5/015.jpg",
+   "title": "CASE STUDY 3",
+   "text": [
+    "Heritage Bank, 2024: deposit insurance in action",
+    "What happened",
+    "On 3 June 2024 the CBN revoked Heritage Bank's licence under BOFIA 2020; the NDIC became liquidator",
+    "Depositors",
+    "About 99.9 percent had balances below ₦5m and were insured; larger balances wait for liquidation dividends",
+    "Lessons",
+    "Supervisory forbearance has limits; deposit insurance protects small savers; staff and shareholders also bear consequences",
+    "Trainer's note: CASE (30 min). Sources: CBN and NDIC press releases of 3 June 2024; NDIC Act 2023; press reports in 2025 and 2026. Facts: NDIC reported about 2.3 million depositors and that 99.9 percent had less than ₦5m; it later reported paying over ₦106bn and declared a second liquidation dividend of ₦24.3bn (January 2026) to depositors above the insured limit. Discussion (15 min): what warning signs would have been visible earlier (liquidity strain, regulatory breaches, poor financial performance)? What does this case teach about trust, communication and the role of NDIC? Link back to the bank run game and to Diamond and Dybvig. Check the latest NDIC statements on payouts before delivery."
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/ub-day5/016.jpg",
+   "title": "LAB",
+   "text": [
+    "Case Clinic: diagnose, prescribe, defend",
+    "Diagnose",
+    "Pick one case and list the root causes across credit, liquidity, governance and conduct risk",
+    "Prescribe",
+    "Name three regulatory or management responses and who should own each",
+    "Defend",
+    "Present a 3-minute briefing to the Board: what must never happen again?",
+    "Trainer's note: LAB (45 min), teams of 4. Provide a one-page fact sheet per case (timeline, numbers, quotes under 15 words with sources). Framework: 1) timeline; 2) root causes mapped to the five risks (credit, liquidity, market, operational, reputational) plus governance; 3) regulatory toolkit (capital rules, examination, lender of last resort, bridge bank, liquidator, deposit insurance); 4) lessons for a new hire (what would a good employee have noticed?). Scoring rubric: evidence (10), causal logic (10), policy insight (10), clarity (10). Peer review: each team challenges one assumption of another team. Extension for stronger groups: compare two cases and argue which regulatory tool worked best."
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/ub-day5/017.jpg",
+   "title": "BLOCK 3",
+   "text": [
+    "Who banks serve",
+    "Retail",
+    "Salary earners, students, traders; savings, cards, salary advance, mobile banking",
+    "SMEs",
+    "Markets and workshops, for example Alaba, Aba and Onitsha traders; working capital, POS, invoice finance",
+    "Corporate and public sector",
+    "Oil and gas, manufacturers, telecoms, federal and state governments; large loans, treasury, trade finance",
+    "Trainer's note: TEACH (20 min) and ACTIVITY Persona Match (20 min). Each segment has different needs, risks and economics: retail is high volume and low value; corporate is low volume and high value with concentration risk. Nigerian examples: salary accounts for civil servants; SME clients in Aba shoe markets using POS and working-capital loans; corporate clients such as manufacturers needing FX for imported inputs; state governments with large deposits. Activity: hand teams six personas (a corps member, a Kano grain trader, a Lagos fintech founder, a state ministry, a diaspora remitter, a pensioner) and have them assign the segment, three products and one risk each. Debrief: where do customers overlap segm…"
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/ub-day5/018.jpg",
+   "title": "BLOCK 3",
+   "text": [
+    "How a Nigerian bank earns",
+    "Interest income",
+    "Loans and advances, plus FGN treasury bills and bonds",
+    "Non-interest income",
+    "Fees and commissions, FX trading, cards, advisory, bancassurance",
+    "Costs and provisions",
+    "Interest paid to depositors, staff, branches, regulatory levies, loan impairments",
+    "Trainer's note: TEACH (30 min) and LAB Mini Income Statement (15 min). Nigerian banks earn mainly from interest on loans and government securities, with a significant share from fees and FX and trading gains. Costs: interest on deposits, staff and premises, regulatory costs such as AMCON levy and NDIC premium, and impairment charges when loans go bad. Illustrative bank (hypothetical): interest income ₦300bn; interest expense ₦120bn; net interest income ₦180bn; fees and other income ₦70bn; operating costs ₦130bn; impairment ₦30bn; profit before tax ₦90bn. Teams recompute after a scenario: deposit costs rise 10 percent (interest expense ₦132bn, profit before tax ₦78bn). Ask: which line would the bank defend f…"
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/ub-day5/019.jpg",
+   "title": "BLOCK 3",
+   "text": [
+    "Mo Money More Problem",
+    "Lab",
+    "Calculate how much profit a bank makes on ₦100 million deposited after factoring in CBN’s 45% CRR, interest paid to the depositor, and interest earned on a loan.",
+    "Lab",
+    "A customer initiates a ₦50,000 NIP transfer on your bank’s mobile app to another Nigerian bank. Their account is debited, the app spins and returns a \"Transaction Timeout / Pending\" error, and the recipient never receives the money. Map every system hop and explain how the money gets recovered.",
+    "Lab",
+    "In"
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/ub-day5/020.jpg",
+   "title": "BLOCK 4",
+   "text": [
+    "Inside a bank: who does what",
+    "Trainer's note: TEACH (30 min) and EXERCISE Departments Bingo (20 min). Three groups: business units earn (retail, SME, corporate, treasury); control functions protect (risk, compliance, audit, legal); support functions enable (operations, finance, HR, technology). The three lines of defence idea: business owns risk, risk and compliance oversee, internal audit assures independently. Technology is one enabling function among several, and its detail is covered elsewhere in the bootcamp. Nigerian touchpoints: branch managers, relationship managers, credit analysts, a compliance officer reporting to the board risk committee. Exercise: give teams ten short job stories (approves a loan, reconciles accounts, inves…"
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/ub-day5/021.jpg",
+   "title": "BLOCK 4",
+   "text": [
+    "Core banking: the system of record",
+    "What it does",
+    "Holds accounts, balances, transactions and customer records; supports deposits, lending, payments, treasury, trade, FX and cards",
+    "Nigerian examples",
+    "Banks use platforms such as Finacle, Flexcube and Temenos, or in-house systems; large migrations are high-stakes",
+    "Why it matters",
+    "Availability, accuracy and audit trails: downtime means customer anger, regulatory scrutiny and lost revenue",
+    "Trainer's note: TEACH (15 min) and ACTIVITY Core or Not? (10 min). Sparing technical depth: the technology sessions cover architecture. Message: the core banking system is the single source of truth for what a customer owns and owes, so IT carries a duty of integrity and availability on behalf of depositors. Core banking functions: deposit taking and account management; lending and credit; payments and transfers; treasury and liquidity management; trade finance, FX, cards and wealth; customer relationship and channels (branch, ATM, mobile, internet, USSD, agents). ACTIVITY: read twelve items (a balance, a loan policy, an SMS alert template, an interest calculation, a branch roster) and teams call 'core' or …"
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/ub-day5/022.jpg",
+   "title": "BLOCK 4",
+   "text": [
+    "How money moves in Nigeria",
+    "NIBSS and NIP",
+    "NIBSS is shared national infrastructure; NIP (since 2011) moves money between accounts in real time",
+    "Other rails",
+    "RTGS for high value, cheque truncation, card switches such as Interswitch, USSD (for example *737# and *894#), mobile money",
+    "Identifiers",
+    "BVN (biometric), NIN and NUBAN identify people and accounts",
+    "Trainer's note: TEACH (15 min) and MINI-LAB Transaction Journey Mapping (25 min). Interoperability and shared infrastructure mean failures can cascade industry-wide. Your original deck mentions an evolving National Payment Stack with richer ISO 20022 data, request-to-pay and real-time settlement ambitions; I could not confirm current status, so check with the CBN and NIBSS before presenting it as fact. MINI-LAB: map a ₦50,000 transfer from Customer A at your bank to Customer B at another bank. Identify the steps (authentication, debit at the core, message to NIBSS, credit at the receiving bank, confirmation by SMS or push, settlement), the data elements (account, BVN or NIN, amount, reference), failure poin…"
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/ub-day5/023.jpg",
+   "title": "Products customers use",
+   "text": [
+    "Accounts",
+    "Savings, current, domiciliary (USD, GBP), fixed deposit, children and student accounts",
+    "Credit",
+    "Personal loans, SME loans, overdrafts, salary advance, mortgages",
+    "Cards and digital",
+    "Verve, Mastercard, Visa; mobile app, USSD, internet banking, agent banking",
+    "Trainer's note: TEACH (15 min) plus ACTIVITY Product Match (15 min). For each product ask: what data does it need, what system holds it, what can go wrong? Nigerian examples: salary advance via app, domiciliary accounts for FX, SME loans using BVN and transaction history, agent banking in rural areas. Card cards: hand teams ten product cards (for example Premium current account, USSD airtime, POS settlement) and ten requirement cards (daily limit, KYC tier, charge); teams match them. Reminder: Tier 1, 2 and 3 accounts have different limits under CBN KYC rules; verify current limits before quoting."
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/ub-day5/024.jpg",
+   "title": "BLOCK 5",
+   "text": [
+    "Banking and the national economy",
+    "Financial intermediation",
+    "Turns savings into loans for homes, farms, factories",
+    "Payments and trade",
+    "Moves wages, rents, imports and exports; handles FX",
+    "Inclusion and growth",
+    "Brings people and SMEs into the formal system; funds government",
+    "Trainer's note: TEACH (20 min) and DISCUSSION (15 min). Appreciation segment: banks keep salaries flowing, finance SMEs and farmers, support importers and exporters, buy government securities and employ thousands. Nigerian examples: salary accounts for civil servants, remittance inflows through banks, agricultural lending schemes and SME funds delivered through banks, mobile money and agent banking widening access. Balance the picture: high lending rates (average maximum lending rate was about 33 percent in June 2026), distrust after bank failures, and uneven access. Discussion: what would your community lose without banks? What would you change about banking if you could? Capture ideas for the close."
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/ub-day5/025.jpg",
+   "title": "BLOCK 5",
+   "text": [
+    "Interest, margin and policy rates",
+    "MPR",
+    "CBN benchmark rate; 23 percent after September 2026 (check the latest decision)",
+    "Deposit and lending",
+    "Average maximum lending rate was 33.16 percent in June 2026",
+    "Net interest margin",
+    "Income on loans minus cost of deposits, as a share of earning assets",
+    "Trainer's note: TEACH (15 min) and LAB Margin Calculator (30 min). Concept: when the MPR falls, funding costs and lending rates tend to fall, but with a lag. Worked example (hypothetical): a bank holds ₦1,000m deposits at an average cost of 8 percent and lends ₦600m at 30 percent while holding ₦400m in treasury bills at 20 percent. Interest income = 180m + 80m = 260m; cost = 80m; net interest income = 180m; on ₦1,000m earning assets, NIM about 18 percent. Teams change the loan mix and the deposit cost to see the effect, then answer: what happens if non-performing loans rise by ₦50m? (Impairment charge reduces profit.) Use a spreadsheet for the calculation."
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/ub-day5/026.jpg",
+   "title": "Risk, ethics and trust",
+   "text": [
+    "Risks banks carry",
+    "Credit, liquidity, market, operational and reputational risk",
+    "Rules that protect",
+    "KYC, anti-money laundering, consumer protection, data protection",
+    "Ethical conduct",
+    "Integrity, confidentiality, conflicts of interest, whistleblowing",
+    "Trainer's note: TEACH (30 min). Trust is the bank's real asset: a rumour can cause a run, and a failure damages many households (see NDIC payouts after Heritage Bank in 2024). Risks: credit (borrowers default), liquidity (cannot meet withdrawals), market (rates and FX), operational (people, process, systems, fraud), reputational. Rules: CBN prudential guidelines, KYC and AML obligations, consumer protection, NDPA for personal data. Ethics: never share customer information, declare conflicts, report suspicious activity. Keep technology light: refer to the cybersecurity and fraud sessions in this bootcamp. EXERCISE Trust Test (20 min): present four short dilemmas (a manager asks to bypass KYC for a big client…"
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/ub-day5/027.jpg",
+   "title": "BLOCK 5",
+   "text": [
+    "Cyber risk and data: what the regulator expects",
+    "The framework",
+    "CBN Risk-Based Cybersecurity Framework and Guidelines for DMBs and PSBs, issued 31 May 2024, effective 1 July 2024",
+    "Governance and Oversight",
+    "Risk Management system",
+    "Cybersecurity resilience",
+    "Emerging tech governance",
+    "Enforcement and Oversight",
+    "Governance",
+    "Board oversight, a CISO with an independent reporting line, a risk register and regular assessments",
+    "Reporting",
+    "Cyber incidents must be reported to the CBN within 24 hours; third parties must meet recognised standards",
+    "Trainer's note: TEACH (20 min). Keep technical depth for the technology sessions; here the message is accountability. The framework replaced the 2018 version and applies to deposit money banks and payment service banks; the CBN monitors compliance through annual reviews and examinations. Third-party providers must meet standards such as PCI DSS and ISO 27001. The NDPA 2023 governs personal data. Facilitator check: your original materials mention CBN approval for emerging technologies and payment data localisation from 2027; I could not confirm these in this session, so verify against current CBN circulars before presenting them as fact. Exercise (10 min): who in the bank owns the first call at 2 am when an …"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/ub-day5/028.jpg",
+   "title": "CASE DISCUSSION",
+   "text": [
+    "Unauthorised transfers at 2 a.m.",
+    "Scenario",
+    "A customer reports ₦480,000 sent without consent; 14 similar complaints arrive within three hours",
+    "Questions",
+    "Who must be told, and by when? What evidence is needed? How does KYC data help? What do we tell customers?",
+    "Output",
+    "A one-page response plan with owners, timelines and a prevention action",
+    "Trainer's note: CASE (35 min), hypothetical. Teams of 4 act as the incident response group (risk, compliance, customer care, security). Guide answers: notify internal incident leads and the risk committee; report to the CBN within 24 hours under the cybersecurity framework; consider a suspicious transaction report to the NFIU if laundering is suspected; preserve logs and evidence; use KYC and BVN data to trace beneficiary accounts and restrict them as law and policy allow; communicate with customers early and plainly (what happened, what we are doing, what they should do); log and learn. Confirm legal reporting duties with your compliance team. Debrief: where did the risks cross (operational, compliance, re…"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/ub-day5/029.jpg",
+   "title": "LAB",
+   "text": [
+    "Loan Committee: should we lend?",
+    "Case",
+    "Mama Nkechi Ventures, a Lagos electronics trader, asks for ₦20m working capital for 12 months at 28 percent",
+    "Facts",
+    "Sales ₦15m a month; gross margin 18 percent; running costs ₦1.2m a month; shop lease and stock as security",
+    "Task",
+    "Use the 5 Cs of credit= Character, Capacity, Capital, Collateral, and Conditions, decide approve, decline or restructure, and justify",
+    "Trainer's note: LAB (60 min). Teams of 4 act as the credit committee. 5 Cs: Character (BVN, track record, references), Capacity (cash flow), Capital (owner's contribution), Collateral (lease, stock, guarantor), Conditions (market, FX exposure, rates). Worked check, using flat interest for simplicity: interest ₦5.6m; total repayment ₦25.6m; about ₦2.13m a month. Monthly profit before repayment: gross profit 18 percent of ₦15m = ₦2.7m less ₦1.2m running costs = ₦1.5m. Capacity fails at ₦20m. Restructure option: ₦10m over 12 months at 28 percent flat gives about ₦1.07m monthly, leaving a buffer. Teams present in 3 minutes each and justify; vote on best credit judgement. Debrief: why do banks ask for collateral…"
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/ub-day5/030.jpg",
+   "title": "BRIDGE",
+   "text": [
+    "Where IT fits in the banking enterprise",
+    "Systems of record",
+    "The core system keeps accounts, balances and audit trails; every naira movement must be traceable",
+    "Channels and links",
+    "Branch, mobile, USSD and agents connect customers to the bank; the bank connects to NIBSS and card switches",
+    "Protection and resilience",
+    "Availability, integrity and security protect depositors' money and the bank's licence",
+    "Trainer's note: TEACH (15 min) and LAB Think Like a Banker (30 min). This slide is deliberately a bridge: the technology sessions in this bootcamp cover the detail. Message: you are not only writing code or fixing servers; you protect depositors' money and enable the economy. LAB: a business request arrives: 'let customers initiate a request-to-pay from the mobile app'. In pairs, list the questions a banker would ask before any build: Who is the customer and what outcome do they want? What consent and limits apply? Which regulators care (CBN, NDPA, AML rules)? What can go wrong (fraud, disputes, reconciliation)? Who in the bank must be consulted (product, risk, compliance, operations)? How will we know it w…"
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/ub-day5/031.jpg",
+   "title": "LAB",
+   "text": [
+    "From request to requirements",
+    "The request",
+    "Customers can initiate a request-to-pay from the mobile app and settle through the national payment system",
+    "Think in layers",
+    "Functional needs;",
+    "Non-functional (security, performance, audit);",
+    "Regulatory and compliance;",
+    "Systems affected",
+    "Prove it",
+    "Write the test scenarios and the success measures before anyone builds",
+    "Trainer's note: LAB (45 min), pairs or groups. Task: list functional requirements, non-functional requirements (security, performance, audit), regulatory and compliance considerations (CBN guidelines, NDPA consent and data protection, AML and fraud controls), systems impacted and test scenarios. Coaching prompts: think beyond code: consent, limits, reconciliation, monitoring and customer disputes. Compare with the earlier Think Like a Banker lab: that one asked business questions; this one turns them into requirements. Rubric: completeness (10), regulatory awareness (10), testability (10), clarity (10). Present highlights for 2 minutes each and have another team find one missing requirement."
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/ub-day5/032.jpg",
+   "title": "SUMMARY",
+   "text": [
+    "Key takeaways",
+    "Trust and intermediation",
+    "Banking is regulated intermediation built on trust",
+    "Strong but evolving",
+    "A mature regulator and payments ecosystem, still changing: recapitalisation, AML automation, cybersecurity rules",
+    "Consequences everywhere",
+    "Every decision, including IT decisions, has business, risk and regulatory effects",
+    "Trainer's note: CLOSE (15 min). Five takeaways: 1) banking is trust, intermediation and regulated activity; 2) the Nigerian system is sophisticated (strong regulator, mature payments) yet evolving (recapitalisation, automated AML standards, cybersecurity framework); 3) every decision has business, risk and regulatory consequences; 4) collaboration with business, risk, compliance and operations is essential; 5) continuous learning is required because circulars change frequently. Activity: each participant writes the takeaway they will share with a colleague tomorrow. Round-robin: one sentence each."
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/ub-day5/033.jpg",
+   "title": "REFERENCES",
+   "text": [
+    "Sources and further reading",
+    "Basel Committee on Banking Supervision (2011). Basel III: A global regulatory framework for more resilient banks and banking systems. BIS.",
+    "Diamond, D. W. (1984). Financial intermediation and delegated monitoring. Review of Economic Studies, 51(3), 393-414.",
+    "Diamond, D. W. and Dybvig, P. H. (1983). Bank runs, deposit insurance, and liquidity. Journal of Political Economy, 91(3), 401-419.",
+    "Federal Republic of Nigeria. CBN Act 2007; Banks and Other Financial Institutions Act (BOFIA) 2020; NDIC Act 2023.",
+    "Mishkin, F. S. The Economics of Money, Banking and Financial Markets (Pearson, latest edition); Saunders, A. and Cornett, M. M. Financial Institutions Management (McGraw-Hill, latest edition).",
+    "Sanusi, S. L. (2010). The Nigerian banking industry: what went wrong and the way forward. Convocation lecture, BIS central bankers' speeches.",
+    "Soludo, C. C. (2004). Consolidating the Nigerian banking industry to meet the development challenges of the 21st century. Address to the Bankers' Committee.",
+    "CBN (2024) and NDIC (2024). Press releases on the revocation of Heritage Bank's licence and the start of liquidation, 3 June 2024.",
+    "Trainer's note: REFERENCE LIST (APA style, abridged on the slide). Add editions, publication details and page numbers from your library or the publishers before circulating a handout. Online sources: cbn.gov.ng (press releases, monetary policy communiques, prudential guidelines), ndic.gov.ng (press releases and deposit insurance information), bis.org (Basel standards and central bankers' speeches). Press sources used in the facts for the 2026 recapitalisation, the MPR and NDIC payouts include Vanguard, BusinessDay, Premium Times, Nairametrics and Channels TV; always cite the primary regulator document where one exists. Suggested reading assignment: Diamond and Dybvig (1983) pp. 401 to 407 and Sanusi (2010) …"
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/ub-day5/034.jpg",
+   "title": "REFERENCES",
+   "text": [
+    "Regulation, AML and cybersecurity sources",
+    "CBN (2024). Risk-Based Cybersecurity Framework and Guidelines for Deposit Money Banks and Payment Service Banks. Issued 31 May 2024; effective 1 July 2024.",
+    "CBN (2026). Baseline Standards for Automated AML/CFT/CPF Solutions for Financial Institutions in Nigeria. Circular, 10 March 2026.",
+    "FATF (2012, as updated). International Standards on Combating Money Laundering and the Financing of Terrorism and Proliferation: the FATF Recommendations.",
+    "Federal Republic of Nigeria. Money Laundering (Prevention and Prohibition) Act 2022; Nigeria Data Protection Act 2023; Cybercrimes (Prohibition, Prevention, etc.) Act 2015 (as amended 2024).",
+    "KPMG Nigeria (2026). CBN Automated AML Solutions Baseline Standards: a new era of financial crime compliance in Nigeria.",
+    "Templars (2026). Automated AML solutions in Nigeria: key deadlines for financial institutions (client alert).",
+    "Trainer's note: REFERENCE LIST, part 2 (APA style, abridged). Use primary documents (cbn.gov.ng) wherever possible; the law-firm and consultancy notes are secondary summaries used to confirm dates. Add full publication details and the exact title and date of each circular before circulating a handout. Suggested assignment: read the executive summary of the CBN cybersecurity framework and the AML baseline standards and list five obligations that affect a new IT hire's day-to-day work."
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/ub-day5/035.jpg",
+   "title": "CLOSE",
+   "text": [
+    "What banking means for your work",
+    "Takeaways",
+    "Write three things you will remember",
+    "The golden rule of banking IT:",
+    "Protect customer funds, maintain data integrity, and keep channels available.",
+    "Questions parked",
+    "Review both parking lots, including the tech list",
+    "Next",
+    "Fraud, AML and KYC; competitive analysis; technology sessions",
+    "Trainer's note: CLOSE (30 min). Revisit the Why Banks Matter and Customer Pain Points charts: which pains map to which parts of the enterprise? Each person writes a 30-day action: one department to visit, one person to shadow, one question to ask a senior. Collect feedback on what was clear and what needs more time. Reinforce the day's message: you serve customers whose trust the bank must protect, and every role depends on the others. Hand off the Tech Parking Lot list to the technology facilitators. Sources: cbn.gov.ng, ndic.gov.ng. Numbers are as at November 2026 and should be refreshed before delivery."
+   ]
+  }
+ ]
+}

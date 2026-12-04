@@ -76,6 +76,36 @@
         "questions": 725
       },
       "slides": "data/slides/slt-day4.json"
+    },
+    {
+      "id": "ub-day5",
+      "day": 5,
+      "title": "Understanding Banking",
+      "short": "UB",
+      "subtitle": "The Nigerian banking enterprise: its purpose, people, money and trust.",
+      "facilitator": "Seun Oni",
+      "color": "#1f8a4c",
+      "file": "data/courses/ub-day5.json",
+      "counts": {
+        "flashcards": 56,
+        "questions": 412
+      },
+      "slides": "data/slides/ub-day5.json"
+    },
+    {
+      "id": "tmb-day5",
+      "day": 5,
+      "title": "Technology in Modern Banking",
+      "short": "TMB",
+      "subtitle": "How technology is reshaping customer experience and operations: 16 concepts through Bisi's story.",
+      "facilitator": "Leonard Emelieze",
+      "color": "#7c4dff",
+      "file": "data/courses/tmb-day5.json",
+      "counts": {
+        "flashcards": 24,
+        "questions": 300
+      },
+      "slides": "data/slides/tmb-day5.json"
     }
   ]
 }

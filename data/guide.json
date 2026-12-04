@@ -665,6 +665,180 @@
      "meaning": "Open-source remote procedure call framework"
     }
    ]
+  },
+  {
+   "course": "ub-day5",
+   "topic": "Regulators and infrastructure",
+   "items": [
+    {
+     "term": "CBN",
+     "meaning": "Central Bank of Nigeria"
+    },
+    {
+     "term": "NDIC",
+     "meaning": "Nigeria Deposit Insurance Corporation"
+    },
+    {
+     "term": "NIBSS",
+     "meaning": "Nigeria Inter-Bank Settlement System: shared payments infrastructure"
+    },
+    {
+     "term": "SEC",
+     "meaning": "Securities and Exchange Commission"
+    },
+    {
+     "term": "NFIU",
+     "meaning": "Nigerian Financial Intelligence Unit"
+    },
+    {
+     "term": "AMCON",
+     "meaning": "Asset Management Corporation of Nigeria"
+    },
+    {
+     "term": "MPC",
+     "meaning": "Monetary Policy Committee"
+    },
+    {
+     "term": "MPR",
+     "meaning": "Monetary Policy Rate"
+    }
+   ]
+  },
+  {
+   "course": "ub-day5",
+   "topic": "Laws",
+   "items": [
+    {
+     "term": "BOFIA",
+     "meaning": "Banks and Other Financial Institutions Act 2020"
+    },
+    {
+     "term": "NDPA",
+     "meaning": "Nigeria Data Protection Act 2023"
+    }
+   ]
+  },
+  {
+   "course": "ub-day5",
+   "topic": "Identity, KYC and payments",
+   "items": [
+    {
+     "term": "KYC",
+     "meaning": "Know your customer"
+    },
+    {
+     "term": "CDD",
+     "meaning": "Customer due diligence"
+    },
+    {
+     "term": "EDD",
+     "meaning": "Enhanced due diligence"
+    },
+    {
+     "term": "AML/CFT",
+     "meaning": "Anti-money laundering / combating the financing of terrorism"
+    },
+    {
+     "term": "BVN",
+     "meaning": "Bank Verification Number"
+    },
+    {
+     "term": "NIN",
+     "meaning": "National Identification Number"
+    },
+    {
+     "term": "NUBAN",
+     "meaning": "Nigeria Uniform Bank Account Number"
+    },
+    {
+     "term": "NIP",
+     "meaning": "NIBSS Instant Payment"
+    },
+    {
+     "term": "RTGS",
+     "meaning": "Real-time gross settlement"
+    },
+    {
+     "term": "NQR",
+     "meaning": "NIBSS QR payments"
+    }
+   ]
+  },
+  {
+   "course": "ub-day5",
+   "topic": "Banks and money",
+   "items": [
+    {
+     "term": "DMB",
+     "meaning": "Deposit money bank"
+    },
+    {
+     "term": "MFB",
+     "meaning": "Microfinance bank"
+    },
+    {
+     "term": "PMB",
+     "meaning": "Primary mortgage bank"
+    },
+    {
+     "term": "PSB",
+     "meaning": "Payment service bank"
+    },
+    {
+     "term": "NIM",
+     "meaning": "Net interest margin"
+    },
+    {
+     "term": "CRR",
+     "meaning": "Cash reserve ratio"
+    },
+    {
+     "term": "NPL",
+     "meaning": "Non-performing loan"
+    },
+    {
+     "term": "FGN",
+     "meaning": "Federal Government of Nigeria"
+    },
+    {
+     "term": "CISO",
+     "meaning": "Chief Information Security Officer"
+    }
+   ]
+  },
+  {
+   "course": "tmb-day5",
+   "topic": "Named on the slides",
+   "items": [
+    {
+     "term": "AI",
+     "meaning": "Artificial Intelligence"
+    },
+    {
+     "term": "RPA",
+     "meaning": "Robotic Process Automation"
+    },
+    {
+     "term": "CBDC",
+     "meaning": "Central Bank Digital Currency"
+    },
+    {
+     "term": "KYC",
+     "meaning": "Know your customer (Digital KYC)"
+    },
+    {
+     "term": "QR",
+     "meaning": "Quick-response code payments (Transact step)"
+    },
+    {
+     "term": "OTP",
+     "meaning": "One-time password (lab control)"
+    },
+    {
+     "term": "ID",
+     "meaning": "Identity document captured in digital KYC"
+    }
+   ]
   }
  ]
 }
