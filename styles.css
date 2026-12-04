@@ -861,3 +861,8 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
   .ig-qgrid { grid-template-columns: 1fr; }
   .ig-zones { grid-template-columns: 1fr; }
 }
+
+.statusfilter { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 14px; padding-bottom: 14px; border-bottom: 2px solid var(--line); }
+.statusfilter .chip .num { opacity: .7; margin-left: 4px; }
+.course-row.is-inactive { opacity: .78; }
+.pill-off { display: inline-block; align-self: flex-start; width: fit-content; margin-bottom: 6px; padding: 3px 10px; border-radius: 999px; background: var(--line); color: var(--ink); font-size: .78rem; font-weight: 800; }

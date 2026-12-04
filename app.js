@@ -436,6 +436,7 @@
     var tx = todayXP(), lv = level(S.xp), lvA = lvlStart(lv), lvB = lvlStart(lv + 1);
     var cheer = tx >= GOAL ? 'Daily goal done. You are on fire today.' : tx ? 'Nice start. ' + (GOAL - tx) + ' XP to hit today’s goal.' : 'Earn ' + GOAL + ' XP today to keep your streak alive.';
     var days = {}; cs.forEach(function (c) { (days[c.day] = days[c.day] || []).push(c); });
+    var actCs = cs.filter(function (c) { return !isInactive(c); });
     var html = '<section class="hello"><div><div class="eyebrow">' + esc(INDEX.title) + '</div>' +
       '<h1 class="display">' + greet + (INDEX.student ? ', <em>' + esc(INDEX.student) + '</em>' : '') + '!</h1>' +
       '<p class="lede">' + cheer + '</p>' +
@@ -444,37 +445,49 @@
       '<div class="statline">' +
       stat('flame', IC.flame, streak(), 'day streak') + stat('gold', IC.bolt, S.xp, 'total XP') +
       stat('brand', IC.star, 'Level ' + lv, (lvB - S.xp) + ' XP to next') + stat('good', IC.check, T.solved, 'questions solved') +
-      '</div>' + nextUp(cs, st);
+      '</div>' + nextUp(actCs.length ? actCs : cs, st);
     var order = cs.slice().sort(function (a, b) { return a.day - b.day; }), num = {};
     order.forEach(function (c, i) { num[c.id] = i + 1; });
     function courseCard(c) {
         var idx = num[c.id];
-        var s = st[c.id];
-        return '<article class="course-row" style="' + tint(c.color) + '">' +
+        var s = st[c.id], off = isInactive(c);
+        return '<article class="course-row' + (off ? ' is-inactive' : '') + '" style="' + tint(c.color) + '">' +
           '<div class="course-banner">' + art(c) + '<div><span class="course-index">Course ' + pad(idx) + '</span>' +
           '<h3 class="course-title"><a href="#/course/' + c.id + '">' + esc(c.title) + '</a></h3></div></div>' +
-          '<div class="course-body"><p>' + esc(c.subtitle) + '</p>' +
+          '<div class="course-body">' + (off ? '<span class="pill-off">Inactive · exam written</span>' : '') + '<p>' + esc(c.subtitle) + '</p>' +
           '<div class="row" style="gap:16px;flex-wrap:nowrap"><div class="ring" style="--p:' + s.mastery + '"><span>' + s.mastery + '%</span></div>' +
           '<div class="course-metrics" style="flex:1">' + metric('Cards', s.known + '/' + s.cards, pct(s.known, s.cards)) + metric('Questions', s.solved + '/' + s.qn, pct(s.solved, s.qn)) + '</div></div>' +
           '<div class="course-actions" style="position:relative;z-index:1"><a class="btn btn-course" href="#/course/' + c.id + '/quiz">Practise ' + ARROW + '</a><a class="btn btn-sm" href="#/course/' + c.id + '/keypoints">Key points</a><a class="btn btn-sm" href="#/course/' + c.id + '/flashcards">Flashcards</a>' +
           (s.mistakes ? '<a class="btn btn-sm" href="#/course/' + c.id + '/mistakes" style="color:var(--bad)">' + s.mistakes + ' to fix</a>' : '') + '</div></div></article>';
     }
-    var dayList = Object.keys(days).map(Number).sort(function (a, b) { return b - a; });
-    var weekOf = function (d) { return Math.ceil(d / 5); };
-    var weeks = []; dayList.forEach(function (d) { if (weeks.indexOf(weekOf(d)) < 0) weeks.push(weekOf(d)); });
+    var allDays = Object.keys(days).map(Number).sort(function (a, b) { return b - a; });
+    var weekOf = weekOfDay;
     var dates = dayDates();
-    var hp = S.prefs.home = S.prefs.home || {}, hf = hp.f || 'recent';
+    var hp = S.prefs.home = S.prefs.home || {}, hf = hp.f || 'recent', hs = hp.s || 'active';
     if (hf !== 'recent' && hf !== 'all' && !/^[wd]\d+$/.test(hf)) hf = 'recent';
+    if (['active', 'inactive', 'all'].indexOf(hs) < 0) hs = 'active';
+    function dayCourses(d) { return days[d].filter(function (c) { return hs === 'all' || (hs === 'inactive') === isInactive(c); }); }
+    var dayList, weeks;
     function courseArea() {
+      dayList = allDays.filter(function (d) { return dayCourses(d).length; });
+      weeks = []; dayList.forEach(function (d) { if (weeks.indexOf(weekOf(d)) < 0) weeks.push(weekOf(d)); });
+      if (hf[0] === 'w' && weeks.indexOf(+hf.slice(1)) < 0 || hf[0] === 'd' && dayList.indexOf(+hf.slice(1)) < 0) hf = 'recent';
       var show = hf === 'all' ? dayList : hf === 'recent' ? dayList.slice(0, 4) : hf[0] === 'w' ? dayList.filter(function (d) { return weekOf(d) === +hf.slice(1); }) : dayList.filter(function (d) { return d === +hf.slice(1); });
-      var h = '<div class="dayfilter"><div class="chips">' + [['recent', 'Recent'], ['all', 'All days']].concat(weeks.slice().sort(function (a, b) { return a - b; }).map(function (w) { return ['w' + w, 'Week ' + w]; })).map(function (f) { return '<button class="chip' + (hf === f[0] ? ' on' : '') + '" data-hf="' + f[0] + '">' + f[1] + '</button>'; }).join('') + '</div>' +
+      var nA = cs.filter(function (c) { return !isInactive(c); }).length, nI = cs.length - nA;
+      var soon = cs.filter(function (c) { return !isInactive(c) && inactiveAt(c); }).map(inactiveAt).sort()[0];
+      var h = '<div class="statusfilter" role="group" aria-label="Show courses"><div class="chips">' + [['active', 'Active', nA], ['inactive', 'Inactive', nI], ['all', 'All', cs.length]].map(function (f) { return '<button class="chip' + (hs === f[0] ? ' on' : '') + '" data-hs="' + f[0] + '" aria-pressed="' + (hs === f[0]) + '">' + f[1] + ' <span class="num">' + f[2] + '</span></button>'; }).join('') + '</div>' +
+        (hs !== 'inactive' && soon ? '<span class="small muted" style="font-weight:700">Next move to Inactive: ' + new Date(soon).toLocaleString('en-GB', { timeZone: 'Africa/Lagos', weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }) + ' (exam day)</span>' : '') + '</div>';
+      if (!dayList.length) return h + '<div class="empty" style="padding:28px 0"><p class="h2">' + (hs === 'inactive' ? 'No inactive courses yet' : 'No active courses right now') + '</p><p class="muted">' + (hs === 'inactive' ? 'A week’s courses move here at 9:00 AM on the Monday its exam is written.' : 'Every course so far has had its exam. Pick Inactive or All to revise them.') + '</p></div>';
+      h += '<div class="dayfilter"><div class="chips">' + [['recent', 'Recent'], ['all', 'All days']].concat(weeks.slice().sort(function (a, b) { return a - b; }).map(function (w) { return ['w' + w, 'Week ' + w]; })).map(function (f) { return '<button class="chip' + (hf === f[0] ? ' on' : '') + '" data-hf="' + f[0] + '">' + f[1] + '</button>'; }).join('') + '</div>' +
         '<select class="gsel" id="dayPick" aria-label="Jump to a day"><option value="">Pick a day…</option>' + dayList.slice().sort(function (a, b) { return a - b; }).map(function (d) { return '<option value="d' + d + '"' + (hf === 'd' + d ? ' selected' : '') + '>Day ' + d + (dates[d] ? ' · ' + ttDate(dates[d], { weekday: 'short', day: 'numeric', month: 'short' }) : '') + '</option>'; }).join('') + '</select></div>';
       if (hf === 'recent' && dayList.length > 4) h += '<p class="small muted" style="margin:-4px 0 0;font-weight:700">Showing the 4 most recent days. Pick All days or a week to see older ones.</p>';
       var lastW = null;
       show.forEach(function (d) {
         var w = weekOf(d);
-        if (w !== lastW) { h += '<div class="weekhead"><span>Week ' + w + '</span><small>Days ' + ((w - 1) * 5 + 1) + '–' + (w * 5) + '</small></div>'; lastW = w; }
-        h += '<section class="section dayblock"><div class="section-head"><h2 class="h2">Day ' + d + (dates[d] ? ' <span class="muted daydate">' + ttDate(dates[d], { weekday: 'long', day: 'numeric', month: 'short' }) + '</span>' : '') + '</h2><span class="small muted" style="font-weight:700">' + days[d].length + ' course' + (days[d].length > 1 ? 's' : '') + '</span></div><div class="course-grid">' + days[d].map(courseCard).join('') + '</div></section>';
+        if (w !== lastW) { var wd = Object.keys(dates).map(Number).filter(function (x) { return weekOf(x) === w; }), wa = wd.length ? Math.min.apply(null, wd) : (w - 1) * 5 + 1, wb = wd.length ? Math.max.apply(null, wd) : w * 5;
+          h += '<div class="weekhead"><span>Week ' + w + '</span><small>Days ' + wa + '–' + wb + '</small></div>'; lastW = w; }
+        var dc = dayCourses(d);
+        h += '<section class="section dayblock"><div class="section-head"><h2 class="h2">Day ' + d + (dates[d] ? ' <span class="muted daydate">' + ttDate(dates[d], { weekday: 'long', day: 'numeric', month: 'short' }) + '</span>' : '') + '</h2><span class="small muted" style="font-weight:700">' + dc.length + ' course' + (dc.length > 1 ? 's' : '') + '</span></div><div class="course-grid">' + dc.map(courseCard).join('') + '</div></section>';
       });
       return h;
     }
@@ -488,7 +501,8 @@
       '<p class="footer">Progress saves automatically in this browser' + (saveOk ? '' : ' (storage is blocked here, so it will not be kept)') + '.</p>';
     view(html);
     function setF(f) { hf = hp.f = f; save(); $('#courseArea').innerHTML = courseArea(); }
-    app.onclick = function (e) { var b = e.target.closest('[data-hf]'); if (b) setF(b.getAttribute('data-hf')); };
+    function setS(f) { hs = hp.s = f; save(); $('#courseArea').innerHTML = courseArea(); }
+    app.onclick = function (e) { var b = e.target.closest('[data-hf]'); if (b) setF(b.getAttribute('data-hf')); b = e.target.closest('[data-hs]'); if (b) setS(b.getAttribute('data-hs')); };
     app.onchange = function (e) { if (e.target.id === 'dayPick' && e.target.value) setF(e.target.value); };
   }
   function dayDates() {
@@ -496,6 +510,17 @@
     TT.weeks.forEach(function (w) { w.days.forEach(function (d) { if (d.kind === 'class') m[++n] = d.date; }); });
     return m;
   }
+  /* A day's week comes from the timetable. Week N's courses go inactive at 9:00 AM Lagos time (08:00 UTC)
+     on the Monday after week N, when that week's exams are written. ?now=ISO in the URL overrides the clock for testing. */
+  function nowTime() { var q = /[?&]now=([^&#]+)/.exec(location.search); var t = q ? Date.parse(decodeURIComponent(q[1])) : NaN; return isNaN(t) ? Date.now() : t; }
+  function dayWeeks() {
+    var m = {}, n = 0; if (!TT) return m;
+    TT.weeks.forEach(function (w) { var mon = w.days[0].date; w.days.forEach(function (d) { if (d.kind === 'class') m[++n] = { week: w.week, ends: Date.parse(mon + 'T08:00:00Z') + 7 * 864e5 }; }); });
+    return m;
+  }
+  function weekOfDay(d) { var w = dayWeeks()[d]; return w && w.week ? w.week : Math.ceil(d / 5); }
+  function isInactive(c) { var w = dayWeeks()[c.day]; return !!w && nowTime() >= w.ends; }
+  function inactiveAt(c) { var w = dayWeeks()[c.day]; return w ? w.ends : null; }
   function stat(k, ic, v, l) { return '<div class="stat"><span class="ic ' + k + '">' + ic + '</span><div><b class="num">' + v + '</b><span>' + l + '</span></div></div>'; }
   function metric(l, v, p) { return '<div class="metric"><div class="lab"><span>' + l + '</span><b class="num">' + v + '</b></div>' + meter(p) + '</div>'; }
   function tool(h, k, ic, t, d) { return '<a class="tool" href="' + h + '"><span class="ic ' + k + '">' + ic + '</span><div><div class="h3">' + t + '</div><p>' + d + '</p></div></a>'; }
