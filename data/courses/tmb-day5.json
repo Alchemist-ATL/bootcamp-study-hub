@@ -622,15 +622,15 @@
   },
   {
    "term": "Retail vs wholesale CBDC",
-   "meaning": "The two forms a CBDC can take (slide 15)."
+   "meaning": "The two forms a CBDC can take."
   },
   {
    "term": "Human fallback",
-   "meaning": "A control that hands a customer to a person when automation is not enough (lab step 4; chatbots hand over to humans)."
+   "meaning": "A control that hands a customer to a person when automation is not enough; chatbots hand over to humans."
   },
   {
    "term": "OTP",
-   "meaning": "One-time password: a control named in the lab's risk and control step."
+   "meaning": "One-time password: a security control."
   },
   {
    "term": "Unbanked",
@@ -1338,7 +1338,7 @@
     "Running banking platforms on cloud infrastructure for agility and scale.",
     "An automated assistant that answers customer questions in chat."
    ],
-   "why": "Slide 5: Digital Banking: Delivering banking services through online and mobile channels.",
+   "why": "Digital Banking: Delivering banking services through online and mobile channels.",
    "level": 1
   },
   {
@@ -1351,7 +1351,7 @@
     "CBDC",
     "Biometrics"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: Digital Banking.",
    "level": 1
   },
   {
@@ -1364,33 +1364,33 @@
     "Blockchain",
     "Biometrics"
    ],
-   "why": "Slide 5: Digital Banking is like a branch that is open on every phone.",
+   "why": "Digital Banking is like a branch that is open on every phone.",
    "level": 1
   },
   {
    "id": "tmb5-u004",
    "section": "B",
-   "q": "Which analogy does the deck use for **Digital Banking**?",
+   "q": "Which analogy best describes **Digital Banking**?",
    "answer": "Like a branch that is open on every phone",
    "wrong": [
     "Like a robot arm on a factory line",
     "Like handing cash to a friend, but over the network",
     "Like a tailor who knows your size"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: Like a branch that is open on every phone.",
    "level": 2
   },
   {
    "id": "tmb5-u005",
    "section": "B",
-   "q": "In Bisi's story: “Bisi manages money from her phone without visiting a branch.” Which concept is at work?",
+   "q": "“Bisi manages money from her phone without visiting a branch.” Which concept is at work?",
    "answer": "Digital Banking",
    "wrong": [
     "CBDC",
     "Robotic Process Automation",
     "Chatbot"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: Digital Banking.",
    "level": 2
   },
   {
@@ -1403,7 +1403,7 @@
     "Blockchain",
     "Digital KYC"
    ],
-   "why": "Slide 5: Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
+   "why": "Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
    "level": 2
   },
   {
@@ -1416,7 +1416,7 @@
     "Cyber Resilience",
     "Robotic Process Automation"
    ],
-   "why": "Slide 5: Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
+   "why": "Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
    "level": 2
   },
   {
@@ -1429,7 +1429,7 @@
     "Artificial Intelligence",
     "Chatbot"
    ],
-   "why": "Slide 5: Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
+   "why": "Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
    "level": 2
   },
   {
@@ -1442,7 +1442,7 @@
     "Harder to steal",
     "Predicts and recommends"
    ],
-   "why": "Slide 5: Online and mobile services; Available 24/7; Lower cost per transaction.",
+   "why": "Online and mobile services; Available 24/7; Lower cost per transaction.",
    "level": 3
   },
   {
@@ -1455,7 +1455,7 @@
     "Robotic Process Automation",
     "Artificial Intelligence"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: Digital Banking.",
    "level": 3
   },
   {
@@ -1468,7 +1468,7 @@
     "Tailoring offers and experiences to each customer's data.",
     "An automated assistant that answers customer questions in chat."
    ],
-   "why": "Slide 6: Mobile Banking: Banking through a smartphone app, anytime and anywhere.",
+   "why": "Mobile Banking: Banking through a smartphone app, anytime and anywhere.",
    "level": 1
   },
   {
@@ -1481,7 +1481,7 @@
     "Personalisation",
     "Biometrics"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Mobile Banking.",
    "level": 1
   },
   {
@@ -1494,33 +1494,33 @@
     "Digital KYC",
     "Blockchain"
    ],
-   "why": "Slide 6: Mobile Banking is like having a bank teller in your pocket.",
+   "why": "Mobile Banking is like having a bank teller in your pocket.",
    "level": 1
   },
   {
    "id": "tmb5-u014",
    "section": "B",
-   "q": "Which analogy does the deck use for **Mobile Banking**?",
+   "q": "Which analogy best describes **Mobile Banking**?",
    "answer": "Like having a bank teller in your pocket",
    "wrong": [
     "Like a lock that opens to you, not to a key",
     "Like a wallet that lives on a phone number",
     "Like a receptionist who never sleeps"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Like having a bank teller in your pocket.",
    "level": 2
   },
   {
    "id": "tmb5-u015",
    "section": "B",
-   "q": "In Bisi's story: “She checks her balance and pays suppliers from the app between customers.” Which concept is at work?",
+   "q": "“She checks her balance and pays suppliers from the app between customers.” Which concept is at work?",
    "answer": "Mobile Banking",
    "wrong": [
     "Cloud Banking",
     "Digital KYC",
     "Cyber Resilience"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Mobile Banking.",
    "level": 2
   },
   {
@@ -1533,7 +1533,7 @@
     "Digital Banking",
     "Artificial Intelligence"
    ],
-   "why": "Slide 6: Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
+   "why": "Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
    "level": 2
   },
   {
@@ -1546,7 +1546,7 @@
     "Neobank",
     "CBDC"
    ],
-   "why": "Slide 6: Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
+   "why": "Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
    "level": 2
   },
   {
@@ -1559,7 +1559,7 @@
     "Blockchain",
     "Financial Inclusion"
    ],
-   "why": "Slide 6: Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
+   "why": "Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
    "level": 2
   },
   {
@@ -1572,7 +1572,7 @@
     "Parties agree by consensus",
     "Test regularly"
    ],
-   "why": "Slide 6: An app on the smartphone; Biometric login; Real-time notifications.",
+   "why": "An app on the smartphone; Biometric login; Real-time notifications.",
    "level": 3
   },
   {
@@ -1585,7 +1585,7 @@
     "Cyber Resilience",
     "Chatbot"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Mobile Banking.",
    "level": 3
   },
   {
@@ -1598,7 +1598,7 @@
     "Financial services delivered through mobile phones, expanding inclusion.",
     "A shared, tamper-resistant ledger of transactions."
    ],
-   "why": "Slide 7: Instant Payments: Transfers that settle within seconds, around the clock.",
+   "why": "Instant Payments: Transfers that settle within seconds, around the clock.",
    "level": 1
   },
   {
@@ -1611,7 +1611,7 @@
     "Neobank",
     "Cloud Banking"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: Instant Payments.",
    "level": 1
   },
   {
@@ -1624,33 +1624,33 @@
     "Robotic Process Automation",
     "Biometrics"
    ],
-   "why": "Slide 7: Instant Payments is like handing cash to a friend, but over the network.",
+   "why": "Instant Payments is like handing cash to a friend, but over the network.",
    "level": 1
   },
   {
    "id": "tmb5-u024",
    "section": "B",
-   "q": "Which analogy does the deck use for **Instant Payments**?",
+   "q": "Which analogy best describes **Instant Payments**?",
    "answer": "Like handing cash to a friend, but over the network",
    "wrong": [
     "Like having a bank teller in your pocket",
     "Like a shared notebook everyone can read but no one can erase",
     "Like a wallet that lives on a phone number"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: Like handing cash to a friend, but over the network.",
    "level": 2
   },
   {
    "id": "tmb5-u025",
    "section": "B",
-   "q": "In Bisi's story: “Buyers pay by transfer and the money arrives in seconds, day or night.” Which concept is at work?",
+   "q": "“Buyers pay by transfer and the money arrives in seconds, day or night.” Which concept is at work?",
    "answer": "Instant Payments",
    "wrong": [
     "Mobile Banking",
     "Mobile Money",
     "Cyber Resilience"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: Instant Payments.",
    "level": 2
   },
   {
@@ -1663,7 +1663,7 @@
     "Personalisation",
     "Blockchain"
    ],
-   "why": "Slide 7: Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
+   "why": "Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
    "level": 2
   },
   {
@@ -1676,7 +1676,7 @@
     "Financial Inclusion",
     "Mobile Money"
    ],
-   "why": "Slide 7: Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
+   "why": "Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
    "level": 2
   },
   {
@@ -1689,7 +1689,7 @@
     "Financial Inclusion",
     "Biometrics"
    ],
-   "why": "Slide 7: Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
+   "why": "Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
    "level": 2
   },
   {
@@ -1702,7 +1702,7 @@
     "Often partners for the licence",
     "Access for the unbanked"
    ],
-   "why": "Slide 7: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
+   "why": "Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
    "level": 3
   },
   {
@@ -1715,7 +1715,7 @@
     "Cyber Resilience",
     "Neobank"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: Instant Payments.",
    "level": 3
   },
   {
@@ -1728,7 +1728,7 @@
     "Banking through a smartphone app, anytime and anywhere.",
     "A Central Bank Digital Currency, a digital form of national money."
    ],
-   "why": "Slide 8: Mobile Money: Financial services delivered through mobile phones, expanding inclusion.",
+   "why": "Mobile Money: Financial services delivered through mobile phones, expanding inclusion.",
    "level": 1
   },
   {
@@ -1741,7 +1741,7 @@
     "Robotic Process Automation",
     "Neobank"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Mobile Money.",
    "level": 1
   },
   {
@@ -1754,33 +1754,33 @@
     "Artificial Intelligence",
     "Personalisation"
    ],
-   "why": "Slide 8: Mobile Money is like a wallet that lives on a phone number.",
+   "why": "Mobile Money is like a wallet that lives on a phone number.",
    "level": 1
   },
   {
    "id": "tmb5-u034",
    "section": "B",
-   "q": "Which analogy does the deck use for **Mobile Money**?",
+   "q": "Which analogy best describes **Mobile Money**?",
    "answer": "Like a wallet that lives on a phone number",
    "wrong": [
     "Like showing your ID through your phone camera",
     "Like a trainee who learns from many examples",
     "Like a restaurant that only does delivery"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Like a wallet that lives on a phone number.",
    "level": 2
   },
   {
    "id": "tmb5-u035",
    "section": "B",
-   "q": "In Bisi's story: “Agents near the market let her deposit and withdraw cash in her community.” Which concept is at work?",
+   "q": "“Agents near the market let her deposit and withdraw cash in her community.” Which concept is at work?",
    "answer": "Mobile Money",
    "wrong": [
     "Chatbot",
     "Blockchain",
     "Digital KYC"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Mobile Money.",
    "level": 2
   },
   {
@@ -1793,7 +1793,7 @@
     "Mobile Banking",
     "Chatbot"
    ],
-   "why": "Slide 8: Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
+   "why": "Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
    "level": 2
   },
   {
@@ -1806,7 +1806,7 @@
     "Mobile Banking",
     "Digital Banking"
    ],
-   "why": "Slide 8: Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
+   "why": "Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
    "level": 2
   },
   {
@@ -1819,7 +1819,7 @@
     "Digital Banking",
     "Financial Inclusion"
    ],
-   "why": "Slide 8: Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
+   "why": "Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
    "level": 2
   },
   {
@@ -1832,7 +1832,7 @@
     "Low fees",
     "Offers relevant products"
    ],
-   "why": "Slide 8: Agents cash in and out; Works on basic phones; Drives inclusion.",
+   "why": "Agents cash in and out; Works on basic phones; Drives inclusion.",
    "level": 3
   },
   {
@@ -1845,7 +1845,7 @@
     "Financial Inclusion",
     "Chatbot"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Mobile Money.",
    "level": 3
   },
   {
@@ -1858,7 +1858,7 @@
     "Banking through a smartphone app, anytime and anywhere.",
     "The ability to prevent, withstand and recover from cyber attacks."
    ],
-   "why": "Slide 10: Artificial Intelligence: Systems that learn from data to predict, recommend or automate.",
+   "why": "Artificial Intelligence: Systems that learn from data to predict, recommend or automate.",
    "level": 1
   },
   {
@@ -1871,7 +1871,7 @@
     "Chatbot",
     "Robotic Process Automation"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: Artificial Intelligence.",
    "level": 1
   },
   {
@@ -1884,33 +1884,33 @@
     "Mobile Banking",
     "Digital Banking"
    ],
-   "why": "Slide 10: Artificial Intelligence is like a trainee who learns from many examples.",
+   "why": "Artificial Intelligence is like a trainee who learns from many examples.",
    "level": 1
   },
   {
    "id": "tmb5-u044",
    "section": "C",
-   "q": "Which analogy does the deck use for **Artificial Intelligence**?",
+   "q": "Which analogy best describes **Artificial Intelligence**?",
    "answer": "Like a trainee who learns from many examples",
    "wrong": [
     "Like handing cash to a friend, but over the network",
     "Like a robot arm on a factory line",
     "Like building a road to a village"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: Like a trainee who learns from many examples.",
    "level": 2
   },
   {
    "id": "tmb5-u045",
    "section": "C",
-   "q": "In Bisi's story: “AI studies her sales pattern and suggests a loan limit she can afford.” Which concept is at work?",
+   "q": "“AI studies her sales pattern and suggests a loan limit she can afford.” Which concept is at work?",
    "answer": "Artificial Intelligence",
    "wrong": [
     "Chatbot",
     "Blockchain",
     "Instant Payments"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: Artificial Intelligence.",
    "level": 2
   },
   {
@@ -1923,7 +1923,7 @@
     "Cyber Resilience",
     "Cloud Banking"
    ],
-   "why": "Slide 10: Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
+   "why": "Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
    "level": 2
   },
   {
@@ -1936,7 +1936,7 @@
     "Personalisation",
     "Cloud Banking"
    ],
-   "why": "Slide 10: Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
+   "why": "Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
    "level": 2
   },
   {
@@ -1949,7 +1949,7 @@
     "Instant Payments",
     "Biometrics"
    ],
-   "why": "Slide 10: Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
+   "why": "Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
    "level": 2
   },
   {
@@ -1962,7 +1962,7 @@
     "Harder to steal",
     "Handle rule-based tasks"
    ],
-   "why": "Slide 10: Learns patterns from data; Predicts and recommends; Needs human oversight.",
+   "why": "Learns patterns from data; Predicts and recommends; Needs human oversight.",
    "level": 3
   },
   {
@@ -1975,7 +1975,7 @@
     "Digital KYC",
     "Mobile Money"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: Artificial Intelligence.",
    "level": 3
   },
   {
@@ -1988,7 +1988,7 @@
     "A digital-only bank with no physical branches.",
     "Financial services delivered through mobile phones, expanding inclusion."
    ],
-   "why": "Slide 11: Chatbot: An automated assistant that answers customer questions in chat.",
+   "why": "Chatbot: An automated assistant that answers customer questions in chat.",
    "level": 1
   },
   {
@@ -2001,7 +2001,7 @@
     "Personalisation",
     "Robotic Process Automation"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Chatbot.",
    "level": 1
   },
   {
@@ -2014,33 +2014,33 @@
     "Biometrics",
     "Neobank"
    ],
-   "why": "Slide 11: Chatbot is like a receptionist who never sleeps.",
+   "why": "Chatbot is like a receptionist who never sleeps.",
    "level": 1
   },
   {
    "id": "tmb5-u054",
    "section": "C",
-   "q": "Which analogy does the deck use for **Chatbot**?",
+   "q": "Which analogy best describes **Chatbot**?",
    "answer": "Like a receptionist who never sleeps",
    "wrong": [
     "Like a tailor who knows your size",
     "Like having a bank teller in your pocket",
     "Like a restaurant that only does delivery"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Like a receptionist who never sleeps.",
    "level": 2
   },
   {
    "id": "tmb5-u055",
    "section": "C",
-   "q": "In Bisi's story: “At 10pm she asks the chatbot how to raise her limit and gets an answer.” Which concept is at work?",
+   "q": "“At 10pm she asks the chatbot how to raise her limit and gets an answer.” Which concept is at work?",
    "answer": "Chatbot",
    "wrong": [
     "Artificial Intelligence",
     "Neobank",
     "Instant Payments"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Chatbot.",
    "level": 2
   },
   {
@@ -2053,7 +2053,7 @@
     "Financial Inclusion",
     "Neobank"
    ],
-   "why": "Slide 11: Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
+   "why": "Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
    "level": 2
   },
   {
@@ -2066,7 +2066,7 @@
     "Instant Payments",
     "CBDC"
    ],
-   "why": "Slide 11: Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
+   "why": "Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
    "level": 2
   },
   {
@@ -2079,7 +2079,7 @@
     "Mobile Money",
     "Personalisation"
    ],
-   "why": "Slide 11: Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
+   "why": "Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
    "level": 2
   },
   {
@@ -2092,7 +2092,7 @@
     "Predicts and recommends",
     "Free staff for judgement work"
    ],
-   "why": "Slide 11: Answers common questions; Hands over to humans; Improves from conversations.",
+   "why": "Answers common questions; Hands over to humans; Improves from conversations.",
    "level": 3
   },
   {
@@ -2105,7 +2105,7 @@
     "Biometrics",
     "Instant Payments"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Chatbot.",
    "level": 3
   },
   {
@@ -2118,7 +2118,7 @@
     "Tailoring offers and experiences to each customer's data.",
     "Giving people access to affordable financial services."
    ],
-   "why": "Slide 12: Biometrics: Authentication using fingerprints, face or voice.",
+   "why": "Biometrics: Authentication using fingerprints, face or voice.",
    "level": 1
   },
   {
@@ -2131,7 +2131,7 @@
     "Personalisation",
     "CBDC"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Biometrics.",
    "level": 1
   },
   {
@@ -2144,33 +2144,33 @@
     "Instant Payments",
     "Artificial Intelligence"
    ],
-   "why": "Slide 12: Biometrics is like a lock that opens to you, not to a key.",
+   "why": "Biometrics is like a lock that opens to you, not to a key.",
    "level": 1
   },
   {
    "id": "tmb5-u064",
    "section": "C",
-   "q": "Which analogy does the deck use for **Biometrics**?",
+   "q": "Which analogy best describes **Biometrics**?",
    "answer": "Like a lock that opens to you, not to a key",
    "wrong": [
     "Like a wallet that lives on a phone number",
     "Like leasing space in a big, secure warehouse",
     "Like a trainee who learns from many examples"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Like a lock that opens to you, not to a key.",
    "level": 2
   },
   {
    "id": "tmb5-u065",
    "section": "C",
-   "q": "In Bisi's story: “Fingerprint login keeps her account safe even if the phone is lost.” Which concept is at work?",
+   "q": "“Fingerprint login keeps her account safe even if the phone is lost.” Which concept is at work?",
    "answer": "Biometrics",
    "wrong": [
     "Blockchain",
     "CBDC",
     "Chatbot"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Biometrics.",
    "level": 2
   },
   {
@@ -2183,7 +2183,7 @@
     "Blockchain",
     "Digital Banking"
    ],
-   "why": "Slide 12: Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
+   "why": "Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
    "level": 2
   },
   {
@@ -2196,7 +2196,7 @@
     "Digital KYC",
     "Blockchain"
    ],
-   "why": "Slide 12: Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
+   "why": "Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
    "level": 2
   },
   {
@@ -2209,7 +2209,7 @@
     "CBDC",
     "Digital KYC"
    ],
-   "why": "Slide 12: Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
+   "why": "Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
    "level": 2
   },
   {
@@ -2222,7 +2222,7 @@
     "Bots mimic clicks and keystrokes",
     "Parties agree by consensus"
    ],
-   "why": "Slide 12: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
+   "why": "Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
    "level": 3
   },
   {
@@ -2235,7 +2235,7 @@
     "Robotic Process Automation",
     "CBDC"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Biometrics.",
    "level": 3
   },
   {
@@ -2248,7 +2248,7 @@
     "The ability to prevent, withstand and recover from cyber attacks.",
     "A Central Bank Digital Currency, a digital form of national money."
    ],
-   "why": "Slide 13: Blockchain: A shared, tamper-resistant ledger of transactions.",
+   "why": "Blockchain: A shared, tamper-resistant ledger of transactions.",
    "level": 1
   },
   {
@@ -2261,7 +2261,7 @@
     "Instant Payments",
     "Artificial Intelligence"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: Blockchain.",
    "level": 1
   },
   {
@@ -2274,33 +2274,33 @@
     "Chatbot",
     "Personalisation"
    ],
-   "why": "Slide 13: Blockchain is like a shared notebook everyone can read but no one can erase.",
+   "why": "Blockchain is like a shared notebook everyone can read but no one can erase.",
    "level": 1
   },
   {
    "id": "tmb5-u074",
    "section": "C",
-   "q": "Which analogy does the deck use for **Blockchain**?",
+   "q": "Which analogy best describes **Blockchain**?",
    "answer": "Like a shared notebook everyone can read but no one can erase",
    "wrong": [
     "Like handing cash to a friend, but over the network",
     "Like leasing space in a big, secure warehouse",
     "Like having locks, alarms and an evacuation plan"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: Like a shared notebook everyone can read but no one can erase.",
    "level": 2
   },
   {
    "id": "tmb5-u075",
    "section": "C",
-   "q": "In Bisi's story: “Her cross-border supplier payments settle on a shared ledger, cutting costs.” Which concept is at work?",
+   "q": "“Her cross-border supplier payments settle on a shared ledger, cutting costs.” Which concept is at work?",
    "answer": "Blockchain",
    "wrong": [
     "Personalisation",
     "Instant Payments",
     "Mobile Banking"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: Blockchain.",
    "level": 2
   },
   {
@@ -2313,7 +2313,7 @@
     "Chatbot",
     "Mobile Banking"
    ],
-   "why": "Slide 13: Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
+   "why": "Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
    "level": 2
   },
   {
@@ -2326,7 +2326,7 @@
     "Mobile Money",
     "Mobile Banking"
    ],
-   "why": "Slide 13: Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
+   "why": "Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
    "level": 2
   },
   {
@@ -2339,7 +2339,7 @@
     "Digital KYC",
     "Artificial Intelligence"
    ],
-   "why": "Slide 13: Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
+   "why": "Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
    "level": 2
   },
   {
@@ -2352,7 +2352,7 @@
     "Faster releases",
     "Prevent and detect"
    ],
-   "why": "Slide 13: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
+   "why": "Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
    "level": 3
   },
   {
@@ -2365,7 +2365,7 @@
     "Biometrics",
     "Digital KYC"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: Blockchain.",
    "level": 3
   },
   {
@@ -2378,7 +2378,7 @@
     "Authentication using fingerprints, face or voice.",
     "Giving people access to affordable financial services."
    ],
-   "why": "Slide 15: CBDC: A Central Bank Digital Currency, a digital form of national money.",
+   "why": "CBDC: A Central Bank Digital Currency, a digital form of national money.",
    "level": 1
   },
   {
@@ -2391,7 +2391,7 @@
     "Cyber Resilience",
     "Personalisation"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: CBDC.",
    "level": 1
   },
   {
@@ -2404,33 +2404,33 @@
     "Digital KYC",
     "Neobank"
    ],
-   "why": "Slide 15: CBDC is like a digital version of the banknote issued by the central bank.",
+   "why": "CBDC is like a digital version of the banknote issued by the central bank.",
    "level": 1
   },
   {
    "id": "tmb5-u084",
    "section": "D",
-   "q": "Which analogy does the deck use for **CBDC**?",
+   "q": "Which analogy best describes **CBDC**?",
    "answer": "Like a digital version of the banknote issued by the central bank",
    "wrong": [
     "Like a trainee who learns from many examples",
     "Like a restaurant that only does delivery",
     "Like a branch that is open on every phone"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: Like a digital version of the banknote issued by the central bank.",
    "level": 2
   },
   {
    "id": "tmb5-u085",
    "section": "D",
-   "q": "In Bisi's story: “A digital naira could let her receive payments directly in a central bank wallet.” Which concept is at work?",
+   "q": "“A digital naira could let her receive payments directly in a central bank wallet.” Which concept is at work?",
    "answer": "CBDC",
    "wrong": [
     "Neobank",
     "Chatbot",
     "Digital KYC"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: CBDC.",
    "level": 2
   },
   {
@@ -2443,7 +2443,7 @@
     "Neobank",
     "Financial Inclusion"
    ],
-   "why": "Slide 15: CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
+   "why": "CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
    "level": 2
   },
   {
@@ -2456,7 +2456,7 @@
     "Digital Banking",
     "Digital KYC"
    ],
-   "why": "Slide 15: CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
+   "why": "CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
    "level": 2
   },
   {
@@ -2469,7 +2469,7 @@
     "Financial Inclusion",
     "Mobile Money"
    ],
-   "why": "Slide 15: CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
+   "why": "CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
    "level": 2
   },
   {
@@ -2482,7 +2482,7 @@
     "Hands over to humans",
     "Drives inclusion"
    ],
-   "why": "Slide 15: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
+   "why": "A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
    "level": 3
   },
   {
@@ -2495,7 +2495,7 @@
     "Digital KYC",
     "Cyber Resilience"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: CBDC.",
    "level": 3
   },
   {
@@ -2508,7 +2508,7 @@
     "Tailoring offers and experiences to each customer's data.",
     "An automated assistant that answers customer questions in chat."
    ],
-   "why": "Slide 16: Robotic Process Automation: Software bots that perform repetitive rule-based tasks.",
+   "why": "Robotic Process Automation: Software bots that perform repetitive rule-based tasks.",
    "level": 1
   },
   {
@@ -2521,7 +2521,7 @@
     "Cloud Banking",
     "Biometrics"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Robotic Process Automation.",
    "level": 1
   },
   {
@@ -2534,33 +2534,33 @@
     "CBDC",
     "Cyber Resilience"
    ],
-   "why": "Slide 16: Robotic Process Automation is like a robot arm on a factory line.",
+   "why": "Robotic Process Automation is like a robot arm on a factory line.",
    "level": 1
   },
   {
    "id": "tmb5-u094",
    "section": "D",
-   "q": "Which analogy does the deck use for **Robotic Process Automation**?",
+   "q": "Which analogy best describes **Robotic Process Automation**?",
    "answer": "Like a robot arm on a factory line",
    "wrong": [
     "Like a shared notebook everyone can read but no one can erase",
     "Like handing cash to a friend, but over the network",
     "Like a trainee who learns from many examples"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Like a robot arm on a factory line.",
    "level": 2
   },
   {
    "id": "tmb5-u095",
    "section": "D",
-   "q": "In Bisi's story: “A bot, not a clerk, matches her loan documents behind the scenes.” Which concept is at work?",
+   "q": "“A bot, not a clerk, matches her loan documents behind the scenes.” Which concept is at work?",
    "answer": "Robotic Process Automation",
    "wrong": [
     "Personalisation",
     "CBDC",
     "Cyber Resilience"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Robotic Process Automation.",
    "level": 2
   },
   {
@@ -2573,7 +2573,7 @@
     "Instant Payments",
     "Cloud Banking"
    ],
-   "why": "Slide 16: Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
+   "why": "Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
    "level": 2
   },
   {
@@ -2586,7 +2586,7 @@
     "Neobank",
     "Digital KYC"
    ],
-   "why": "Slide 16: Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
+   "why": "Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
    "level": 2
   },
   {
@@ -2599,7 +2599,7 @@
     "Neobank",
     "Digital KYC"
    ],
-   "why": "Slide 16: Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
+   "why": "Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
    "level": 2
   },
   {
@@ -2612,7 +2612,7 @@
     "Fingerprint, face or voice",
     "Prevent and detect"
    ],
-   "why": "Slide 16: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
+   "why": "Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
    "level": 3
   },
   {
@@ -2625,7 +2625,7 @@
     "Instant Payments",
     "Neobank"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Robotic Process Automation.",
    "level": 3
   },
   {
@@ -2638,7 +2638,7 @@
     "Transfers that settle within seconds, around the clock.",
     "The ability to prevent, withstand and recover from cyber attacks."
    ],
-   "why": "Slide 17: Neobank: A digital-only bank with no physical branches.",
+   "why": "Neobank: A digital-only bank with no physical branches.",
    "level": 1
   },
   {
@@ -2651,7 +2651,7 @@
     "Cyber Resilience",
     "Blockchain"
    ],
-   "why": "Slide 17.",
+   "why": "Correct answer: Neobank.",
    "level": 1
   },
   {
@@ -2664,33 +2664,33 @@
     "Cyber Resilience",
     "Personalisation"
    ],
-   "why": "Slide 17: Neobank is like a restaurant that only does delivery.",
+   "why": "Neobank is like a restaurant that only does delivery.",
    "level": 1
   },
   {
    "id": "tmb5-u104",
    "section": "D",
-   "q": "Which analogy does the deck use for **Neobank**?",
+   "q": "Which analogy best describes **Neobank**?",
    "answer": "Like a restaurant that only does delivery",
    "wrong": [
     "Like a robot arm on a factory line",
     "Like a receptionist who never sleeps",
     "Like showing your ID through your phone camera"
    ],
-   "why": "Slide 17.",
+   "why": "Correct answer: Like a restaurant that only does delivery.",
    "level": 2
   },
   {
    "id": "tmb5-u105",
    "section": "D",
-   "q": "In Bisi's story: “She chose a digital-only bank because it has no branch fees.” Which concept is at work?",
+   "q": "“She chose a digital-only bank because it has no branch fees.” Which concept is at work?",
    "answer": "Neobank",
    "wrong": [
     "Digital KYC",
     "Biometrics",
     "Mobile Banking"
    ],
-   "why": "Slide 17.",
+   "why": "Correct answer: Neobank.",
    "level": 2
   },
   {
@@ -2703,7 +2703,7 @@
     "Financial Inclusion",
     "Cloud Banking"
    ],
-   "why": "Slide 17: Neobank: App only, no branches; Low fees; Often partners for the licence.",
+   "why": "Neobank: App only, no branches; Low fees; Often partners for the licence.",
    "level": 2
   },
   {
@@ -2716,7 +2716,7 @@
     "Cloud Banking",
     "Mobile Money"
    ],
-   "why": "Slide 17: Neobank: App only, no branches; Low fees; Often partners for the licence.",
+   "why": "Neobank: App only, no branches; Low fees; Often partners for the licence.",
    "level": 2
   },
   {
@@ -2729,7 +2729,7 @@
     "Biometrics",
     "Cloud Banking"
    ],
-   "why": "Slide 17: Neobank: App only, no branches; Low fees; Often partners for the licence.",
+   "why": "Neobank: App only, no branches; Low fees; Often partners for the licence.",
    "level": 2
   },
   {
@@ -2742,7 +2742,7 @@
     "Respects consent",
     "Harder to steal"
    ],
-   "why": "Slide 17: App only, no branches; Low fees; Often partners for the licence.",
+   "why": "App only, no branches; Low fees; Often partners for the licence.",
    "level": 3
   },
   {
@@ -2755,7 +2755,7 @@
     "Mobile Banking",
     "Blockchain"
    ],
-   "why": "Slide 17.",
+   "why": "Correct answer: Neobank.",
    "level": 3
   },
   {
@@ -2768,7 +2768,7 @@
     "Systems that learn from data to predict, recommend or automate.",
     "Verifying customer identity electronically during onboarding."
    ],
-   "why": "Slide 18: Financial Inclusion: Giving people access to affordable financial services.",
+   "why": "Financial Inclusion: Giving people access to affordable financial services.",
    "level": 1
   },
   {
@@ -2781,7 +2781,7 @@
     "Blockchain",
     "Digital KYC"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: Financial Inclusion.",
    "level": 1
   },
   {
@@ -2794,33 +2794,33 @@
     "Digital Banking",
     "Robotic Process Automation"
    ],
-   "why": "Slide 18: Financial Inclusion is like building a road to a village.",
+   "why": "Financial Inclusion is like building a road to a village.",
    "level": 1
   },
   {
    "id": "tmb5-u114",
    "section": "D",
-   "q": "Which analogy does the deck use for **Financial Inclusion**?",
+   "q": "Which analogy best describes **Financial Inclusion**?",
    "answer": "Like building a road to a village",
    "wrong": [
     "Like a tailor who knows your size",
     "Like a robot arm on a factory line",
     "Like a digital version of the banknote issued by the central bank"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: Like building a road to a village.",
    "level": 2
   },
   {
    "id": "tmb5-u115",
    "section": "D",
-   "q": "In Bisi's story: “Bisi was unbanked last year; now she saves, pays and borrows formally.” Which concept is at work?",
+   "q": "“Bisi was unbanked last year; now she saves, pays and borrows formally.” Which concept is at work?",
    "answer": "Financial Inclusion",
    "wrong": [
     "Instant Payments",
     "Personalisation",
     "Neobank"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: Financial Inclusion.",
    "level": 2
   },
   {
@@ -2833,7 +2833,7 @@
     "Digital KYC",
     "Cyber Resilience"
    ],
-   "why": "Slide 18: Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
+   "why": "Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
    "level": 2
   },
   {
@@ -2846,7 +2846,7 @@
     "Cloud Banking",
     "Digital Banking"
    ],
-   "why": "Slide 18: Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
+   "why": "Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
    "level": 2
   },
   {
@@ -2859,7 +2859,7 @@
     "Digital Banking",
     "Personalisation"
    ],
-   "why": "Slide 18: Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
+   "why": "Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
    "level": 2
   },
   {
@@ -2872,7 +2872,7 @@
     "Predicts and recommends",
     "Improves from conversations"
    ],
-   "why": "Slide 18: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
+   "why": "Access for the unbanked; Affordable products; Needs trust and financial literacy.",
    "level": 3
   },
   {
@@ -2885,7 +2885,7 @@
     "Cloud Banking",
     "Instant Payments"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: Financial Inclusion.",
    "level": 3
   },
   {
@@ -2898,7 +2898,7 @@
     "Financial services delivered through mobile phones, expanding inclusion.",
     "Giving people access to affordable financial services."
    ],
-   "why": "Slide 20: Digital KYC: Verifying customer identity electronically during onboarding.",
+   "why": "Digital KYC: Verifying customer identity electronically during onboarding.",
    "level": 1
   },
   {
@@ -2911,7 +2911,7 @@
     "Digital Banking",
     "Cloud Banking"
    ],
-   "why": "Slide 20.",
+   "why": "Correct answer: Digital KYC.",
    "level": 1
   },
   {
@@ -2924,33 +2924,33 @@
     "Mobile Banking",
     "Chatbot"
    ],
-   "why": "Slide 20: Digital KYC is like showing your ID through your phone camera.",
+   "why": "Digital KYC is like showing your ID through your phone camera.",
    "level": 1
   },
   {
    "id": "tmb5-u124",
    "section": "E",
-   "q": "Which analogy does the deck use for **Digital KYC**?",
+   "q": "Which analogy best describes **Digital KYC**?",
    "answer": "Like showing your ID through your phone camera",
    "wrong": [
     "Like a digital version of the banknote issued by the central bank",
     "Like a tailor who knows your size",
     "Like having a bank teller in your pocket"
    ],
-   "why": "Slide 20.",
+   "why": "Correct answer: Like showing your ID through your phone camera.",
    "level": 2
   },
   {
    "id": "tmb5-u125",
    "section": "E",
-   "q": "In Bisi's story: “A selfie and national ID verified her identity in four minutes.” Which concept is at work?",
+   "q": "“A selfie and national ID verified her identity in four minutes.” Which concept is at work?",
    "answer": "Digital KYC",
    "wrong": [
     "Mobile Banking",
     "Robotic Process Automation",
     "Artificial Intelligence"
    ],
-   "why": "Slide 20.",
+   "why": "Correct answer: Digital KYC.",
    "level": 2
   },
   {
@@ -2963,7 +2963,7 @@
     "Personalisation",
     "Robotic Process Automation"
    ],
-   "why": "Slide 20: Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
+   "why": "Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
    "level": 2
   },
   {
@@ -2976,7 +2976,7 @@
     "Cyber Resilience",
     "Mobile Money"
    ],
-   "why": "Slide 20: Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
+   "why": "Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
    "level": 2
   },
   {
@@ -2989,7 +2989,7 @@
     "CBDC",
     "Biometrics"
    ],
-   "why": "Slide 20: Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
+   "why": "Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
    "level": 2
   },
   {
@@ -3002,7 +3002,7 @@
     "Needs governance and resilience",
     "Hard to reverse, so verify the recipient"
    ],
-   "why": "Slide 20: Capture the ID and a selfie; Verify against databases; Detect liveness.",
+   "why": "Capture the ID and a selfie; Verify against databases; Detect liveness.",
    "level": 3
   },
   {
@@ -3015,7 +3015,7 @@
     "Blockchain",
     "Mobile Money"
    ],
-   "why": "Slide 20.",
+   "why": "Correct answer: Digital KYC.",
    "level": 3
   },
   {
@@ -3028,7 +3028,7 @@
     "Running banking platforms on cloud infrastructure for agility and scale.",
     "Software bots that perform repetitive rule-based tasks."
    ],
-   "why": "Slide 21: Personalisation: Tailoring offers and experiences to each customer's data.",
+   "why": "Personalisation: Tailoring offers and experiences to each customer's data.",
    "level": 1
   },
   {
@@ -3041,7 +3041,7 @@
     "Digital KYC",
     "CBDC"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Personalisation.",
    "level": 1
   },
   {
@@ -3054,33 +3054,33 @@
     "Blockchain",
     "Instant Payments"
    ],
-   "why": "Slide 21: Personalisation is like a tailor who knows your size.",
+   "why": "Personalisation is like a tailor who knows your size.",
    "level": 1
   },
   {
    "id": "tmb5-u134",
    "section": "E",
-   "q": "Which analogy does the deck use for **Personalisation**?",
+   "q": "Which analogy best describes **Personalisation**?",
    "answer": "Like a tailor who knows your size",
    "wrong": [
     "Like showing your ID through your phone camera",
     "Like a receptionist who never sleeps",
     "Like a wallet that lives on a phone number"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Like a tailor who knows your size.",
    "level": 2
   },
   {
    "id": "tmb5-u135",
    "section": "E",
-   "q": "In Bisi's story: “The app offers her a business savings goal based on her income pattern.” Which concept is at work?",
+   "q": "“The app offers her a business savings goal based on her income pattern.” Which concept is at work?",
    "answer": "Personalisation",
    "wrong": [
     "Instant Payments",
     "Cyber Resilience",
     "Blockchain"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Personalisation.",
    "level": 2
   },
   {
@@ -3093,7 +3093,7 @@
     "Chatbot",
     "CBDC"
    ],
-   "why": "Slide 21: Personalisation: Uses customer data; Offers relevant products; Respects consent.",
+   "why": "Personalisation: Uses customer data; Offers relevant products; Respects consent.",
    "level": 2
   },
   {
@@ -3106,7 +3106,7 @@
     "Digital Banking",
     "Cyber Resilience"
    ],
-   "why": "Slide 21: Personalisation: Uses customer data; Offers relevant products; Respects consent.",
+   "why": "Personalisation: Uses customer data; Offers relevant products; Respects consent.",
    "level": 2
   },
   {
@@ -3119,7 +3119,7 @@
     "Instant Payments",
     "Robotic Process Automation"
    ],
-   "why": "Slide 21: Personalisation: Uses customer data; Offers relevant products; Respects consent.",
+   "why": "Personalisation: Uses customer data; Offers relevant products; Respects consent.",
    "level": 2
   },
   {
@@ -3132,7 +3132,7 @@
     "Often partners for the licence",
     "Available 24/7"
    ],
-   "why": "Slide 21: Uses customer data; Offers relevant products; Respects consent.",
+   "why": "Uses customer data; Offers relevant products; Respects consent.",
    "level": 3
   },
   {
@@ -3145,7 +3145,7 @@
     "Neobank",
     "CBDC"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Personalisation.",
    "level": 3
   },
   {
@@ -3158,7 +3158,7 @@
     "Financial services delivered through mobile phones, expanding inclusion.",
     "Delivering banking services through online and mobile channels."
    ],
-   "why": "Slide 22: Cloud Banking: Running banking platforms on cloud infrastructure for agility and scale.",
+   "why": "Cloud Banking: Running banking platforms on cloud infrastructure for agility and scale.",
    "level": 1
   },
   {
@@ -3171,7 +3171,7 @@
     "Biometrics",
     "Robotic Process Automation"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: Cloud Banking.",
    "level": 1
   },
   {
@@ -3184,33 +3184,33 @@
     "Digital Banking",
     "Chatbot"
    ],
-   "why": "Slide 22: Cloud Banking is like leasing space in a big, secure warehouse.",
+   "why": "Cloud Banking is like leasing space in a big, secure warehouse.",
    "level": 1
   },
   {
    "id": "tmb5-u144",
    "section": "E",
-   "q": "Which analogy does the deck use for **Cloud Banking**?",
+   "q": "Which analogy best describes **Cloud Banking**?",
    "answer": "Like leasing space in a big, secure warehouse",
    "wrong": [
     "Like a tailor who knows your size",
     "Like a trainee who learns from many examples",
     "Like a wallet that lives on a phone number"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: Like leasing space in a big, secure warehouse.",
    "level": 2
   },
   {
    "id": "tmb5-u145",
    "section": "E",
-   "q": "In Bisi's story: “The bank scales its platform in the cloud when thousands onboard at once.” Which concept is at work?",
+   "q": "“The bank scales its platform in the cloud when thousands onboard at once.” Which concept is at work?",
    "answer": "Cloud Banking",
    "wrong": [
     "Chatbot",
     "Digital Banking",
     "Neobank"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: Cloud Banking.",
    "level": 2
   },
   {
@@ -3223,7 +3223,7 @@
     "Mobile Money",
     "Artificial Intelligence"
    ],
-   "why": "Slide 22: Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
+   "why": "Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
    "level": 2
   },
   {
@@ -3236,7 +3236,7 @@
     "Instant Payments",
     "Robotic Process Automation"
    ],
-   "why": "Slide 22: Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
+   "why": "Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
    "level": 2
   },
   {
@@ -3249,7 +3249,7 @@
     "Digital KYC",
     "Artificial Intelligence"
    ],
-   "why": "Slide 22: Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
+   "why": "Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
    "level": 2
   },
   {
@@ -3262,7 +3262,7 @@
     "Offers relevant products",
     "Detect liveness"
    ],
-   "why": "Slide 22: Scale on demand; Faster releases; Needs governance and resilience.",
+   "why": "Scale on demand; Faster releases; Needs governance and resilience.",
    "level": 3
   },
   {
@@ -3275,7 +3275,7 @@
     "Instant Payments",
     "Robotic Process Automation"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: Cloud Banking.",
    "level": 3
   },
   {
@@ -3288,7 +3288,7 @@
     "Authentication using fingerprints, face or voice.",
     "Banking through a smartphone app, anytime and anywhere."
    ],
-   "why": "Slide 23: Cyber Resilience: The ability to prevent, withstand and recover from cyber attacks.",
+   "why": "Cyber Resilience: The ability to prevent, withstand and recover from cyber attacks.",
    "level": 1
   },
   {
@@ -3301,7 +3301,7 @@
     "Neobank",
     "Personalisation"
    ],
-   "why": "Slide 23.",
+   "why": "Correct answer: Cyber Resilience.",
    "level": 1
   },
   {
@@ -3314,33 +3314,33 @@
     "Robotic Process Automation",
     "Digital KYC"
    ],
-   "why": "Slide 23: Cyber Resilience is like having locks, alarms and an evacuation plan.",
+   "why": "Cyber Resilience is like having locks, alarms and an evacuation plan.",
    "level": 1
   },
   {
    "id": "tmb5-u154",
    "section": "E",
-   "q": "Which analogy does the deck use for **Cyber Resilience**?",
+   "q": "Which analogy best describes **Cyber Resilience**?",
    "answer": "Like having locks, alarms and an evacuation plan",
    "wrong": [
     "Like a wallet that lives on a phone number",
     "Like having a bank teller in your pocket",
     "Like a digital version of the banknote issued by the central bank"
    ],
-   "why": "Slide 23.",
+   "why": "Correct answer: Like having locks, alarms and an evacuation plan.",
    "level": 2
   },
   {
    "id": "tmb5-u155",
    "section": "E",
-   "q": "In Bisi's story: “Alerts, backups and tested response plans keep her money safe from attackers.” Which concept is at work?",
+   "q": "“Alerts, backups and tested response plans keep her money safe from attackers.” Which concept is at work?",
    "answer": "Cyber Resilience",
    "wrong": [
     "Mobile Money",
     "Digital KYC",
     "Financial Inclusion"
    ],
-   "why": "Slide 23.",
+   "why": "Correct answer: Cyber Resilience.",
    "level": 2
   },
   {
@@ -3353,7 +3353,7 @@
     "Artificial Intelligence",
     "Mobile Banking"
    ],
-   "why": "Slide 23: Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
+   "why": "Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
    "level": 2
   },
   {
@@ -3366,7 +3366,7 @@
     "Personalisation",
     "Neobank"
    ],
-   "why": "Slide 23: Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
+   "why": "Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
    "level": 2
   },
   {
@@ -3379,7 +3379,7 @@
     "Financial Inclusion",
     "CBDC"
    ],
-   "why": "Slide 23: Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
+   "why": "Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
    "level": 2
   },
   {
@@ -3392,7 +3392,7 @@
     "Often partners for the licence",
     "Access for the unbanked"
    ],
-   "why": "Slide 23: Prevent and detect; Respond and recover; Test regularly.",
+   "why": "Prevent and detect; Respond and recover; Test regularly.",
    "level": 3
   },
   {
@@ -3405,242 +3405,8 @@
     "Digital Banking",
     "Cloud Banking"
    ],
-   "why": "Slide 23.",
+   "why": "Correct answer: Cyber Resilience.",
    "level": 3
-  },
-  {
-   "id": "tmb5-u161",
-   "section": "A",
-   "q": "**Digital Banking** is taught in which part of the roadmap?",
-   "answer": "Part 1",
-   "wrong": [
-    "Part 4",
-    "Part 3",
-    "Part 2"
-   ],
-   "why": "Slide 4: Digital Banking → Part 1.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u162",
-   "section": "A",
-   "q": "**Mobile Banking** is taught in which part of the roadmap?",
-   "answer": "Part 1",
-   "wrong": [
-    "Part 2",
-    "Part 5",
-    "Part 4"
-   ],
-   "why": "Slide 4: Mobile Banking → Part 1.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u163",
-   "section": "A",
-   "q": "**Instant Payments** is taught in which part of the roadmap?",
-   "answer": "Part 1",
-   "wrong": [
-    "Part 2",
-    "Part 3",
-    "Part 4"
-   ],
-   "why": "Slide 4: Instant Payments → Part 1.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u164",
-   "section": "A",
-   "q": "**Mobile Money** is taught in which part of the roadmap?",
-   "answer": "Part 1",
-   "wrong": [
-    "Part 4",
-    "Part 3",
-    "Part 2"
-   ],
-   "why": "Slide 4: Mobile Money → Part 1.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u165",
-   "section": "A",
-   "q": "**Artificial Intelligence** is taught in which part of the roadmap?",
-   "answer": "Part 2",
-   "wrong": [
-    "Part 4",
-    "Part 1",
-    "Part 3"
-   ],
-   "why": "Slide 4: Artificial Intelligence → Part 2.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u166",
-   "section": "A",
-   "q": "**Chatbot** is taught in which part of the roadmap?",
-   "answer": "Part 2",
-   "wrong": [
-    "Part 1",
-    "Part 5",
-    "Part 4"
-   ],
-   "why": "Slide 4: Chatbot → Part 2.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u167",
-   "section": "A",
-   "q": "**Biometrics** is taught in which part of the roadmap?",
-   "answer": "Part 2",
-   "wrong": [
-    "Part 1",
-    "Part 5",
-    "Part 4"
-   ],
-   "why": "Slide 4: Biometrics → Part 2.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u168",
-   "section": "A",
-   "q": "**Blockchain** is taught in which part of the roadmap?",
-   "answer": "Part 2",
-   "wrong": [
-    "Part 1",
-    "Part 5",
-    "Part 3"
-   ],
-   "why": "Slide 4: Blockchain → Part 2.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u169",
-   "section": "A",
-   "q": "**CBDC** is taught in which part of the roadmap?",
-   "answer": "Part 3",
-   "wrong": [
-    "Part 1",
-    "Part 4",
-    "Part 2"
-   ],
-   "why": "Slide 4: CBDC → Part 3.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u170",
-   "section": "A",
-   "q": "**Robotic Process Automation** is taught in which part of the roadmap?",
-   "answer": "Part 3",
-   "wrong": [
-    "Part 5",
-    "Part 4",
-    "Part 2"
-   ],
-   "why": "Slide 4: Robotic Process Automation → Part 3.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u171",
-   "section": "A",
-   "q": "**Neobank** is taught in which part of the roadmap?",
-   "answer": "Part 3",
-   "wrong": [
-    "Part 2",
-    "Part 1",
-    "Part 5"
-   ],
-   "why": "Slide 4: Neobank → Part 3.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u172",
-   "section": "A",
-   "q": "**Financial Inclusion** is taught in which part of the roadmap?",
-   "answer": "Part 3",
-   "wrong": [
-    "Part 5",
-    "Part 1",
-    "Part 4"
-   ],
-   "why": "Slide 4: Financial Inclusion → Part 3.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u173",
-   "section": "A",
-   "q": "**Digital KYC** is taught in which part of the roadmap?",
-   "answer": "Part 4",
-   "wrong": [
-    "Part 3",
-    "Part 1",
-    "Part 5"
-   ],
-   "why": "Slide 4: Digital KYC → Part 4.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u174",
-   "section": "A",
-   "q": "**Personalisation** is taught in which part of the roadmap?",
-   "answer": "Part 4",
-   "wrong": [
-    "Part 1",
-    "Part 5",
-    "Part 2"
-   ],
-   "why": "Slide 4: Personalisation → Part 4.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u175",
-   "section": "A",
-   "q": "**Cloud Banking** is taught in which part of the roadmap?",
-   "answer": "Part 4",
-   "wrong": [
-    "Part 1",
-    "Part 2",
-    "Part 3"
-   ],
-   "why": "Slide 4: Cloud Banking → Part 4.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u176",
-   "section": "A",
-   "q": "**Cyber Resilience** is taught in which part of the roadmap?",
-   "answer": "Part 4",
-   "wrong": [
-    "Part 3",
-    "Part 1",
-    "Part 5"
-   ],
-   "why": "Slide 4: Cyber Resilience → Part 4.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u177",
-   "section": "A",
-   "q": "How long is the Technology in Modern Banking workshop?",
-   "answer": "About 3.8 hours with breaks",
-   "wrong": [
-    "A full day",
-    "30 minutes",
-    "Two days"
-   ],
-   "why": "Slide 1.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u178",
-   "section": "A",
-   "q": "How many concepts does the workshop teach?",
-   "answer": "16",
-   "wrong": [
-    "4",
-    "8",
-    "30"
-   ],
-   "why": "Slide 4: four parts of four.",
-   "level": 1
   },
   {
    "id": "tmb5-u179",
@@ -3652,47 +3418,8 @@
     "90 minutes",
     "2 hours"
    ],
-   "why": "Slide 4.",
+   "why": "Correct answer: 30 minutes.",
    "level": 1
-  },
-  {
-   "id": "tmb5-u180",
-   "section": "A",
-   "q": "Who is the market trader in the story?",
-   "answer": "Bisi",
-   "wrong": [
-    "Ife",
-    "Mama Nkechi",
-    "Ada"
-   ],
-   "why": "Slide 3.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u181",
-   "section": "A",
-   "q": "What does Bisi sell?",
-   "answer": "Vegetables",
-   "wrong": [
-    "Electronics",
-    "Shoes",
-    "Grain"
-   ],
-   "why": "Slide 3.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u182",
-   "section": "A",
-   "q": "Where did Bisi keep her savings before?",
-   "answer": "In cash",
-   "wrong": [
-    "In a fixed deposit",
-    "In bonds",
-    "In a neobank"
-   ],
-   "why": "Slide 3: The Problem.",
-   "level": 2
   },
   {
    "id": "tmb5-u183",
@@ -3704,20 +3431,7 @@
     "By letter",
     "Through her employer"
    ],
-   "why": "Slide 3: The Turning Point.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u184",
-   "section": "A",
-   "q": "Which is part of Bisi's outcome?",
-   "answer": "She qualifies for a small loan",
-   "wrong": [
-    "She closes her shop",
-    "She moves to Lagos",
-    "She stops saving"
-   ],
-   "why": "Slide 3: The Outcome.",
+   "why": "The Turning Point.",
    "level": 2
   },
   {
@@ -3730,34 +3444,8 @@
     "RPA and cloud",
     "Chatbot and neobank"
    ],
-   "why": "Slide 3.",
+   "why": "Correct answer: Digital KYC and instant payments.",
    "level": 3
-  },
-  {
-   "id": "tmb5-u186",
-   "section": "A",
-   "q": "When is the hands-on lab in the timetable?",
-   "answer": "11:40-12:20",
-   "wrong": [
-    "09:00-09:15",
-    "10:15-10:25",
-    "12:35-12:45"
-   ],
-   "why": "Slide 2.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u187",
-   "section": "A",
-   "q": "When is the break?",
-   "answer": "10:15-10:25",
-   "wrong": [
-    "09:15-09:45",
-    "11:25-11:40",
-    "12:20-12:35"
-   ],
-   "why": "Slide 2.",
-   "level": 2
   },
   {
    "id": "tmb5-u188",
@@ -3769,59 +3457,7 @@
     "Quiz and wrap-up",
     "Part 4"
    ],
-   "why": "Slide 2.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u189",
-   "section": "A",
-   "q": "How long is the hands-on lab?",
-   "answer": "40 minutes",
-   "wrong": [
-    "5 minutes",
-    "15 minutes",
-    "2 hours"
-   ],
-   "why": "Slide 2 notes.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u190",
-   "section": "A",
-   "q": "If the session runs late, what should the trainer protect?",
-   "answer": "The lab",
-   "wrong": [
-    "The break",
-    "The quiz",
-    "The icebreaker"
-   ],
-   "why": "Slide 2 notes.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u191",
-   "section": "A",
-   "q": "The deck's learning tip is: use the analogy to remember and the story to:",
-   "answer": "Understand",
-   "wrong": [
-    "Forget",
-    "Memorise numbers",
-    "Skip the lab"
-   ],
-   "why": "Slide 4 notes.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u192",
-   "section": "A",
-   "q": "The icebreaker asks learners about:",
-   "answer": "Their last banking task on a phone and what annoyed them",
-   "wrong": [
-    "Their salary",
-    "Their favourite bank logo",
-    "Their first computer"
-   ],
-   "why": "Slide 1 notes.",
+   "why": "Correct answer: How it fits together and myth vs fact.",
    "level": 2
   },
   {
@@ -3834,7 +3470,7 @@
     "They are free",
     "They need a branch visit"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: Instant payments are hard to reverse.",
    "level": 3
   },
   {
@@ -3847,7 +3483,7 @@
     "Neobank",
     "Cloud Banking"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Mobile Money.",
    "level": 3
   },
   {
@@ -3860,7 +3496,7 @@
     "CBDC",
     "RPA"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: Digital Banking.",
    "level": 3
   },
   {
@@ -3873,7 +3509,7 @@
     "Business hours",
     "Once a day"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: 24/7/365.",
    "level": 2
   },
   {
@@ -3886,7 +3522,7 @@
     "Paper files",
     "A branch visit"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: Human oversight.",
    "level": 3
   },
   {
@@ -3899,7 +3535,7 @@
     "Cheque clearing",
     "Branch visits"
    ],
-   "why": "Slides 12 and 20.",
+   "why": "Correct answer: Liveness checks.",
    "level": 3
   },
   {
@@ -3912,7 +3548,7 @@
     "Remember",
     "Install"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Steal.",
    "level": 2
   },
   {
@@ -3925,7 +3561,7 @@
     "By chatbot",
     "By RPA"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: By consensus.",
    "level": 2
   },
   {
@@ -3938,20 +3574,7 @@
     "Chat support",
     "Branch design"
    ],
-   "why": "Slide 13.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u202",
-   "section": "C",
-   "q": "At what time does Bisi ask the chatbot about her limit?",
-   "answer": "10pm",
-   "wrong": [
-    "8am",
-    "Noon",
-    "6pm"
-   ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Settlement and trade.",
    "level": 2
   },
   {
@@ -3964,7 +3587,7 @@
     "A fintech",
     "The customer"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: The central bank.",
    "level": 2
   },
   {
@@ -3977,7 +3600,7 @@
     "Only crypto",
     "Only a loan"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: Retail or wholesale.",
    "level": 2
   },
   {
@@ -3990,7 +3613,7 @@
     "Cheques",
     "Advertising"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: Privacy.",
    "level": 2
   },
   {
@@ -4003,7 +3626,7 @@
     "Voices",
     "Banknotes"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Clicks and keystrokes.",
    "level": 2
   },
   {
@@ -4016,7 +3639,7 @@
     "Data entry",
     "Nothing"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Judgement work.",
    "level": 3
   },
   {
@@ -4029,7 +3652,7 @@
     "Cash vans",
     "ATMs"
    ],
-   "why": "Slide 17.",
+   "why": "Correct answer: The licence.",
    "level": 3
   },
   {
@@ -4042,7 +3665,7 @@
     "Paper forms",
     "High fees"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: Trust and financial literacy.",
    "level": 3
   },
   {
@@ -4055,20 +3678,7 @@
     "It pays no interest",
     "It is a CBDC"
    ],
-   "why": "Slide 17.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u211",
-   "section": "E",
-   "q": "How long did digital KYC take to verify Bisi's identity?",
-   "answer": "Four minutes",
-   "wrong": [
-    "Four days",
-    "Four weeks",
-    "Forty minutes"
-   ],
-   "why": "Slide 20.",
+   "why": "Correct answer: It has no branch fees.",
    "level": 2
   },
   {
@@ -4081,7 +3691,7 @@
     "Paper ledgers",
     "Social media"
    ],
-   "why": "Slide 20.",
+   "why": "Correct answer: Databases.",
    "level": 2
   },
   {
@@ -4094,7 +3704,7 @@
     "Branch hours",
     "Exchange rates"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Consent.",
    "level": 3
   },
   {
@@ -4107,7 +3717,7 @@
     "Paper backups only",
     "No security"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: Governance and resilience.",
    "level": 3
   },
   {
@@ -4120,7 +3730,7 @@
     "Test once",
     "Only test after attacks"
    ],
-   "why": "Slide 23.",
+   "why": "Correct answer: Test regularly.",
    "level": 2
   },
   {
@@ -4133,20 +3743,7 @@
     "Never",
     "At month end"
    ],
-   "why": "Slide 22.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u217",
-   "section": "E",
-   "q": "What business offer does personalisation give Bisi?",
-   "answer": "A business savings goal based on her income pattern",
-   "wrong": [
-    "A mortgage",
-    "A car loan",
-    "A credit card"
-   ],
-   "why": "Slide 21.",
+   "why": "Correct answer: When thousands onboard at once.",
    "level": 2
   },
   {
@@ -4159,7 +3756,7 @@
     "Transact",
     "Offer"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 2
   },
   {
@@ -4172,7 +3769,7 @@
     "Onboard",
     "Transact"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 2
   },
   {
@@ -4185,7 +3782,7 @@
     "Offer",
     "Protect"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 2
   },
   {
@@ -4198,7 +3795,7 @@
     "Offer",
     "Onboard"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 2
   },
   {
@@ -4211,7 +3808,7 @@
     "Transact",
     "Protect"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 2
   },
   {
@@ -4224,7 +3821,7 @@
     "Onboard",
     "Transact"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 2
   },
   {
@@ -4237,7 +3834,7 @@
     "Protect",
     "Understand"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 3
   },
   {
@@ -4250,7 +3847,7 @@
     "Protect",
     "Onboard"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 3
   },
   {
@@ -4263,7 +3860,7 @@
     "Onboard",
     "Transact"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 3
   },
   {
@@ -4276,7 +3873,7 @@
     "Onboard",
     "Understand"
    ],
-   "why": "Slide 25: Onboard → Transact → Understand → Offer → Protect.",
+   "why": "Onboard → Transact → Understand → Offer → Protect.",
    "level": 3
   },
   {
@@ -4289,7 +3886,7 @@
     "AI reads her patterns",
     "Personalised savings and loan"
    ],
-   "why": "Slide 25: Onboard: Digital KYC in minutes",
+   "why": "Onboard: Digital KYC in minutes",
    "level": 1
   },
   {
@@ -4302,7 +3899,7 @@
     "Transact",
     "Protect"
    ],
-   "why": "Slide 25: Onboard: Digital KYC in minutes",
+   "why": "Onboard: Digital KYC in minutes",
    "level": 2
   },
   {
@@ -4315,7 +3912,7 @@
     "Biometrics and fraud checks",
     "Personalised savings and loan"
    ],
-   "why": "Slide 25: Transact: Instant payments and QR",
+   "why": "Transact: Instant payments and QR",
    "level": 1
   },
   {
@@ -4328,7 +3925,7 @@
     "Protect",
     "Offer"
    ],
-   "why": "Slide 25: Transact: Instant payments and QR",
+   "why": "Transact: Instant payments and QR",
    "level": 2
   },
   {
@@ -4341,7 +3938,7 @@
     "Biometrics and fraud checks",
     "Instant payments and QR"
    ],
-   "why": "Slide 25: Understand: AI reads her patterns",
+   "why": "Understand: AI reads her patterns",
    "level": 1
   },
   {
@@ -4354,7 +3951,7 @@
     "Protect",
     "Transact"
    ],
-   "why": "Slide 25: Understand: AI reads her patterns",
+   "why": "Understand: AI reads her patterns",
    "level": 2
   },
   {
@@ -4367,7 +3964,7 @@
     "Biometrics and fraud checks",
     "AI reads her patterns"
    ],
-   "why": "Slide 25: Offer: Personalised savings and loan",
+   "why": "Offer: Personalised savings and loan",
    "level": 1
   },
   {
@@ -4380,7 +3977,7 @@
     "Onboard",
     "Protect"
    ],
-   "why": "Slide 25: Offer: Personalised savings and loan",
+   "why": "Offer: Personalised savings and loan",
    "level": 2
   },
   {
@@ -4393,7 +3990,7 @@
     "AI reads her patterns",
     "Personalised savings and loan"
    ],
-   "why": "Slide 25: Protect: Biometrics and fraud checks",
+   "why": "Protect: Biometrics and fraud checks",
    "level": 1
   },
   {
@@ -4406,85 +4003,85 @@
     "Onboard",
     "Transact"
    ],
-   "why": "Slide 25: Protect: Biometrics and fraud checks",
+   "why": "Protect: Biometrics and fraud checks",
    "level": 2
   },
   {
    "id": "tmb5-u238",
    "section": "F",
-   "q": "On slide 26, “Digital banking replaces all human service” is a:",
+   "q": "“Digital banking replaces all human service” is a:",
    "answer": "Myth",
    "wrong": [
     "Lab step",
     "Quiz answer",
     "Takeaway"
    ],
-   "why": "Slide 26: Digital banking replaces all human service → Myth.",
+   "why": "Digital banking replaces all human service → Myth.",
    "level": 2
   },
   {
    "id": "tmb5-u239",
    "section": "F",
-   "q": "On slide 26, “AI decisions need no oversight” is a:",
+   "q": "“AI decisions need no oversight” is a:",
    "answer": "Myth",
    "wrong": [
     "Lab step",
     "Quiz answer",
     "Fact"
    ],
-   "why": "Slide 26: AI decisions need no oversight → Myth.",
+   "why": "AI decisions need no oversight → Myth.",
    "level": 2
   },
   {
    "id": "tmb5-u240",
    "section": "F",
-   "q": "On slide 26, “Innovation comes before security” is a:",
+   "q": "“Innovation comes before security” is a:",
    "answer": "Myth",
    "wrong": [
     "Quiz answer",
     "Lab step",
     "Takeaway"
    ],
-   "why": "Slide 26: Innovation comes before security → Myth.",
+   "why": "Innovation comes before security → Myth.",
    "level": 2
   },
   {
    "id": "tmb5-u241",
    "section": "F",
-   "q": "On slide 26, “Digital and human support work together, especially for complex needs.” is a:",
+   "q": "“Digital and human support work together, especially for complex needs.” is a:",
    "answer": "Fact",
    "wrong": [
     "Myth",
     "Lab step",
     "Quiz answer"
    ],
-   "why": "Slide 26: Digital and human support work together, especially for complex needs. → Fact.",
+   "why": "Digital and human support work together, especially for complex needs. → Fact.",
    "level": 2
   },
   {
    "id": "tmb5-u242",
    "section": "F",
-   "q": "On slide 26, “Banks govern models for fairness, accuracy and explainability.” is a:",
+   "q": "“Banks govern models for fairness, accuracy and explainability.” is a:",
    "answer": "Fact",
    "wrong": [
     "Takeaway",
     "Quiz answer",
     "Lab step"
    ],
-   "why": "Slide 26: Banks govern models for fairness, accuracy and explainability. → Fact.",
+   "why": "Banks govern models for fairness, accuracy and explainability. → Fact.",
    "level": 2
   },
   {
    "id": "tmb5-u243",
    "section": "F",
-   "q": "On slide 26, “Trust is the foundation; security is designed in from the start.” is a:",
+   "q": "“Trust is the foundation; security is designed in from the start.” is a:",
    "answer": "Fact",
    "wrong": [
     "Takeaway",
     "Lab step",
     "Quiz answer"
    ],
-   "why": "Slide 26: Trust is the foundation; security is designed in from the start. → Fact.",
+   "why": "Trust is the foundation; security is designed in from the start. → Fact.",
    "level": 2
   },
   {
@@ -4497,7 +4094,7 @@
     "Banks govern models for fairness, accuracy and explainability.",
     "Innovation always beats security."
    ],
-   "why": "Slide 26: Digital banking replaces all human service → Digital and human support work together, especially for complex needs..",
+   "why": "Digital banking replaces all human service → Digital and human support work together, especially for complex needs..",
    "level": 2
   },
   {
@@ -4510,7 +4107,7 @@
     "Innovation always beats security.",
     "Trust is the foundation; security is designed in from the start."
    ],
-   "why": "Slide 26: AI decisions need no oversight → Banks govern models for fairness, accuracy and explainability..",
+   "why": "AI decisions need no oversight → Banks govern models for fairness, accuracy and explainability..",
    "level": 2
   },
   {
@@ -4523,319 +4120,7 @@
     "Digital and human support work together, especially for complex needs.",
     "Innovation always beats security."
    ],
-   "why": "Slide 26: Innovation comes before security → Trust is the foundation; security is designed in from the start..",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u247",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes first?",
-   "answer": "Choose a persona",
-   "wrong": [
-    "Map the journey",
-    "Add risks and controls",
-    "Sketch five screens"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u248",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes last?",
-   "answer": "Pitch in 90 seconds",
-   "wrong": [
-    "Pick the technologies",
-    "Sketch five screens",
-    "Choose a persona"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u249",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight after **Choose a persona**?",
-   "answer": "Map the journey",
-   "wrong": [
-    "Add risks and controls",
-    "Pitch in 90 seconds",
-    "Pick the technologies"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u250",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight after **Map the journey**?",
-   "answer": "Pick the technologies",
-   "wrong": [
-    "Add risks and controls",
-    "Sketch five screens",
-    "Choose a persona"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u251",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight after **Pick the technologies**?",
-   "answer": "Add risks and controls",
-   "wrong": [
-    "Choose a persona",
-    "Sketch five screens",
-    "Map the journey"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u252",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight after **Add risks and controls**?",
-   "answer": "Sketch five screens",
-   "wrong": [
-    "Pitch in 90 seconds",
-    "Map the journey",
-    "Pick the technologies"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u253",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight after **Sketch five screens**?",
-   "answer": "Pitch in 90 seconds",
-   "wrong": [
-    "Add risks and controls",
-    "Choose a persona",
-    "Map the journey"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u254",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight before **Map the journey**?",
-   "answer": "Choose a persona",
-   "wrong": [
-    "Pick the technologies",
-    "Add risks and controls",
-    "Sketch five screens"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u255",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight before **Pick the technologies**?",
-   "answer": "Map the journey",
-   "wrong": [
-    "Add risks and controls",
-    "Pitch in 90 seconds",
-    "Sketch five screens"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u256",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight before **Add risks and controls**?",
-   "answer": "Pick the technologies",
-   "wrong": [
-    "Map the journey",
-    "Choose a persona",
-    "Pitch in 90 seconds"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u257",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight before **Sketch five screens**?",
-   "answer": "Add risks and controls",
-   "wrong": [
-    "Pick the technologies",
-    "Pitch in 90 seconds",
-    "Map the journey"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u258",
-   "section": "F",
-   "q": "In the hands-on lab, which step comes straight before **Pitch in 90 seconds**?",
-   "answer": "Sketch five screens",
-   "wrong": [
-    "Choose a persona",
-    "Add risks and controls",
-    "Pick the technologies"
-   ],
-   "why": "Slide 27: Choose a persona → Map the journey → Pick the technologies → Add risks and controls → Sketch five screens → Pitch in 90 seconds.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u259",
-   "section": "F",
-   "q": "What do you do in the lab step **Choose a persona**?",
-   "answer": "Take a persona card, e.g. Bisi the market trader; note her needs, device and limits",
-   "wrong": [
-    "Draw the five key screens on paper in 8 minutes",
-    "Discover, download, sign up, verify, first deposit, first payment",
-    "One risk (fraud, data leak, exclusion) and one control (OTP, liveness check, human fallback) per step"
-   ],
-   "why": "Slide 27: Choose a persona: Take a persona card, e.g. Bisi the market trader; note her needs, device and limits",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u260",
-   "section": "F",
-   "q": "Which lab step matches this: “Take a persona card, e.g. Bisi the market trader; note her needs, device and limits”?",
-   "answer": "Choose a persona",
-   "wrong": [
-    "Add risks and controls",
-    "Sketch five screens",
-    "Pitch in 90 seconds"
-   ],
-   "why": "Slide 27: Choose a persona: Take a persona card, e.g. Bisi the market trader; note her needs, device and limits",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u261",
-   "section": "F",
-   "q": "What do you do in the lab step **Map the journey**?",
-   "answer": "Discover, download, sign up, verify, first deposit, first payment",
-   "wrong": [
-    "One risk (fraud, data leak, exclusion) and one control (OTP, liveness check, human fallback) per step",
-    "Draw the five key screens on paper in 8 minutes",
-    "Digital KYC, biometrics, instant payments, chatbot, AI recommendations"
-   ],
-   "why": "Slide 27: Map the journey: Discover, download, sign up, verify, first deposit, first payment",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u262",
-   "section": "F",
-   "q": "Which lab step matches this: “Discover, download, sign up, verify, first deposit, first payment”?",
-   "answer": "Map the journey",
-   "wrong": [
-    "Pick the technologies",
-    "Sketch five screens",
-    "Pitch in 90 seconds"
-   ],
-   "why": "Slide 27: Map the journey: Discover, download, sign up, verify, first deposit, first payment",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u263",
-   "section": "F",
-   "q": "What do you do in the lab step **Pick the technologies**?",
-   "answer": "Digital KYC, biometrics, instant payments, chatbot, AI recommendations",
-   "wrong": [
-    "Take a persona card, e.g. Bisi the market trader; note her needs, device and limits",
-    "Draw the five key screens on paper in 8 minutes",
-    "Scored on speed, safety and simplicity"
-   ],
-   "why": "Slide 27: Pick the technologies: Digital KYC, biometrics, instant payments, chatbot, AI recommendations",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u264",
-   "section": "F",
-   "q": "Which lab step matches this: “Digital KYC, biometrics, instant payments, chatbot, AI recommendations”?",
-   "answer": "Pick the technologies",
-   "wrong": [
-    "Add risks and controls",
-    "Choose a persona",
-    "Pitch in 90 seconds"
-   ],
-   "why": "Slide 27: Pick the technologies: Digital KYC, biometrics, instant payments, chatbot, AI recommendations",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u265",
-   "section": "F",
-   "q": "What do you do in the lab step **Add risks and controls**?",
-   "answer": "One risk (fraud, data leak, exclusion) and one control (OTP, liveness check, human fallback) per step",
-   "wrong": [
-    "Draw the five key screens on paper in 8 minutes",
-    "Take a persona card, e.g. Bisi the market trader; note her needs, device and limits",
-    "Discover, download, sign up, verify, first deposit, first payment"
-   ],
-   "why": "Slide 27: Add risks and controls: One risk (fraud, data leak, exclusion) and one control (OTP, liveness check, human fallback) per step",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u266",
-   "section": "F",
-   "q": "Which lab step matches this: “One risk (fraud, data leak, exclusion) and one control (OTP, liveness check, human fallback) per step”?",
-   "answer": "Add risks and controls",
-   "wrong": [
-    "Sketch five screens",
-    "Choose a persona",
-    "Pitch in 90 seconds"
-   ],
-   "why": "Slide 27: Add risks and controls: One risk (fraud, data leak, exclusion) and one control (OTP, liveness check, human fallback) per step",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u267",
-   "section": "F",
-   "q": "What do you do in the lab step **Sketch five screens**?",
-   "answer": "Draw the five key screens on paper in 8 minutes",
-   "wrong": [
-    "Take a persona card, e.g. Bisi the market trader; note her needs, device and limits",
-    "Discover, download, sign up, verify, first deposit, first payment",
-    "Scored on speed, safety and simplicity"
-   ],
-   "why": "Slide 27: Sketch five screens: Draw the five key screens on paper in 8 minutes",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u268",
-   "section": "F",
-   "q": "Which lab step matches this: “Draw the five key screens on paper in 8 minutes”?",
-   "answer": "Sketch five screens",
-   "wrong": [
-    "Choose a persona",
-    "Add risks and controls",
-    "Map the journey"
-   ],
-   "why": "Slide 27: Sketch five screens: Draw the five key screens on paper in 8 minutes",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u269",
-   "section": "F",
-   "q": "What do you do in the lab step **Pitch in 90 seconds**?",
-   "answer": "Scored on speed, safety and simplicity",
-   "wrong": [
-    "Discover, download, sign up, verify, first deposit, first payment",
-    "One risk (fraud, data leak, exclusion) and one control (OTP, liveness check, human fallback) per step",
-    "Take a persona card, e.g. Bisi the market trader; note her needs, device and limits"
-   ],
-   "why": "Slide 27: Pitch in 90 seconds: Scored on speed, safety and simplicity",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u270",
-   "section": "F",
-   "q": "Which lab step matches this: “Scored on speed, safety and simplicity”?",
-   "answer": "Pitch in 90 seconds",
-   "wrong": [
-    "Add risks and controls",
-    "Sketch five screens",
-    "Pick the technologies"
-   ],
-   "why": "Slide 27: Pitch in 90 seconds: Scored on speed, safety and simplicity",
+   "why": "Innovation comes before security → Trust is the foundation; security is designed in from the start..",
    "level": 2
   },
   {
@@ -4848,7 +4133,7 @@
     "Verify",
     "Sign up"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 2
   },
   {
@@ -4861,7 +4146,7 @@
     "Verify",
     "First deposit"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 2
   },
   {
@@ -4874,7 +4159,7 @@
     "First deposit",
     "Sign up"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 2
   },
   {
@@ -4887,7 +4172,7 @@
     "First deposit",
     "Discover"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 2
   },
   {
@@ -4900,7 +4185,7 @@
     "First payment",
     "First deposit"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 2
   },
   {
@@ -4913,7 +4198,7 @@
     "Discover",
     "Sign up"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 2
   },
   {
@@ -4926,7 +4211,7 @@
     "Discover",
     "Sign up"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 2
   },
   {
@@ -4939,7 +4224,7 @@
     "Sign up",
     "First payment"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 3
   },
   {
@@ -4952,7 +4237,7 @@
     "Discover",
     "First payment"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 3
   },
   {
@@ -4965,7 +4250,7 @@
     "Discover",
     "First deposit"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 3
   },
   {
@@ -4978,7 +4263,7 @@
     "Sign up",
     "Download"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 3
   },
   {
@@ -4991,60 +4276,8 @@
     "Sign up",
     "Discover"
    ],
-   "why": "Slide 27: Discover → Download → Sign up → Verify → First deposit → First payment.",
+   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
    "level": 3
-  },
-  {
-   "id": "tmb5-u283",
-   "section": "F",
-   "q": "Which part ends with the activity: “Which channel do customers prefer for each task, and why?”?",
-   "answer": "Part 1",
-   "wrong": [
-    "Part 2",
-    "Part 4",
-    "Part 3"
-   ],
-   "why": "Slide 9: Which channel do customers prefer for each task, and why? → Part 1.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u284",
-   "section": "F",
-   "q": "Which part ends with the activity: “Compare mobile banking and mobile money for someone with a basic phone.”?",
-   "answer": "Part 2",
-   "wrong": [
-    "Part 1",
-    "Part 4",
-    "Part 3"
-   ],
-   "why": "Slide 9: Compare mobile banking and mobile money for someone with a basic phone. → Part 2.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u285",
-   "section": "F",
-   "q": "Which part ends with the activity: “Where would AI help a customer and where must a human stay?”?",
-   "answer": "Part 3",
-   "wrong": [
-    "Part 2",
-    "Part 4",
-    "Part 1"
-   ],
-   "why": "Slide 9: Where would AI help a customer and where must a human stay? → Part 3.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u286",
-   "section": "F",
-   "q": "Which part ends with the activity: “Show a fingerprint login and ask what could go wrong.”?",
-   "answer": "Part 4",
-   "wrong": [
-    "Part 3",
-    "Part 2",
-    "Part 1"
-   ],
-   "why": "Slide 9: Show a fingerprint login and ask what could go wrong. → Part 4.",
-   "level": 2
   },
   {
    "id": "tmb5-u287",
@@ -5056,98 +4289,20 @@
     "40 minutes",
     "2 hours"
    ],
-   "why": "Slide 27 notes.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u288",
-   "section": "F",
-   "q": "How long is the lab pitch?",
-   "answer": "90 seconds",
-   "wrong": [
-    "10 minutes",
-    "30 minutes",
-    "5 seconds"
-   ],
-   "why": "Slide 27.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u289",
-   "section": "F",
-   "q": "The class scores pitches on:",
-   "answer": "Speed, safety and simplicity",
-   "wrong": [
-    "Colour, font and size",
-    "Cost only",
-    "Length"
-   ],
-   "why": "Slide 27 notes.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u290",
-   "section": "F",
-   "q": "Which persona cards are prepared for the lab?",
-   "answer": "Market trader, student, retiree",
-   "wrong": [
-    "CEO, CFO, CTO",
-    "Pilot, doctor, chef",
-    "Regulator, auditor, judge"
-   ],
-   "why": "Slide 1 notes.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u291",
-   "section": "F",
-   "q": "In the onboarding exercise, how many fraud controls must you add?",
-   "answer": "Two",
-   "wrong": [
-    "None",
-    "One",
-    "Ten"
-   ],
-   "why": "Slide 28.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u292",
-   "section": "F",
-   "q": "In the onboarding exercise, how many accessibility features must you add?",
-   "answer": "One",
-   "wrong": [
-    "None",
-    "Three",
-    "Five"
-   ],
-   "why": "Slide 28.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u293",
-   "section": "F",
-   "q": "The onboarding exercise sketches five screens from download to:",
-   "answer": "First deposit",
-   "wrong": [
-    "Account closure",
-    "Loan default",
-    "Retirement"
-   ],
-   "why": "Slide 28.",
+   "why": "Correct answer: 8 minutes.",
    "level": 2
   },
   {
    "id": "tmb5-u294",
    "section": "F",
-   "q": "Which is a key takeaway on slide 45?",
+   "q": "Which is a key takeaway?",
    "answer": "Security and trust remain the foundation of every innovation",
    "wrong": [
     "Innovation comes before security",
     "AI needs no oversight",
     "Branches are obsolete"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Security and trust remain the foundation of every innovation.",
    "level": 2
   },
   {
@@ -5160,46 +4315,20 @@
     "Paper-based",
     "Branch-only"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Instant, secure and personal.",
    "level": 2
   },
   {
    "id": "tmb5-u296",
    "section": "F",
-   "q": "Which three technologies does slide 45 say raise efficiency and insight?",
+   "q": "Which three technologies raise efficiency and insight in modern banking?",
    "answer": "AI, automation and cloud",
    "wrong": [
     "Cheques, cash and fax",
     "Blockchain, CBDC and USSD",
     "Branches, queues and forms"
    ],
-   "why": "Slide 45.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u297",
-   "section": "F",
-   "q": "A quiz score of 27 to 30 is:",
-   "answer": "Excellent",
-   "wrong": [
-    "Good",
-    "Revisit",
-    "Fail"
-   ],
-   "why": "Slide 44 notes.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u298",
-   "section": "F",
-   "q": "A quiz score below 24 means:",
-   "answer": "Revisit the concepts you missed",
-   "wrong": [
-    "Excellent",
-    "Good",
-    "Skip the lab"
-   ],
-   "why": "Slide 44 notes.",
+   "why": "Correct answer: AI, automation and cloud.",
    "level": 2
   },
   {
@@ -5212,7 +4341,7 @@
     "Offer",
     "Understand"
    ],
-   "why": "Slide 25.",
+   "why": "Correct answer: Protect.",
    "level": 3
   },
   {
@@ -5225,7 +4354,7 @@
     "Protect",
     "Onboard"
    ],
-   "why": "Slide 25.",
+   "why": "Correct answer: Understand.",
    "level": 3
   }
  ],

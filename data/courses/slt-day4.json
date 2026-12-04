@@ -1397,7 +1397,7 @@
   },
   {
    "term": "Product Owner",
-   "meaning": "Sets priorities."
+   "meaning": "Correct answer: ."
   },
   {
    "term": "Scrum Master",
@@ -1557,7 +1557,7 @@
   },
   {
    "term": "Trivial severity",
-   "meaning": "Cosmetic."
+   "meaning": "Correct answer: ."
   },
   {
    "term": "Good bug report",
@@ -2928,105 +2928,105 @@
   {
    "id": "slt4-001",
    "section": "A",
-   "q": "According to slide 2, what share of Business or IT feel their projects are doomed at the initial phase?",
+   "q": "What share of Business or IT feel their projects are doomed at the initial phase?",
    "answer": "75%",
    "wrong": [
     "47%",
     "49%",
     "4%"
    ],
-   "why": "Slide 2.",
+   "why": "Correct answer: 75%.",
    "level": 1
   },
   {
    "id": "slt4-002",
    "section": "A",
-   "q": "Slide 2: new software applications fail what share of the time?",
+   "q": "New software applications fail what share of the time?",
    "answer": "49%",
    "wrong": [
     "4%",
     "47%",
     "75%"
    ],
-   "why": "Slide 2: challenged 47%, successful 4%, fails 49%.",
+   "why": "Challenged 47%, successful 4%, fails 49%.",
    "level": 2
   },
   {
    "id": "slt4-003",
    "section": "A",
-   "q": "Slide 2: in what share of cases is a new software application successful?",
+   "q": "In what share of cases is a new software application successful?",
    "answer": "Only 4%",
    "wrong": [
     "47%",
     "49%",
     "75%"
    ],
-   "why": "Slide 2.",
+   "why": "Correct answer: Only 4%.",
    "level": 2
   },
   {
    "id": "slt4-004",
    "section": "A",
-   "q": "Slide 2: in what share of cases is a new software application 'challenged'?",
+   "q": "In what share of cases is a new software application 'challenged'?",
    "answer": "47%",
    "wrong": [
     "4%",
     "49%",
     "75%"
    ],
-   "why": "Slide 2.",
+   "why": "Correct answer: 47%.",
    "level": 2
   },
   {
    "id": "slt4-005",
    "section": "A",
-   "q": "The trainer describes the SDLC as:",
+   "q": "The SDLC is best described as:",
    "answer": "A structured framework",
    "wrong": [
     "A programming language",
     "A testing tool",
     "A database"
    ],
-   "why": "Slide 2 notes: SDLC is a structured framework.",
+   "why": "SDLC is a structured framework.",
    "level": 1
   },
   {
    "id": "slt4-006",
    "section": "A",
-   "q": "According to the trainer notes, what do all SDLC models have in common?",
+   "q": "What do all SDLC models have in common?",
    "answer": "They reorder or overlap the phases, but the activities stay the same",
    "wrong": [
     "They remove testing",
     "They all use Waterfall",
     "They skip requirements"
    ],
-   "why": "Slide 2 notes.",
+   "why": "Correct answer: They reorder or overlap the phases, but the activities stay the same.",
    "level": 2
   },
   {
    "id": "slt4-007",
    "section": "A",
-   "q": "Which is NOT one of the challenges people encounter (slide 3)?",
+   "q": "Which is NOT one of the challenges people encounter?",
    "answer": "Too many testers in the team",
    "wrong": [
     "Lack of overall understanding of SDLC",
     "Lack of communication and collaboration",
     "Feeling stuck at the same role in the team"
    ],
-   "why": "Slide 3 lists: lack of SDLC understanding, feeling stuck, lack of communication, lack of best practice, bad project development.",
+   "why": "Lists: lack of SDLC understanding, feeling stuck, lack of communication, lack of best practice, bad project development.",
    "level": 1
   },
   {
    "id": "slt4-008",
    "section": "A",
-   "q": "When should testers join a project, according to the trainer?",
+   "q": "When should testers join a project?",
    "answer": "At requirements",
    "wrong": [
     "Only after deployment",
     "Only at UAT",
     "Never; developers test"
    ],
-   "why": "Notes: testers should join at requirements; testable requirements prevent defects.",
+   "why": "Testers should join at requirements; testable requirements prevent defects.",
    "level": 2
   },
   {
@@ -3039,59 +3039,46 @@
     "It removes the need for UAT",
     "It lowers licence costs"
    ],
-   "why": "Slide 3 notes.",
-   "level": 2
-  },
-  {
-   "id": "slt4-010",
-   "section": "A",
-   "q": "The key objective of the session (slide 4) is to become someone who:",
-   "answer": "Understands everyone's role, workflows and best practices and can provide quick solutions",
-   "wrong": [
-    "Only writes code",
-    "Only writes test cases",
-    "Manages budgets"
-   ],
-   "why": "Slide 4.",
+   "why": "Correct answer: Testable requirements prevent defects.",
    "level": 2
   },
   {
    "id": "slt4-011",
    "section": "A",
-   "q": "Which language is listed on the course outline as 'the language of software projects'?",
+   "q": "Which language is called 'the language of software projects'?",
    "answer": "UML",
    "wrong": [
     "SQL",
     "HTML",
     "Python"
    ],
-   "why": "Slide 5: The Language of Software Projects (UML).",
+   "why": "The Language of Software Projects (UML).",
    "level": 1
   },
   {
    "id": "slt4-012",
    "section": "A",
-   "q": "Which Agile approaches are named on the course outline?",
+   "q": "Which are Agile approaches?",
    "answer": "Scrum, Kanban, XP and Lean",
    "wrong": [
     "Waterfall and V-Model only",
     "PRINCE2 and PMBOK",
     "ITIL and COBIT"
    ],
-   "why": "Slide 5: The power of Agile (SCRUM, KANBAN, XP, LEAN).",
+   "why": "The power of Agile (SCRUM, KANBAN, XP, LEAN).",
    "level": 2
   },
   {
    "id": "slt4-013",
    "section": "A",
-   "q": "Slide 6 says software development is not equal to:",
+   "q": "Software development is not equal to:",
    "answer": "Coding",
    "wrong": [
     "Testing",
     "Problem solving",
     "Deployment"
    ],
-   "why": "Slide 6: software development /= coding.",
+   "why": "Software development /= coding.",
    "level": 1
   },
   {
@@ -3104,33 +3091,33 @@
     "Adam Preser",
     "Apple's CEO"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Grady Booch.",
    "level": 2
   },
   {
    "id": "slt4-015",
    "section": "A",
-   "q": "Which list matches the stages on slide 6?",
+   "q": "Which list matches the stages of software development?",
    "answer": "Requirements gathering, design, implement, testing, deployment, maintenance and support",
    "wrong": [
     "Plan, do, check, act",
     "Identify, assess, treat, monitor",
     "Commit, build, test, deploy"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Requirements gathering, design, implement, testing, deployment, maintenance and support.",
    "level": 2
   },
   {
    "id": "slt4-016",
    "section": "A",
-   "q": "Slide 6 ends the development stages with which reminder?",
+   "q": "The development stages come with which reminder?",
    "answer": "Change is constant",
    "wrong": [
     "Code is final",
     "Testing is optional",
     "Users never change their minds"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Change is constant.",
    "level": 1
   },
   {
@@ -3143,7 +3130,7 @@
     "Only writing code",
     "Only fixing bugs"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: Designing, creating, testing and maintaining software.",
    "level": 1
   },
   {
@@ -3156,33 +3143,33 @@
     "Marketing method",
     "Hardware standard"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: Systematic and disciplined approach to the development, operation and maintenance of software.",
    "level": 2
   },
   {
    "id": "slt4-019",
    "section": "A",
-   "q": "The goal of software engineering, per slide 7, is to:",
+   "q": "The goal of software engineering is to:",
    "answer": "Make development efficient and minimise cost and time to market",
    "wrong": [
     "Maximise lines of code",
     "Remove all testing",
     "Increase hardware sales"
    ],
-   "why": "Slide 7 goal.",
+   "why": "Correct answer: Make development efficient and minimise cost and time to market.",
    "level": 2
   },
   {
    "id": "slt4-020",
    "section": "A",
-   "q": "Which practices does slide 7 include in software engineering?",
+   "q": "Which practices are part of software engineering?",
    "answer": "Software design, programming, version control, testing and project management",
    "wrong": [
     "Only marketing",
     "Only hardware repair",
     "Only data entry"
    ],
-   "why": "Slide 7.",
+   "why": "Correct answer: Software design, programming, version control, testing and project management.",
    "level": 2
   },
   {
@@ -3195,20 +3182,20 @@
     "Testing only",
     "Selling the product"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Planning, coordinating and overseeing the development of software products.",
    "level": 1
   },
   {
    "id": "slt4-022",
    "section": "A",
-   "q": "Which three constraints appear on the project management slide?",
+   "q": "What are the three project constraints?",
    "answer": "Scope, time (schedule) and cost (budget)",
    "wrong": [
     "Speed, colour and size",
     "Users, servers and code",
     "Bugs, tests and fixes"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Scope, time (schedule) and cost (budget).",
    "level": 2
   },
   {
@@ -3221,20 +3208,20 @@
     "The competitor's needs",
     "The tester's wish list"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: The requirements of the stakeholders and users.",
    "level": 2
   },
   {
    "id": "slt4-024",
    "section": "A",
-   "q": "Which is NOT a project management activity on slide 8?",
+   "q": "Which is NOT a project management activity?",
    "answer": "Writing unit tests",
    "wrong": [
     "Tracking progress",
     "Managing risks",
     "Communicating with stakeholders"
    ],
-   "why": "Slide 8 lists planning, goals, resources, risks, stakeholders, change, progress and closing.",
+   "why": "Lists planning, goals, resources, risks, stakeholders, change, progress and closing.",
    "level": 2
   },
   {
@@ -3247,7 +3234,7 @@
     "A failed test",
     "A bug report"
    ],
-   "why": "Slide 9: need, gap in the market, personal interest, brainstorming, hackathons and customer feedback.",
+   "why": "Need, gap in the market, personal interest, brainstorming, hackathons and customer feedback.",
    "level": 1
   },
   {
@@ -3260,7 +3247,7 @@
     "Code is deployed",
     "Tests are automated"
    ],
-   "why": "Slide 9.",
+   "why": "Correct answer: Software development emerges.",
    "level": 2
   },
   {
@@ -3273,7 +3260,7 @@
     "Personal interest",
     "Gap in the market"
    ],
-   "why": "Slide 9 sources.",
+   "why": "Correct answer: Customer feedback.",
    "level": 3
   },
   {
@@ -3286,33 +3273,33 @@
     "Adam Preser",
     "Apple's CEO"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: Rebecca Murphey.",
    "level": 1
   },
   {
    "id": "slt4-029",
    "section": "B",
-   "q": "Which are front-end frameworks named on slide 10?",
+   "q": "Which are front-end frameworks?",
    "answer": "React, Angular and Vue",
    "wrong": [
     "Django, Spring and Express",
     "Qt, WPF and JavaFX",
     "Unity and Unreal"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: React, Angular and Vue.",
    "level": 1
   },
   {
    "id": "slt4-030",
    "section": "B",
-   "q": "Slide 10 says efficient front-end requires:",
+   "q": "Efficient front-end requires:",
    "answer": "More work done with less time and fewer clicks",
    "wrong": [
     "More clicks per task",
     "Longer load times",
     "Only server code"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: More work done with less time and fewer clicks.",
    "level": 2
   },
   {
@@ -3325,7 +3312,7 @@
     "Kotlin, Swift and Objective-C",
     "Ruby, PHP and Go"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: JavaScript, CSS and HTML.",
    "level": 1
   },
   {
@@ -3338,33 +3325,33 @@
     "Game engines",
     "CI/CD tools"
    ],
-   "why": "Slide 10: HTML (bootstrap, semantic UI, BULMA).",
+   "why": "HTML (bootstrap, semantic UI, BULMA).",
    "level": 2
   },
   {
    "id": "slt4-033",
    "section": "B",
-   "q": "Slide 11 quotes APIs as:",
+   "q": "APIs are described as:",
    "answer": "The digital glue that connects the modern web",
    "wrong": [
     "The engine room of the bank",
     "A database",
     "A testing tool"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: The digital glue that connects the modern web.",
    "level": 1
   },
   {
    "id": "slt4-034",
    "section": "B",
-   "q": "Which examples of APIs are given on slide 11?",
+   "q": "Which are examples of APIs in use?",
    "answer": "Google Maps for Zomato and IRCTC for stock exchanges",
    "wrong": [
     "Selenium for Chrome",
     "Jira for TestRail",
     "Unity for Unreal"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Google Maps for Zomato and IRCTC for stock exchanges.",
    "level": 2
   },
   {
@@ -3377,7 +3364,7 @@
     "GraphQL",
     "WebSockets"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: SOAP.",
    "level": 2
   },
   {
@@ -3390,7 +3377,7 @@
     "Server Object Application Process",
     "Standard Open API Protocol"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Simple Object Access Protocol.",
    "level": 1
   },
   {
@@ -3403,7 +3390,7 @@
     "gRPC",
     "REST"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: GraphQL.",
    "level": 2
   },
   {
@@ -3416,7 +3403,7 @@
     "REST",
     "GraphQL"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: WebSockets.",
    "level": 2
   },
   {
@@ -3429,7 +3416,7 @@
     "SOAP",
     "WebSockets"
    ],
-   "why": "Slide 11: REST framework, HTTPS (request method).",
+   "why": "REST framework, HTTPS (request method).",
    "level": 2
   },
   {
@@ -3442,46 +3429,46 @@
     "Game graphics",
     "Printing reports"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Server-side logic that runs behind the scenes.",
    "level": 1
   },
   {
    "id": "slt4-041",
    "section": "B",
-   "q": "Which three things does the back-end slide show?",
+   "q": "Which three things make up the back-end?",
    "answer": "Application servers, database and APIs",
    "wrong": [
     "Buttons, menus and icons",
     "Sprites, levels and sounds",
     "Sensors, chips and boards"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Application servers, database and APIs.",
    "level": 2
   },
   {
    "id": "slt4-042",
    "section": "B",
-   "q": "Which are back-end frameworks on slide 12?",
+   "q": "Which are back-end frameworks?",
    "answer": "Express, Ruby on Rails, Django, Spring and .NET",
    "wrong": [
     "React, Angular and Vue",
     "Unity and Unreal Engine",
     "Qt and PyQt"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Express, Ruby on Rails, Django, Spring and .NET.",
    "level": 2
   },
   {
    "id": "slt4-043",
    "section": "B",
-   "q": "Which databases are listed on the back-end slide?",
+   "q": "Which are examples of databases?",
    "answer": "MySQL, PostgreSQL and MongoDB",
    "wrong": [
     "Neo4j only",
     "Excel and Word",
     "Jira and TestRail"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: MySQL, PostgreSQL and MongoDB.",
    "level": 1
   },
   {
@@ -3494,7 +3481,7 @@
     "Only animation",
     "Only hardware soldering"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Server-side programming, security and database management, efficiency and scalability.",
    "level": 2
   },
   {
@@ -3507,7 +3494,7 @@
     "Desktop only",
     "Smart TVs only"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: iOS or Android, optimised for the OS.",
    "level": 1
   },
   {
@@ -3520,7 +3507,7 @@
     "Only for desktops",
     "Always faster than native"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: A single app for iOS and Android, cost and time effective, but not optimised for the OS.",
    "level": 2
   },
   {
@@ -3533,7 +3520,7 @@
     "Kotlin and Java",
     "Assembly and C"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: JavaScript, Dart and C#.",
    "level": 2
   },
   {
@@ -3546,7 +3533,7 @@
     "Windows desktop",
     "Embedded"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: iOS.",
    "level": 2
   },
   {
@@ -3559,20 +3546,20 @@
     "HTML and CSS",
     "Visual Basic"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: Java and Kotlin.",
    "level": 2
   },
   {
    "id": "slt4-050",
    "section": "B",
-   "q": "Flutter appears on the slides under:",
+   "q": "Flutter is used for:",
    "answer": "Mobile application development",
    "wrong": [
     "Database development",
     "Game development",
     "Desktop development"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: Mobile application development.",
    "level": 1
   },
   {
@@ -3585,7 +3572,7 @@
     "Rebecca Murphey",
     "Adam Preser"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: The CEO of Apple.",
    "level": 1
   },
   {
@@ -3598,7 +3585,7 @@
     "Game development",
     "Front-end web"
    ],
-   "why": "Slide 14.",
+   "why": "Correct answer: Desktop development.",
    "level": 2
   },
   {
@@ -3611,20 +3598,20 @@
     "Writing desktop apps",
     "Printing documents"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: Renting computing power, storage and other capabilities over the internet.",
    "level": 1
   },
   {
    "id": "slt4-054",
    "section": "B",
-   "q": "Which are cloud technologies on slide 15?",
+   "q": "Which are cloud technologies?",
    "answer": "AWS, Azure, GCP, Kubernetes and Docker",
    "wrong": [
     "React and Vue",
     "Jira and TestRail",
     "Unity and Unreal"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: AWS, Azure, GCP, Kubernetes and Docker.",
    "level": 2
   },
   {
@@ -3637,20 +3624,20 @@
     "UML diagrams",
     "Branching strategies"
    ],
-   "why": "Slide 15: Serverless, Lambda function, Azure function.",
+   "why": "Serverless, Lambda function, Azure function.",
    "level": 2
   },
   {
    "id": "slt4-056",
    "section": "B",
-   "q": "Which C++ strength does the game development slide mention?",
+   "q": "Which C++ strength matters in game development?",
    "answer": "Speed and the ability to handle a large amount of data",
    "wrong": [
     "It only runs in browsers",
     "It needs no compiler",
     "It is a database"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Speed and the ability to handle a large amount of data.",
    "level": 2
   },
   {
@@ -3663,7 +3650,7 @@
     "A CI tool",
     "A UML tool"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: A cross-platform application used for game development.",
    "level": 2
   },
   {
@@ -3676,7 +3663,7 @@
     "Dart",
     "PHP"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: C++.",
    "level": 2
   },
   {
@@ -3689,7 +3676,7 @@
     "Bankers and auditors",
     "Drivers and pilots"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Artists, designers, programmers and producers.",
    "level": 2
   },
   {
@@ -3702,7 +3689,7 @@
     "A cloud database",
     "A UML diagram"
    ],
-   "why": "Slide 17.",
+   "why": "Correct answer: Integrated into another device to perform a specific function.",
    "level": 1
   },
   {
@@ -3715,7 +3702,7 @@
     "Swift and Kotlin",
     "Dart only"
    ],
-   "why": "Slide 17.",
+   "why": "Correct answer: C, Assembly language, C++, Python and Java.",
    "level": 2
   },
   {
@@ -3728,7 +3715,7 @@
     "Low code coverage",
     "Merge conflicts"
    ],
-   "why": "Slide 18: slow internet speed, uses cache optimally.",
+   "why": "Slow internet speed, uses cache optimally.",
    "level": 2
   },
   {
@@ -3741,59 +3728,59 @@
     "JUnit and NUnit",
     "MySQL and Oracle"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: Service workers and web APIs.",
    "level": 2
   },
   {
    "id": "slt4-064",
    "section": "B",
-   "q": "Which is NOT listed as a problem of traditional apps on slide 18?",
+   "q": "Which is NOT a problem of traditional apps?",
    "answer": "Too many unit tests",
    "wrong": [
     "No internet connection",
     "Limited functionality on low-end devices",
     "High cost of development and maintenance"
    ],
-   "why": "Slide 18 problems: slow internet, no connection, low-end devices, discovery and installation, high cost, limited reach.",
+   "why": "Problems: slow internet, no connection, low-end devices, discovery and installation, high cost, limited reach.",
    "level": 3
   },
   {
    "id": "slt4-065",
    "section": "B",
-   "q": "Which open-source software is used as the example on slide 19?",
+   "q": "Which of these is open-source software?",
    "answer": "WordPress",
    "wrong": [
     "Salesforce",
     "Workday",
     "Jira"
    ],
-   "why": "Slide 19: WordPress powers millions of websites.",
+   "why": "WordPress powers millions of websites.",
    "level": 1
   },
   {
    "id": "slt4-066",
    "section": "B",
-   "q": "Which skills does slide 19 list for open-source development?",
+   "q": "Which skills are needed for open-source development?",
    "answer": "Programming language, version control, debugging and testing, open-source tools and frameworks",
    "wrong": [
     "Painting and drawing",
     "Sales and marketing",
     "Accounting"
    ],
-   "why": "Slide 19.",
+   "why": "Correct answer: Programming language, version control, debugging and testing, open-source tools and frameworks.",
    "level": 2
   },
   {
    "id": "slt4-067",
    "section": "B",
-   "q": "Salesforce and Workday appear on which slide?",
+   "q": "Salesforce and Workday are examples of:",
    "answer": "Enterprise app development",
    "wrong": [
     "Game development",
     "Embedded systems",
     "Desktop development"
    ],
-   "why": "Slide 20.",
+   "why": "Correct answer: Enterprise app development.",
    "level": 2
   },
   {
@@ -3806,33 +3793,33 @@
     "Device firmware",
     "Browser extensions only"
    ],
-   "why": "Slide 20.",
+   "why": "Correct answer: CRM, project management, inventory management, employee portal and HR tools.",
    "level": 2
   },
   {
    "id": "slt4-069",
    "section": "B",
-   "q": "Before enterprise and database applications, slides 20 and 21 say businesses relied on:",
+   "q": "Before enterprise and database applications, businesses relied on:",
    "answer": "Paper and pen",
    "wrong": [
     "Mainframes",
     "Smartphones",
     "Cloud servers"
    ],
-   "why": "Slides 20 and 21.",
+   "why": "Correct answer: Paper and pen.",
    "level": 2
   },
   {
    "id": "slt4-070",
    "section": "B",
-   "q": "Which are the most widely used databases, per slide 21?",
+   "q": "Which are the most widely used databases?",
    "answer": "Relational databases",
    "wrong": [
     "Graph databases",
     "Time-series databases",
     "Object-oriented databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Relational databases.",
    "level": 1
   },
   {
@@ -3845,7 +3832,7 @@
     "Relational",
     "Document"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Time-series.",
    "level": 2
   },
   {
@@ -3858,7 +3845,7 @@
     "Relational",
     "Object-oriented"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Graph.",
    "level": 2
   },
   {
@@ -3871,7 +3858,7 @@
     "Time-series databases",
     "NoSQL key-value stores only"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Graph databases.",
    "level": 2
   },
   {
@@ -3884,7 +3871,7 @@
     "Document databases",
     "Relational databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Time-series databases.",
    "level": 2
   },
   {
@@ -3897,7 +3884,7 @@
     "Graph databases",
     "Object-oriented databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: NoSQL databases.",
    "level": 2
   },
   {
@@ -3910,7 +3897,7 @@
     "Neo4j",
     "InfluxDB"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: ObjectivityDB.",
    "level": 2
   },
   {
@@ -3923,20 +3910,20 @@
     "Game engines",
     "Spreadsheets"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: A CMS.",
    "level": 2
   },
   {
    "id": "slt4-078",
    "section": "B",
-   "q": "A team needs to store data whose shape is unstructured and semi-structured, for a real-time web app. Which type do the slides point to?",
+   "q": "A team needs to store unstructured and semi-structured data for a real-time web app. Which type of database fits?",
    "answer": "NoSQL database",
    "wrong": [
     "Relational database",
     "Time-series database",
     "Object-oriented database"
    ],
-   "why": "Slide 21: NoSQL handles unstructured and semi-structured data, for big data and real-time web apps.",
+   "why": "NoSQL handles unstructured and semi-structured data, for big data and real-time web apps.",
    "level": 3
   },
   {
@@ -3949,7 +3936,7 @@
     "User Management Layer",
     "Unified Markup Language"
    ],
-   "why": "Slide 25.",
+   "why": "Correct answer: Unified Modeling Language.",
    "level": 1
   },
   {
@@ -3962,33 +3949,33 @@
     "NIST",
     "IEEE"
    ],
-   "why": "Slide 25.",
+   "why": "Correct answer: OMG, the Object Management Group.",
    "level": 1
   },
   {
    "id": "slt4-n001",
    "section": "C",
-   "q": "Which is a reason for UML given on slide 24?",
+   "q": "Which is a reason to use UML?",
    "answer": "New joiners need to understand the project",
    "wrong": [
     "To replace testing",
     "To speed up servers",
     "To store data"
    ],
-   "why": "Slide 24: communication, collaboration, new joinee project understanding, product owner requirements, opinions and views.",
+   "why": "Communication, collaboration, new joinee project understanding, product owner requirements, opinions and views.",
    "level": 2
   },
   {
    "id": "slt4-n002",
    "section": "C",
-   "q": "According to slide 25, a model is:",
+   "q": "A model is:",
    "answer": "Built before the actual work starts, to better understand existing or future systems",
    "wrong": [
     "The final deployed product",
     "A database table",
     "A test case"
    ],
-   "why": "Slide 25.",
+   "why": "Correct answer: Built before the actual work starts, to better understand existing or future systems.",
    "level": 2
   },
   {
@@ -4001,7 +3988,7 @@
     "Test results",
     "Network traffic"
    ],
-   "why": "Slide 26.",
+   "why": "Correct answer: The static aspects of the system.",
    "level": 2
   },
   {
@@ -4014,7 +4001,7 @@
     "Only the database",
     "Only the deployment"
    ],
-   "why": "Slide 31.",
+   "why": "Correct answer: How the system works in motion.",
    "level": 2
   },
   {
@@ -4027,20 +4014,20 @@
     "Deployment diagram",
     "Package diagram"
    ],
-   "why": "Slide 31.",
+   "why": "Correct answer: Interaction diagram.",
    "level": 2
   },
   {
    "id": "slt4-n003",
    "section": "C",
-   "q": "Which are UML tools named on slide 31?",
+   "q": "Which are UML tools?",
    "answer": "StarUML, draw.io, PlantUML, Lucidchart and Visual Paradigm",
    "wrong": [
     "Jira and TestRail",
     "JMeter and k6",
     "Git and SVN"
    ],
-   "why": "Slide 31.",
+   "why": "Correct answer: StarUML, draw.io, PlantUML, Lucidchart and Visual Paradigm.",
    "level": 1
   },
   {
@@ -4053,7 +4040,7 @@
     "Deployment diagram",
     "Package diagram"
    ],
-   "why": "Slide 31: use case diagram describes behaviour from the user's perspective.",
+   "why": "Use case diagram describes behaviour from the user's perspective.",
    "level": 3
   },
   {
@@ -4066,7 +4053,7 @@
     "Use case diagram",
     "Timing diagram"
    ],
-   "why": "Slide 26: class diagram, blueprint of the code.",
+   "why": "Class diagram, blueprint of the code.",
    "level": 3
   },
   {
@@ -4079,20 +4066,20 @@
     "A test report",
     "A server rack"
    ],
-   "why": "Slide 35.",
+   "why": "Correct answer: The blueprint for a system, the highest-level framework and skeleton of the software.",
    "level": 1
   },
   {
    "id": "slt4-090",
    "section": "C",
-   "q": "Which are qualities listed on the software architecture slide?",
+   "q": "Which are qualities of good software architecture?",
    "answer": "Modularity, scalability, flexibility, separation of concerns, performance and testability",
    "wrong": [
     "Colour, font and logo",
     "Price, discount and tax",
     "Speed of typing"
    ],
-   "why": "Slide 35.",
+   "why": "Correct answer: Modularity, scalability, flexibility, separation of concerns, performance and testability.",
    "level": 2
   },
   {
@@ -4105,7 +4092,7 @@
     "Performance",
     "Testability"
    ],
-   "why": "Slide 35.",
+   "why": "Correct answer: Alignment with business goals.",
    "level": 2
   },
   {
@@ -4118,46 +4105,46 @@
     "Stores customer data",
     "Deploys servers"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Manages and tracks changes made to code files.",
    "level": 1
   },
   {
    "id": "slt4-n004",
    "section": "C",
-   "q": "Which problem does version control solve, per slide 36?",
+   "q": "Which problem does version control solve?",
    "answer": "Who is doing what, and how to identify it",
    "wrong": [
     "Slow internet",
     "Screen colours",
     "Server cooling"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Who is doing what, and how to identify it.",
    "level": 2
   },
   {
    "id": "slt4-094",
    "section": "C",
-   "q": "Which is a benefit of version control listed on the slides?",
+   "q": "Which is a benefit of version control?",
    "answer": "A complete history of changes",
    "wrong": [
     "Free hosting",
     "No need for testing",
     "Automatic UML"
    ],
-   "why": "Slide 36: history, branching, bug-free code, prevent errors, backup, document and manage code.",
+   "why": "History, branching, bug-free code, prevent errors, backup, document and manage code.",
    "level": 2
   },
   {
    "id": "slt4-n005",
    "section": "C",
-   "q": "Which is NOT a version control system on slide 36?",
+   "q": "Which is NOT a version control system?",
    "answer": "Jenkins",
    "wrong": [
     "Git",
     "Mercurial",
     "Perforce"
    ],
-   "why": "Slide 36: Git, SVN, Mercurial, CVS, Perforce, Apache Subversion.",
+   "why": "Git, SVN, Mercurial, CVS, Perforce, Apache Subversion.",
    "level": 1
   },
   {
@@ -4170,7 +4157,7 @@
     "Code Verification Service",
     "Continuous Version Sync"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Concurrent Versions System.",
    "level": 1
   },
   {
@@ -4183,7 +4170,7 @@
     "A hotfix branch only",
     "A release branch only"
    ],
-   "why": "Slide 38.",
+   "why": "Correct answer: The main branch, using feature flags.",
    "level": 2
   },
   {
@@ -4196,7 +4183,7 @@
     "Needs a develop branch",
     "Cannot use Git"
    ],
-   "why": "Slide 38: space for conflicts, difficult to roll back, suitable for small projects, single point of failure.",
+   "why": "Space for conflicts, difficult to roll back, suitable for small projects, single point of failure.",
    "level": 2
   },
   {
@@ -4209,7 +4196,7 @@
     "Only games",
     "Only databases"
    ],
-   "why": "Slide 38.",
+   "why": "Correct answer: Small projects.",
    "level": 2
   },
   {
@@ -4222,7 +4209,7 @@
     "A smoke test",
     "A UML diagram"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: A pull request.",
    "level": 2
   },
   {
@@ -4235,7 +4222,7 @@
     "No way to merge",
     "Only one developer"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: A large number of branches and conflicts when merging.",
    "level": 2
   },
   {
@@ -4248,7 +4235,7 @@
     "Release and hotfix",
     "Trunk and feature"
    ],
-   "why": "Slide 42.",
+   "why": "Correct answer: Main and develop.",
    "level": 2
   },
   {
@@ -4261,7 +4248,7 @@
     "Only documentation",
     "Test data"
    ],
-   "why": "Slide 42.",
+   "why": "Correct answer: Stable, production-ready code.",
    "level": 1
   },
   {
@@ -4274,7 +4261,7 @@
     "The hotfix branch",
     "The release branch"
    ],
-   "why": "Slide 42.",
+   "why": "Correct answer: The develop branch.",
    "level": 1
   },
   {
@@ -4287,7 +4274,7 @@
     "Release branch",
     "Develop branch"
    ],
-   "why": "Slide 42.",
+   "why": "Correct answer: Hotfix branch.",
    "level": 2
   },
   {
@@ -4300,7 +4287,7 @@
     "Feature branch",
     "Main branch"
    ],
-   "why": "Slide 42.",
+   "why": "Correct answer: Release branch.",
    "level": 2
   },
   {
@@ -4313,20 +4300,20 @@
     "It cannot handle hotfixes",
     "It forbids pull requests"
    ],
-   "why": "Slide 42.",
+   "why": "Correct answer: It is complex, with many branches and possible merge issues.",
    "level": 2
   },
   {
    "id": "slt4-n006",
    "section": "C",
-   "q": "Which environment comes just before production on slide 44?",
+   "q": "Which environment comes just before production?",
    "answer": "Stage/UAT",
    "wrong": [
     "Development",
     "QA",
     "Integration"
    ],
-   "why": "Slide 44: Development, QA, Stage/UAT (UAT sign-off), production.",
+   "why": "Development, QA, Stage/UAT (UAT sign-off), production.",
    "level": 2
   },
   {
@@ -4339,20 +4326,20 @@
     "Branches are merged into trunk",
     "The database is dropped"
    ],
-   "why": "Slide 44.",
+   "why": "Correct answer: UAT sign-off.",
    "level": 2
   },
   {
    "id": "slt4-n007",
    "section": "C",
-   "q": "What is the first environment in the slide 44 flow?",
+   "q": "What is the first environment in a deployment flow?",
    "answer": "Development",
    "wrong": [
     "Production",
     "QA",
     "Stage/UAT"
    ],
-   "why": "Slide 44.",
+   "why": "Correct answer: Development.",
    "level": 1
   },
   {
@@ -4365,7 +4352,7 @@
     "Choosing databases",
     "Hiring staff"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Managing and tracking changes and giving a reference for support and troubleshooting.",
    "level": 1
   },
   {
@@ -4378,7 +4365,7 @@
     "Patch",
     "Prerelease"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Major.",
    "level": 2
   },
   {
@@ -4391,7 +4378,7 @@
     "Patch",
     "Prerelease"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Minor.",
    "level": 2
   },
   {
@@ -4404,7 +4391,7 @@
     "Minor",
     "Prerelease"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Patch.",
    "level": 2
   },
   {
@@ -4417,72 +4404,59 @@
     "Major",
     "Minor"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Prerelease.",
    "level": 2
-  },
-  {
-   "id": "slt4-n008",
-   "section": "C",
-   "q": "Which app name is used as the versioning example on slide 45?",
-   "answer": "Chatify",
-   "wrong": [
-    "WordPress",
-    "Zomato",
-    "Salesforce"
-   ],
-   "why": "Slide 45.",
-   "level": 1
   },
   {
    "id": "slt4-117",
    "section": "C",
-   "q": "The trainer notes say that, over time, maintenance often costs:",
+   "q": "Over time, software maintenance often costs:",
    "answer": "More than initial development",
    "wrong": [
     "Nothing",
     "Less than coding",
     "The same as hardware"
    ],
-   "why": "Slides 24 to 35 notes.",
+   "why": "Correct answer: More than initial development.",
    "level": 2
   },
   {
    "id": "slt4-118",
    "section": "C",
-   "q": "According to the notes, where is the cheapest place to fix a defect?",
+   "q": "Where is the cheapest place to fix a defect?",
    "answer": "Ambiguity found when testers review requirements",
    "wrong": [
     "In production",
     "After release",
     "During UAT sign-off"
    ],
-   "why": "Slides 36 to 43 notes.",
+   "why": "Correct answer: Ambiguity found when testers review requirements.",
    "level": 3
   },
   {
    "id": "slt4-n009",
    "section": "D",
-   "q": "Which is the first activity in the testing phase on slide 46?",
+   "q": "Which is the first activity in the testing phase?",
    "answer": "Test planning",
    "wrong": [
     "Test closure",
     "Regression testing",
     "Test reporting"
    ],
-   "why": "Slide 46.",
+   "why": "Correct answer: Test planning.",
    "level": 1
   },
   {
    "id": "slt4-n010",
    "section": "D",
-   "q": "Which is the last activity in the testing phase on slide 46?",
+   "q": "Which is the last activity in the testing phase?",
    "answer": "Test closure",
    "wrong": [
     "Test planning",
     "Test execution",
     "Test case development"
    ],
-   "why": "Slide 46.",
+   "why": "Correct answer: Test closure.",
    "level": 1
   },
   {
@@ -4495,7 +4469,7 @@
     "Production logs only",
     "The developer's guess"
    ],
-   "why": "Slide 46.",
+   "why": "Correct answer: The requirements and design documents.",
    "level": 2
   },
   {
@@ -4508,7 +4482,7 @@
     "Last year's budget",
     "The UML diagram"
    ],
-   "why": "Slide 46.",
+   "why": "Correct answer: The expected results, to find discrepancies or defects.",
    "level": 2
   },
   {
@@ -4521,46 +4495,46 @@
     "Server costs",
     "Marketing results"
    ],
-   "why": "Slide 46.",
+   "why": "Correct answer: Test coverage, defects found and their resolution status.",
    "level": 2
   },
   {
    "id": "slt4-n011",
    "section": "D",
-   "q": "Which is a testing goal on slide 47?",
+   "q": "Which is a testing goal?",
    "answer": "Find defects early",
    "wrong": [
     "Write more code",
     "Skip requirements",
     "Delay releases"
    ],
-   "why": "Slide 47: find defects early, build confidence, prevent regressions, reduce risk, validate user needs.",
+   "why": "Find defects early, build confidence, prevent regressions, reduce risk, validate user needs.",
    "level": 1
   },
   {
    "id": "slt4-n012",
    "section": "D",
-   "q": "Which is NOT a testing goal on slide 47?",
+   "q": "Which is NOT a testing goal?",
    "answer": "Increase the number of features",
    "wrong": [
     "Build confidence in quality",
     "Prevent regressions",
     "Validate user needs"
    ],
-   "why": "Slide 47.",
+   "why": "Correct answer: Increase the number of features.",
    "level": 2
   },
   {
    "id": "slt4-n013",
    "section": "D",
-   "q": "The trend shown on slide 47's notes is that:",
+   "q": "Which statement about the cost of defects is correct?",
    "answer": "The later a defect is found, the more it costs",
    "wrong": [
     "Late defects are cheaper",
     "Cost does not depend on timing",
     "Only UI defects cost money"
    ],
-   "why": "Slide 47 notes.",
+   "why": "Correct answer: The later a defect is found, the more it costs.",
    "level": 2
   },
   {
@@ -4573,7 +4547,7 @@
     "The team",
     "The tester only"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: The Product Owner.",
    "level": 1
   },
   {
@@ -4586,46 +4560,46 @@
     "Building and testing",
     "The budget"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: The process.",
    "level": 1
   },
   {
    "id": "slt4-n014",
    "section": "D",
-   "q": "How long is a sprint on slide 48?",
+   "q": "How long is a sprint?",
    "answer": "1 to 4 weeks",
    "wrong": [
     "1 day",
     "6 months",
     "1 year"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: 1 to 4 weeks.",
    "level": 2
   },
   {
    "id": "slt4-n015",
    "section": "D",
-   "q": "What is the Scrum flow on slide 48?",
+   "q": "What is the Scrum flow?",
    "answer": "Product backlog, sprint planning, sprint, review, retro",
    "wrong": [
     "Plan, build, ship, forget",
     "Commit, build, test, deploy",
     "Need, gap, interest, hackathon"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Product backlog, sprint planning, sprint, review, retro.",
    "level": 2
   },
   {
    "id": "slt4-n016",
    "section": "D",
-   "q": "Which are Scrum events on slide 48?",
+   "q": "Which are Scrum events?",
    "answer": "Daily stand-up, sprint review and retro, and backlog refinement",
    "wrong": [
     "Code freeze and audit",
     "Annual review only",
     "Board meeting"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Daily stand-up, sprint review and retro, and backlog refinement.",
    "level": 2
   },
   {
@@ -4638,20 +4612,20 @@
     "Free lunches",
     "Longer sprints"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Definition of Done, acceptance criteria and test automation in-sprint.",
    "level": 2
   },
   {
    "id": "slt4-133",
    "section": "D",
-   "q": "According to the notes, the Definition of Done includes:",
+   "q": "The Definition of Done includes:",
    "answer": "Tested",
    "wrong": [
     "Deployed to every customer",
     "Approved by the regulator",
     "Translated"
    ],
-   "why": "Slide 48 notes: testing happens inside every sprint; the definition of done includes tested.",
+   "why": "Testing happens inside every sprint; the definition of done includes tested.",
    "level": 2
   },
   {
@@ -4664,7 +4638,7 @@
     "DevOps",
     "V-Model"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Waterfall.",
    "level": 2
   },
   {
@@ -4677,7 +4651,7 @@
     "Agile / Scrum",
     "DevOps"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: V-Model.",
    "level": 2
   },
   {
@@ -4690,7 +4664,7 @@
     "Frequent releases",
     "Safety-critical systems"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Stable, well-known requirements.",
    "level": 2
   },
   {
@@ -4703,7 +4677,7 @@
     "Tooling and culture investment",
     "Too much flexibility"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Late feedback and costly change.",
    "level": 2
   },
   {
@@ -4716,7 +4690,7 @@
     "Regulated systems only",
     "No stakeholders"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Evolving requirements.",
    "level": 2
   },
   {
@@ -4729,7 +4703,7 @@
     "V-Model",
     "None"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Agile / Scrum.",
    "level": 2
   },
   {
@@ -4742,7 +4716,7 @@
     "Paper-based projects",
     "One release a decade"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Frequent, low-risk releases.",
    "level": 2
   },
   {
@@ -4755,7 +4729,7 @@
     "A single tester",
     "Waterfall phases"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Automated CI/CD.",
    "level": 2
   },
   {
@@ -4768,33 +4742,33 @@
     "Needs engaged stakeholders",
     "Tooling investment"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Rigid, little flexibility.",
    "level": 2
   },
   {
    "id": "slt4-143",
    "section": "D",
-   "q": "A bank builds a regulated, safety-critical payment system. Which model do the slides suggest?",
+   "q": "A bank builds a regulated, safety-critical payment system. Which lifecycle model fits?",
    "answer": "V-Model",
    "wrong": [
     "Agile / Scrum",
     "DevOps",
     "No model"
    ],
-   "why": "Slide 49: V-Model is best for regulated or safety-critical systems.",
+   "why": "V-Model is best for regulated or safety-critical systems.",
    "level": 3
   },
   {
    "id": "slt4-144",
    "section": "D",
-   "q": "According to the trainer, which lifecycle model is best everywhere?",
+   "q": "Which lifecycle model is best everywhere?",
    "answer": "None: pick based on requirement stability, risk and delivery cadence",
    "wrong": [
     "Waterfall",
     "Agile",
     "DevOps"
    ],
-   "why": "Slide 49 notes.",
+   "why": "Correct answer: None: pick based on requirement stability, risk and delivery cadence.",
    "level": 3
   },
   {
@@ -4807,7 +4781,7 @@
     "System / E2E",
     "Acceptance / UAT"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Unit.",
    "level": 1
   },
   {
@@ -4820,7 +4794,7 @@
     "System / E2E",
     "Acceptance / UAT"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Integration.",
    "level": 2
   },
   {
@@ -4833,7 +4807,7 @@
     "Integration",
     "Acceptance / UAT"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: System / E2E.",
    "level": 2
   },
   {
@@ -4846,7 +4820,7 @@
     "Integration",
     "System / E2E"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Acceptance / UAT.",
    "level": 1
   },
   {
@@ -4859,7 +4833,7 @@
     "Only manual tests",
     "Equal numbers at every level"
    ],
-   "why": "Slide 50 notes.",
+   "why": "Correct answer: Many fast unit tests and fewer slow end-to-end tests.",
    "level": 2
   },
   {
@@ -4872,46 +4846,46 @@
     "System / E2E",
     "Integration"
    ],
-   "why": "Slide 74 knowledge check answer 2.",
+   "why": "Knowledge check answer 2.",
    "level": 2
   },
   {
    "id": "slt4-n017",
    "section": "D",
-   "q": "What are the three parts of a unit test pattern on slide 51?",
+   "q": "What are the three parts of a unit test pattern?",
    "answer": "Arrange, Act, Assert",
    "wrong": [
     "Plan, Do, Check",
     "Given, When, Then",
     "Build, Test, Deploy"
    ],
-   "why": "Slide 51.",
+   "why": "Correct answer: Arrange, Act, Assert.",
    "level": 1
   },
   {
    "id": "slt4-n018",
    "section": "D",
-   "q": "In the slide 51 example, what does the test assert for apply_discount(100)?",
+   "q": "A discount function gives 5% off totals from 100 to 499.99. What should a unit test assert for apply_discount(100)?",
    "answer": "The result equals 95",
    "wrong": [
     "The result equals 100",
     "The result equals 90",
     "It raises an error"
    ],
-   "why": "Slide 51: assert result == 95.",
+   "why": "Assert result == 95.",
    "level": 2
   },
   {
    "id": "slt4-n019",
    "section": "D",
-   "q": "Which is a trait of good unit tests on slide 51?",
+   "q": "Which is a trait of good unit tests?",
    "answer": "Mock external services",
    "wrong": [
     "Call real external services",
     "Test many behaviours each",
     "Run once a year"
    ],
-   "why": "Slide 51: one behaviour each, fast and independent, descriptive names, mock external services, run on every commit.",
+   "why": "One behaviour each, fast and independent, descriptive names, mock external services, run on every commit.",
    "level": 2
   },
   {
@@ -4924,20 +4898,20 @@
     "Only in production",
     "Only by testers"
    ],
-   "why": "Slide 51.",
+   "why": "Correct answer: On every commit.",
    "level": 2
   },
   {
    "id": "slt4-155",
    "section": "D",
-   "q": "The trainer calls unit tests:",
+   "q": "Unit tests are described as:",
    "answer": "The cheapest, fastest safety net",
    "wrong": [
     "The slowest tests",
     "Optional extras",
     "Only for UI"
    ],
-   "why": "Slide 51 notes.",
+   "why": "Correct answer: The cheapest, fastest safety net.",
    "level": 2
   },
   {
@@ -4950,7 +4924,7 @@
     "Who built it?",
     "How much did it cost?"
    ],
-   "why": "Slide 52 notes.",
+   "why": "Correct answer: Does it do the right thing?.",
    "level": 2
   },
   {
@@ -4963,33 +4937,33 @@
     "Who approved it?",
     "Is it on budget?"
    ],
-   "why": "Slide 52 notes.",
+   "why": "Correct answer: How well does it do it?.",
    "level": 2
   },
   {
    "id": "slt4-n020",
    "section": "D",
-   "q": "Which is a non-functional test type on slide 52?",
+   "q": "Which is a non-functional test type?",
    "answer": "Performance, load and stress",
    "wrong": [
     "Smoke and sanity checks",
     "Exploratory testing",
     "User acceptance testing"
    ],
-   "why": "Slide 52.",
+   "why": "Correct answer: Performance, load and stress.",
    "level": 2
   },
   {
    "id": "slt4-n021",
    "section": "D",
-   "q": "Which is a functional test type on slide 52?",
+   "q": "Which is a functional test type?",
    "answer": "Regression testing",
    "wrong": [
     "Security and penetration",
     "Usability and accessibility",
     "Reliability and recovery"
    ],
-   "why": "Slide 52.",
+   "why": "Correct answer: Regression testing.",
    "level": 2
   },
   {
@@ -5002,7 +4976,7 @@
     "A unit test",
     "A UML diagram"
    ],
-   "why": "Slide 52.",
+   "why": "Correct answer: Non-functional.",
    "level": 2
   },
   {
@@ -5015,7 +4989,7 @@
     "After a small fix",
     "Once a year"
    ],
-   "why": "Slide 53 and knowledge check 5.",
+   "why": "And knowledge check 5.",
    "level": 1
   },
   {
@@ -5028,7 +5002,7 @@
     "Retest",
     "Regression"
    ],
-   "why": "Slide 53.",
+   "why": "Correct answer: Smoke.",
    "level": 2
   },
   {
@@ -5041,7 +5015,7 @@
     "Regression",
     "Performance"
    ],
-   "why": "Slide 53.",
+   "why": "Correct answer: Sanity.",
    "level": 2
   },
   {
@@ -5054,7 +5028,7 @@
     "Sanity",
     "Retest"
    ],
-   "why": "Slide 53.",
+   "why": "Correct answer: Regression.",
    "level": 2
   },
   {
@@ -5067,33 +5041,33 @@
     "Only performance",
     "Only UI colours"
    ],
-   "why": "Slide 53.",
+   "why": "Correct answer: Only the failed test, after the defect is fixed.",
    "level": 2
   },
   {
    "id": "slt4-166",
    "section": "D",
-   "q": "'App starts, login works' is the slide's example of which test?",
+   "q": "'App starts, login works' is an example of which test?",
    "answer": "Smoke",
    "wrong": [
     "Sanity",
     "Regression",
     "Retest"
    ],
-   "why": "Slide 53.",
+   "why": "Correct answer: Smoke.",
    "level": 3
   },
   {
    "id": "slt4-167",
    "section": "D",
-   "q": "'Re-run TC-42' is the slide's example of:",
+   "q": "'Re-run TC-42' is an example of:",
    "answer": "Retest",
    "wrong": [
     "Smoke",
     "Sanity",
     "Regression"
    ],
-   "why": "Slide 53.",
+   "why": "Correct answer: Retest.",
    "level": 3
   },
   {
@@ -5106,20 +5080,20 @@
     "Regression",
     "Load"
    ],
-   "why": "Slide 53: sanity, fixed bug and nearby flow.",
+   "why": "Sanity, fixed bug and nearby flow.",
    "level": 3
   },
   {
    "id": "slt4-169",
    "section": "E",
-   "q": "An age field accepts 18 to 60. Which are the partitions in the trainer's example?",
+   "q": "An age field accepts 18 to 60. Which are the equivalence partitions?",
    "answer": "Below 18, 18 to 60, above 60",
    "wrong": [
     "0 to 100 only",
     "18 and 60 only",
     "Odd and even ages"
    ],
-   "why": "Slide 54 notes.",
+   "why": "Correct answer: Below 18, 18 to 60, above 60.",
    "level": 2
   },
   {
@@ -5132,7 +5106,7 @@
     "18 and 60 only",
     "19, 59"
    ],
-   "why": "Slide 54 notes.",
+   "why": "Correct answer: 17, 18, 60, 61.",
    "level": 2
   },
   {
@@ -5145,7 +5119,7 @@
     "0 and 101 only",
     "50 only"
    ],
-   "why": "Slide 74, answer 3.",
+   "why": "Correct answer: 0, 1, 2, 99, 100, 101.",
    "level": 3
   },
   {
@@ -5158,7 +5132,7 @@
     "Only in UI colours",
     "Only in comments"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: At and around edges.",
    "level": 2
   },
   {
@@ -5171,7 +5145,7 @@
     "State transition",
     "Equivalence partitioning"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Decision tables.",
    "level": 2
   },
   {
@@ -5184,7 +5158,7 @@
     "Equivalence partitioning",
     "Boundary value analysis"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: State transition.",
    "level": 2
   },
   {
@@ -5197,7 +5171,7 @@
     "TC1",
     "BUG-001"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: TC-LOGIN-005.",
    "level": 1
   },
   {
@@ -5210,33 +5184,33 @@
     "'Password reset'",
     "'Account deleted'"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: 'Account locked for 15 minutes'.",
    "level": 2
   },
   {
    "id": "slt4-n022",
    "section": "E",
-   "q": "What are the preconditions in the slide 55 test case?",
+   "q": "A login test case checks a registered user's first attempt. What are its preconditions?",
    "answer": "Registered user, 0 failed attempts",
    "wrong": [
     "Admin user, 3 failed attempts",
     "No user",
     "Locked account"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Registered user, 0 failed attempts.",
    "level": 2
   },
   {
    "id": "slt4-n023",
    "section": "E",
-   "q": "Which is a trait of a good test case on slide 55?",
+   "q": "Which is a trait of a good test case?",
    "answer": "Atomic, repeatable, traceable, independent, with a clear expected result",
    "wrong": [
     "Long and vague",
     "Depends on other tests",
     "No expected result"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Atomic, repeatable, traceable, independent, with a clear expected result.",
    "level": 2
   },
   {
@@ -5249,33 +5223,33 @@
     "Guess the result",
     "Change the requirement"
    ],
-   "why": "Slide 55 notes.",
+   "why": "Correct answer: Run the test and reach the same verdict.",
    "level": 2
   },
   {
    "id": "slt4-n024",
    "section": "E",
-   "q": "Which is best kept manual, per slide 56?",
+   "q": "Which is best kept manual?",
    "answer": "Exploratory and usability checks",
    "wrong": [
     "Regression suites",
     "CI/CD gates on every commit",
     "Data-heavy cross-browser runs"
    ],
-   "why": "Slide 56.",
+   "why": "Correct answer: Exploratory and usability checks.",
    "level": 2
   },
   {
    "id": "slt4-n025",
    "section": "E",
-   "q": "Which is best automated, per slide 56?",
+   "q": "Which is best automated?",
    "answer": "Regression suites",
    "wrong": [
     "One-off scenarios",
     "New or rapidly changing features",
     "Checks needing human judgment"
    ],
-   "why": "Slide 56.",
+   "why": "Correct answer: Regression suites.",
    "level": 2
   },
   {
@@ -5288,7 +5262,7 @@
     "One-off",
     "Purely visual"
    ],
-   "why": "Slide 56 notes.",
+   "why": "Correct answer: Repetitive, stable and high-risk.",
    "level": 2
   },
   {
@@ -5301,7 +5275,7 @@
     "JUnit",
     "Jira"
    ],
-   "why": "Slide 57: JMeter, k6, Gatling.",
+   "why": "JMeter, k6, Gatling.",
    "level": 1
   },
   {
@@ -5314,7 +5288,7 @@
     "Performance",
     "Management"
    ],
-   "why": "Slide 57.",
+   "why": "Correct answer: API.",
    "level": 1
   },
   {
@@ -5327,7 +5301,7 @@
     "Unit testing",
     "Building pipelines"
    ],
-   "why": "Slide 57.",
+   "why": "Correct answer: Tracking tests and bugs.",
    "level": 2
   },
   {
@@ -5340,7 +5314,7 @@
     "Load",
     "Contracts only"
    ],
-   "why": "Slide 57.",
+   "why": "Correct answer: Real user journeys (UI / E2E).",
    "level": 2
   },
   {
@@ -5353,20 +5327,20 @@
     "Bug trackers",
     "Databases"
    ],
-   "why": "Slide 57.",
+   "why": "Correct answer: CI/CD tools for automated pipelines.",
    "level": 2
   },
   {
    "id": "slt4-188",
    "section": "E",
-   "q": "According to the notes, how should you choose test tools?",
+   "q": "How should you choose test tools?",
    "answer": "By team skills and the layer being tested",
    "wrong": [
     "By price only",
     "By popularity only",
     "Always the newest"
    ],
-   "why": "Slide 57 notes: tools change; the principles do not.",
+   "why": "Tools change; the principles do not.",
    "level": 2
   },
   {
@@ -5379,7 +5353,7 @@
     "System Test Load Check",
     "Standard Testing Logic Code"
    ],
-   "why": "Slide 58.",
+   "why": "Correct answer: Software Testing Life Cycle.",
    "level": 1
   },
   {
@@ -5392,7 +5366,7 @@
     "Test closure",
     "Environment setup"
    ],
-   "why": "Slide 58.",
+   "why": "Correct answer: Requirement analysis.",
    "level": 1
   },
   {
@@ -5405,7 +5379,7 @@
     "Test closure",
     "Requirement analysis"
    ],
-   "why": "Slide 58.",
+   "why": "Correct answer: Environment setup.",
    "level": 2
   },
   {
@@ -5418,7 +5392,7 @@
     "Test planning",
     "Test case design"
    ],
-   "why": "Slide 58.",
+   "why": "Correct answer: Test closure.",
    "level": 2
   },
   {
@@ -5431,20 +5405,20 @@
     "Instead of the SDLC",
     "Only in production"
    ],
-   "why": "Slide 58 notes.",
+   "why": "Correct answer: Alongside the SDLC, with entry and exit criteria for each phase.",
    "level": 2
   },
   {
    "id": "slt4-n026",
    "section": "E",
-   "q": "What is the defect life cycle order on slide 59?",
+   "q": "What is the defect life cycle order?",
    "answer": "New, Assigned, In Progress, Fixed, Retest, Closed",
    "wrong": [
     "New, Closed, Fixed, Retest",
     "Fixed, New, Assigned, Closed",
     "Assigned, New, Retest, Fixed"
    ],
-   "why": "Slide 59.",
+   "why": "Correct answer: New, Assigned, In Progress, Fixed, Retest, Closed.",
    "level": 2
   },
   {
@@ -5457,7 +5431,7 @@
     "It is deleted",
     "It becomes a feature"
    ],
-   "why": "Slide 59.",
+   "why": "Correct answer: It is reopened.",
    "level": 2
   },
   {
@@ -5470,7 +5444,7 @@
     "Who found the bug",
     "The test tool"
    ],
-   "why": "Slide 59 notes.",
+   "why": "Correct answer: Technical impact.",
    "level": 2
   },
   {
@@ -5483,7 +5457,7 @@
     "Lines of code",
     "Test coverage"
    ],
-   "why": "Slide 59 notes.",
+   "why": "Correct answer: Business urgency.",
    "level": 2
   },
   {
@@ -5496,7 +5470,7 @@
     "Minor",
     "Trivial"
    ],
-   "why": "Slide 59.",
+   "why": "Correct answer: Critical.",
    "level": 2
   },
   {
@@ -5509,7 +5483,7 @@
     "Major",
     "Trivial"
    ],
-   "why": "Slide 59.",
+   "why": "Correct answer: Minor.",
    "level": 2
   },
   {
@@ -5522,59 +5496,59 @@
     "When capacity allows",
     "Never"
    ],
-   "why": "Slide 59.",
+   "why": "Correct answer: In the next release.",
    "level": 2
   },
   {
    "id": "slt4-201",
    "section": "E",
-   "q": "Which is the slide's example of high priority but low severity?",
+   "q": "Which is an example of high priority but low severity?",
    "answer": "A typo in the company name on the homepage",
    "wrong": [
     "A crash with data loss",
     "A broken key feature",
     "A slow report nobody uses"
    ],
-   "why": "Slide 59 notes and knowledge check 4.",
+   "why": "And knowledge check 4.",
    "level": 3
   },
   {
    "id": "slt4-n027",
    "section": "E",
-   "q": "In the slide 60 bug report, what was the actual result?",
+   "q": "A bug report: a 10% discount rule was applied at checkout. Which line is the actual result?",
    "answer": "19% discount applied",
    "wrong": [
     "10% discount applied once",
     "No discount",
     "Error message"
    ],
-   "why": "Slide 60.",
+   "why": "Correct answer: 19% discount applied.",
    "level": 2
   },
   {
    "id": "slt4-n028",
    "section": "E",
-   "q": "In the slide 60 bug report, what severity and priority were set?",
+   "q": "A discount bug charges customers the wrong amount at checkout and needs fixing before release. Which severity and priority fit?",
    "answer": "Severity Major, priority High",
    "wrong": [
     "Critical and Low",
     "Trivial and High",
     "Minor and Medium"
    ],
-   "why": "Slide 60.",
+   "why": "Correct answer: Severity Major, priority High.",
    "level": 2
   },
   {
    "id": "slt4-n029",
    "section": "E",
-   "q": "Which is a feature of a good bug report on slide 60?",
+   "q": "Which is a feature of a good bug report?",
    "answer": "One bug per report",
    "wrong": [
     "Many bugs per report",
     "Opinion instead of facts",
     "No evidence"
    ],
-   "why": "Slide 60: reproducible, one bug per report, objective and neutral, backed by evidence.",
+   "why": "Reproducible, one bug per report, objective and neutral, backed by evidence.",
    "level": 2
   },
   {
@@ -5587,33 +5561,33 @@
     "Close it unread",
     "Skip testing"
    ],
-   "why": "Slide 60 notes.",
+   "why": "Correct answer: Reproduce the bug without asking you a single question.",
    "level": 2
   },
   {
    "id": "slt4-n030",
    "section": "E",
-   "q": "Which field from slide 60 is missing here: title, steps, expected, actual, severity, priority, evidence?",
+   "q": "A bug report has a title, steps, expected result, actual result, severity, priority and evidence. Which field is missing?",
    "answer": "Environment",
    "wrong": [
     "Title",
     "Steps",
     "Evidence"
    ],
-   "why": "Slide 60: environment, e.g. Chrome 126, Windows 11, v2.4.1.",
+   "why": "Environment, e.g. Chrome 126, Windows 11, v2.4.1.",
    "level": 3
   },
   {
    "id": "slt4-n031",
    "section": "F",
-   "q": "Which are performance test types on slide 61?",
+   "q": "Which are performance test types?",
    "answer": "Load, stress, spike and soak",
    "wrong": [
     "Smoke, sanity and retest",
     "Unit and integration",
     "SAST and DAST"
    ],
-   "why": "Slide 61.",
+   "why": "Correct answer: Load, stress, spike and soak.",
    "level": 2
   },
   {
@@ -5626,46 +5600,46 @@
     "Lines of code",
     "Number of branches"
    ],
-   "why": "Slide 61.",
+   "why": "Correct answer: Response time, throughput and errors.",
    "level": 2
   },
   {
    "id": "slt4-n032",
    "section": "F",
-   "q": "Which checks appear under security testing on slide 61?",
+   "q": "Which checks appear under security testing?",
    "answer": "OWASP Top 10, injection, auth and access control, SAST, DAST and dependency scans",
    "wrong": [
     "Load and soak",
     "Smoke and sanity",
     "Unit and UI"
    ],
-   "why": "Slide 61.",
+   "why": "Correct answer: OWASP Top 10, injection, auth and access control, SAST, DAST and dependency scans.",
    "level": 2
   },
   {
    "id": "slt4-210",
    "section": "F",
-   "q": "According to the notes, non-functional defects are often:",
+   "q": "Non-functional defects are often:",
    "answer": "The most expensive, so plan them early",
    "wrong": [
     "Free to fix",
     "Not worth testing",
     "Found only by users"
    ],
-   "why": "Slide 61 notes.",
+   "why": "Correct answer: The most expensive, so plan them early.",
    "level": 2
   },
   {
    "id": "slt4-n033",
    "section": "F",
-   "q": "What is the CI/CD pipeline order on slide 62?",
+   "q": "What is the CI/CD pipeline order?",
    "answer": "Commit, build, unit tests, security scan, deploy to staging, monitor",
    "wrong": [
     "Deploy, commit, build, test",
     "Monitor, commit, scan, build",
     "Build, deploy, commit, test"
    ],
-   "why": "Slide 62.",
+   "why": "Correct answer: Commit, build, unit tests, security scan, deploy to staging, monitor.",
    "level": 1
   },
   {
@@ -5678,20 +5652,20 @@
     "Moving testers to another team",
     "Testing only on the left of the screen"
    ],
-   "why": "Slide 74, answer 6.",
+   "why": "Correct answer: Moving testing earlier in the lifecycle.",
    "level": 1
   },
   {
    "id": "slt4-n034",
    "section": "F",
-   "q": "Which is part of shift-left on slide 62?",
+   "q": "Which is part of shift-left?",
    "answer": "Test early from requirements, static analysis and code review, developers own quality",
    "wrong": [
     "Test only in production",
     "Remove code review",
     "Testers own all quality"
    ],
-   "why": "Slide 62.",
+   "why": "Correct answer: Test early from requirements, static analysis and code review, developers own quality.",
    "level": 2
   },
   {
@@ -5704,20 +5678,20 @@
     "None on commit, fast on merge",
     "Only manual suites"
    ],
-   "why": "Slide 62.",
+   "why": "Correct answer: Fast suites on commit, full suites on merge.",
    "level": 2
   },
   {
    "id": "slt4-215",
    "section": "F",
-   "q": "The heart of continuous testing, per the notes, is:",
+   "q": "The heart of continuous testing is:",
    "answer": "Fast feedback on every commit",
    "wrong": [
     "Monthly test reports",
     "Manual sign-off",
     "Annual audits"
    ],
-   "why": "Slide 62 notes.",
+   "why": "Correct answer: Fast feedback on every commit.",
    "level": 2
   },
   {
@@ -5730,7 +5704,7 @@
     "Tests passing per day",
     "Hours per bug"
    ],
-   "why": "Slide 63.",
+   "why": "Correct answer: Defects per size unit, e.g. per 1,000 lines of code.",
    "level": 2
   },
   {
@@ -5743,33 +5717,33 @@
     "Developers versus testers",
     "Bugs per tester"
    ],
-   "why": "Slide 63.",
+   "why": "Correct answer: Defects found in production versus total found.",
    "level": 2
   },
   {
    "id": "slt4-n035",
    "section": "F",
-   "q": "Why do flaky tests matter, per slide 63?",
+   "q": "Why do flaky tests matter?",
    "answer": "Unstable tests erode trust",
    "wrong": [
     "They speed up pipelines",
     "They increase coverage",
     "They are required by Scrum"
    ],
-   "why": "Slide 63.",
+   "why": "Correct answer: Unstable tests erode trust.",
    "level": 2
   },
   {
    "id": "slt4-219",
    "section": "F",
-   "q": "The trainer warns that quality metrics should NOT be used to:",
+   "q": "Quality metrics should NOT be used to:",
    "answer": "Compare individuals",
    "wrong": [
     "Guide decisions",
     "Track coverage",
     "Measure escapes"
    ],
-   "why": "Slide 63 notes.",
+   "why": "Correct answer: Compare individuals.",
    "level": 2
   },
   {
@@ -5782,7 +5756,7 @@
     "Clear bug reports",
     "Involve QA early"
    ],
-   "why": "Slide 64.",
+   "why": "Correct answer: Risk-based testing.",
    "level": 2
   },
   {
@@ -5795,7 +5769,7 @@
     "Hide production bugs",
     "Skip retros"
    ],
-   "why": "Slide 64.",
+   "why": "Correct answer: Run blameless retros on production defects.",
    "level": 2
   },
   {
@@ -5808,21 +5782,8 @@
     "Let QA write all code",
     "Remove QA"
    ],
-   "why": "Slide 64.",
+   "why": "Correct answer: Review requirements and acceptance criteria together.",
    "level": 2
-  },
-  {
-   "id": "slt4-223",
-   "section": "F",
-   "q": "The practical session has how many labs?",
-   "answer": "Five",
-   "wrong": [
-    "Three",
-    "Eight",
-    "Ten"
-   ],
-   "why": "Slide 65: five hands-on labs, about 2 hours.",
-   "level": 1
   },
   {
    "id": "slt4-224",
@@ -5834,332 +5795,189 @@
     "In teams of ten",
     "With the trainer only"
    ],
-   "why": "Slide 65 and notes.",
-   "level": 2
-  },
-  {
-   "id": "slt4-225",
-   "section": "F",
-   "q": "What is the output of Lab 1?",
-   "answer": "8 test cases",
-   "wrong": [
-    "A green pipeline",
-    "3 bug reports",
-    "A test data table"
-   ],
-   "why": "Slide 66.",
-   "level": 2
-  },
-  {
-   "id": "slt4-226",
-   "section": "F",
-   "q": "What is the output of Lab 4?",
-   "answer": "3 bug reports",
-   "wrong": [
-    "8 test cases",
-    "A passing test file",
-    "A green pipeline"
-   ],
-   "why": "Slide 66.",
-   "level": 2
-  },
-  {
-   "id": "slt4-227",
-   "section": "F",
-   "q": "Which lab builds a green CI pipeline?",
-   "answer": "Lab 5",
-   "wrong": [
-    "Lab 1",
-    "Lab 2",
-    "Lab 3"
-   ],
-   "why": "Slide 66.",
-   "level": 2
-  },
-  {
-   "id": "slt4-228",
-   "section": "F",
-   "q": "Which prerequisites are listed for the labs?",
-   "answer": "Python 3.10+, pytest, Git, a GitHub account and a browser",
-   "wrong": [
-    "Java only",
-    "Excel and Word",
-    "A smartphone only"
-   ],
-   "why": "Slide 66.",
-   "level": 2
-  },
-  {
-   "id": "slt4-229",
-   "section": "F",
-   "q": "In the Lab 1 scenario, how long does the account lock last?",
-   "answer": "15 minutes",
-   "wrong": [
-    "5 minutes",
-    "1 hour",
-    "24 hours"
-   ],
-   "why": "Slide 67.",
-   "level": 2
-  },
-  {
-   "id": "slt4-230",
-   "section": "F",
-   "q": "In Lab 1, how many failed attempts lock the account?",
-   "answer": "3",
-   "wrong": [
-    "1",
-    "5",
-    "10"
-   ],
-   "why": "Slide 67.",
+   "why": "Correct answer: In pairs, ideally one developer and one tester.",
    "level": 2
   },
   {
    "id": "slt4-231",
    "section": "F",
-   "q": "Lab 1 asks for which kinds of test cases?",
+   "q": "A login feature needs test cases. Which kinds should you write?",
    "answer": "Positive, negative and boundary",
    "wrong": [
     "Only positive",
     "Only performance",
     "Only UI colour"
    ],
-   "why": "Slide 67.",
+   "why": "Correct answer: Positive, negative and boundary.",
    "level": 2
   },
   {
    "id": "slt4-232",
    "section": "F",
-   "q": "In the Lab 2 rule, what discount does a total of 100 to 499.99 get?",
+   "q": "A discount rule: no discount below 100, 5% from 100 to 499.99, 10% from 500. What discount does a total of 250 get?",
    "answer": "5%",
    "wrong": [
     "None",
     "10%",
     "15%"
    ],
-   "why": "Slide 68.",
+   "why": "Correct answer: 5%.",
    "level": 2
   },
   {
    "id": "slt4-233",
    "section": "F",
-   "q": "In the Lab 2 rule, what happens to negative totals?",
+   "q": "In a discount rule, what should happen to negative totals?",
    "answer": "They are invalid",
    "wrong": [
     "They get 10%",
     "They get 5%",
     "They are unchanged"
    ],
-   "why": "Slide 68 notes.",
+   "why": "Correct answer: They are invalid.",
    "level": 2
   },
   {
    "id": "slt4-234",
    "section": "F",
-   "q": "In the Lab 3 code, what does apply_discount return for a total of 500 or more?",
+   "q": "A discount function returns total × 0.90 for which totals?",
    "answer": "total × 0.90",
    "wrong": [
     "total × 0.95",
     "total",
     "An error"
    ],
-   "why": "Slide 69.",
+   "why": "Correct answer: total × 0.90.",
    "level": 2
   },
   {
    "id": "slt4-235",
    "section": "F",
-   "q": "In the Lab 3 code, what does apply_discount do with a negative total?",
+   "q": "What should a discount function do with a negative total?",
    "answer": "Raises ValueError('negative')",
    "wrong": [
     "Returns 0",
     "Returns the total",
     "Gives 10% off"
    ],
-   "why": "Slide 69.",
+   "why": "Correct answer: Raises ValueError('negative').",
    "level": 2
   },
   {
    "id": "slt4-236",
    "section": "F",
-   "q": "Which command runs the tests verbosely in Lab 3?",
+   "q": "Which command runs pytest tests verbosely?",
    "answer": "pytest -v",
    "wrong": [
     "git push",
     "pip install",
     "npm test"
    ],
-   "why": "Slide 69.",
+   "why": "Correct answer: pytest -v.",
    "level": 2
   },
   {
    "id": "slt4-237",
    "section": "F",
-   "q": "Which pytest helper do the notes recommend for float comparisons?",
+   "q": "Which pytest helper should you use for float comparisons?",
    "answer": "pytest.approx",
    "wrong": [
     "assertEqual",
     "round()",
     "str()"
    ],
-   "why": "Slide 69 and 73 notes.",
-   "level": 2
-  },
-  {
-   "id": "slt4-238",
-   "section": "F",
-   "q": "Which seeded defects are in the Lab 4 demo cart?",
-   "answer": "Zero quantity, double coupon and stale total",
-   "wrong": [
-    "Wrong logo and colours",
-    "Slow login only",
-    "No defects"
-   ],
-   "why": "Slide 70 notes.",
-   "level": 2
-  },
-  {
-   "id": "slt4-239",
-   "section": "F",
-   "q": "Which exploratory charters does Lab 4 use?",
-   "answer": "Quantity field, coupons and cart totals",
-   "wrong": [
-    "Login, logout and signup",
-    "Database, cache and queue",
-    "Logo, font and colour"
-   ],
-   "why": "Slide 70.",
-   "level": 2
-  },
-  {
-   "id": "slt4-240",
-   "section": "F",
-   "q": "Where is the Lab 5 workflow saved?",
-   "answer": ".github/workflows/ci.yml",
-   "wrong": [
-    "README.md",
-    "setup.py",
-    "/etc/ci.conf"
-   ],
-   "why": "Slide 71 notes.",
-   "level": 2
-  },
-  {
-   "id": "slt4-241",
-   "section": "F",
-   "q": "In the Lab 5 pipeline, which events trigger the run?",
-   "answer": "push and pull_request",
-   "wrong": [
-    "Only manual runs",
-    "Only nightly",
-    "Only tags"
-   ],
-   "why": "Slide 71: on: [push, pull_request].",
-   "level": 2
-  },
-  {
-   "id": "slt4-242",
-   "section": "F",
-   "q": "Which Python version does the Lab 5 pipeline set up?",
-   "answer": "3.12",
-   "wrong": [
-    "2.7",
-    "3.6",
-    "3.10"
-   ],
-   "why": "Slide 71.",
+   "why": "Correct answer: pytest.approx.",
    "level": 2
   },
   {
    "id": "slt4-243",
    "section": "F",
-   "q": "In Lab 5, why break a test on purpose?",
+   "q": "Why break a test on purpose when setting up a CI pipeline?",
    "answer": "To see the pipeline fail (go red), then fix it to go green again",
    "wrong": [
     "To delete the repo",
     "To skip tests",
     "To slow the build"
    ],
-   "why": "Slide 71.",
+   "why": "Correct answer: To see the pipeline fail (go red), then fix it to go green again.",
    "level": 2
   },
   {
    "id": "slt4-244",
    "section": "F",
-   "q": "Lab 1 answer key: a user retries at 14:59 of the lock. What is expected?",
+   "q": "An account locks for 15 minutes after 3 failed logins. A user retries at 14:59 of the lock. What is expected?",
    "answer": "Still locked",
    "wrong": [
     "Login succeeds",
     "Account deleted",
     "Password reset email"
    ],
-   "why": "Slide 72, TC7.",
+   "why": "Correct answer: Still locked.",
    "level": 3
   },
   {
    "id": "slt4-245",
    "section": "F",
-   "q": "Lab 1 answer key: a user retries at 15:00 or later. What is expected?",
+   "q": "An account locks for 15 minutes after 3 failed logins. A user retries at 15:00 or later. What is expected?",
    "answer": "Login succeeds",
    "wrong": [
     "Still locked",
     "Account deleted",
     "Error"
    ],
-   "why": "Slide 72, TC8.",
+   "why": "Correct answer: Login succeeds.",
    "level": 3
   },
   {
    "id": "slt4-246",
    "section": "F",
-   "q": "Lab 1 answer key: an unregistered email is entered. What is expected?",
+   "q": "On a login page, an unregistered email is entered. What is expected?",
    "answer": "A generic error with no account hint",
    "wrong": [
     "'This email does not exist'",
     "Login succeeds",
     "The account locks"
    ],
-   "why": "Slide 72, TC3.",
+   "why": "Correct answer: A generic error with no account hint.",
    "level": 3
   },
   {
    "id": "slt4-247",
    "section": "F",
-   "q": "Lab 2 answer key: which values test the 'no discount' partition?",
+   "q": "A discount rule: no discount below 100, 5% from 100 to 499.99, 10% from 500. Which values test the 'no discount' partition?",
    "answer": "0, 0.01 and 99.99",
    "wrong": [
     "100 and 500",
     "-0.01",
     "500.01"
    ],
-   "why": "Slide 73.",
+   "why": "Correct answer: 0, 0.01 and 99.99.",
    "level": 3
   },
   {
    "id": "slt4-248",
    "section": "F",
-   "q": "Lab 2 answer key: which value tests the invalid partition?",
+   "q": "A discount rule accepts totals from 0 upwards; negative totals are invalid. Which value tests the invalid partition?",
    "answer": "-0.01",
    "wrong": [
     "0",
     "100",
     "500"
    ],
-   "why": "Slide 73.",
+   "why": "Correct answer: -0.01.",
    "level": 3
   },
   {
    "id": "slt4-249",
    "section": "F",
-   "q": "Lab 2 tip: how many asserts per test?",
+   "q": "How many asserts should a unit test have?",
    "answer": "One",
    "wrong": [
     "Three",
     "Ten",
     "None"
    ],
-   "why": "Slide 73: one assert per test.",
+   "why": "One assert per test.",
    "level": 3
   },
   {
@@ -6172,7 +5990,7 @@
     "It is cheap",
     "It is fast"
    ],
-   "why": "Slide 74 answer 1 and slide 75.",
+   "why": "Correct answer: It was built to spec (built right?).",
    "level": 1
   },
   {
@@ -6185,7 +6003,7 @@
     "It compiles",
     "It has no comments"
    ],
-   "why": "Slide 74 answer 1 and slide 75.",
+   "why": "Correct answer: It meets user needs (built the right thing?).",
    "level": 1
   },
   {
@@ -6198,7 +6016,7 @@
     "A test tool vendor",
     "A defect"
    ],
-   "why": "Slide 75.",
+   "why": "Correct answer: The source of the expected result.",
    "level": 2
   },
   {
@@ -6211,7 +6029,7 @@
     "A bug report",
     "A branch"
    ],
-   "why": "Slide 75.",
+   "why": "Correct answer: A test double for a dependency.",
    "level": 2
   },
   {
@@ -6224,7 +6042,7 @@
     "Error messages",
     "Test names"
    ],
-   "why": "Slide 75.",
+   "why": "Correct answer: Conditions to end a phase.",
    "level": 2
   },
   {
@@ -6237,7 +6055,7 @@
     "The tester's job alone",
     "Optional"
    ],
-   "why": "Slide 76.",
+   "why": "Correct answer: Built into every phase, not inspected at the end.",
    "level": 1
   },
   {
@@ -6250,137 +6068,124 @@
     "Blame quickly",
     "Skip reviews"
    ],
-   "why": "Slide 76.",
+   "why": "Correct answer: Measure honestly.",
    "level": 1
-  },
-  {
-   "id": "slt4-257",
-   "section": "F",
-   "q": "The closing exercise asks you to:",
-   "answer": "Take a recent feature and map where each test level applies",
-   "wrong": [
-    "Write a new framework",
-    "Delete old tests",
-    "Pick a new language"
-   ],
-   "why": "Slide 76 notes.",
-   "level": 2
   },
   {
    "id": "slt4-n036",
    "section": "B",
-   "q": "Activity 1: which development type best fits “Product page that loads fast and looks great”?",
+   "q": "Which development type best fits “Product page that loads fast and looks great”?",
    "answer": "Front-end",
    "wrong": [
     "Hybrid mobile",
     "Back-end",
     "Game"
    ],
-   "why": "Slide 23 answer key: Front-end. Visible, usable, fast UI.",
+   "why": "Answer key: Front-end. Visible, usable, fast UI.",
    "level": 2
   },
   {
    "id": "slt4-n037",
    "section": "B",
-   "q": "Activity 1: which development type best fits “Weather service other apps call for forecasts”?",
+   "q": "Which development type best fits “Weather service other apps call for forecasts”?",
    "answer": "API",
    "wrong": [
     "Enterprise",
     "Front-end",
     "Progressive web app"
    ],
-   "why": "Slide 23 answer key: API. The digital glue between systems.",
+   "why": "Answer key: API. The digital glue between systems.",
    "level": 2
   },
   {
    "id": "slt4-n038",
    "section": "B",
-   "q": "Activity 1: which development type best fits “Server logic and data behind a booking system”?",
+   "q": "Which development type best fits “Server logic and data behind a booking system”?",
    "answer": "Back-end",
    "wrong": [
     "Progressive web app",
     "Embedded",
     "Front-end"
    ],
-   "why": "Slide 23 answer key: Back-end. Server-side logic, database, security.",
+   "why": "Answer key: Back-end. Server-side logic, database, security.",
    "level": 2
   },
   {
    "id": "slt4-n039",
    "section": "B",
-   "q": "Activity 1: which development type best fits “One codebase running on both iOS and Android”?",
+   "q": "Which development type best fits “One codebase running on both iOS and Android”?",
    "answer": "Hybrid mobile",
    "wrong": [
     "Back-end",
     "Embedded",
     "Front-end"
    ],
-   "why": "Slide 23 answer key: Hybrid mobile. One app, lower cost, less OS-optimised.",
+   "why": "Answer key: Hybrid mobile. One app, lower cost, less OS-optimised.",
    "level": 2
   },
   {
    "id": "slt4-n040",
    "section": "B",
-   "q": "Activity 1: which development type best fits “A console game built with Unity”?",
+   "q": "Which development type best fits “A console game built with Unity”?",
    "answer": "Game",
    "wrong": [
     "Embedded",
     "API",
     "Front-end"
    ],
-   "why": "Slide 23 answer key: Game. Unity or Unreal, designers and programmers.",
+   "why": "Answer key: Game. Unity or Unreal, designers and programmers.",
    "level": 2
   },
   {
    "id": "slt4-n041",
    "section": "B",
-   "q": "Activity 1: which development type best fits “Smart thermostat firmware written in C”?",
+   "q": "Which development type best fits “Smart thermostat firmware written in C”?",
    "answer": "Embedded",
    "wrong": [
     "Front-end",
     "Hybrid mobile",
     "Enterprise"
    ],
-   "why": "Slide 23 answer key: Embedded. Computer inside a device, C or C++.",
+   "why": "Answer key: Embedded. Computer inside a device, C or C++.",
    "level": 2
   },
   {
    "id": "slt4-n042",
    "section": "B",
-   "q": "Activity 1: which development type best fits “Company-wide HR and payroll system”?",
+   "q": "Which development type best fits “Company-wide HR and payroll system”?",
    "answer": "Enterprise",
    "wrong": [
     "Front-end",
     "API",
     "Progressive web app"
    ],
-   "why": "Slide 23 answer key: Enterprise. Built for business needs such as HR, CRM.",
+   "why": "Answer key: Enterprise. Built for business needs such as HR, CRM.",
    "level": 2
   },
   {
    "id": "slt4-n043",
    "section": "B",
-   "q": "Activity 1: which development type best fits “Website that installs and works offline”?",
+   "q": "Which development type best fits “Website that installs and works offline”?",
    "answer": "Progressive web app",
    "wrong": [
     "Game",
     "Hybrid mobile",
     "Front-end"
    ],
-   "why": "Slide 23 answer key: Progressive web app. Service workers and caching.",
+   "why": "Answer key: Progressive web app. Service workers and caching.",
    "level": 2
   },
   {
    "id": "slt4-n044",
    "section": "C",
-   "q": "Activity 2A: which UML diagram answers “What can a customer do with the ATM?”?",
+   "q": "Which UML diagram answers “What can a customer do with the ATM?”?",
    "answer": "Use case",
    "wrong": [
     "Package",
     "Activity",
     "Deployment"
    ],
-   "why": "Slide 34 answer key: Use case diagram (Behavioural).",
+   "why": "Answer key: Use case diagram (Behavioural).",
    "level": 2
   },
   {
@@ -6393,20 +6198,20 @@
     "Deployment-only",
     "Neither"
    ],
-   "why": "Slide 32 hint: Structural = what exists. Behavioural = what happens.",
+   "why": "Hint: Structural = what exists. Behavioural = what happens.",
    "level": 3
   },
   {
    "id": "slt4-n046",
    "section": "C",
-   "q": "Activity 2A: which UML diagram answers “Steps from placing an order to delivery, with decisions”?",
+   "q": "Which UML diagram answers “Steps from placing an order to delivery, with decisions”?",
    "answer": "Activity",
    "wrong": [
     "Package",
     "Use case",
     "Class"
    ],
-   "why": "Slide 34 answer key: Activity diagram (Behavioural).",
+   "why": "Answer key: Activity diagram (Behavioural).",
    "level": 2
   },
   {
@@ -6419,20 +6224,20 @@
     "Deployment-only",
     "Neither"
    ],
-   "why": "Slide 32 hint: Structural = what exists. Behavioural = what happens.",
+   "why": "Hint: Structural = what exists. Behavioural = what happens.",
    "level": 3
   },
   {
    "id": "slt4-n048",
    "section": "C",
-   "q": "Activity 2A: which UML diagram answers “Messages between browser, server and database during login, in order”?",
+   "q": "Which UML diagram answers “Messages between browser, server and database during login, in order”?",
    "answer": "Sequence",
    "wrong": [
     "Package",
     "Deployment",
     "Use case"
    ],
-   "why": "Slide 34 answer key: Sequence diagram (Behavioural).",
+   "why": "Answer key: Sequence diagram (Behavioural).",
    "level": 2
   },
   {
@@ -6445,20 +6250,20 @@
     "Deployment-only",
     "Neither"
    ],
-   "why": "Slide 32 hint: Structural = what exists. Behavioural = what happens.",
+   "why": "Hint: Structural = what exists. Behavioural = what happens.",
    "level": 3
   },
   {
    "id": "slt4-n050",
    "section": "C",
-   "q": "Activity 2A: which UML diagram answers “The classes in the code and how they relate”?",
+   "q": "Which UML diagram answers “The classes in the code and how they relate”?",
    "answer": "Class",
    "wrong": [
     "Activity",
     "Use case",
     "Sequence"
    ],
-   "why": "Slide 34 answer key: Class diagram (Structural).",
+   "why": "Answer key: Class diagram (Structural).",
    "level": 2
   },
   {
@@ -6471,20 +6276,20 @@
     "Deployment-only",
     "Neither"
    ],
-   "why": "Slide 32 hint: Structural = what exists. Behavioural = what happens.",
+   "why": "Hint: Structural = what exists. Behavioural = what happens.",
    "level": 3
   },
   {
    "id": "slt4-n052",
    "section": "C",
-   "q": "Activity 2A: which UML diagram answers “Which servers and devices the app runs on”?",
+   "q": "Which UML diagram answers “Which servers and devices the app runs on”?",
    "answer": "Deployment",
    "wrong": [
     "Activity",
     "Sequence",
     "Package"
    ],
-   "why": "Slide 34 answer key: Deployment diagram (Structural).",
+   "why": "Answer key: Deployment diagram (Structural).",
    "level": 2
   },
   {
@@ -6497,20 +6302,20 @@
     "Deployment-only",
     "Neither"
    ],
-   "why": "Slide 32 hint: Structural = what exists. Behavioural = what happens.",
+   "why": "Hint: Structural = what exists. Behavioural = what happens.",
    "level": 3
   },
   {
    "id": "slt4-n054",
    "section": "C",
-   "q": "Activity 2A: which UML diagram answers “How modules depend on each other”?",
+   "q": "Which UML diagram answers “How modules depend on each other”?",
    "answer": "Package",
    "wrong": [
     "Activity",
     "Use case",
     "Sequence"
    ],
-   "why": "Slide 34 answer key: Package diagram (Structural).",
+   "why": "Answer key: Package diagram (Structural).",
    "level": 2
   },
   {
@@ -6523,33 +6328,20 @@
     "Deployment-only",
     "Neither"
    ],
-   "why": "Slide 32 hint: Structural = what exists. Behavioural = what happens.",
+   "why": "Hint: Structural = what exists. Behavioural = what happens.",
    "level": 3
-  },
-  {
-   "id": "slt4-n056",
-   "section": "A",
-   "q": "On slide 2, where do the project failure figures come from?",
-   "answer": "A report from a standard organisation",
-   "wrong": [
-    "A bank survey",
-    "A Git log",
-    "A test report"
-   ],
-   "why": "Slide 2: report from standard organisation.",
-   "level": 2
   },
   {
    "id": "slt4-n057",
    "section": "B",
-   "q": "What are PWAs, according to slide 18?",
+   "q": "What are PWAs?",
    "answer": "Websites that behave like native mobile or desktop apps",
    "wrong": [
     "Desktop-only programs",
     "Database engines",
     "Game consoles"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: Websites that behave like native mobile or desktop apps.",
    "level": 1
   },
   {
@@ -6562,124 +6354,85 @@
     "Swift and Kotlin",
     "COBOL"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: HTML, CSS and JavaScript.",
    "level": 2
   },
   {
    "id": "slt4-n059",
    "section": "B",
-   "q": "Which three abilities does slide 18 give PWAs?",
+   "q": "Which three abilities do PWAs have?",
    "answer": "They can be installed, work offline and send notifications",
    "wrong": [
     "They run only on consoles",
     "They need no browser",
     "They replace databases"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: They can be installed, work offline and send notifications.",
    "level": 2
   },
   {
    "id": "slt4-n060",
    "section": "B",
-   "q": "Which technologies does the updated slide 18 list for PWAs?",
+   "q": "Which technologies do PWAs use?",
    "answer": "Service workers, web apps and HTTPS",
    "wrong": [
     "Unity and Unreal",
     "Kubernetes and Docker",
     "Jira and TestRail"
    ],
-   "why": "Slide 18.",
+   "why": "Correct answer: Service workers, web apps and HTTPS.",
    "level": 2
   },
   {
    "id": "slt4-n061",
    "section": "B",
-   "q": "Activity 1 item 8, 'Website that installs and works offline', is a PWA mainly because of:",
+   "q": "A website that installs and works offline is a PWA mainly because of:",
    "answer": "Service workers and caching",
    "wrong": [
     "Unity or Unreal",
     "A C compiler",
     "Payroll features"
    ],
-   "why": "Slide 23.",
+   "why": "Correct answer: Service workers and caching.",
    "level": 3
   },
   {
    "id": "slt4-n062",
    "section": "B",
-   "q": "Activity 1 item 6, smart thermostat firmware in C, is embedded because it is:",
+   "q": "Smart thermostat firmware written in C is embedded development because it is:",
    "answer": "A computer inside a device, written in C or C++",
    "wrong": [
     "A web page",
     "An HR system",
     "A console game"
    ],
-   "why": "Slide 23.",
+   "why": "Correct answer: A computer inside a device, written in C or C++.",
    "level": 3
   },
   {
    "id": "slt4-n063",
    "section": "B",
-   "q": "Activity 1 item 4 is hybrid mobile. What trade-off does the answer key give?",
+   "q": "Hybrid mobile development gives which trade-off?",
    "answer": "One app and lower cost, but less OS-optimised",
    "wrong": [
     "Two apps and higher cost",
     "Only works offline",
     "Needs a console"
    ],
-   "why": "Slide 23.",
+   "why": "Correct answer: One app and lower cost, but less OS-optimised.",
    "level": 3
-  },
-  {
-   "id": "slt4-n064",
-   "section": "B",
-   "q": "Which two Activity 1 items does the trainer say commonly overlap?",
-   "answer": "Item 2 (weather API) and item 3 (booking back-end)",
-   "wrong": [
-    "Items 5 and 6",
-    "Items 1 and 8",
-    "Items 4 and 7"
-   ],
-   "why": "Slide 23 notes: back-end systems often expose APIs. Accept either with a good reason.",
-   "level": 3
-  },
-  {
-   "id": "slt4-n065",
-   "section": "B",
-   "q": "How long is Activity 1, 'Name the Dev Type'?",
-   "answer": "30 minutes on the slide (pairs work for 15)",
-   "wrong": [
-    "5 minutes",
-    "2 hours",
-    "1 minute"
-   ],
-   "why": "Slide 22 and notes.",
-   "level": 2
-  },
-  {
-   "id": "slt4-n066",
-   "section": "B",
-   "q": "In Activity 1, besides matching the type, each pair must:",
-   "answer": "Name one language or tool they would use",
-   "wrong": [
-    "Write a bug report",
-    "Draw a UML diagram",
-    "Build a pipeline"
-   ],
-   "why": "Slide 22.",
-   "level": 2
   },
   {
    "id": "slt4-n067",
    "section": "C",
-   "q": "A class diagram is described on slide 27 as an:",
+   "q": "A class diagram is an:",
    "answer": "Abstract model of classes and their relationships",
    "wrong": [
     "Instance at a moment",
     "Deployment map",
     "Timing chart"
    ],
-   "why": "Slide 27.",
+   "why": "Correct answer: Abstract model of classes and their relationships.",
    "level": 2
   },
   {
@@ -6692,7 +6445,7 @@
     "Servers and devices",
     "User goals"
    ],
-   "why": "Slide 28.",
+   "why": "Correct answer: Concrete instances of classes at a particular moment.",
    "level": 2
   },
   {
@@ -6705,20 +6458,20 @@
     "They are identical",
     "Object diagrams show servers"
    ],
-   "why": "Slides 27 and 28.",
+   "why": "Correct answer: Class = abstract model; object = concrete instances at a moment.",
    "level": 3
   },
   {
    "id": "slt4-n070",
    "section": "C",
-   "q": "Which uses of object diagrams are listed on slide 28?",
+   "q": "Which are uses of object diagrams?",
    "answer": "Visualisation, communication, testing, design and documentation",
    "wrong": [
     "Payroll and HR",
     "Load and stress",
     "Branching and merging"
    ],
-   "why": "Slide 28.",
+   "why": "Correct answer: Visualisation, communication, testing, design and documentation.",
    "level": 2
   },
   {
@@ -6731,7 +6484,7 @@
     "User's perspective",
     "Order of messages"
    ],
-   "why": "Slide 29.",
+   "why": "Correct answer: Static implementation view, showing the main components.",
    "level": 2
   },
   {
@@ -6744,7 +6497,7 @@
     "A test case",
     "A branch"
    ],
-   "why": "Slides 29 and 30.",
+   "why": "Correct answer: A set of operations or services a component provides to its clients.",
    "level": 2
   },
   {
@@ -6757,59 +6510,46 @@
     "A Git remote",
     "A sprint"
    ],
-   "why": "Slides 29 and 30.",
+   "why": "Correct answer: The point of interaction between a component and its environment.",
    "level": 2
   },
   {
    "id": "slt4-n074",
    "section": "C",
-   "q": "Slide 32's hint says structural diagrams show:",
+   "q": "Structural UML diagrams show:",
    "answer": "What exists",
    "wrong": [
     "What happens",
     "What failed",
     "What it costs"
    ],
-   "why": "Slide 32.",
+   "why": "Correct answer: What exists.",
    "level": 2
   },
   {
    "id": "slt4-n075",
    "section": "C",
-   "q": "Slide 32's hint says behavioural diagrams show:",
+   "q": "Behavioural UML diagrams show:",
    "answer": "What happens",
    "wrong": [
     "What exists",
     "Who paid",
     "Which server"
    ],
-   "why": "Slide 32.",
+   "why": "Correct answer: What happens.",
    "level": 2
-  },
-  {
-   "id": "slt4-n076",
-   "section": "C",
-   "q": "Activity 2A: for 'How modules depend on each other', which other diagram does the trainer also accept?",
-   "answer": "Component diagram",
-   "wrong": [
-    "Use case diagram",
-    "Timing diagram",
-    "Object diagram"
-   ],
-   "why": "Slide 34 notes: for item 6, component diagram is also acceptable.",
-   "level": 3
   },
   {
    "id": "slt4-n077",
    "section": "C",
-   "q": "In Activity 2B (online library), who are the actors?",
+   "q": "In an online library system, who are the actors?",
    "answer": "Member and Librarian",
    "wrong": [
     "Book and Fine",
     "Server and Database",
     "Admin and Tester"
    ],
-   "why": "Slide 34 model answer.",
+   "why": "Correct answer: Member and Librarian.",
    "level": 2
   },
   {
@@ -6822,7 +6562,7 @@
     "It is an actor",
     "It is a class"
    ],
-   "why": "Slide 34.",
+   "why": "Correct answer: It extends Return book.",
    "level": 2
   },
   {
@@ -6835,72 +6575,59 @@
     "Deploy, Test, Merge",
     "Create class, Delete object"
    ],
-   "why": "Slide 34.",
+   "why": "Correct answer: Search book, Borrow book, Return book, Add book.",
    "level": 2
   },
   {
    "id": "slt4-n080",
    "section": "C",
-   "q": "In the 'Borrow a book' activity diagram, what happens when the book is not available?",
+   "q": "In a 'Borrow a book' activity diagram, what happens when the book is not available?",
    "answer": "Offer a reservation",
    "wrong": [
     "Charge a fine",
     "Delete the member",
     "Add a new book"
    ],
-   "why": "Slide 34: Available? No: offer reservation.",
+   "why": "Available? No: offer reservation.",
    "level": 3
   },
   {
    "id": "slt4-n081",
    "section": "C",
-   "q": "In the 'Borrow a book' activity, what happens when the book is available?",
+   "q": "In a 'Borrow a book' activity diagram, what happens when the book is available?",
    "answer": "Check the limit, then issue the book",
    "wrong": [
     "Offer reservation",
     "Charge a fine",
     "Add the book"
    ],
-   "why": "Slide 34.",
+   "why": "Correct answer: Check the limit, then issue the book.",
    "level": 3
   },
   {
    "id": "slt4-n082",
    "section": "C",
-   "q": "The Activity 2B checklist says actors should sit:",
+   "q": "In a use case diagram, actors should sit:",
    "answer": "Outside the system boundary",
    "wrong": [
     "Inside the boundary",
     "On the class diagram",
     "In the database"
    ],
-   "why": "Slide 33.",
+   "why": "Correct answer: Outside the system boundary.",
    "level": 2
   },
   {
    "id": "slt4-n083",
    "section": "C",
-   "q": "The Activity 2B checklist says use cases should be:",
+   "q": "In a use case diagram, use cases should be:",
    "answer": "Short verbs, each linked to an actor",
    "wrong": [
     "Long paragraphs",
     "Database tables",
     "Test IDs"
    ],
-   "why": "Slide 33.",
-   "level": 2
-  },
-  {
-   "id": "slt4-n084",
-   "section": "C",
-   "q": "Which tools does Activity 2B suggest for drawing?",
-   "answer": "draw.io, PlantUML or StarUML",
-   "wrong": [
-    "Jira or TestRail",
-    "JMeter or k6",
-    "Git or SVN"
-   ],
-   "why": "Slide 33.",
+   "why": "Correct answer: Short verbs, each linked to an actor.",
    "level": 2
   },
   {
@@ -6913,72 +6640,59 @@
     "The member is deleted",
     "The book is sold"
    ],
-   "why": "Slide 33.",
+   "why": "Correct answer: They are charged a fine.",
    "level": 2
-  },
-  {
-   "id": "slt4-n086",
-   "section": "C",
-   "q": "Activity 2B asks for an activity diagram for 'Borrow a book' with at least one:",
-   "answer": "Decision",
-   "wrong": [
-    "Actor",
-    "Port",
-    "Package"
-   ],
-   "why": "Slide 33.",
-   "level": 3
   },
   {
    "id": "slt4-n087",
    "section": "A",
-   "q": "A team writes code first and asks testers to join after deployment. What does the trainer say they lose?",
+   "q": "A team writes code first and asks testers to join after deployment. What do they lose?",
    "answer": "Testable requirements that prevent defects",
    "wrong": [
     "Faster deployments",
     "Lower licence costs",
     "A smaller backlog"
    ],
-   "why": "Trainer note repeated on slides 3 to 21.",
+   "why": "Correct answer: Testable requirements that prevent defects.",
    "level": 3
   },
   {
    "id": "slt4-n088",
    "section": "A",
-   "q": "Which statement matches slide 6 best?",
+   "q": "Which statement about software projects is correct?",
    "answer": "Understanding the problem comes before proposing a software solution",
    "wrong": [
     "Coding comes before understanding the problem",
     "Testing is optional",
     "Maintenance ends after deployment"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Understanding the problem comes before proposing a software solution.",
    "level": 3
   },
   {
    "id": "slt4-n089",
    "section": "A",
-   "q": "A project is on time and on budget but does not do what users need. Which slide 8 requirement failed?",
+   "q": "A project is on time and on budget but does not do what users need. Which requirement of a good project failed?",
    "answer": "Meeting the requirements of stakeholders and users",
    "wrong": [
     "Scope only",
     "Budget only",
     "Schedule only"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Meeting the requirements of stakeholders and users.",
    "level": 3
   },
   {
    "id": "slt4-n090",
    "section": "B",
-   "q": "A start-up wants one mobile app for iOS and Android quickly and cheaply. Which approach do the slides point to?",
+   "q": "A start-up wants one mobile app for iOS and Android quickly and cheaply. Which approach fits?",
    "answer": "Hybrid / cross-platform",
    "wrong": [
     "Native for each OS",
     "Embedded",
     "Desktop"
    ],
-   "why": "Slide 13: single app, cost and time effective.",
+   "why": "Single app, cost and time effective.",
    "level": 3
   },
   {
@@ -6991,7 +6705,7 @@
     "PWA",
     "Embedded"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: Native, optimised for the OS.",
    "level": 3
   },
   {
@@ -7004,7 +6718,7 @@
     "WebSockets",
     "gRPC"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: GraphQL.",
    "level": 3
   },
   {
@@ -7017,7 +6731,7 @@
     "REST",
     "GraphQL"
    ],
-   "why": "Slide 11: bidirectional messages.",
+   "why": "Correct answer: WebSockets.",
    "level": 3
   },
   {
@@ -7030,7 +6744,7 @@
     "WebSockets",
     "REST"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: SOAP.",
    "level": 3
   },
   {
@@ -7043,7 +6757,7 @@
     "Document",
     "Relational"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Graph.",
    "level": 3
   },
   {
@@ -7056,20 +6770,20 @@
     "Object-oriented",
     "Document"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Time-series.",
    "level": 3
   },
   {
    "id": "slt4-n097",
    "section": "B",
-   "q": "A CMS stores unstructured pages. Which database type do the slides link to CMS?",
+   "q": "A CMS stores unstructured pages. Which database type is linked to CMS?",
    "answer": "Document",
    "wrong": [
     "Graph",
     "Time-series",
     "Relational"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Document.",
    "level": 3
   },
   {
@@ -7082,7 +6796,7 @@
     "Time-series",
     "Document"
    ],
-   "why": "Slide 21: tables linked by relationships on common fields.",
+   "why": "Tables linked by relationships on common fields.",
    "level": 3
   },
   {
@@ -7095,7 +6809,7 @@
     "Feature branching",
     "Release branching"
    ],
-   "why": "Slide 38.",
+   "why": "Correct answer: Trunk-based development.",
    "level": 3
   },
   {
@@ -7108,7 +6822,7 @@
     "Feature branching only",
     "No version control"
    ],
-   "why": "Slide 42.",
+   "why": "Correct answer: Gitflow.",
    "level": 3
   },
   {
@@ -7121,7 +6835,7 @@
     "Gitflow hotfix",
     "None"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Feature branching.",
    "level": 3
   },
   {
@@ -7134,7 +6848,7 @@
     "Minor",
     "Prerelease"
    ],
-   "why": "Slide 45: patch version for bug fixes.",
+   "why": "Patch version for bug fixes.",
    "level": 3
   },
   {
@@ -7147,7 +6861,7 @@
     "Patch",
     "Prerelease"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Minor.",
    "level": 3
   },
   {
@@ -7160,7 +6874,7 @@
     "Patch",
     "Prerelease"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Major.",
    "level": 3
   },
   {
@@ -7173,20 +6887,20 @@
     "Development",
     "QA only"
    ],
-   "why": "Slide 44: UAT sign-off before production.",
+   "why": "UAT sign-off before production.",
    "level": 3
   },
   {
    "id": "slt4-n106",
    "section": "D",
-   "q": "Testers find that a requirement says 'fast login' with no number. Per the trainer, why fix it now?",
+   "q": "Testers find that a requirement says 'fast login' with no number. Why fix it now?",
    "answer": "Ambiguity found at requirements is the cheapest defect to fix",
    "wrong": [
     "It is too late to fix",
     "Only users can fix it",
     "It does not matter"
    ],
-   "why": "Slides 36 to 43 notes.",
+   "why": "Correct answer: Ambiguity found at requirements is the cheapest defect to fix.",
    "level": 3
   },
   {
@@ -7199,7 +6913,7 @@
     "Test closure",
     "Environment setup"
    ],
-   "why": "Slide 46.",
+   "why": "Correct answer: Regression testing.",
    "level": 3
   },
   {
@@ -7212,7 +6926,7 @@
     "Test closure",
     "Retesting"
    ],
-   "why": "Slide 46.",
+   "why": "Correct answer: Test planning.",
    "level": 3
   },
   {
@@ -7225,7 +6939,7 @@
     "Test execution",
     "Test planning"
    ],
-   "why": "Slide 46.",
+   "why": "Correct answer: Test closure.",
    "level": 3
   },
   {
@@ -7238,7 +6952,7 @@
     "V-Model",
     "No model"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Agile / Scrum.",
    "level": 3
   },
   {
@@ -7251,7 +6965,7 @@
     "V-Model",
     "None"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: DevOps.",
    "level": 3
   },
   {
@@ -7264,7 +6978,7 @@
     "DevOps",
     "V-Model"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Waterfall.",
    "level": 3
   },
   {
@@ -7277,7 +6991,7 @@
     "System / E2E",
     "Acceptance / UAT"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Integration.",
    "level": 3
   },
   {
@@ -7290,7 +7004,7 @@
     "Integration",
     "Acceptance"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: System / E2E.",
    "level": 3
   },
   {
@@ -7303,7 +7017,7 @@
     "System",
     "Acceptance"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Unit.",
    "level": 3
   },
   {
@@ -7316,7 +7030,7 @@
     "Run on every commit",
     "Test one behaviour"
    ],
-   "why": "Slide 51.",
+   "why": "Correct answer: Mock external services.",
    "level": 3
   },
   {
@@ -7329,7 +7043,7 @@
     "Fast and independent",
     "Run on every commit"
    ],
-   "why": "Slide 51.",
+   "why": "Correct answer: Test one behaviour each.",
    "level": 3
   },
   {
@@ -7342,7 +7056,7 @@
     "Unit",
     "Retest"
    ],
-   "why": "Slide 52.",
+   "why": "Correct answer: Non-functional: compatibility and localization.",
    "level": 3
   },
   {
@@ -7355,7 +7069,7 @@
     "Smoke",
     "Sanity"
    ],
-   "why": "Slide 52.",
+   "why": "Correct answer: Non-functional: reliability and recovery.",
    "level": 3
   },
   {
@@ -7368,7 +7082,7 @@
     "Unit",
     "Integration"
    ],
-   "why": "Slide 52.",
+   "why": "Correct answer: Non-functional: usability and accessibility.",
    "level": 3
   },
   {
@@ -7381,7 +7095,7 @@
     "The tester alone",
     "The CI tool"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Product Owner.",
    "level": 3
   },
   {
@@ -7394,7 +7108,7 @@
     "Yes, if the PO likes it",
     "Only in Waterfall"
    ],
-   "why": "Slide 48 notes.",
+   "why": "Correct answer: No: the Definition of Done includes tested.",
    "level": 3
   },
   {
@@ -7407,7 +7121,7 @@
     "500",
     "-0.01"
    ],
-   "why": "Slide 73 answer key.",
+   "why": "Correct answer: 100.01.",
    "level": 3
   },
   {
@@ -7420,7 +7134,7 @@
     "Ten values",
     "None"
    ],
-   "why": "Slide 54: test one value per class.",
+   "why": "Test one value per class.",
    "level": 3
   },
   {
@@ -7433,7 +7147,7 @@
     "Boundary value analysis",
     "Smoke tests"
    ],
-   "why": "Slide 54: combinations of conditions.",
+   "why": "Combinations of conditions.",
    "level": 3
   },
   {
@@ -7446,7 +7160,7 @@
     "Equivalence partitioning",
     "Load testing"
    ],
-   "why": "Slide 54: valid and invalid moves.",
+   "why": "Valid and invalid moves.",
    "level": 3
   },
   {
@@ -7459,7 +7173,7 @@
     "Traceable",
     "Priority"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Independent.",
    "level": 3
   },
   {
@@ -7472,20 +7186,20 @@
     "Independent",
     "Atomic"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Clear expected result.",
    "level": 3
   },
   {
    "id": "slt4-n129",
    "section": "E",
-   "q": "A brand-new feature changes daily. Manual or automated testing, per slide 56?",
+   "q": "A brand-new feature changes daily. Manual or automated testing?",
    "answer": "Manual",
    "wrong": [
     "Automated",
     "Neither",
     "Only performance"
    ],
-   "why": "Slide 56: new or rapidly changing features.",
+   "why": "New or rapidly changing features.",
    "level": 3
   },
   {
@@ -7498,7 +7212,7 @@
     "Neither",
     "Exploratory only"
    ],
-   "why": "Slide 56: regression suites, cross-browser runs.",
+   "why": "Regression suites, cross-browser runs.",
    "level": 3
   },
   {
@@ -7511,7 +7225,7 @@
     "JUnit",
     "Selenium"
    ],
-   "why": "Slide 57: performance, JMeter, k6, Gatling.",
+   "why": "Performance, JMeter, k6, Gatling.",
    "level": 3
   },
   {
@@ -7524,7 +7238,7 @@
     "TestRail",
     "NUnit"
    ],
-   "why": "Slide 57.",
+   "why": "Correct answer: Postman.",
    "level": 3
   },
   {
@@ -7537,7 +7251,7 @@
     "Test execution",
     "Test closure"
    ],
-   "why": "Slide 58.",
+   "why": "Correct answer: Requirement analysis.",
    "level": 3
   },
   {
@@ -7550,7 +7264,7 @@
     "Pass and fail colours",
     "Major and minor"
    ],
-   "why": "Slide 58 notes.",
+   "why": "Correct answer: Entry and exit criteria.",
    "level": 3
   },
   {
@@ -7563,20 +7277,20 @@
     "New",
     "Trivial"
    ],
-   "why": "Slide 59.",
+   "why": "Correct answer: Reopened.",
    "level": 3
   },
   {
    "id": "slt4-n136",
    "section": "E",
-   "q": "A defect has a workaround. Which severity does slide 59 give that description?",
+   "q": "A defect has a workaround. Which severity fits?",
    "answer": "Minor",
    "wrong": [
     "Critical",
     "Trivial",
     "Major"
    ],
-   "why": "Slide 59: minor = workaround exists.",
+   "why": "Minor = workaround exists.",
    "level": 3
   },
   {
@@ -7589,7 +7303,7 @@
     "Minor severity, medium priority",
     "Major severity, low priority"
    ],
-   "why": "Slide 59.",
+   "why": "Correct answer: Critical severity, high priority.",
    "level": 3
   },
   {
@@ -7602,7 +7316,7 @@
     "Reproducible",
     "Backed by evidence"
    ],
-   "why": "Slide 60.",
+   "why": "Correct answer: Objective and neutral.",
    "level": 3
   },
   {
@@ -7615,7 +7329,7 @@
     "Backed by evidence",
     "Reproducible"
    ],
-   "why": "Slide 60.",
+   "why": "Correct answer: One bug per report.",
    "level": 3
   },
   {
@@ -7628,20 +7342,20 @@
     "Smoke",
     "Sanity"
    ],
-   "why": "Slide 61 lists load, stress, spike, soak.",
+   "why": "Lists load, stress, spike, soak.",
    "level": 3
   },
   {
    "id": "slt4-n141",
    "section": "F",
-   "q": "Which pipeline stage comes right after unit tests on slide 62?",
+   "q": "Which pipeline stage comes right after unit tests?",
    "answer": "Security scan",
    "wrong": [
     "Deploy to staging",
     "Monitor",
     "Commit"
    ],
-   "why": "Slide 62.",
+   "why": "Correct answer: Security scan.",
    "level": 3
   },
   {
@@ -7654,7 +7368,7 @@
     "Security scan",
     "Commit"
    ],
-   "why": "Slide 62.",
+   "why": "Correct answer: Deploy to staging.",
    "level": 3
   },
   {
@@ -7667,7 +7381,7 @@
     "Test coverage",
     "Pass rate"
    ],
-   "why": "Slide 63.",
+   "why": "Correct answer: Defect escape rate.",
    "level": 3
   },
   {
@@ -7680,7 +7394,7 @@
     "Coverage",
     "Flakiness"
    ],
-   "why": "Slide 63.",
+   "why": "Correct answer: Defect density.",
    "level": 3
   },
   {
@@ -7693,20 +7407,20 @@
     "A test oracle",
     "An exit criterion"
    ],
-   "why": "Slide 75.",
+   "why": "Correct answer: A flaky test.",
    "level": 3
   },
   {
    "id": "slt4-n146",
    "section": "F",
-   "q": "A manager ranks testers by bugs found. What does the trainer say?",
+   "q": "A manager ranks testers by bugs found. What is the right response?",
    "answer": "Avoid using metrics to compare individuals",
    "wrong": [
     "Good practice",
     "Required by Scrum",
     "Required by DevOps"
    ],
-   "why": "Slide 63 notes.",
+   "why": "Correct answer: Avoid using metrics to compare individuals.",
    "level": 3
   },
   {
@@ -7719,7 +7433,7 @@
     "Hide it",
     "Delete the tests"
    ],
-   "why": "Slide 64.",
+   "why": "Correct answer: Learn from escapes: run a blameless retro.",
    "level": 3
   },
   {
@@ -7732,98 +7446,98 @@
     "Clear bug reports",
     "Review and refactor"
    ],
-   "why": "Slide 64.",
+   "why": "Correct answer: Risk-based testing.",
    "level": 3
   },
   {
    "id": "slt4-n149",
    "section": "F",
-   "q": "In Lab 5, the pipeline runs pytest with --cov-fail-under=80. What number sets the coverage bar?",
+   "q": "A CI pipeline runs pytest with --cov-fail-under=80. What number sets the coverage bar?",
    "answer": "80",
    "wrong": [
     "12",
     "3.12",
     "100"
    ],
-   "why": "Slide 71.",
+   "why": "Correct answer: 80.",
    "level": 3
   },
   {
    "id": "slt4-n150",
    "section": "F",
-   "q": "In Lab 3, which command checks coverage?",
+   "q": "Which pytest command checks coverage?",
    "answer": "pytest --cov",
    "wrong": [
     "pytest -v",
     "git status",
     "pip freeze"
    ],
-   "why": "Slide 69.",
+   "why": "Correct answer: pytest --cov.",
    "level": 3
   },
   {
    "id": "slt4-n151",
    "section": "F",
-   "q": "Lab 1 TC6: correct password while the account is locked. Expected?",
+   "q": "An account is locked after 3 failed logins. The user enters the correct password while it is locked. Expected?",
    "answer": "Rejected with lock message",
    "wrong": [
     "Login succeeds",
     "Account deleted",
     "Failed count resets"
    ],
-   "why": "Slide 72.",
+   "why": "Correct answer: Rejected with lock message.",
    "level": 3
   },
   {
    "id": "slt4-n152",
    "section": "F",
-   "q": "Lab 1 TC2: valid email, wrong password. Expected?",
+   "q": "Login test: valid email, wrong password. Expected?",
    "answer": "Error; failed count = 1",
    "wrong": [
     "Account locks",
     "Login succeeds",
     "Validation message"
    ],
-   "why": "Slide 72.",
+   "why": "Correct answer: Error; failed count = 1.",
    "level": 3
   },
   {
    "id": "slt4-n153",
    "section": "F",
-   "q": "Lab 1 TC4: empty email or password. Expected?",
+   "q": "Login test: empty email or password. Expected?",
    "answer": "Validation message",
    "wrong": [
     "Account locks",
     "Login succeeds",
     "Generic error, no hint"
    ],
-   "why": "Slide 72.",
+   "why": "Correct answer: Validation message.",
    "level": 3
   },
   {
    "id": "slt4-n154",
    "section": "F",
-   "q": "Lab 2 answer key: which boundary values test the 10% partition?",
+   "q": "A discount rule: 5% from 100 to 499.99, 10% from 500. Which boundary values test the 10% partition?",
    "answer": "500 and 500.01",
    "wrong": [
     "499.99 and 500",
     "100 and 100.01",
     "0 and 0.01"
    ],
-   "why": "Slide 73.",
+   "why": "Correct answer: 500 and 500.01.",
    "level": 3
   },
   {
    "id": "slt4-n155",
    "section": "F",
-   "q": "Lab 2 answer key: what is the expected result for 100.01?",
+   "q": "A discount rule: 5% from 100 to 499.99, 10% from 500. What is the expected result for 100.01?",
    "answer": "Total × 0.95",
    "wrong": [
     "Unchanged",
     "Total × 0.90",
     "ValueError"
    ],
-   "why": "Slide 73.",
+   "why": "Correct answer: Total × 0.95.",
    "level": 3
   },
   {
@@ -7836,7 +7550,7 @@
     "Regression",
     "Coverage"
    ],
-   "why": "Slide 75.",
+   "why": "Correct answer: Verification.",
    "level": 3
   },
   {
@@ -7849,7 +7563,7 @@
     "Unit testing",
     "Coverage"
    ],
-   "why": "Slide 75: validation = built the right thing?",
+   "why": "Validation = built the right thing?",
    "level": 3
   },
   {
@@ -7862,20 +7576,20 @@
     "Enterprise app development",
     "Back-end development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Front-end development.",
    "level": 1
   },
   {
    "id": "slt4-g259",
    "section": "B",
-   "q": "What does the slide say about **Front-end development**?",
+   "q": "Which statement about **Front-end development** is correct?",
    "answer": "Visible, accessible and usable: making things that are easy to use and good to look at",
    "wrong": [
     "Building for iOS or Android, using device capabilities, optimised for the OS",
     "Websites that behave like native mobile or desktop apps: installable, work offline and send notifications",
     "Building on rented computing power, storage and other capabilities over the internet"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Visible, accessible and usable: making things that are easy to use and good to look at.",
    "level": 1
   },
   {
@@ -7888,20 +7602,20 @@
     "Front-end development",
     "Cloud computing development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: API development.",
    "level": 1
   },
   {
    "id": "slt4-g261",
    "section": "B",
-   "q": "What does the slide say about **API development**?",
+   "q": "Which statement about **API development** is correct?",
    "answer": "Building the digital glue that connects the modern web",
    "wrong": [
     "Server-side logic that operates behind the scenes of web applications, APIs and other software systems",
     "Visible, accessible and usable: making things that are easy to use and good to look at",
     "Designing, creating and maintaining databases that store and manage a lot of data"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Building the digital glue that connects the modern web.",
    "level": 1
   },
   {
@@ -7914,20 +7628,20 @@
     "Enterprise app development",
     "Game development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Back-end development.",
    "level": 1
   },
   {
    "id": "slt4-g263",
    "section": "B",
-   "q": "What does the slide say about **Back-end development**?",
+   "q": "Which statement about **Back-end development** is correct?",
    "answer": "Server-side logic that operates behind the scenes of web applications, APIs and other software systems",
    "wrong": [
     "Websites that behave like native mobile or desktop apps: installable, work offline and send notifications",
     "Designing, creating and maintaining databases that store and manage a lot of data",
     "Designing components and integrating them into a device to perform a specific function"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Server-side logic that operates behind the scenes of web applications, APIs and other software systems.",
    "level": 1
   },
   {
@@ -7940,20 +7654,20 @@
     "API development",
     "Database development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Mobile application development.",
    "level": 1
   },
   {
    "id": "slt4-g265",
    "section": "B",
-   "q": "What does the slide say about **Mobile application development**?",
+   "q": "Which statement about **Mobile application development** is correct?",
    "answer": "Building for iOS or Android, using device capabilities, optimised for the OS",
    "wrong": [
     "Designing, creating, programming and testing video games for computers, mobile devices or consoles",
     "Server-side logic that operates behind the scenes of web applications, APIs and other software systems",
     "Building the digital glue that connects the modern web"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Building for iOS or Android, using device capabilities, optimised for the OS.",
    "level": 1
   },
   {
@@ -7966,20 +7680,20 @@
     "API development",
     "Database development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Cloud computing development.",
    "level": 1
   },
   {
    "id": "slt4-g267",
    "section": "B",
-   "q": "What does the slide say about **Cloud computing development**?",
+   "q": "Which statement about **Cloud computing development** is correct?",
    "answer": "Building on rented computing power, storage and other capabilities over the internet",
    "wrong": [
     "Designing, creating, programming and testing video games for computers, mobile devices or consoles",
     "Designing components and integrating them into a device to perform a specific function",
     "Building the digital glue that connects the modern web"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Building on rented computing power, storage and other capabilities over the internet.",
    "level": 1
   },
   {
@@ -7992,20 +7706,20 @@
     "Front-end development",
     "Embedded system development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Game development.",
    "level": 1
   },
   {
    "id": "slt4-g269",
    "section": "B",
-   "q": "What does the slide say about **Game development**?",
+   "q": "Which statement about **Game development** is correct?",
    "answer": "Designing, creating, programming and testing video games for computers, mobile devices or consoles",
    "wrong": [
     "Websites that behave like native mobile or desktop apps: installable, work offline and send notifications",
     "Building the digital glue that connects the modern web",
     "Creating and sharing software openly so others can modify and distribute the source code"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Designing, creating, programming and testing video games for computers, mobile devices or consoles.",
    "level": 1
   },
   {
@@ -8018,20 +7732,20 @@
     "Mobile application development",
     "Enterprise app development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Embedded system development.",
    "level": 1
   },
   {
    "id": "slt4-g271",
    "section": "B",
-   "q": "What does the slide say about **Embedded system development**?",
+   "q": "Which statement about **Embedded system development** is correct?",
    "answer": "Designing components and integrating them into a device to perform a specific function",
    "wrong": [
     "Server-side logic that operates behind the scenes of web applications, APIs and other software systems",
     "Building on rented computing power, storage and other capabilities over the internet",
     "Building for iOS or Android, using device capabilities, optimised for the OS"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Designing components and integrating them into a device to perform a specific function.",
    "level": 1
   },
   {
@@ -8044,20 +7758,20 @@
     "Database development",
     "Embedded system development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Progressive web development.",
    "level": 1
   },
   {
    "id": "slt4-g273",
    "section": "B",
-   "q": "What does the slide say about **Progressive web development**?",
+   "q": "Which statement about **Progressive web development** is correct?",
    "answer": "Websites that behave like native mobile or desktop apps: installable, work offline and send notifications",
    "wrong": [
     "Visible, accessible and usable: making things that are easy to use and good to look at",
     "Designing, creating, programming and testing video games for computers, mobile devices or consoles",
     "Creating applications designed for the specific needs of businesses, such as CRM and HR tools"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Websites that behave like native mobile or desktop apps: installable, work offline and send notifications.",
    "level": 1
   },
   {
@@ -8070,20 +7784,20 @@
     "Database development",
     "Back-end development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Open source software development.",
    "level": 1
   },
   {
    "id": "slt4-g275",
    "section": "B",
-   "q": "What does the slide say about **Open source software development**?",
+   "q": "Which statement about **Open source software development** is correct?",
    "answer": "Creating and sharing software openly so others can modify and distribute the source code",
    "wrong": [
     "Building for iOS or Android, using device capabilities, optimised for the OS",
     "Websites that behave like native mobile or desktop apps: installable, work offline and send notifications",
     "Creating applications designed for the specific needs of businesses, such as CRM and HR tools"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Creating and sharing software openly so others can modify and distribute the source code.",
    "level": 1
   },
   {
@@ -8096,20 +7810,20 @@
     "Front-end development",
     "Cloud computing development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Enterprise app development.",
    "level": 1
   },
   {
    "id": "slt4-g277",
    "section": "B",
-   "q": "What does the slide say about **Enterprise app development**?",
+   "q": "Which statement about **Enterprise app development** is correct?",
    "answer": "Creating applications designed for the specific needs of businesses, such as CRM and HR tools",
    "wrong": [
     "Server-side logic that operates behind the scenes of web applications, APIs and other software systems",
     "Visible, accessible and usable: making things that are easy to use and good to look at",
     "Building for iOS or Android, using device capabilities, optimised for the OS"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Creating applications designed for the specific needs of businesses, such as CRM and HR tools.",
    "level": 1
   },
   {
@@ -8122,20 +7836,20 @@
     "Open source software development",
     "Cloud computing development"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Database development.",
    "level": 1
   },
   {
    "id": "slt4-g279",
    "section": "B",
-   "q": "What does the slide say about **Database development**?",
+   "q": "Which statement about **Database development** is correct?",
    "answer": "Designing, creating and maintaining databases that store and manage a lot of data",
    "wrong": [
     "Designing, creating, programming and testing video games for computers, mobile devices or consoles",
     "Building for iOS or Android, using device capabilities, optimised for the OS",
     "Designing components and integrating them into a device to perform a specific function"
    ],
-   "why": "Slides 10 to 21.",
+   "why": "Correct answer: Designing, creating and maintaining databases that store and manage a lot of data.",
    "level": 1
   },
   {
@@ -8148,20 +7862,20 @@
     "GraphQL",
     "gRPC"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: REST.",
    "level": 1
   },
   {
    "id": "slt4-g281",
    "section": "B",
-   "q": "What does slide 11 say about **REST**?",
+   "q": "Which statement about **REST** is correct?",
    "answer": "Works over HTTPS using request methods",
    "wrong": [
     "Simple Object Access Protocol: uses XML, known for reliability and security",
     "Protocol for bidirectional messages between client and server",
     "Open-source remote procedure call framework"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Works over HTTPS using request methods.",
    "level": 1
   },
   {
@@ -8174,20 +7888,20 @@
     "REST",
     "GraphQL"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: SOAP.",
    "level": 1
   },
   {
    "id": "slt4-g283",
    "section": "B",
-   "q": "What does slide 11 say about **SOAP**?",
+   "q": "Which statement about **SOAP** is correct?",
    "answer": "Simple Object Access Protocol: uses XML, known for reliability and security",
    "wrong": [
     "Works over HTTPS using request methods",
     "Protocol for bidirectional messages between client and server",
     "Open-source remote procedure call framework"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Simple Object Access Protocol: uses XML, known for reliability and security.",
    "level": 1
   },
   {
@@ -8200,20 +7914,20 @@
     "gRPC",
     "SOAP"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: GraphQL.",
    "level": 1
   },
   {
    "id": "slt4-g285",
    "section": "B",
-   "q": "What does slide 11 say about **GraphQL**?",
+   "q": "Which statement about **GraphQL** is correct?",
    "answer": "Developed by Facebook so clients request exactly the data they need; known for efficiency and flexibility",
    "wrong": [
     "Works over HTTPS using request methods",
     "Simple Object Access Protocol: uses XML, known for reliability and security",
     "Protocol for bidirectional messages between client and server"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Developed by Facebook so clients request exactly the data they need; known for efficiency and flexibility.",
    "level": 1
   },
   {
@@ -8226,20 +7940,20 @@
     "SOAP",
     "GraphQL"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: gRPC.",
    "level": 1
   },
   {
    "id": "slt4-g287",
    "section": "B",
-   "q": "What does slide 11 say about **gRPC**?",
+   "q": "Which statement about **gRPC** is correct?",
    "answer": "Open-source remote procedure call framework",
    "wrong": [
     "Simple Object Access Protocol: uses XML, known for reliability and security",
     "Developed by Facebook so clients request exactly the data they need; known for efficiency and flexibility",
     "Works over HTTPS using request methods"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Open-source remote procedure call framework.",
    "level": 1
   },
   {
@@ -8252,20 +7966,20 @@
     "SOAP",
     "GraphQL"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: WebSockets.",
    "level": 1
   },
   {
    "id": "slt4-g289",
    "section": "B",
-   "q": "What does slide 11 say about **WebSockets**?",
+   "q": "Which statement about **WebSockets** is correct?",
    "answer": "Protocol for bidirectional messages between client and server",
    "wrong": [
     "Developed by Facebook so clients request exactly the data they need; known for efficiency and flexibility",
     "Works over HTTPS using request methods",
     "Simple Object Access Protocol: uses XML, known for reliability and security"
    ],
-   "why": "Slide 11.",
+   "why": "Correct answer: Protocol for bidirectional messages between client and server.",
    "level": 1
   },
   {
@@ -8278,20 +7992,20 @@
     "Time-series databases",
     "NoSQL databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Relational databases.",
    "level": 1
   },
   {
    "id": "slt4-g291",
    "section": "B",
-   "q": "What does slide 21 say about **Relational databases**?",
+   "q": "Which statement about **Relational databases** is correct?",
    "answer": "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL)",
    "wrong": [
     "For data with complex relationships, such as social networks or recommendation engines (Neo4j)",
     "For data that changes all the time, such as stock prices or sensor readings (InfluxDB)",
     "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB)"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL).",
    "level": 1
   },
   {
@@ -8304,20 +8018,20 @@
     "Document databases",
     "Object-oriented databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: NoSQL databases.",
    "level": 1
   },
   {
    "id": "slt4-g293",
    "section": "B",
-   "q": "What does slide 21 say about **NoSQL databases**?",
+   "q": "Which statement about **NoSQL databases** is correct?",
    "answer": "Non-relational, for unstructured and semi-structured data, big data and real-time web apps (MongoDB, Cassandra, Redis)",
    "wrong": [
     "Manage unstructured data, mainly used with a CMS",
     "For data that changes all the time, such as stock prices or sensor readings (InfluxDB)",
     "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL)"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Non-relational, for unstructured and semi-structured data, big data and real-time web apps (MongoDB, Cassandra, Redis).",
    "level": 1
   },
   {
@@ -8330,20 +8044,20 @@
     "Document databases",
     "Relational databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Object-oriented databases.",
    "level": 1
   },
   {
    "id": "slt4-g295",
    "section": "B",
-   "q": "What does slide 21 say about **Object-oriented databases**?",
+   "q": "Which statement about **Object-oriented databases** is correct?",
    "answer": "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB)",
    "wrong": [
     "Non-relational, for unstructured and semi-structured data, big data and real-time web apps (MongoDB, Cassandra, Redis)",
     "Manage unstructured data, mainly used with a CMS",
     "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL)"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Store data in the form of objects, to work with object-oriented languages (ObjectivityDB).",
    "level": 1
   },
   {
@@ -8356,20 +8070,20 @@
     "Document databases",
     "Object-oriented databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Graph databases.",
    "level": 1
   },
   {
    "id": "slt4-g297",
    "section": "B",
-   "q": "What does slide 21 say about **Graph databases**?",
+   "q": "Which statement about **Graph databases** is correct?",
    "answer": "For data with complex relationships, such as social networks or recommendation engines (Neo4j)",
    "wrong": [
     "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB)",
     "For data that changes all the time, such as stock prices or sensor readings (InfluxDB)",
     "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL)"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: For data with complex relationships, such as social networks or recommendation engines (Neo4j).",
    "level": 1
   },
   {
@@ -8382,20 +8096,20 @@
     "NoSQL databases",
     "Graph databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Time-series databases.",
    "level": 1
   },
   {
    "id": "slt4-g299",
    "section": "B",
-   "q": "What does slide 21 say about **Time-series databases**?",
+   "q": "Which statement about **Time-series databases** is correct?",
    "answer": "For data that changes all the time, such as stock prices or sensor readings (InfluxDB)",
    "wrong": [
     "Manage unstructured data, mainly used with a CMS",
     "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB)",
     "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL)"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: For data that changes all the time, such as stock prices or sensor readings (InfluxDB).",
    "level": 1
   },
   {
@@ -8408,20 +8122,20 @@
     "NoSQL databases",
     "Object-oriented databases"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Document databases.",
    "level": 1
   },
   {
    "id": "slt4-g301",
    "section": "B",
-   "q": "What does slide 21 say about **Document databases**?",
+   "q": "Which statement about **Document databases** is correct?",
    "answer": "Manage unstructured data, mainly used with a CMS",
    "wrong": [
     "For data with complex relationships, such as social networks or recommendation engines (Neo4j)",
     "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL)",
     "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB)"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Manage unstructured data, mainly used with a CMS.",
    "level": 1
   },
   {
@@ -8434,7 +8148,7 @@
     "Activity diagram",
     "Deployment diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Class diagram.",
    "level": 1
   },
   {
@@ -8447,7 +8161,7 @@
     "Explains the deployment",
     "Captures the interactive behaviour of a system, e.g. sequence and timing diagrams"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Blueprint of the code.",
    "level": 1
   },
   {
@@ -8460,7 +8174,7 @@
     "Component diagram",
     "Package diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Object diagram.",
    "level": 1
   },
   {
@@ -8473,7 +8187,7 @@
     "Organises dependencies between packages or modules",
     "Blueprint of the code"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Snapshot of the details of the system.",
    "level": 1
   },
   {
@@ -8486,7 +8200,7 @@
     "Composite structure diagram",
     "Deployment diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Component diagram.",
    "level": 1
   },
   {
@@ -8499,7 +8213,7 @@
     "Blueprint of the code",
     "Describes the behaviour of a system as a sequence of activities"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Visualises the implementation view of the system.",
    "level": 1
   },
   {
@@ -8512,7 +8226,7 @@
     "Use case diagram",
     "Interaction diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Composite structure diagram.",
    "level": 1
   },
   {
@@ -8525,7 +8239,7 @@
     "Explains the deployment",
     "Organises dependencies between packages or modules"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Describes the internal parts of the system.",
    "level": 1
   },
   {
@@ -8538,7 +8252,7 @@
     "Object diagram",
     "Activity diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Deployment diagram.",
    "level": 1
   },
   {
@@ -8551,7 +8265,7 @@
     "Describes the behaviour of a system from the user's perspective",
     "Snapshot of the details of the system"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Explains the deployment.",
    "level": 1
   },
   {
@@ -8564,7 +8278,7 @@
     "Component diagram",
     "Activity diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Package diagram.",
    "level": 1
   },
   {
@@ -8577,7 +8291,7 @@
     "Explains the deployment",
     "Describes the behaviour of a system from the user's perspective"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Organises dependencies between packages or modules.",
    "level": 1
   },
   {
@@ -8590,7 +8304,7 @@
     "Deployment diagram",
     "Object diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Use case diagram.",
    "level": 1
   },
   {
@@ -8603,7 +8317,7 @@
     "Snapshot of the details of the system",
     "Explains the deployment"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Describes the behaviour of a system from the user's perspective.",
    "level": 1
   },
   {
@@ -8616,7 +8330,7 @@
     "Interaction diagram",
     "Use case diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Activity diagram.",
    "level": 1
   },
   {
@@ -8629,7 +8343,7 @@
     "Describes the internal parts of the system",
     "Explains the deployment"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Describes the behaviour of a system as a sequence of activities.",
    "level": 1
   },
   {
@@ -8642,7 +8356,7 @@
     "Package diagram",
     "Component diagram"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Interaction diagram.",
    "level": 1
   },
   {
@@ -8655,7 +8369,7 @@
     "Snapshot of the details of the system",
     "Visualises the implementation view of the system"
    ],
-   "why": "Slides 24 and 25.",
+   "why": "Correct answer: Captures the interactive behaviour of a system, e.g. sequence and timing diagrams.",
    "level": 1
   },
   {
@@ -8668,7 +8382,7 @@
     "Minor version",
     "Patch version"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Major version.",
    "level": 1
   },
   {
@@ -8681,7 +8395,7 @@
     "A version not yet considered stable or ready for production use",
     "New features or functionality while keeping backward compatibility"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Significant changes that may introduce backward-incompatible features.",
    "level": 1
   },
   {
@@ -8694,7 +8408,7 @@
     "Prerelease",
     "Patch version"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Minor version.",
    "level": 1
   },
   {
@@ -8707,7 +8421,7 @@
     "A version not yet considered stable or ready for production use",
     "Small updates, bug fixes or patches for issues found in the application"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: New features or functionality while keeping backward compatibility.",
    "level": 1
   },
   {
@@ -8720,7 +8434,7 @@
     "Prerelease",
     "Minor version"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Patch version.",
    "level": 1
   },
   {
@@ -8733,7 +8447,7 @@
     "Significant changes that may introduce backward-incompatible features",
     "New features or functionality while keeping backward compatibility"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Small updates, bug fixes or patches for issues found in the application.",
    "level": 1
   },
   {
@@ -8746,7 +8460,7 @@
     "Patch version",
     "Major version"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: Prerelease.",
    "level": 1
   },
   {
@@ -8759,7 +8473,7 @@
     "Significant changes that may introduce backward-incompatible features",
     "Small updates, bug fixes or patches for issues found in the application"
    ],
-   "why": "Slide 36.",
+   "why": "Correct answer: A version not yet considered stable or ready for production use.",
    "level": 1
   },
   {
@@ -8772,7 +8486,7 @@
     "Test execution",
     "Test reporting"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Test planning.",
    "level": 1
   },
   {
@@ -8785,7 +8499,7 @@
     "Reporting, assigning and tracking defects found during execution",
     "Configuring the hardware, software and network needed for testing"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Defining testing objectives, scope, strategy and plan, choosing techniques and allocating resources.",
    "level": 1
   },
   {
@@ -8798,7 +8512,7 @@
     "Test environment setup",
     "Defect management and retesting"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Test case development.",
    "level": 1
   },
   {
@@ -8811,7 +8525,7 @@
     "Running the test cases and comparing results with expected results to find defects",
     "Reporting, assigning and tracking defects found during execution"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Creating test cases based on the requirements and design documents.",
    "level": 1
   },
   {
@@ -8824,7 +8538,7 @@
     "Test closure",
     "Test execution"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Test environment setup.",
    "level": 1
   },
   {
@@ -8837,7 +8551,7 @@
     "Running the test cases and comparing results with expected results to find defects",
     "After changes or fixes, checking that nothing new broke and existing functionality still works"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Configuring the hardware, software and network needed for testing.",
    "level": 1
   },
   {
@@ -8850,7 +8564,7 @@
     "Test closure",
     "Test reporting"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Test execution.",
    "level": 1
   },
   {
@@ -8863,7 +8577,7 @@
     "Evaluating the testing process and deliverables against the defined objectives",
     "Defining testing objectives, scope, strategy and plan, choosing techniques and allocating resources"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Running the test cases and comparing results with expected results to find defects.",
    "level": 1
   },
   {
@@ -8876,7 +8590,7 @@
     "Test reporting",
     "Test environment setup"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Defect management and retesting.",
    "level": 1
   },
   {
@@ -8889,7 +8603,7 @@
     "Creating test cases based on the requirements and design documents",
     "Configuring the hardware, software and network needed for testing"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Reporting, assigning and tracking defects found during execution.",
    "level": 1
   },
   {
@@ -8902,7 +8616,7 @@
     "Test case development",
     "Test execution"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Regression testing.",
    "level": 1
   },
   {
@@ -8915,7 +8629,7 @@
     "Creating test cases based on the requirements and design documents",
     "Configuring the hardware, software and network needed for testing"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: After changes or fixes, checking that nothing new broke and existing functionality still works.",
    "level": 1
   },
   {
@@ -8928,7 +8642,7 @@
     "Test environment setup",
     "Test case development"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Test reporting.",
    "level": 1
   },
   {
@@ -8941,7 +8655,7 @@
     "Evaluating the testing process and deliverables against the defined objectives",
     "Configuring the hardware, software and network needed for testing"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Summarising testing activities: coverage, defects found and their resolution status.",
    "level": 1
   },
   {
@@ -8954,7 +8668,7 @@
     "Test environment setup",
     "Defect management and retesting"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Test closure.",
    "level": 1
   },
   {
@@ -8967,7 +8681,7 @@
     "Running the test cases and comparing results with expected results to find defects",
     "Defining testing objectives, scope, strategy and plan, choosing techniques and allocating resources"
    ],
-   "why": "Slide 37.",
+   "why": "Correct answer: Evaluating the testing process and deliverables against the defined objectives.",
    "level": 1
   },
   {
@@ -8980,7 +8694,7 @@
     "Acceptance / UAT",
     "System / E2E testing"
    ],
-   "why": "Slide 41.",
+   "why": "Correct answer: Unit testing.",
    "level": 1
   },
   {
@@ -8993,7 +8707,7 @@
     "Business users confirm it meets their needs",
     "The whole product with real user flows"
    ],
-   "why": "Slide 41.",
+   "why": "Correct answer: Functions and classes, tested by developers.",
    "level": 1
   },
   {
@@ -9006,7 +8720,7 @@
     "System / E2E testing",
     "Unit testing"
    ],
-   "why": "Slide 41.",
+   "why": "Correct answer: Integration testing.",
    "level": 1
   },
   {
@@ -9019,7 +8733,7 @@
     "Business users confirm it meets their needs",
     "Functions and classes, tested by developers"
    ],
-   "why": "Slide 41.",
+   "why": "Correct answer: Modules, APIs and databases tested together.",
    "level": 1
   },
   {
@@ -9032,7 +8746,7 @@
     "Unit testing",
     "Integration testing"
    ],
-   "why": "Slide 41.",
+   "why": "Correct answer: System / E2E testing.",
    "level": 1
   },
   {
@@ -9045,7 +8759,7 @@
     "Business users confirm it meets their needs",
     "Modules, APIs and databases tested together"
    ],
-   "why": "Slide 41.",
+   "why": "Correct answer: The whole product with real user flows.",
    "level": 1
   },
   {
@@ -9058,7 +8772,7 @@
     "Unit testing",
     "Integration testing"
    ],
-   "why": "Slide 41.",
+   "why": "Correct answer: Acceptance / UAT.",
    "level": 1
   },
   {
@@ -9071,7 +8785,7 @@
     "The whole product with real user flows",
     "Modules, APIs and databases tested together"
    ],
-   "why": "Slide 41.",
+   "why": "Correct answer: Business users confirm it meets their needs.",
    "level": 1
   },
   {
@@ -9084,7 +8798,7 @@
     "DevOps",
     "Agile / Scrum"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Waterfall.",
    "level": 1
   },
   {
@@ -9097,7 +8811,7 @@
     "Each build phase paired with a test phase",
     "Dev and Ops share automated CI/CD"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Sequential phases, no overlap.",
    "level": 1
   },
   {
@@ -9110,7 +8824,7 @@
     "DevOps",
     "Waterfall"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: V-Model.",
    "level": 1
   },
   {
@@ -9123,7 +8837,7 @@
     "Dev and Ops share automated CI/CD",
     "Short iterations, continuous feedback"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Each build phase paired with a test phase.",
    "level": 1
   },
   {
@@ -9136,7 +8850,7 @@
     "DevOps",
     "V-Model"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Agile / Scrum.",
    "level": 1
   },
   {
@@ -9149,7 +8863,7 @@
     "Each build phase paired with a test phase",
     "Dev and Ops share automated CI/CD"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Short iterations, continuous feedback.",
    "level": 1
   },
   {
@@ -9162,7 +8876,7 @@
     "V-Model",
     "Agile / Scrum"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: DevOps.",
    "level": 1
   },
   {
@@ -9175,7 +8889,7 @@
     "Each build phase paired with a test phase",
     "Short iterations, continuous feedback"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Dev and Ops share automated CI/CD.",
    "level": 1
   },
   {
@@ -9188,7 +8902,7 @@
     "DevOps",
     "Agile / Scrum"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Waterfall.",
    "level": 1
   },
   {
@@ -9201,7 +8915,7 @@
     "Frequent, low-risk releases",
     "Evolving requirements"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Stable, well-known requirements.",
    "level": 1
   },
   {
@@ -9214,7 +8928,7 @@
     "Waterfall",
     "Agile / Scrum"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: V-Model.",
    "level": 1
   },
   {
@@ -9227,7 +8941,7 @@
     "Stable, well-known requirements",
     "Evolving requirements"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Regulated or safety-critical systems.",
    "level": 1
   },
   {
@@ -9240,7 +8954,7 @@
     "Waterfall",
     "DevOps"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Agile / Scrum.",
    "level": 1
   },
   {
@@ -9253,7 +8967,7 @@
     "Regulated or safety-critical systems",
     "Stable, well-known requirements"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Evolving requirements.",
    "level": 1
   },
   {
@@ -9266,7 +8980,7 @@
     "Waterfall",
     "V-Model"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: DevOps.",
    "level": 1
   },
   {
@@ -9279,7 +8993,7 @@
     "Regulated or safety-critical systems",
     "Evolving requirements"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Frequent, low-risk releases.",
    "level": 1
   },
   {
@@ -9292,7 +9006,7 @@
     "V-Model",
     "DevOps"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Waterfall.",
    "level": 1
   },
   {
@@ -9305,7 +9019,7 @@
     "Needs engaged stakeholders",
     "Tooling and culture investment"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Late feedback, costly change.",
    "level": 1
   },
   {
@@ -9318,7 +9032,7 @@
     "Waterfall",
     "DevOps"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: V-Model.",
    "level": 1
   },
   {
@@ -9331,7 +9045,7 @@
     "Needs engaged stakeholders",
     "Tooling and culture investment"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Rigid, little flexibility.",
    "level": 1
   },
   {
@@ -9344,7 +9058,7 @@
     "DevOps",
     "V-Model"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Agile / Scrum.",
    "level": 1
   },
   {
@@ -9357,7 +9071,7 @@
     "Tooling and culture investment",
     "Rigid, little flexibility"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Needs engaged stakeholders.",
    "level": 1
   },
   {
@@ -9370,7 +9084,7 @@
     "V-Model",
     "Waterfall"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: DevOps.",
    "level": 1
   },
   {
@@ -9383,7 +9097,7 @@
     "Needs engaged stakeholders",
     "Late feedback, costly change"
    ],
-   "why": "Slide 40.",
+   "why": "Correct answer: Tooling and culture investment.",
    "level": 1
   },
   {
@@ -9396,7 +9110,7 @@
     "Decision tables",
     "State transition"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Equivalence partitioning.",
    "level": 1
   },
   {
@@ -9409,7 +9123,7 @@
     "Model states and events (New, Paid, Shipped) and test valid and invalid moves",
     "Test at and around edges, where defects cluster: min, max, just inside and outside"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Group inputs into classes that behave the same and test one value per class.",
    "level": 1
   },
   {
@@ -9422,7 +9136,7 @@
     "State transition",
     "Decision tables"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Boundary value analysis.",
    "level": 1
   },
   {
@@ -9435,7 +9149,7 @@
     "Group inputs into classes that behave the same and test one value per class",
     "Model states and events (New, Paid, Shipped) and test valid and invalid moves"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Test at and around edges, where defects cluster: min, max, just inside and outside.",
    "level": 1
   },
   {
@@ -9448,7 +9162,7 @@
     "Equivalence partitioning",
     "State transition"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Decision tables.",
    "level": 1
   },
   {
@@ -9461,7 +9175,7 @@
     "Group inputs into classes that behave the same and test one value per class",
     "Test at and around edges, where defects cluster: min, max, just inside and outside"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Map combinations of conditions to expected actions for complex business rules.",
    "level": 1
   },
   {
@@ -9474,7 +9188,7 @@
     "Decision tables",
     "Boundary value analysis"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: State transition.",
    "level": 1
   },
   {
@@ -9487,7 +9201,7 @@
     "Map combinations of conditions to expected actions for complex business rules",
     "Group inputs into classes that behave the same and test one value per class"
    ],
-   "why": "Slide 45.",
+   "why": "Correct answer: Model states and events (New, Paid, Shipped) and test valid and invalid moves.",
    "level": 1
   },
   {
@@ -9500,7 +9214,7 @@
     "Test case design",
     "Test execution (STLC)"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Requirement analysis.",
    "level": 1
   },
   {
@@ -9513,7 +9227,7 @@
     "Build and smoke-test the test environment",
     "Scope, strategy, effort, tools and schedule"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Identify testable requirements and risks.",
    "level": 1
   },
   {
@@ -9526,7 +9240,7 @@
     "Test closure (STLC)",
     "Test case design"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Test planning (STLC).",
    "level": 1
   },
   {
@@ -9539,7 +9253,7 @@
     "Write cases and scripts and prepare test data",
     "Build and smoke-test the test environment"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Scope, strategy, effort, tools and schedule.",
    "level": 1
   },
   {
@@ -9552,7 +9266,7 @@
     "Test closure (STLC)",
     "Test execution (STLC)"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Test case design.",
    "level": 1
   },
   {
@@ -9565,7 +9279,7 @@
     "Summarise metrics and lessons learned, and sign off",
     "Identify testable requirements and risks"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Write cases and scripts and prepare test data.",
    "level": 1
   },
   {
@@ -9578,7 +9292,7 @@
     "Test case design",
     "Test closure (STLC)"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Environment setup.",
    "level": 1
   },
   {
@@ -9591,7 +9305,7 @@
     "Run tests, log results and report defects",
     "Scope, strategy, effort, tools and schedule"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Build and smoke-test the test environment.",
    "level": 1
   },
   {
@@ -9604,7 +9318,7 @@
     "Requirement analysis",
     "Test planning (STLC)"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Test execution (STLC).",
    "level": 1
   },
   {
@@ -9617,7 +9331,7 @@
     "Identify testable requirements and risks",
     "Build and smoke-test the test environment"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Run tests, log results and report defects.",
    "level": 1
   },
   {
@@ -9630,7 +9344,7 @@
     "Test case design",
     "Environment setup"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Test closure (STLC).",
    "level": 1
   },
   {
@@ -9643,7 +9357,7 @@
     "Build and smoke-test the test environment",
     "Write cases and scripts and prepare test data"
    ],
-   "why": "Slide 49.",
+   "why": "Correct answer: Summarise metrics and lessons learned, and sign off.",
    "level": 1
   },
   {
@@ -9656,7 +9370,7 @@
     "Minor",
     "Major"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Critical.",
    "level": 1
   },
   {
@@ -9669,7 +9383,7 @@
     "A key feature is broken",
     "A workaround exists"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Crash or data loss.",
    "level": 1
   },
   {
@@ -9682,7 +9396,7 @@
     "Minor",
     "Trivial"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Major.",
    "level": 1
   },
   {
@@ -9695,7 +9409,7 @@
     "A workaround exists",
     "Crash or data loss"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: A key feature is broken.",
    "level": 1
   },
   {
@@ -9708,7 +9422,7 @@
     "Critical",
     "Trivial"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Minor.",
    "level": 1
   },
   {
@@ -9721,7 +9435,7 @@
     "Cosmetic",
     "Crash or data loss"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: A workaround exists.",
    "level": 1
   },
   {
@@ -9734,7 +9448,7 @@
     "Minor",
     "Major"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Trivial.",
    "level": 1
   },
   {
@@ -9747,7 +9461,7 @@
     "A key feature is broken",
     "Crash or data loss"
    ],
-   "why": "Slide 50.",
+   "why": "Correct answer: Cosmetic.",
    "level": 1
   },
   {
@@ -9760,7 +9474,7 @@
     "Performance",
     "API"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Unit.",
    "level": 1
   },
   {
@@ -9773,7 +9487,7 @@
     "Selenium, Playwright, Cypress",
     "GitHub Actions, Jenkins, GitLab CI"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: JUnit, pytest, Jest, NUnit.",
    "level": 1
   },
   {
@@ -9786,7 +9500,7 @@
     "Management",
     "UI / E2E"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: API.",
    "level": 1
   },
   {
@@ -9799,7 +9513,7 @@
     "JUnit, pytest, Jest, NUnit",
     "Selenium, Playwright, Cypress"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Postman, REST Assured.",
    "level": 1
   },
   {
@@ -9812,7 +9526,7 @@
     "CI/CD",
     "Management"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: UI / E2E.",
    "level": 1
   },
   {
@@ -9825,7 +9539,7 @@
     "GitHub Actions, Jenkins, GitLab CI",
     "Postman, REST Assured"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Selenium, Playwright, Cypress.",
    "level": 1
   },
   {
@@ -9838,7 +9552,7 @@
     "API",
     "Unit"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Performance.",
    "level": 1
   },
   {
@@ -9851,7 +9565,7 @@
     "Jira, TestRail",
     "Postman, REST Assured"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: JMeter, k6, Gatling.",
    "level": 1
   },
   {
@@ -9864,7 +9578,7 @@
     "API",
     "Performance"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: CI/CD.",
    "level": 1
   },
   {
@@ -9877,7 +9591,7 @@
     "JMeter, k6, Gatling",
     "Postman, REST Assured"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: GitHub Actions, Jenkins, GitLab CI.",
    "level": 1
   },
   {
@@ -9890,7 +9604,7 @@
     "Performance",
     "Unit"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Management.",
    "level": 1
   },
   {
@@ -9903,7 +9617,7 @@
     "Postman, REST Assured",
     "Selenium, Playwright, Cypress"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Jira, TestRail.",
    "level": 1
   },
   {
@@ -9916,7 +9630,7 @@
     "Performance",
     "API"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Unit.",
    "level": 1
   },
   {
@@ -9929,7 +9643,7 @@
     "Automated pipelines",
     "Contracts and services"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Logic in isolation.",
    "level": 1
   },
   {
@@ -9942,7 +9656,7 @@
     "UI / E2E",
     "Management"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: API.",
    "level": 1
   },
   {
@@ -9955,7 +9669,7 @@
     "Logic in isolation",
     "Load and stress"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Contracts and services.",
    "level": 1
   },
   {
@@ -9968,7 +9682,7 @@
     "Unit",
     "Management"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: UI / E2E.",
    "level": 1
   },
   {
@@ -9981,7 +9695,7 @@
     "Contracts and services",
     "Load and stress"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Real user journeys.",
    "level": 1
   },
   {
@@ -9994,7 +9708,7 @@
     "Management",
     "UI / E2E"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Performance.",
    "level": 1
   },
   {
@@ -10007,7 +9721,7 @@
     "Tracking tests and bugs",
     "Automated pipelines"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Load and stress.",
    "level": 1
   },
   {
@@ -10020,7 +9734,7 @@
     "Management",
     "Performance"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: CI/CD.",
    "level": 1
   },
   {
@@ -10033,7 +9747,7 @@
     "Load and stress",
     "Contracts and services"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Automated pipelines.",
    "level": 1
   },
   {
@@ -10046,7 +9760,7 @@
     "API",
     "UI / E2E"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Management.",
    "level": 1
   },
   {
@@ -10059,7 +9773,7 @@
     "Logic in isolation",
     "Real user journeys"
    ],
-   "why": "Slide 48.",
+   "why": "Correct answer: Tracking tests and bugs.",
    "level": 1
   },
   {
@@ -10072,7 +9786,7 @@
     "Defect density",
     "Defect escape rate"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Test coverage.",
    "level": 1
   },
   {
@@ -10085,7 +9799,7 @@
     "Percent of tests passing; unstable tests erode trust",
     "Defects found in production versus total found"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Share of requirements or code exercised by tests.",
    "level": 1
   },
   {
@@ -10098,7 +9812,7 @@
     "Defect escape rate",
     "Pass rate and flakiness"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Defect density.",
    "level": 1
   },
   {
@@ -10111,7 +9825,7 @@
     "Share of requirements or code exercised by tests",
     "Percent of tests passing; unstable tests erode trust"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Defects per size unit, e.g. per 1,000 lines of code.",
    "level": 1
   },
   {
@@ -10124,7 +9838,7 @@
     "Test coverage",
     "Pass rate and flakiness"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Defect escape rate.",
    "level": 1
   },
   {
@@ -10137,7 +9851,7 @@
     "Share of requirements or code exercised by tests",
     "Percent of tests passing; unstable tests erode trust"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Defects found in production versus total found.",
    "level": 1
   },
   {
@@ -10150,7 +9864,7 @@
     "Test coverage",
     "Defect escape rate"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Pass rate and flakiness.",
    "level": 1
   },
   {
@@ -10163,7 +9877,7 @@
     "Defects per size unit, e.g. per 1,000 lines of code",
     "Share of requirements or code exercised by tests"
    ],
-   "why": "Slide 54.",
+   "why": "Correct answer: Percent of tests passing; unstable tests erode trust.",
    "level": 1
   },
   {
@@ -10176,7 +9890,7 @@
     "Review and refactor",
     "Learn from escapes"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Involve QA early.",
    "level": 1
   },
   {
@@ -10189,7 +9903,7 @@
     "Steps, expected vs actual, environment and evidence",
     "Follow the pyramid; keep suites fast and reliable"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Review requirements and acceptance criteria together.",
    "level": 1
   },
   {
@@ -10202,7 +9916,7 @@
     "Risk-based testing",
     "Learn from escapes"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Automate wisely.",
    "level": 1
   },
   {
@@ -10215,7 +9929,7 @@
     "Spend effort where failure hurts most",
     "Peer reviews, and tests as living documentation"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Follow the pyramid; keep suites fast and reliable.",
    "level": 1
   },
   {
@@ -10228,7 +9942,7 @@
     "Clear bug reports",
     "Learn from escapes"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Risk-based testing.",
    "level": 1
   },
   {
@@ -10241,7 +9955,7 @@
     "Follow the pyramid; keep suites fast and reliable",
     "Run blameless retros on production defects"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Spend effort where failure hurts most.",
    "level": 1
   },
   {
@@ -10254,7 +9968,7 @@
     "Involve QA early",
     "Risk-based testing"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Clear bug reports.",
    "level": 1
   },
   {
@@ -10267,7 +9981,7 @@
     "Spend effort where failure hurts most",
     "Run blameless retros on production defects"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Steps, expected vs actual, environment and evidence.",
    "level": 1
   },
   {
@@ -10280,7 +9994,7 @@
     "Learn from escapes",
     "Involve QA early"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Review and refactor.",
    "level": 1
   },
   {
@@ -10293,7 +10007,7 @@
     "Follow the pyramid; keep suites fast and reliable",
     "Spend effort where failure hurts most"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Peer reviews, and tests as living documentation.",
    "level": 1
   },
   {
@@ -10306,7 +10020,7 @@
     "Clear bug reports",
     "Risk-based testing"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Learn from escapes.",
    "level": 1
   },
   {
@@ -10319,7 +10033,7 @@
     "Review requirements and acceptance criteria together",
     "Spend effort where failure hurts most"
    ],
-   "why": "Slide 55.",
+   "why": "Correct answer: Run blameless retros on production defects.",
    "level": 1
   },
   {
@@ -10332,7 +10046,7 @@
     "Validation",
     "Regression"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Verification.",
    "level": 1
   },
   {
@@ -10345,7 +10059,7 @@
     "Passes and fails randomly",
     "Built the right thing?"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Built right? Meets the spec.",
    "level": 1
   },
   {
@@ -10358,7 +10072,7 @@
     "Mock",
     "Verification"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Validation.",
    "level": 1
   },
   {
@@ -10371,7 +10085,7 @@
     "Built right? Meets the spec",
     "Share of code or needs tested"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Built the right thing?.",
    "level": 1
   },
   {
@@ -10384,7 +10098,7 @@
     "Verification",
     "Test oracle"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Regression.",
    "level": 1
   },
   {
@@ -10397,7 +10111,7 @@
     "Conditions to end a phase",
     "Passes and fails randomly"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: A change breaks old behaviour.",
    "level": 1
   },
   {
@@ -10410,7 +10124,7 @@
     "Mock",
     "Regression"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Flaky test.",
    "level": 1
   },
   {
@@ -10423,7 +10137,7 @@
     "Conditions to end a phase",
     "Test double for a dependency"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Passes and fails randomly.",
    "level": 1
   },
   {
@@ -10436,7 +10150,7 @@
     "Mock",
     "Flaky test"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Coverage.",
    "level": 1
   },
   {
@@ -10449,7 +10163,7 @@
     "Built right? Meets the spec",
     "Built the right thing?"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Share of code or needs tested.",
    "level": 1
   },
   {
@@ -10462,7 +10176,7 @@
     "Mock",
     "Regression"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Test oracle.",
    "level": 1
   },
   {
@@ -10475,7 +10189,7 @@
     "Test double for a dependency",
     "Built right? Meets the spec"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Source of expected result.",
    "level": 1
   },
   {
@@ -10488,7 +10202,7 @@
     "Validation",
     "Test oracle"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Mock.",
    "level": 1
   },
   {
@@ -10501,7 +10215,7 @@
     "Share of code or needs tested",
     "Passes and fails randomly"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Test double for a dependency.",
    "level": 1
   },
   {
@@ -10514,7 +10228,7 @@
     "Verification",
     "Flaky test"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Exit criteria.",
    "level": 1
   },
   {
@@ -10527,7 +10241,7 @@
     "Source of expected result",
     "A change breaks old behaviour"
    ],
-   "why": "Slide 66.",
+   "why": "Correct answer: Conditions to end a phase.",
    "level": 1
   },
   {
@@ -10800,7 +10514,7 @@
     "Building on rented computing power, storage and other capabilities over the internet.",
     "Static implementation view; helps us understand the main components of the system."
    ],
-   "why": "gRPC: Open-source remote procedure call framework.",
+   "why": "GRPC: Open-source remote procedure call framework.",
    "level": 1
   },
   {

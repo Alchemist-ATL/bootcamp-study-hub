@@ -2847,40 +2847,40 @@
   {
    "id": "ub5-u113",
    "section": "A",
-   "q": "On slide 4, “Safe keeping of savings and current balances” belongs to which bank function?",
+   "q": "“Safe keeping of savings and current balances” belongs to which bank function?",
    "answer": "Takes deposits",
    "wrong": [
     "Moves money",
     "Insures deposits",
     "Sets monetary policy"
    ],
-   "why": "Slide 4: Safe keeping of savings and current balances → Takes deposits.",
+   "why": "Safe keeping of savings and current balances → Takes deposits.",
    "level": 2
   },
   {
    "id": "ub5-u114",
    "section": "A",
-   "q": "On slide 4, “Loans, overdrafts, treasury bills, bonds” belongs to which bank function?",
+   "q": "“Loans, overdrafts, treasury bills, bonds” belongs to which bank function?",
    "answer": "Lends and invests",
    "wrong": [
     "Insures deposits",
     "Takes deposits",
     "Moves money"
    ],
-   "why": "Slide 4: Loans, overdrafts, treasury bills, bonds → Lends and invests.",
+   "why": "Loans, overdrafts, treasury bills, bonds → Lends and invests.",
    "level": 2
   },
   {
    "id": "ub5-u115",
    "section": "A",
-   "q": "On slide 4, “Transfers, cards, POS, cheques, collections” belongs to which bank function?",
+   "q": "“Transfers, cards, POS, cheques, collections” belongs to which bank function?",
    "answer": "Moves money",
    "wrong": [
     "Lends and invests",
     "Takes deposits",
     "Insures deposits"
    ],
-   "why": "Slide 4: Transfers, cards, POS, cheques, collections → Moves money.",
+   "why": "Transfers, cards, POS, cheques, collections → Moves money.",
    "level": 2
   },
   {
@@ -2893,7 +2893,7 @@
     "Technology",
     "Branches"
    ],
-   "why": "Slide 2.",
+   "why": "Correct answer: Trust.",
    "level": 1
   },
   {
@@ -2906,7 +2906,7 @@
     "10:00",
     "12:00"
    ],
-   "why": "Slide 2.",
+   "why": "Correct answer: 08:30.",
    "level": 1
   },
   {
@@ -2919,7 +2919,7 @@
     "The business",
     "Close"
    ],
-   "why": "Slide 2.",
+   "why": "Correct answer: Rules and cases.",
    "level": 2
   },
   {
@@ -2932,7 +2932,7 @@
     "Rules and cases",
     "Quiz"
    ],
-   "why": "Slide 2.",
+   "why": "Correct answer: The business: how banks earn, inside a bank, core banking and payments.",
    "level": 2
   },
   {
@@ -2945,7 +2945,7 @@
     "Foundations",
     "Case studies"
    ],
-   "why": "Slide 2.",
+   "why": "Correct answer: Close: quiz, takeaways, next steps.",
    "level": 2
   },
   {
@@ -2958,20 +2958,7 @@
     "An email to IT",
     "The NFIU"
    ],
-   "why": "Slide 1 notes.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u122",
-   "section": "A",
-   "q": "What two flipcharts does the icebreaker fill?",
-   "answer": "Why Banks Matter and Customer Pain Points",
-   "wrong": [
-    "Risks and Issues",
-    "Wins and Losses",
-    "Assets and Liabilities"
-   ],
-   "why": "Slide 1 notes.",
+   "why": "Correct answer: The Tech Parking Lot flipchart.",
    "level": 2
   },
   {
@@ -2984,7 +2971,7 @@
     "Weather forecasting",
     "Tourism only"
    ],
-   "why": "Slide 4.",
+   "why": "Correct answer: Monetary policy transmission.",
    "level": 2
   },
   {
@@ -2997,7 +2984,7 @@
     "CBN, NDIC",
     "Fintechs"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: Households, firms.",
    "level": 1
   },
   {
@@ -3010,7 +2997,7 @@
     "NDIC",
     "NIBSS"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: SMEs, government.",
    "level": 1
   },
   {
@@ -3023,7 +3010,7 @@
     "Dividends only",
     "Nothing"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: Deposit interest.",
    "level": 2
   },
   {
@@ -3036,7 +3023,7 @@
     "Fees only",
     "Nothing"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: Repayment plus interest.",
    "level": 2
   },
   {
@@ -3049,7 +3036,7 @@
     "SEC; NFIU",
     "NIBSS; AMCON"
    ],
-   "why": "Slide 5.",
+   "why": "Correct answer: CBN; NDIC.",
    "level": 2
   },
   {
@@ -3062,7 +3049,7 @@
     "Loans are illegal",
     "NIBSS keeps the rest"
    ],
-   "why": "Slide 5 notes.",
+   "why": "Correct answer: Banks must hold a cash reserve and liquid assets as required by the CBN.",
    "level": 3
   },
   {
@@ -3075,20 +3062,20 @@
     "NDIC lends to government",
     "Fintechs take all deposits"
    ],
-   "why": "Slide 5 notes.",
+   "why": "Correct answer: Banks buy FGN treasury bills and bonds with deposits.",
    "level": 3
   },
   {
    "id": "ub5-u131",
    "section": "A",
-   "q": "Slide 5 notes ask “where does IT sit in this picture?” The answer is:",
+   "q": "In the banking ecosystem picture, where does IT sit?",
    "answer": "Every arrow is a system",
    "wrong": [
     "Nowhere",
     "Only at the bank box",
     "Only at NDIC"
    ],
-   "why": "Slide 5 notes.",
+   "why": "Correct answer: Every arrow is a system.",
    "level": 3
   },
   {
@@ -3101,7 +3088,7 @@
     "Moral hazard",
     "Basel III"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Delegated monitoring.",
    "level": 2
   },
   {
@@ -3114,7 +3101,7 @@
     "Mishkin",
     "Soludo"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Diamond.",
    "level": 2
   },
   {
@@ -3127,7 +3114,7 @@
     "Sanusi (2010)",
     "Basel (2011)"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Diamond and Dybvig.",
    "level": 2
   },
   {
@@ -3140,7 +3127,7 @@
     "Risk-free",
     "Unnecessary"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Fragile.",
    "level": 3
   },
   {
@@ -3153,20 +3140,20 @@
     "Fees, FX and bonds",
     "Chatbots, AI and cloud"
    ],
-   "why": "Slide 6.",
+   "why": "Correct answer: Deposit insurance, a lender of last resort and capital rules.",
    "level": 2
   },
   {
    "id": "ub5-u137",
    "section": "A",
-   "q": "In the Bank Run game, what does NDIC insurance reduce?",
+   "q": "In a bank run, what does NDIC deposit insurance reduce?",
    "answer": "The incentive to run",
    "wrong": [
     "The interest rate",
     "The number of players",
     "The loan size"
    ],
-   "why": "Slide 6 notes.",
+   "why": "Correct answer: The incentive to run.",
    "level": 3
   },
   {
@@ -3179,33 +3166,7 @@
     "A bank run",
     "More branches"
    ],
-   "why": "Slide 6 notes.",
-   "level": 3
-  },
-  {
-   "id": "ub5-u139",
-   "section": "A",
-   "q": "In the Bank Run game, how much cash does the bank keep from each ₦100?",
-   "answer": "₦20",
-   "wrong": [
-    "₦80",
-    "₦100",
-    "₦5"
-   ],
-   "why": "Slide 6 notes.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u140",
-   "section": "A",
-   "q": "In the Bank Run game, how many players get cash after the rumour?",
-   "answer": "The first two",
-   "wrong": [
-    "All ten",
-    "None",
-    "Five"
-   ],
-   "why": "Slide 6 notes.",
+   "why": "Correct answer: Moral hazard.",
    "level": 3
   },
   {
@@ -3218,7 +3179,7 @@
     "2005",
     "2014"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3231,7 +3192,7 @@
     "1892",
     "2010"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3244,7 +3205,7 @@
     "2005",
     "1959"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3257,7 +3218,7 @@
     "1892",
     "2014"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3270,7 +3231,7 @@
     "1894",
     "1986"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3283,7 +3244,7 @@
     "2010",
     "1986"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3296,7 +3257,7 @@
     "2026",
     "1894"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3309,7 +3270,7 @@
     "1959",
     "1973"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3322,7 +3283,7 @@
     "1986",
     "2014"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3335,7 +3296,7 @@
     "1933",
     "1892"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3348,7 +3309,7 @@
     "1973",
     "1894"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 2
   },
   {
@@ -3361,7 +3322,7 @@
     "1973",
     "1986"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3374,7 +3335,7 @@
     "2026",
     "1892"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3387,7 +3348,7 @@
     "1973",
     "1894"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3400,7 +3361,7 @@
     "2014",
     "2010"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3413,7 +3374,7 @@
     "1894",
     "1933"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3426,7 +3387,7 @@
     "2010",
     "2026"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3439,7 +3400,7 @@
     "1959",
     "1894"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3452,7 +3413,7 @@
     "1959",
     "1986"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3465,7 +3426,7 @@
     "1959",
     "1973"
    ],
-   "why": "Slide 7: 1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
+   "why": "1892 → 1894 → 1933 → 1959 → 1973 → 1986 → 2005 → 2010 → 2014 → 2026.",
    "level": 3
   },
   {
@@ -3478,7 +3439,7 @@
     "The CBN begins operations",
     "Recapitalisation programme closes on 31 March 2026"
    ],
-   "why": "Slide 7: 1892: African Banking Corporation opens in Lagos (first bank in Lagos)",
+   "why": "1892: African Banking Corporation opens in Lagos (first bank in Lagos)",
    "level": 1
   },
   {
@@ -3491,7 +3452,7 @@
     "2010",
     "2026"
    ],
-   "why": "Slide 7: 1892: African Banking Corporation opens in Lagos (first bank in Lagos)",
+   "why": "1892: African Banking Corporation opens in Lagos (first bank in Lagos)",
    "level": 2
   },
   {
@@ -3504,7 +3465,7 @@
     "African Banking Corporation opens in Lagos (first bank in Lagos)",
     "The CBN begins operations"
    ],
-   "why": "Slide 7: 1894: Bank of British West Africa begins; it became First Bank, the oldest of today's banks",
+   "why": "1894: Bank of British West Africa begins; it became First Bank, the oldest of today's banks",
    "level": 1
   },
   {
@@ -3517,7 +3478,7 @@
     "1959",
     "2010"
    ],
-   "why": "Slide 7: 1894: Bank of British West Africa begins; it became First Bank, the oldest of today's banks",
+   "why": "1894: Bank of British West Africa begins; it became First Bank, the oldest of today's banks",
    "level": 2
   },
   {
@@ -3530,7 +3491,7 @@
     "The CBN begins operations",
     "Bank of British West Africa begins; it became First Bank, the oldest of today's banks"
    ],
-   "why": "Slide 7: 1933: National Bank of Nigeria, the first indigenous bank",
+   "why": "1933: National Bank of Nigeria, the first indigenous bank",
    "level": 1
   },
   {
@@ -3543,7 +3504,7 @@
     "2014",
     "1973"
    ],
-   "why": "Slide 7: 1933: National Bank of Nigeria, the first indigenous bank",
+   "why": "1933: National Bank of Nigeria, the first indigenous bank",
    "level": 2
   },
   {
@@ -3556,7 +3517,7 @@
     "AMCON created after the 2009 distress",
     "The naira replaces the pound"
    ],
-   "why": "Slide 7: 1959: The CBN begins operations",
+   "why": "1959: The CBN begins operations",
    "level": 1
   },
   {
@@ -3569,7 +3530,7 @@
     "2005",
     "2014"
    ],
-   "why": "Slide 7: 1959: The CBN begins operations",
+   "why": "1959: The CBN begins operations",
    "level": 2
   },
   {
@@ -3582,7 +3543,7 @@
     "Structural adjustment and liberalisation bring many new banks",
     "BVN launched"
    ],
-   "why": "Slide 7: 1973: The naira replaces the pound",
+   "why": "1973: The naira replaces the pound",
    "level": 1
   },
   {
@@ -3595,7 +3556,7 @@
     "2005",
     "1892"
    ],
-   "why": "Slide 7: 1973: The naira replaces the pound",
+   "why": "1973: The naira replaces the pound",
    "level": 2
   },
   {
@@ -3608,7 +3569,7 @@
     "BVN launched",
     "The naira replaces the pound"
    ],
-   "why": "Slide 7: 1986: Structural adjustment and liberalisation bring many new banks",
+   "why": "1986: Structural adjustment and liberalisation bring many new banks",
    "level": 1
   },
   {
@@ -3621,7 +3582,7 @@
     "2005",
     "1894"
    ],
-   "why": "Slide 7: 1986: Structural adjustment and liberalisation bring many new banks",
+   "why": "1986: Structural adjustment and liberalisation bring many new banks",
    "level": 2
   },
   {
@@ -3634,7 +3595,7 @@
     "AMCON created after the 2009 distress",
     "BVN launched"
    ],
-   "why": "Slide 7: 2005: Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
+   "why": "2005: Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
    "level": 1
   },
   {
@@ -3647,7 +3608,7 @@
     "2010",
     "2026"
    ],
-   "why": "Slide 7: 2005: Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
+   "why": "2005: Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
    "level": 2
   },
   {
@@ -3660,7 +3621,7 @@
     "Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
     "The CBN begins operations"
    ],
-   "why": "Slide 7: 2010: AMCON created after the 2009 distress",
+   "why": "2010: AMCON created after the 2009 distress",
    "level": 1
   },
   {
@@ -3673,7 +3634,7 @@
     "1894",
     "2005"
    ],
-   "why": "Slide 7: 2010: AMCON created after the 2009 distress",
+   "why": "2010: AMCON created after the 2009 distress",
    "level": 2
   },
   {
@@ -3686,7 +3647,7 @@
     "National Bank of Nigeria, the first indigenous bank",
     "African Banking Corporation opens in Lagos (first bank in Lagos)"
    ],
-   "why": "Slide 7: 2014: BVN launched",
+   "why": "2014: BVN launched",
    "level": 1
   },
   {
@@ -3699,7 +3660,7 @@
     "2026",
     "1892"
    ],
-   "why": "Slide 7: 2014: BVN launched",
+   "why": "2014: BVN launched",
    "level": 2
   },
   {
@@ -3712,7 +3673,7 @@
     "Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
     "The naira replaces the pound"
    ],
-   "why": "Slide 7: 2026: Recapitalisation programme closes on 31 March 2026",
+   "why": "2026: Recapitalisation programme closes on 31 March 2026",
    "level": 1
   },
   {
@@ -3725,7 +3686,7 @@
     "1894",
     "2010"
    ],
-   "why": "Slide 7: 2026: Recapitalisation programme closes on 31 March 2026",
+   "why": "2026: Recapitalisation programme closes on 31 March 2026",
    "level": 2
   },
   {
@@ -3738,7 +3699,7 @@
     "NIBSS",
     "NDIC"
    ],
-   "why": "Slide 8: Sets the MPR via the MPC → CBN.",
+   "why": "Sets the MPR via the MPC → CBN.",
    "level": 2
   },
   {
@@ -3751,7 +3712,7 @@
     "AMCON",
     "SEC"
    ],
-   "why": "Slide 8: Issues legal tender → CBN.",
+   "why": "Issues legal tender → CBN.",
    "level": 2
   },
   {
@@ -3764,7 +3725,7 @@
     "AMCON",
     "NDIC"
    ],
-   "why": "Slide 8: Manages external reserves → CBN.",
+   "why": "Manages external reserves → CBN.",
    "level": 2
   },
   {
@@ -3777,7 +3738,7 @@
     "NDIC",
     "SEC"
    ],
-   "why": "Slide 8: Lender of last resort → CBN.",
+   "why": "Lender of last resort → CBN.",
    "level": 2
   },
   {
@@ -3790,7 +3751,7 @@
     "SEC",
     "NIBSS"
    ],
-   "why": "Slide 8: Banker to government → CBN.",
+   "why": "Banker to government → CBN.",
    "level": 2
   },
   {
@@ -3803,7 +3764,7 @@
     "SEC",
     "Fintechs"
    ],
-   "why": "Slide 8: Insures deposits up to ₦5m per depositor in a bank → NDIC.",
+   "why": "Insures deposits up to ₦5m per depositor in a bank → NDIC.",
    "level": 2
   },
   {
@@ -3816,7 +3777,7 @@
     "Fintechs",
     "SEC"
    ],
-   "why": "Slide 8: Becomes liquidator of a failed bank → NDIC.",
+   "why": "Becomes liquidator of a failed bank → NDIC.",
    "level": 2
   },
   {
@@ -3829,7 +3790,7 @@
     "NIBSS",
     "NFIU"
    ],
-   "why": "Slide 8: Can set off a debtor's debt against their deposit → NDIC.",
+   "why": "Can set off a debtor's debt against their deposit → NDIC.",
    "level": 2
   },
   {
@@ -3842,7 +3803,7 @@
     "Fintechs",
     "SEC"
    ],
-   "why": "Slide 8: Runs NIP instant transfers → NIBSS.",
+   "why": "Runs NIP instant transfers → NIBSS.",
    "level": 2
   },
   {
@@ -3855,7 +3816,7 @@
     "NFIU",
     "CBN"
    ],
-   "why": "Slide 8: Runs BVN → NIBSS.",
+   "why": "Runs BVN → NIBSS.",
    "level": 2
   },
   {
@@ -3868,7 +3829,7 @@
     "CBN",
     "NDIC"
    ],
-   "why": "Slide 8: Runs direct debit → NIBSS.",
+   "why": "Runs direct debit → NIBSS.",
    "level": 2
   },
   {
@@ -3881,7 +3842,7 @@
     "Fintechs",
     "NDIC"
    ],
-   "why": "Slide 8: Regulates capital markets → SEC.",
+   "why": "Regulates capital markets → SEC.",
    "level": 2
   },
   {
@@ -3894,7 +3855,7 @@
     "SEC",
     "Fintechs"
    ],
-   "why": "Slide 8: Receives suspicious transaction reports → NFIU.",
+   "why": "Receives suspicious transaction reports → NFIU.",
    "level": 2
   },
   {
@@ -3907,7 +3868,7 @@
     "Once in ten years",
     "Every day"
    ],
-   "why": "Slide 8 notes.",
+   "why": "Correct answer: About five times a year.",
    "level": 1
   },
   {
@@ -3920,7 +3881,7 @@
     "33.16 percent",
     "45 percent"
    ],
-   "why": "Slides 8 and 25.",
+   "why": "Correct answer: 23 percent.",
    "level": 1
   },
   {
@@ -3933,7 +3894,7 @@
     "10 percent",
     "45 percent"
    ],
-   "why": "Slide 8 notes.",
+   "why": "Correct answer: 26.5 percent.",
    "level": 2
   },
   {
@@ -3946,7 +3907,7 @@
     "₦500,000",
     "₦25bn"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: ₦2m.",
    "level": 2
   },
   {
@@ -3959,7 +3920,7 @@
     "₦500,000",
     "Unlimited"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: ₦5m per depositor per bank.",
    "level": 2
   },
   {
@@ -3972,7 +3933,7 @@
     "₦2m",
     "₦50m"
    ],
-   "why": "Slide 8 notes.",
+   "why": "Correct answer: ₦500,000.",
    "level": 2
   },
   {
@@ -3985,7 +3946,7 @@
     "Only ₦5m in total across all banks",
     "Nothing is covered"
    ],
-   "why": "Slide 8 notes: coverage applies to total eligible deposits in one bank.",
+   "why": "Coverage applies to total eligible deposits in one bank.",
    "level": 3
   },
   {
@@ -3998,7 +3959,7 @@
     "Staff bonuses",
     "Vendor invoices"
    ],
-   "why": "Slide 8.",
+   "why": "Correct answer: Deposit liabilities.",
    "level": 2
   },
   {
@@ -4011,7 +3972,7 @@
     "The SEC",
     "Fintechs"
    ],
-   "why": "Slide 8 notes.",
+   "why": "Correct answer: The CBN and banks.",
    "level": 2
   },
   {
@@ -4024,7 +3985,7 @@
     "Email",
     "Branch visits"
    ],
-   "why": "Slide 8 notes.",
+   "why": "Correct answer: BVN.",
    "level": 2
   },
   {
@@ -4037,7 +3998,7 @@
     "3 June 2024",
     "1 July 2024"
    ],
-   "why": "Slide 9 notes.",
+   "why": "Correct answer: 28 March 2024.",
    "level": 1
   },
   {
@@ -4050,7 +4011,7 @@
     "10 June 2026",
     "31 December 2005"
    ],
-   "why": "Slide 9.",
+   "why": "Correct answer: 31 March 2026.",
    "level": 1
   },
   {
@@ -4063,7 +4024,7 @@
     "12",
     "60"
    ],
-   "why": "Slide 9 notes.",
+   "why": "Correct answer: 24.",
    "level": 2
   },
   {
@@ -4076,7 +4037,7 @@
     "All 35",
     "About 89"
    ],
-   "why": "Slide 9 notes.",
+   "why": "Correct answer: About 30.",
    "level": 2
   },
   {
@@ -4089,7 +4050,7 @@
     "Branches close",
     "Nothing changes"
    ],
-   "why": "Slide 9 notes.",
+   "why": "Correct answer: A bigger balance sheet needs systems that scale.",
    "level": 3
   },
   {
@@ -4102,7 +4063,7 @@
     "No changes",
     "Only new logos"
    ],
-   "why": "Slide 9 notes.",
+   "why": "Correct answer: Foreign currency accounts, correspondent banking, SWIFT.",
    "level": 3
   },
   {
@@ -4115,7 +4076,7 @@
     "Access, Zenith, GTBank",
     "MoMo PSB"
    ],
-   "why": "Slide 10 notes.",
+   "why": "Correct answer: Jaiz, TAJBank, Lotus.",
    "level": 2
   },
   {
@@ -4128,7 +4089,7 @@
     "Payment service banks",
     "Microfinance banks"
    ],
-   "why": "Slide 10 notes.",
+   "why": "Correct answer: Development finance institutions.",
    "level": 2
   },
   {
@@ -4141,7 +4102,7 @@
     "Development finance institution",
     "Non-interest bank"
    ],
-   "why": "Slide 10 notes.",
+   "why": "Correct answer: Payment service bank.",
    "level": 2
   },
   {
@@ -4154,7 +4115,7 @@
     "NIBSS",
     "Fintechs"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: Customers and the economy.",
    "level": 2
   },
   {
@@ -4167,21 +4128,8 @@
     "Deposit insurer",
     "Payment switch"
    ],
-   "why": "Slide 10.",
+   "why": "Correct answer: Fiscal agent and large depositor (and borrower).",
    "level": 2
-  },
-  {
-   "id": "ub5-u215",
-   "section": "B",
-   "q": "Ecosystem exercise: Lagos to Kano. How much does the customer send?",
-   "answer": "₦50,000",
-   "wrong": [
-    "₦10,000",
-    "₦480,000",
-    "₦5,000"
-   ],
-   "why": "Slide 10 notes.",
-   "level": 3
   },
   {
    "id": "ub5-u216",
@@ -4193,7 +4141,7 @@
     "₦25bn",
     "₦200bn"
    ],
-   "why": "Slide 9: Commercial bank, international licence → ₦500bn.",
+   "why": "Commercial bank, international licence → ₦500bn.",
    "level": 2
   },
   {
@@ -4206,7 +4154,7 @@
     "₦20bn",
     "₦2bn"
    ],
-   "why": "Slide 9: Commercial bank, national licence → ₦200bn.",
+   "why": "Commercial bank, national licence → ₦200bn.",
    "level": 2
   },
   {
@@ -4219,7 +4167,7 @@
     "₦200bn",
     "₦25bn"
    ],
-   "why": "Slide 9: Commercial bank, regional licence → ₦50bn.",
+   "why": "Commercial bank, regional licence → ₦50bn.",
    "level": 2
   },
   {
@@ -4232,7 +4180,7 @@
     "₦500bn",
     "₦20bn"
    ],
-   "why": "Slide 9: Merchant bank → ₦50bn.",
+   "why": "Merchant bank → ₦50bn.",
    "level": 2
   },
   {
@@ -4245,137 +4193,137 @@
     "₦200bn",
     "₦2bn"
    ],
-   "why": "Slide 9: Non-interest bank → ₦20bn.",
+   "why": "Non-interest bank → ₦20bn.",
    "level": 2
   },
   {
    "id": "ub5-u221",
    "section": "C",
-   "q": "On slide 11, **CBN Act 2007** is listed under:",
+   "q": "**CBN Act 2007** falls under which category?",
    "answer": "Primary laws",
    "wrong": [
     "Case studies",
     "CBN rules",
     "Basel III only"
    ],
-   "why": "Slide 11: CBN Act 2007 → Primary laws.",
+   "why": "CBN Act 2007 → Primary laws.",
    "level": 2
   },
   {
    "id": "ub5-u222",
    "section": "C",
-   "q": "On slide 11, **BOFIA 2020** is listed under:",
+   "q": "**BOFIA 2020** falls under which category?",
    "answer": "Primary laws",
    "wrong": [
     "Basel III only",
     "Case studies",
     "Conduct and data laws"
    ],
-   "why": "Slide 11: BOFIA 2020 → Primary laws.",
+   "why": "BOFIA 2020 → Primary laws.",
    "level": 2
   },
   {
    "id": "ub5-u223",
    "section": "C",
-   "q": "On slide 11, **NDIC Act 2023** is listed under:",
+   "q": "**NDIC Act 2023** falls under which category?",
    "answer": "Primary laws",
    "wrong": [
     "Case studies",
     "Basel III only",
     "Conduct and data laws"
    ],
-   "why": "Slide 11: NDIC Act 2023 → Primary laws.",
+   "why": "NDIC Act 2023 → Primary laws.",
    "level": 2
   },
   {
    "id": "ub5-u224",
    "section": "C",
-   "q": "On slide 11, **Money Laundering (Prevention and Prohibition) Act 2022** is listed under:",
+   "q": "**Money Laundering (Prevention and Prohibition) Act 2022** falls under which category?",
    "answer": "Conduct and data laws",
    "wrong": [
     "Primary laws",
     "Case studies",
     "CBN rules"
    ],
-   "why": "Slide 11: Money Laundering (Prevention and Prohibition) Act 2022 → Conduct and data laws.",
+   "why": "Money Laundering (Prevention and Prohibition) Act 2022 → Conduct and data laws.",
    "level": 2
   },
   {
    "id": "ub5-u225",
    "section": "C",
-   "q": "On slide 11, **Nigeria Data Protection Act 2023** is listed under:",
+   "q": "**Nigeria Data Protection Act 2023** falls under which category?",
    "answer": "Conduct and data laws",
    "wrong": [
     "CBN rules",
     "Basel III only",
     "Primary laws"
    ],
-   "why": "Slide 11: Nigeria Data Protection Act 2023 → Conduct and data laws.",
+   "why": "Nigeria Data Protection Act 2023 → Conduct and data laws.",
    "level": 2
   },
   {
    "id": "ub5-u226",
    "section": "C",
-   "q": "On slide 11, **Cybercrimes Act (amended 2024)** is listed under:",
+   "q": "**Cybercrimes Act (amended 2024)** falls under which category?",
    "answer": "Conduct and data laws",
    "wrong": [
     "Case studies",
     "Primary laws",
     "CBN rules"
    ],
-   "why": "Slide 11: Cybercrimes Act (amended 2024) → Conduct and data laws.",
+   "why": "Cybercrimes Act (amended 2024) → Conduct and data laws.",
    "level": 2
   },
   {
    "id": "ub5-u227",
    "section": "C",
-   "q": "On slide 11, **Prudential and capital adequacy** is listed under:",
+   "q": "**Prudential and capital adequacy** falls under which category?",
    "answer": "CBN rules",
    "wrong": [
     "Basel III only",
     "Case studies",
     "Conduct and data laws"
    ],
-   "why": "Slide 11: Prudential and capital adequacy → CBN rules.",
+   "why": "Prudential and capital adequacy → CBN rules.",
    "level": 2
   },
   {
    "id": "ub5-u228",
    "section": "C",
-   "q": "On slide 11, **Consumer protection** is listed under:",
+   "q": "**Consumer protection** falls under which category?",
    "answer": "CBN rules",
    "wrong": [
     "Conduct and data laws",
     "Case studies",
     "Basel III only"
    ],
-   "why": "Slide 11: Consumer protection → CBN rules.",
+   "why": "Consumer protection → CBN rules.",
    "level": 2
   },
   {
    "id": "ub5-u229",
    "section": "C",
-   "q": "On slide 11, **Automated AML standards (2026)** is listed under:",
+   "q": "**Automated AML standards (2026)** falls under which category?",
    "answer": "CBN rules",
    "wrong": [
     "Basel III only",
     "Conduct and data laws",
     "Primary laws"
    ],
-   "why": "Slide 11: Automated AML standards (2026) → CBN rules.",
+   "why": "Automated AML standards (2026) → CBN rules.",
    "level": 2
   },
   {
    "id": "ub5-u230",
    "section": "C",
-   "q": "What does non-compliance bring, per slide 11 notes?",
+   "q": "What does non-compliance bring?",
    "answer": "Fines, restrictions, reputational harm and personal liability for officers",
    "wrong": [
     "Tax refunds",
     "Nothing",
     "Faster growth"
    ],
-   "why": "Slide 11 notes.",
+   "why": "Correct answer: Fines, restrictions, reputational harm and personal liability for officers.",
    "level": 2
   },
   {
@@ -4388,7 +4336,7 @@
     "Section 45",
     "Section 99"
    ],
-   "why": "Slide 11 notes.",
+   "why": "Correct answer: Section 12.",
    "level": 2
   },
   {
@@ -4401,7 +4349,7 @@
     "Too few branches",
     "Customer apps"
    ],
-   "why": "Slide 11 notes.",
+   "why": "Correct answer: Systemic spillovers.",
    "level": 3
   },
   {
@@ -4414,7 +4362,7 @@
     "Know your colleague",
     "Key yield calculation"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Identify and verify the customer.",
    "level": 1
   },
   {
@@ -4427,7 +4375,7 @@
     "Only staff",
     "No one"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: Higher-risk customers.",
    "level": 2
   },
   {
@@ -4440,7 +4388,7 @@
     "Identify, assess, treat",
     "Plan, do, check"
    ],
-   "why": "Slide 12 notes.",
+   "why": "Correct answer: Placement, layering, integration.",
    "level": 1
   },
   {
@@ -4453,7 +4401,7 @@
     "ISO and PCI",
     "MPR and CRR"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: BVN and NIN.",
    "level": 2
   },
   {
@@ -4466,7 +4414,7 @@
     "10 September 2027",
     "1 July 2024"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: 10 March 2026.",
    "level": 1
   },
   {
@@ -4479,7 +4427,7 @@
     "10 September 2027",
     "31 March 2026"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: 10 June 2026.",
    "level": 2
   },
   {
@@ -4492,7 +4440,7 @@
     "10 March 2028",
     "31 December 2026"
    ],
-   "why": "Slide 12.",
+   "why": "Correct answer: 10 September 2027.",
    "level": 2
   },
   {
@@ -4505,7 +4453,7 @@
     "10 June 2026",
     "1 July 2024"
    ],
-   "why": "Slide 12 notes.",
+   "why": "Correct answer: 10 March 2028.",
    "level": 3
   },
   {
@@ -4518,7 +4466,7 @@
     "6 months",
     "5 years"
    ],
-   "why": "Slide 12 notes.",
+   "why": "Correct answer: 18 months.",
    "level": 3
   },
   {
@@ -4531,20 +4479,20 @@
     "SEC",
     "NIBSS"
    ],
-   "why": "Slides 10 and 12.",
+   "why": "Correct answer: NFIU.",
    "level": 2
   },
   {
    "id": "ub5-u243",
    "section": "C",
-   "q": "A student account receives large inflows. In Red Flag Detective this is:",
+   "q": "A student account suddenly receives large inflows. For AML, this is:",
    "answer": "A red flag",
    "wrong": [
     "Normal",
     "A KYC tier upgrade",
     "A loan"
    ],
-   "why": "Slide 12 notes.",
+   "why": "Correct answer: A red flag.",
    "level": 3
   },
   {
@@ -4557,20 +4505,20 @@
     "Required",
     "A fee"
    ],
-   "why": "Slide 12 notes.",
+   "why": "Correct answer: A red flag.",
    "level": 3
   },
   {
    "id": "ub5-u245",
    "section": "C",
-   "q": "In Red Flag Detective, what four decisions can teams make?",
+   "q": "What four decisions can a bank make about a customer showing AML red flags?",
    "answer": "Onboard, monitor, escalate or file a report",
    "wrong": [
     "Lend, borrow, save, spend",
     "Approve, decline, restructure, sell",
     "Ignore, delete, hide, close"
    ],
-   "why": "Slide 12 notes.",
+   "why": "Correct answer: Onboard, monitor, escalate or file a report.",
    "level": 2
   },
   {
@@ -4583,7 +4531,7 @@
     "₦50bn",
     "₦200bn"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: ₦25bn.",
    "level": 1
   },
   {
@@ -4596,7 +4544,7 @@
     "24",
     "120"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: 89.",
    "level": 1
   },
   {
@@ -4609,7 +4557,7 @@
     "To close all branches",
     "To launch BVN"
    ],
-   "why": "Slide 13.",
+   "why": "Correct answer: Many banks were small and weak, with limited ability to finance the economy.",
    "level": 2
   },
   {
@@ -4622,7 +4570,7 @@
     "Only FX risk",
     "Only cyber risk"
    ],
-   "why": "Slide 13 notes.",
+   "why": "Correct answer: Concentration, rapid expansion, margin lending, governance.",
    "level": 3
   },
   {
@@ -4635,7 +4583,7 @@
     "Diamond",
     "Mishkin"
    ],
-   "why": "Slide 13 notes.",
+   "why": "Correct answer: Soludo.",
    "level": 2
   },
   {
@@ -4648,7 +4596,7 @@
     "Twenty-four",
     "Twelve"
    ],
-   "why": "Slide 14.",
+   "why": "Correct answer: Eight.",
    "level": 1
   },
   {
@@ -4661,7 +4609,7 @@
     "31 December 2005",
     "1 July 2010"
    ],
-   "why": "Slide 14.",
+   "why": "Correct answer: 14 August 2009.",
    "level": 1
   },
   {
@@ -4674,7 +4622,7 @@
     "₦106bn",
     "₦24.3bn"
    ],
-   "why": "Slide 14.",
+   "why": "Correct answer: ₦620bn.",
    "level": 1
   },
   {
@@ -4687,7 +4635,7 @@
     "2014",
     "2024"
    ],
-   "why": "Slide 14.",
+   "why": "Correct answer: 2010.",
    "level": 2
   },
   {
@@ -4700,7 +4648,7 @@
     "Ran NIP",
     "Issued BVNs"
    ],
-   "why": "Slide 14.",
+   "why": "Correct answer: Bought non-performing loans and recapitalised banks.",
    "level": 2
   },
   {
@@ -4713,7 +4661,7 @@
     "2005",
     "2024"
    ],
-   "why": "Slide 14.",
+   "why": "Correct answer: 2011.",
    "level": 2
   },
   {
@@ -4726,7 +4674,7 @@
     "Jaiz, TAJBank, Lotus",
     "Heritage, Wema, Sterling"
    ],
-   "why": "Slide 14 notes.",
+   "why": "Correct answer: Afribank, Bank PHB, Spring Bank.",
    "level": 2
   },
   {
@@ -4739,7 +4687,7 @@
     "0%",
     "15%"
    ],
-   "why": "Slide 14 notes.",
+   "why": "Correct answer: 4.95%.",
    "level": 3
   },
   {
@@ -4752,7 +4700,7 @@
     "Cloud security",
     "Branch design"
    ],
-   "why": "Slide 14.",
+   "why": "Correct answer: Moral hazard.",
    "level": 3
   },
   {
@@ -4765,7 +4713,7 @@
     "Diamond",
     "Dybvig"
    ],
-   "why": "Slide 14 notes.",
+   "why": "Correct answer: Sanusi.",
    "level": 2
   },
   {
@@ -4778,7 +4726,7 @@
     "31 March 2026",
     "10 March 2026"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: 3 June 2024.",
    "level": 1
   },
   {
@@ -4791,7 +4739,7 @@
     "AMCON",
     "SEC"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: NDIC.",
    "level": 2
   },
   {
@@ -4804,7 +4752,7 @@
     "About 10 percent",
     "100 percent"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: About 99.9 percent.",
    "level": 2
   },
   {
@@ -4817,7 +4765,7 @@
     "230 million",
     "89"
    ],
-   "why": "Slide 15 notes.",
+   "why": "Correct answer: 2.3 million.",
    "level": 2
   },
   {
@@ -4830,7 +4778,7 @@
     "₦24.3bn",
     "₦5m"
    ],
-   "why": "Slide 15 notes.",
+   "why": "Correct answer: Over ₦106bn.",
    "level": 2
   },
   {
@@ -4843,7 +4791,7 @@
     "₦620bn",
     "₦2m"
    ],
-   "why": "Slide 15 notes.",
+   "why": "Correct answer: ₦24.3bn.",
    "level": 2
   },
   {
@@ -4856,7 +4804,7 @@
     "They are paid in full at once",
     "They go to AMCON"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: They wait for liquidation dividends.",
    "level": 3
   },
   {
@@ -4869,7 +4817,7 @@
     "Insurance covers all balances",
     "Regulators cannot revoke licences"
    ],
-   "why": "Slide 15.",
+   "why": "Correct answer: Supervisory forbearance has limits.",
    "level": 3
   },
   {
@@ -4882,7 +4830,7 @@
     "1 hour",
     "30 seconds"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: 3 minutes.",
    "level": 2
   },
   {
@@ -4895,7 +4843,7 @@
     "Five",
     "Ten"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: Three.",
    "level": 2
   },
   {
@@ -4908,683 +4856,683 @@
     "How much did it cost?",
     "Which bank is biggest?"
    ],
-   "why": "Slide 16.",
+   "why": "Correct answer: What must never happen again?.",
    "level": 3
   },
   {
    "id": "ub5-u272",
    "section": "D",
-   "q": "Which case study is this fact from: “About 89 banks became 25”?",
+   "q": "Which event in Nigerian banking is this fact from: “About 89 banks became 25”?",
    "answer": "2005 consolidation",
    "wrong": [
     "2009 distress",
     "Heritage Bank 2024",
     "Recapitalisation 2026"
    ],
-   "why": "Slide 13: About 89 banks became 25 → 2005 consolidation.",
+   "why": "About 89 banks became 25 → 2005 consolidation.",
    "level": 2
   },
   {
    "id": "ub5-u273",
    "section": "D",
-   "q": "Which case study is this fact from: “Minimum capital ₦2bn → ₦25bn”?",
+   "q": "Which event in Nigerian banking is this fact from: “Minimum capital ₦2bn → ₦25bn”?",
    "answer": "2005 consolidation",
    "wrong": [
     "2009 distress",
     "BVN launch",
     "Heritage Bank 2024"
    ],
-   "why": "Slide 13: Minimum capital ₦2bn → ₦25bn → 2005 consolidation.",
+   "why": "Minimum capital ₦2bn → ₦25bn → 2005 consolidation.",
    "level": 2
   },
   {
    "id": "ub5-u274",
    "section": "D",
-   "q": "Which case study is this fact from: “₦620bn injected”?",
+   "q": "Which event in Nigerian banking is this fact from: “₦620bn injected”?",
    "answer": "2009 distress",
    "wrong": [
     "Heritage Bank 2024",
     "Recapitalisation 2026",
     "2005 consolidation"
    ],
-   "why": "Slide 13: ₦620bn injected → 2009 distress.",
+   "why": "₦620bn injected → 2009 distress.",
    "level": 2
   },
   {
    "id": "ub5-u275",
    "section": "D",
-   "q": "Which case study is this fact from: “Eight of 24 banks in grave condition”?",
+   "q": "Which event in Nigerian banking is this fact from: “Eight of 24 banks in grave condition”?",
    "answer": "2009 distress",
    "wrong": [
     "Recapitalisation 2026",
     "Heritage Bank 2024",
     "2005 consolidation"
    ],
-   "why": "Slide 13: Eight of 24 banks in grave condition → 2009 distress.",
+   "why": "Eight of 24 banks in grave condition → 2009 distress.",
    "level": 2
   },
   {
    "id": "ub5-u276",
    "section": "D",
-   "q": "Which case study is this fact from: “AMCON established in 2010”?",
+   "q": "Which event in Nigerian banking is this fact from: “AMCON established in 2010”?",
    "answer": "2009 distress",
    "wrong": [
     "BVN launch",
     "2005 consolidation",
     "Heritage Bank 2024"
    ],
-   "why": "Slide 13: AMCON established in 2010 → 2009 distress.",
+   "why": "AMCON established in 2010 → 2009 distress.",
    "level": 2
   },
   {
    "id": "ub5-u277",
    "section": "D",
-   "q": "Which case study is this fact from: “Licence revoked on 3 June 2024”?",
+   "q": "Which event in Nigerian banking is this fact from: “Licence revoked on 3 June 2024”?",
    "answer": "Heritage Bank 2024",
    "wrong": [
     "BVN launch",
     "Recapitalisation 2026",
     "2005 consolidation"
    ],
-   "why": "Slide 13: Licence revoked on 3 June 2024 → Heritage Bank 2024.",
+   "why": "Licence revoked on 3 June 2024 → Heritage Bank 2024.",
    "level": 2
   },
   {
    "id": "ub5-u278",
    "section": "D",
-   "q": "Which case study is this fact from: “99.9 percent of depositors insured”?",
+   "q": "Which event in Nigerian banking is this fact from: “99.9 percent of depositors insured”?",
    "answer": "Heritage Bank 2024",
    "wrong": [
     "2009 distress",
     "2005 consolidation",
     "BVN launch"
    ],
-   "why": "Slide 13: 99.9 percent of depositors insured → Heritage Bank 2024.",
+   "why": "99.9 percent of depositors insured → Heritage Bank 2024.",
    "level": 2
   },
   {
    "id": "ub5-u279",
    "section": "E",
-   "q": "On slide 17, **Salary earners** belongs to which segment?",
+   "q": "**Salary earners** belongs to which bank customer segment?",
    "answer": "Retail",
    "wrong": [
     "Treasury only",
     "Regulators",
     "Corporate and public sector"
    ],
-   "why": "Slide 17: Salary earners → Retail.",
+   "why": "Salary earners → Retail.",
    "level": 2
   },
   {
    "id": "ub5-u280",
    "section": "E",
-   "q": "On slide 17, **Students** belongs to which segment?",
+   "q": "**Students** belongs to which bank customer segment?",
    "answer": "Retail",
    "wrong": [
     "SMEs",
     "Treasury only",
     "Corporate and public sector"
    ],
-   "why": "Slide 17: Students → Retail.",
+   "why": "Correct answer: Retail.",
    "level": 2
   },
   {
    "id": "ub5-u281",
    "section": "E",
-   "q": "On slide 17, **Salary advance** belongs to which segment?",
+   "q": "**Salary advance** belongs to which bank customer segment?",
    "answer": "Retail",
    "wrong": [
     "SMEs",
     "Treasury only",
     "Corporate and public sector"
    ],
-   "why": "Slide 17: Salary advance → Retail.",
+   "why": "Salary advance → Retail.",
    "level": 2
   },
   {
    "id": "ub5-u282",
    "section": "E",
-   "q": "On slide 17, **Mobile banking** belongs to which segment?",
+   "q": "**Mobile banking** belongs to which bank customer segment?",
    "answer": "Retail",
    "wrong": [
     "Regulators",
     "Treasury only",
     "SMEs"
    ],
-   "why": "Slide 17: Mobile banking → Retail.",
+   "why": "Mobile banking → Retail.",
    "level": 2
   },
   {
    "id": "ub5-u283",
    "section": "E",
-   "q": "On slide 17, **Alaba, Aba and Onitsha traders** belongs to which segment?",
+   "q": "**Alaba, Aba and Onitsha traders** belongs to which bank customer segment?",
    "answer": "SMEs",
    "wrong": [
     "Corporate and public sector",
     "Treasury only",
     "Regulators"
    ],
-   "why": "Slide 17: Alaba, Aba and Onitsha traders → SMEs.",
+   "why": "Alaba, Aba and Onitsha traders → SMEs.",
    "level": 2
   },
   {
    "id": "ub5-u284",
    "section": "E",
-   "q": "On slide 17, **Working capital** belongs to which segment?",
+   "q": "**Working capital** belongs to which bank customer segment?",
    "answer": "SMEs",
    "wrong": [
     "Retail",
     "Corporate and public sector",
     "Treasury only"
    ],
-   "why": "Slide 17: Working capital → SMEs.",
+   "why": "Working capital → SMEs.",
    "level": 2
   },
   {
    "id": "ub5-u285",
    "section": "E",
-   "q": "On slide 17, **Invoice finance** belongs to which segment?",
+   "q": "**Invoice finance** belongs to which bank customer segment?",
    "answer": "SMEs",
    "wrong": [
     "Retail",
     "Regulators",
     "Corporate and public sector"
    ],
-   "why": "Slide 17: Invoice finance → SMEs.",
+   "why": "Invoice finance → SMEs.",
    "level": 2
   },
   {
    "id": "ub5-u286",
    "section": "E",
-   "q": "On slide 17, **Oil and gas** belongs to which segment?",
+   "q": "**Oil and gas** belongs to which bank customer segment?",
    "answer": "Corporate and public sector",
    "wrong": [
     "SMEs",
     "Retail",
     "Treasury only"
    ],
-   "why": "Slide 17: Oil and gas → Corporate and public sector.",
+   "why": "Oil and gas → Corporate and public sector.",
    "level": 2
   },
   {
    "id": "ub5-u287",
    "section": "E",
-   "q": "On slide 17, **Manufacturers** belongs to which segment?",
+   "q": "**Manufacturers** belongs to which bank customer segment?",
    "answer": "Corporate and public sector",
    "wrong": [
     "SMEs",
     "Regulators",
     "Retail"
    ],
-   "why": "Slide 17: Manufacturers → Corporate and public sector.",
+   "why": "Manufacturers → Corporate and public sector.",
    "level": 2
   },
   {
    "id": "ub5-u288",
    "section": "E",
-   "q": "On slide 17, **Telecoms** belongs to which segment?",
+   "q": "**Telecoms** belongs to which bank customer segment?",
    "answer": "Corporate and public sector",
    "wrong": [
     "Regulators",
     "Retail",
     "SMEs"
    ],
-   "why": "Slide 17: Telecoms → Corporate and public sector.",
+   "why": "Telecoms → Corporate and public sector.",
    "level": 2
   },
   {
    "id": "ub5-u289",
    "section": "E",
-   "q": "On slide 17, **Trade finance** belongs to which segment?",
+   "q": "**Trade finance** belongs to which bank customer segment?",
    "answer": "Corporate and public sector",
    "wrong": [
     "Regulators",
     "SMEs",
     "Retail"
    ],
-   "why": "Slide 17: Trade finance → Corporate and public sector.",
+   "why": "Trade finance → Corporate and public sector.",
    "level": 2
   },
   {
    "id": "ub5-u290",
    "section": "E",
-   "q": "On slide 18, **Loans and advances** belongs to which line?",
+   "q": "**Loans and advances** belongs to which line of a bank's income statement?",
    "answer": "Interest income",
    "wrong": [
     "Costs and provisions",
     "Deposits",
     "Capital"
    ],
-   "why": "Slide 18: Loans and advances → Interest income.",
+   "why": "Loans and advances → Interest income.",
    "level": 2
   },
   {
    "id": "ub5-u291",
    "section": "E",
-   "q": "On slide 18, **FGN treasury bills and bonds** belongs to which line?",
+   "q": "**FGN treasury bills and bonds** belongs to which line of a bank's income statement?",
    "answer": "Interest income",
    "wrong": [
     "Deposits",
     "Costs and provisions",
     "Non-interest income"
    ],
-   "why": "Slide 18: FGN treasury bills and bonds → Interest income.",
+   "why": "FGN treasury bills and bonds → Interest income.",
    "level": 2
   },
   {
    "id": "ub5-u292",
    "section": "E",
-   "q": "On slide 18, **Fees and commissions** belongs to which line?",
+   "q": "**Fees and commissions** belongs to which line of a bank's income statement?",
    "answer": "Non-interest income",
    "wrong": [
     "Costs and provisions",
     "Interest income",
     "Capital"
    ],
-   "why": "Slide 18: Fees and commissions → Non-interest income.",
+   "why": "Fees and commissions → Non-interest income.",
    "level": 2
   },
   {
    "id": "ub5-u293",
    "section": "E",
-   "q": "On slide 18, **FX trading** belongs to which line?",
+   "q": "**FX trading** belongs to which line of a bank's income statement?",
    "answer": "Non-interest income",
    "wrong": [
     "Costs and provisions",
     "Interest income",
     "Capital"
    ],
-   "why": "Slide 18: FX trading → Non-interest income.",
+   "why": "FX trading → Non-interest income.",
    "level": 2
   },
   {
    "id": "ub5-u294",
    "section": "E",
-   "q": "On slide 18, **Bancassurance** belongs to which line?",
+   "q": "**Bancassurance** belongs to which line of a bank's income statement?",
    "answer": "Non-interest income",
    "wrong": [
     "Capital",
     "Deposits",
     "Costs and provisions"
    ],
-   "why": "Slide 18: Bancassurance → Non-interest income.",
+   "why": "Bancassurance → Non-interest income.",
    "level": 2
   },
   {
    "id": "ub5-u295",
    "section": "E",
-   "q": "On slide 18, **Advisory** belongs to which line?",
+   "q": "**Advisory** belongs to which line of a bank's income statement?",
    "answer": "Non-interest income",
    "wrong": [
     "Interest income",
     "Costs and provisions",
     "Deposits"
    ],
-   "why": "Slide 18: Advisory → Non-interest income.",
+   "why": "Advisory → Non-interest income.",
    "level": 2
   },
   {
    "id": "ub5-u296",
    "section": "E",
-   "q": "On slide 18, **Interest paid to depositors** belongs to which line?",
+   "q": "**Interest paid to depositors** belongs to which line of a bank's income statement?",
    "answer": "Costs and provisions",
    "wrong": [
     "Non-interest income",
     "Deposits",
     "Capital"
    ],
-   "why": "Slide 18: Interest paid to depositors → Costs and provisions.",
+   "why": "Interest paid to depositors → Costs and provisions.",
    "level": 2
   },
   {
    "id": "ub5-u297",
    "section": "E",
-   "q": "On slide 18, **Regulatory levies** belongs to which line?",
+   "q": "**Regulatory levies** belongs to which line of a bank's income statement?",
    "answer": "Costs and provisions",
    "wrong": [
     "Deposits",
     "Non-interest income",
     "Capital"
    ],
-   "why": "Slide 18: Regulatory levies → Costs and provisions.",
+   "why": "Regulatory levies → Costs and provisions.",
    "level": 2
   },
   {
    "id": "ub5-u298",
    "section": "E",
-   "q": "On slide 18, **Loan impairments** belongs to which line?",
+   "q": "**Loan impairments** belongs to which line of a bank's income statement?",
    "answer": "Costs and provisions",
    "wrong": [
     "Interest income",
     "Deposits",
     "Non-interest income"
    ],
-   "why": "Slide 18: Loan impairments → Costs and provisions.",
+   "why": "Loan impairments → Costs and provisions.",
    "level": 2
   },
   {
    "id": "ub5-u299",
    "section": "E",
-   "q": "On slide 20, **Retail** sits in which group?",
+   "q": "In a bank's structure, **Retail** sits in which group?",
    "answer": "Business",
    "wrong": [
     "Control",
     "Regulator",
     "Support"
    ],
-   "why": "Slide 20: Retail → Business.",
+   "why": "Correct answer: Business.",
    "level": 2
   },
   {
    "id": "ub5-u300",
    "section": "E",
-   "q": "On slide 20, **SME** sits in which group?",
+   "q": "In a bank's structure, **SME** sits in which group?",
    "answer": "Business",
    "wrong": [
     "Support",
     "Board",
     "Regulator"
    ],
-   "why": "Slide 20: SME → Business.",
+   "why": "Correct answer: Business.",
    "level": 2
   },
   {
    "id": "ub5-u301",
    "section": "E",
-   "q": "On slide 20, **Corporate** sits in which group?",
+   "q": "In a bank's structure, **Corporate** sits in which group?",
    "answer": "Business",
    "wrong": [
     "Board",
     "Support",
     "Regulator"
    ],
-   "why": "Slide 20: Corporate → Business.",
+   "why": "Correct answer: Business.",
    "level": 2
   },
   {
    "id": "ub5-u302",
    "section": "E",
-   "q": "On slide 20, **Treasury** sits in which group?",
+   "q": "In a bank's structure, **Treasury** sits in which group?",
    "answer": "Business",
    "wrong": [
     "Control",
     "Support",
     "Board"
    ],
-   "why": "Slide 20: Treasury → Business.",
+   "why": "Correct answer: Business.",
    "level": 2
   },
   {
    "id": "ub5-u303",
    "section": "E",
-   "q": "On slide 20, **Branch network** sits in which group?",
+   "q": "In a bank's structure, **Branch network** sits in which group?",
    "answer": "Business",
    "wrong": [
     "Support",
     "Regulator",
     "Control"
    ],
-   "why": "Slide 20: Branch network → Business.",
+   "why": "Branch network → Business.",
    "level": 2
   },
   {
    "id": "ub5-u304",
    "section": "E",
-   "q": "On slide 20, **Risk** sits in which group?",
+   "q": "In a bank's structure, **Risk** sits in which group?",
    "answer": "Control",
    "wrong": [
     "Support",
     "Business",
     "Board"
    ],
-   "why": "Slide 20: Risk → Control.",
+   "why": "Correct answer: Control.",
    "level": 2
   },
   {
    "id": "ub5-u305",
    "section": "E",
-   "q": "On slide 20, **Compliance** sits in which group?",
+   "q": "In a bank's structure, **Compliance** sits in which group?",
    "answer": "Control",
    "wrong": [
     "Board",
     "Support",
     "Business"
    ],
-   "why": "Slide 20: Compliance → Control.",
+   "why": "Correct answer: Control.",
    "level": 2
   },
   {
    "id": "ub5-u306",
    "section": "E",
-   "q": "On slide 20, **Internal Audit** sits in which group?",
+   "q": "In a bank's structure, **Internal Audit** sits in which group?",
    "answer": "Control",
    "wrong": [
     "Regulator",
     "Business",
     "Board"
    ],
-   "why": "Slide 20: Internal Audit → Control.",
+   "why": "Internal Audit → Control.",
    "level": 2
   },
   {
    "id": "ub5-u307",
    "section": "E",
-   "q": "On slide 20, **Legal** sits in which group?",
+   "q": "In a bank's structure, **Legal** sits in which group?",
    "answer": "Control",
    "wrong": [
     "Support",
     "Business",
     "Board"
    ],
-   "why": "Slide 20: Legal → Control.",
+   "why": "Correct answer: Control.",
    "level": 2
   },
   {
    "id": "ub5-u308",
    "section": "E",
-   "q": "On slide 20, **Operations** sits in which group?",
+   "q": "In a bank's structure, **Operations** sits in which group?",
    "answer": "Support",
    "wrong": [
     "Control",
     "Board",
     "Regulator"
    ],
-   "why": "Slide 20: Operations → Support.",
+   "why": "Correct answer: Support.",
    "level": 2
   },
   {
    "id": "ub5-u309",
    "section": "E",
-   "q": "On slide 20, **Finance** sits in which group?",
+   "q": "In a bank's structure, **Finance** sits in which group?",
    "answer": "Support",
    "wrong": [
     "Regulator",
     "Business",
     "Board"
    ],
-   "why": "Slide 20: Finance → Support.",
+   "why": "Correct answer: Support.",
    "level": 2
   },
   {
    "id": "ub5-u310",
    "section": "E",
-   "q": "On slide 20, **HR** sits in which group?",
+   "q": "In a bank's structure, **HR** sits in which group?",
    "answer": "Support",
    "wrong": [
     "Control",
     "Business",
     "Board"
    ],
-   "why": "Slide 20: HR → Support.",
+   "why": "Correct answer: Support.",
    "level": 2
   },
   {
    "id": "ub5-u311",
    "section": "E",
-   "q": "On slide 20, **Technology** sits in which group?",
+   "q": "In a bank's structure, **Technology** sits in which group?",
    "answer": "Support",
    "wrong": [
     "Regulator",
     "Control",
     "Board"
    ],
-   "why": "Slide 20: Technology → Support.",
+   "why": "Correct answer: Support.",
    "level": 2
   },
   {
    "id": "ub5-u312",
    "section": "E",
-   "q": "On slide 20, **Facilities** sits in which group?",
+   "q": "In a bank's structure, **Facilities** sits in which group?",
    "answer": "Support",
    "wrong": [
     "Business",
     "Control",
     "Board"
    ],
-   "why": "Slide 20: Facilities → Support.",
+   "why": "Correct answer: Support.",
    "level": 2
   },
   {
    "id": "ub5-u313",
    "section": "E",
-   "q": "On slide 23, **Savings** is which product family?",
+   "q": "**Savings** is in which bank product family?",
    "answer": "Accounts",
    "wrong": [
     "Capital",
     "Credit",
     "Regulation"
    ],
-   "why": "Slide 23: Savings → Accounts.",
+   "why": "Correct answer: Accounts.",
    "level": 2
   },
   {
    "id": "ub5-u314",
    "section": "E",
-   "q": "On slide 23, **Domiciliary (USD, GBP)** is which product family?",
+   "q": "**Domiciliary (USD, GBP)** is in which bank product family?",
    "answer": "Accounts",
    "wrong": [
     "Capital",
     "Credit",
     "Cards and digital"
    ],
-   "why": "Slide 23: Domiciliary (USD, GBP) → Accounts.",
+   "why": "Domiciliary (USD, GBP) → Accounts.",
    "level": 2
   },
   {
    "id": "ub5-u315",
    "section": "E",
-   "q": "On slide 23, **Fixed deposit** is which product family?",
+   "q": "**Fixed deposit** is in which bank product family?",
    "answer": "Accounts",
    "wrong": [
     "Capital",
     "Credit",
     "Regulation"
    ],
-   "why": "Slide 23: Fixed deposit → Accounts.",
+   "why": "Fixed deposit → Accounts.",
    "level": 2
   },
   {
    "id": "ub5-u316",
    "section": "E",
-   "q": "On slide 23, **Personal loans** is which product family?",
+   "q": "**Personal loans** is in which bank product family?",
    "answer": "Credit",
    "wrong": [
     "Accounts",
     "Regulation",
     "Capital"
    ],
-   "why": "Slide 23: Personal loans → Credit.",
+   "why": "Personal loans → Credit.",
    "level": 2
   },
   {
    "id": "ub5-u317",
    "section": "E",
-   "q": "On slide 23, **Overdrafts** is which product family?",
+   "q": "**Overdrafts** is in which bank product family?",
    "answer": "Credit",
    "wrong": [
     "Capital",
     "Regulation",
     "Accounts"
    ],
-   "why": "Slide 23: Overdrafts → Credit.",
+   "why": "Correct answer: Credit.",
    "level": 2
   },
   {
    "id": "ub5-u318",
    "section": "E",
-   "q": "On slide 23, **Mortgages** is which product family?",
+   "q": "**Mortgages** is in which bank product family?",
    "answer": "Credit",
    "wrong": [
     "Accounts",
     "Cards and digital",
     "Capital"
    ],
-   "why": "Slide 23: Mortgages → Credit.",
+   "why": "Correct answer: Credit.",
    "level": 2
   },
   {
    "id": "ub5-u319",
    "section": "E",
-   "q": "On slide 23, **Salary advance** is which product family?",
+   "q": "**Salary advance** is in which bank product family?",
    "answer": "Credit",
    "wrong": [
     "Regulation",
     "Capital",
     "Accounts"
    ],
-   "why": "Slide 23: Salary advance → Credit.",
+   "why": "Salary advance → Credit.",
    "level": 2
   },
   {
    "id": "ub5-u320",
    "section": "E",
-   "q": "On slide 23, **Verve** is which product family?",
+   "q": "**Verve** is in which bank product family?",
    "answer": "Cards and digital",
    "wrong": [
     "Accounts",
     "Regulation",
     "Credit"
    ],
-   "why": "Slide 23: Verve → Cards and digital.",
+   "why": "Verve → Cards and digital.",
    "level": 2
   },
   {
    "id": "ub5-u321",
    "section": "E",
-   "q": "On slide 23, **Mastercard** is which product family?",
+   "q": "**Mastercard** is in which bank product family?",
    "answer": "Cards and digital",
    "wrong": [
     "Capital",
     "Regulation",
     "Accounts"
    ],
-   "why": "Slide 23: Mastercard → Cards and digital.",
+   "why": "Mastercard → Cards and digital.",
    "level": 2
   },
   {
    "id": "ub5-u322",
    "section": "E",
-   "q": "On slide 23, **USSD** is which product family?",
+   "q": "**USSD** is in which bank product family?",
    "answer": "Cards and digital",
    "wrong": [
     "Credit",
     "Accounts",
     "Capital"
    ],
-   "why": "Slide 23: USSD → Cards and digital.",
+   "why": "USSD → Cards and digital.",
    "level": 2
   },
   {
    "id": "ub5-u323",
    "section": "E",
-   "q": "On slide 23, **Agent banking** is which product family?",
+   "q": "**Agent banking** is in which bank product family?",
    "answer": "Cards and digital",
    "wrong": [
     "Regulation",
     "Capital",
     "Accounts"
    ],
-   "why": "Slide 23: Agent banking → Cards and digital.",
+   "why": "Agent banking → Cards and digital.",
    "level": 2
   },
   {
@@ -5597,7 +5545,7 @@
     "No volume",
     "Only for governments"
    ],
-   "why": "Slide 17 notes.",
+   "why": "Correct answer: High volume and low value.",
    "level": 2
   },
   {
@@ -5610,20 +5558,20 @@
     "Only cyber risk",
     "Inflation only"
    ],
-   "why": "Slide 17 notes.",
+   "why": "Correct answer: Concentration risk.",
    "level": 2
   },
   {
    "id": "ub5-u326",
    "section": "E",
-   "q": "Which two regulatory costs does slide 18 name?",
+   "q": "Which two regulatory costs appear in a Nigerian bank's costs?",
    "answer": "AMCON levy and NDIC premium",
    "wrong": [
     "VAT and stamp duty",
     "SWIFT and PCI fees",
     "BVN and NIN fees"
    ],
-   "why": "Slide 18 notes.",
+   "why": "Correct answer: AMCON levy and NDIC premium.",
    "level": 2
   },
   {
@@ -5636,86 +5584,47 @@
     "₦120bn",
     "₦90bn"
    ],
-   "why": "Slide 18 notes.",
+   "why": "Correct answer: ₦180bn.",
    "level": 3
   },
   {
    "id": "ub5-u328",
    "section": "E",
-   "q": "In the slide 18 example, what is profit before tax?",
+   "q": "A bank has interest income ₦300bn, interest expense ₦120bn, fees and other income ₦70bn, operating costs ₦130bn and impairments ₦30bn. What is its profit before tax?",
    "answer": "₦90bn",
    "wrong": [
     "₦180bn",
     "₦78bn",
     "₦250bn"
    ],
-   "why": "Slide 18 notes.",
+   "why": "Correct answer: ₦90bn.",
    "level": 3
   },
   {
    "id": "ub5-u329",
    "section": "E",
-   "q": "If deposit costs rise 10% in the slide 18 example, what is the new interest expense?",
+   "q": "A bank has interest income ₦300bn, interest expense ₦120bn, fees and other income ₦70bn, operating costs ₦130bn and impairments ₦30bn. If deposit costs rise 10%, what is the new interest expense?",
    "answer": "₦132bn",
    "wrong": [
     "₦120bn",
     "₦130bn",
     "₦150bn"
    ],
-   "why": "Slide 18 notes.",
+   "why": "Correct answer: ₦132bn.",
    "level": 3
   },
   {
    "id": "ub5-u330",
    "section": "E",
-   "q": "If deposit costs rise 10% in the slide 18 example, what is the new profit before tax?",
+   "q": "A bank has interest income ₦300bn, interest expense ₦120bn, fees and other income ₦70bn, operating costs ₦130bn and impairments ₦30bn. If deposit costs rise 10%, what is the new profit before tax?",
    "answer": "₦78bn",
    "wrong": [
     "₦90bn",
     "₦68bn",
     "₦102bn"
    ],
-   "why": "Slide 18 notes.",
+   "why": "Correct answer: ₦78bn.",
    "level": 3
-  },
-  {
-   "id": "ub5-u331",
-   "section": "E",
-   "q": "What CRR does the slide 19 profit lab use?",
-   "answer": "45%",
-   "wrong": [
-    "23%",
-    "5%",
-    "100%"
-   ],
-   "why": "Slide 19.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u332",
-   "section": "E",
-   "q": "In the slide 19 NIP lab, what error does the app show?",
-   "answer": "Transaction Timeout / Pending",
-   "wrong": [
-    "Insufficient funds",
-    "Incorrect PIN",
-    "Approved"
-   ],
-   "why": "Slide 19.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u333",
-   "section": "E",
-   "q": "In the slide 19 NIP lab, how much is sent?",
-   "answer": "₦50,000",
-   "wrong": [
-    "₦100 million",
-    "₦10,000",
-    "₦480,000"
-   ],
-   "why": "Slide 19.",
-   "level": 2
   },
   {
    "id": "ub5-u334",
@@ -5727,7 +5636,7 @@
     "Risk and compliance",
     "Customers"
    ],
-   "why": "Slide 20 notes.",
+   "why": "Correct answer: Internal audit.",
    "level": 2
   },
   {
@@ -5740,7 +5649,7 @@
     "The CBN",
     "NDIC"
    ],
-   "why": "Slide 20 notes.",
+   "why": "Correct answer: The business.",
    "level": 2
   },
   {
@@ -5753,7 +5662,7 @@
     "Enable; earn; protect",
     "Audit; lend; insure"
    ],
-   "why": "Slide 20 notes.",
+   "why": "Correct answer: Earn; protect; enable.",
    "level": 2
   },
   {
@@ -5766,7 +5675,7 @@
     "Verve, Visa, Mastercard",
     "NIP, BVN, NQR"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Finacle, Flexcube, Temenos.",
    "level": 1
   },
   {
@@ -5779,7 +5688,7 @@
     "It has no effect",
     "It improves security"
    ],
-   "why": "Slide 21.",
+   "why": "Correct answer: Customer anger, regulatory scrutiny and lost revenue.",
    "level": 2
   },
   {
@@ -5792,7 +5701,7 @@
     "They are optional",
     "They change logos"
    ],
-   "why": "Slide 21 notes.",
+   "why": "Correct answer: The core is the auditable single source of truth for what customers own and owe.",
    "level": 3
   },
   {
@@ -5805,7 +5714,7 @@
     "2014",
     "2024"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: 2011.",
    "level": 1
   },
   {
@@ -5818,20 +5727,20 @@
     "POS",
     "Mobile money"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: RTGS.",
    "level": 2
   },
   {
    "id": "ub5-u342",
    "section": "E",
-   "q": "Which USSD codes are named on slide 22?",
+   "q": "Which are examples of USSD banking codes?",
    "answer": "*737# and *894#",
    "wrong": [
     "*123# and *456#",
     "*999#",
     "*000#"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: *737# and *894#.",
    "level": 2
   },
   {
@@ -5844,7 +5753,7 @@
     "Core banking system",
     "Deposit insurer"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: Card switch.",
    "level": 2
   },
   {
@@ -5857,7 +5766,7 @@
     "MPR",
     "NIP"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: BVN.",
    "level": 2
   },
   {
@@ -5870,7 +5779,7 @@
     "Interest rates",
     "Regulators"
    ],
-   "why": "Slide 22.",
+   "why": "Correct answer: Accounts.",
    "level": 2
   },
   {
@@ -5883,20 +5792,20 @@
     "Each bank has its own NIBSS",
     "Cash is used instead"
    ],
-   "why": "Slide 22 notes.",
+   "why": "Correct answer: Interoperability and shared infrastructure.",
    "level": 3
   },
   {
    "id": "ub5-u347",
    "section": "E",
-   "q": "In the transfer mapping lab, which are failure points?",
+   "q": "When mapping an interbank transfer, which are the failure points?",
    "answer": "Timeouts, duplicates, reversals",
    "wrong": [
     "Logos, colours, fonts",
     "Branches, queues, cheques",
     "Deposits, loans, fees"
    ],
-   "why": "Slide 22 notes.",
+   "why": "Correct answer: Timeouts, duplicates, reversals.",
    "level": 3
   },
   {
@@ -5909,7 +5818,7 @@
     "Confirmation by SMS or push",
     "Credit at the receiving bank"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 2
   },
   {
@@ -5922,7 +5831,7 @@
     "Authentication",
     "Message to NIBSS"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 2
   },
   {
@@ -5935,7 +5844,7 @@
     "Settlement",
     "Credit at the receiving bank"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 2
   },
   {
@@ -5948,7 +5857,7 @@
     "Authentication",
     "Settlement"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 2
   },
   {
@@ -5961,7 +5870,7 @@
     "Settlement",
     "Authentication"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 2
   },
   {
@@ -5974,7 +5883,7 @@
     "Debit at the core",
     "Message to NIBSS"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 2
   },
   {
@@ -5987,7 +5896,7 @@
     "Credit at the receiving bank",
     "Message to NIBSS"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 2
   },
   {
@@ -6000,7 +5909,7 @@
     "Credit at the receiving bank",
     "Settlement"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 3
   },
   {
@@ -6013,7 +5922,7 @@
     "Credit at the receiving bank",
     "Confirmation by SMS or push"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 3
   },
   {
@@ -6026,7 +5935,7 @@
     "Confirmation by SMS or push",
     "Settlement"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 3
   },
   {
@@ -6039,7 +5948,7 @@
     "Debit at the core",
     "Message to NIBSS"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 3
   },
   {
@@ -6052,7 +5961,7 @@
     "Credit at the receiving bank",
     "Debit at the core"
    ],
-   "why": "Slide 22: Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
+   "why": "Authentication → Debit at the core → Message to NIBSS → Credit at the receiving bank → Confirmation by SMS or push → Settlement.",
    "level": 3
   },
   {
@@ -6065,7 +5974,7 @@
     "Reputational risk",
     "Operational risk"
    ],
-   "why": "Slide 26: Borrowers default → Credit risk.",
+   "why": "Borrowers default → Credit risk.",
    "level": 2
   },
   {
@@ -6078,7 +5987,7 @@
     "Reputational risk",
     "Operational risk"
    ],
-   "why": "Slide 26: Cannot meet withdrawals → Liquidity risk.",
+   "why": "Cannot meet withdrawals → Liquidity risk.",
    "level": 2
   },
   {
@@ -6091,7 +6000,7 @@
     "Operational risk",
     "Credit risk"
    ],
-   "why": "Slide 26: Rates and FX → Market risk.",
+   "why": "Rates and FX → Market risk.",
    "level": 2
   },
   {
@@ -6104,7 +6013,7 @@
     "Reputational risk",
     "Credit risk"
    ],
-   "why": "Slide 26: People, process, systems, fraud → Operational risk.",
+   "why": "People, process, systems, fraud → Operational risk.",
    "level": 2
   },
   {
@@ -6117,7 +6026,7 @@
     "Operational risk",
     "Liquidity risk"
    ],
-   "why": "Slide 26: A rumour can cause a run → Reputational risk.",
+   "why": "A rumour can cause a run → Reputational risk.",
    "level": 2
   },
   {
@@ -6130,7 +6039,7 @@
     "Conditions",
     "Collateral"
    ],
-   "why": "Slide 29: BVN, track record, references → Character.",
+   "why": "BVN, track record, references → Character.",
    "level": 2
   },
   {
@@ -6143,7 +6052,7 @@
     "Conditions",
     "Collateral"
    ],
-   "why": "Slide 29: Cash flow → Capacity.",
+   "why": "Cash flow → Capacity.",
    "level": 2
   },
   {
@@ -6156,7 +6065,7 @@
     "Capacity",
     "Conditions"
    ],
-   "why": "Slide 29: Owner's contribution → Capital.",
+   "why": "Owner's contribution → Capital.",
    "level": 2
   },
   {
@@ -6169,7 +6078,7 @@
     "Character",
     "Conditions"
    ],
-   "why": "Slide 29: Lease, stock, guarantor → Collateral.",
+   "why": "Lease, stock, guarantor → Collateral.",
    "level": 2
   },
   {
@@ -6182,98 +6091,98 @@
     "Collateral",
     "Character"
    ],
-   "why": "Slide 29: Market, FX exposure, rates → Conditions.",
+   "why": "Market, FX exposure, rates → Conditions.",
    "level": 2
   },
   {
    "id": "ub5-u370",
    "section": "F",
-   "q": "In the requirements lab, “Customers can initiate a request-to-pay” is which layer?",
+   "q": "In a payments requirements list, “Customers can initiate a request-to-pay” is which layer?",
    "answer": "Functional needs",
    "wrong": [
     "Branch design",
     "Regulatory and compliance",
     "Marketing"
    ],
-   "why": "Slide 31: Customers can initiate a request-to-pay → Functional needs.",
+   "why": "Customers can initiate a request-to-pay → Functional needs.",
    "level": 2
   },
   {
    "id": "ub5-u371",
    "section": "F",
-   "q": "In the requirements lab, “Security” is which layer?",
+   "q": "In a payments requirements list, “Security” is which layer?",
    "answer": "Non-functional",
    "wrong": [
     "Functional needs",
     "Branch design",
     "Marketing"
    ],
-   "why": "Slide 31: Security → Non-functional.",
+   "why": "Security → Non-functional.",
    "level": 2
   },
   {
    "id": "ub5-u372",
    "section": "F",
-   "q": "In the requirements lab, “Performance” is which layer?",
+   "q": "In a payments requirements list, “Performance” is which layer?",
    "answer": "Non-functional",
    "wrong": [
     "Regulatory and compliance",
     "Functional needs",
     "Marketing"
    ],
-   "why": "Slide 31: Performance → Non-functional.",
+   "why": "Performance → Non-functional.",
    "level": 2
   },
   {
    "id": "ub5-u373",
    "section": "F",
-   "q": "In the requirements lab, “Audit” is which layer?",
+   "q": "In a payments requirements list, “Audit” is which layer?",
    "answer": "Non-functional",
    "wrong": [
     "Functional needs",
     "Branch design",
     "Regulatory and compliance"
    ],
-   "why": "Slide 31: Audit → Non-functional.",
+   "why": "Audit → Non-functional.",
    "level": 2
   },
   {
    "id": "ub5-u374",
    "section": "F",
-   "q": "In the requirements lab, “CBN guidelines” is which layer?",
+   "q": "In a payments requirements list, “CBN guidelines” is which layer?",
    "answer": "Regulatory and compliance",
    "wrong": [
     "Marketing",
     "Non-functional",
     "Functional needs"
    ],
-   "why": "Slide 31: CBN guidelines → Regulatory and compliance.",
+   "why": "CBN guidelines → Regulatory and compliance.",
    "level": 2
   },
   {
    "id": "ub5-u375",
    "section": "F",
-   "q": "In the requirements lab, “NDPA consent and data protection” is which layer?",
+   "q": "In a payments requirements list, “NDPA consent and data protection” is which layer?",
    "answer": "Regulatory and compliance",
    "wrong": [
     "Functional needs",
     "Non-functional",
     "Marketing"
    ],
-   "why": "Slide 31: NDPA consent and data protection → Regulatory and compliance.",
+   "why": "NDPA consent and data protection → Regulatory and compliance.",
    "level": 2
   },
   {
    "id": "ub5-u376",
    "section": "F",
-   "q": "In the requirements lab, “AML and fraud controls” is which layer?",
+   "q": "In a payments requirements list, “AML and fraud controls” is which layer?",
    "answer": "Regulatory and compliance",
    "wrong": [
     "Marketing",
     "Branch design",
     "Non-functional"
    ],
-   "why": "Slide 31: AML and fraud controls → Regulatory and compliance.",
+   "why": "AML and fraud controls → Regulatory and compliance.",
    "level": 2
   },
   {
@@ -6286,7 +6195,7 @@
     "8 percent",
     "45 percent"
    ],
-   "why": "Slide 25.",
+   "why": "Correct answer: 33.16 percent.",
    "level": 1
   },
   {
@@ -6299,59 +6208,59 @@
     "Never change",
     "Double"
    ],
-   "why": "Slide 25 notes.",
+   "why": "Correct answer: Fall, but with a lag.",
    "level": 2
   },
   {
    "id": "ub5-u379",
    "section": "F",
-   "q": "In the slide 25 example, what is interest income?",
+   "q": "A bank takes ₦1,000m of deposits at 8%. It lends ₦600m at 30% and puts ₦400m in treasury bills at 20%. What is its interest income?",
    "answer": "₦260m",
    "wrong": [
     "₦180m",
     "₦80m",
     "₦600m"
    ],
-   "why": "Slide 25 notes.",
+   "why": "Correct answer: ₦260m.",
    "level": 3
   },
   {
    "id": "ub5-u380",
    "section": "F",
-   "q": "In the slide 25 example, what is the cost of deposits?",
+   "q": "A bank takes ₦1,000m of deposits at 8%. It lends ₦600m at 30% and puts ₦400m in treasury bills at 20%. What is its cost of deposits?",
    "answer": "₦80m",
    "wrong": [
     "₦260m",
     "₦180m",
     "₦400m"
    ],
-   "why": "Slide 25 notes.",
+   "why": "Correct answer: ₦80m.",
    "level": 3
   },
   {
    "id": "ub5-u381",
    "section": "F",
-   "q": "In the slide 25 example, what is the NIM?",
+   "q": "A bank takes ₦1,000m of deposits at 8%. It lends ₦600m at 30% and puts ₦400m in treasury bills at 20%. What is its net interest margin (NIM)?",
    "answer": "About 18 percent",
    "wrong": [
     "About 8 percent",
     "About 30 percent",
     "About 26 percent"
    ],
-   "why": "Slide 25 notes.",
+   "why": "Correct answer: About 18 percent.",
    "level": 3
   },
   {
    "id": "ub5-u382",
    "section": "F",
-   "q": "In the slide 25 example, what if NPLs rise by ₦50m?",
+   "q": "A bank's non-performing loans rise by ₦50m. What happens to profit?",
    "answer": "The impairment charge reduces profit",
    "wrong": [
     "Profit rises",
     "NIM doubles",
     "Nothing changes"
    ],
-   "why": "Slide 25 notes.",
+   "why": "Correct answer: The impairment charge reduces profit.",
    "level": 3
   },
   {
@@ -6364,33 +6273,33 @@
     "Only lending to government",
     "Only FX"
    ],
-   "why": "Slide 24.",
+   "why": "Correct answer: Financial intermediation, payments and trade, inclusion and growth.",
    "level": 2
   },
   {
    "id": "ub5-u384",
    "section": "F",
-   "q": "What is a bank's real asset, per slide 26 notes?",
+   "q": "What is a bank's real asset?",
    "answer": "Trust",
    "wrong": [
     "Its building",
     "Its logo",
     "Its ATMs"
    ],
-   "why": "Slide 26 notes.",
+   "why": "Correct answer: Trust.",
    "level": 2
   },
   {
    "id": "ub5-u385",
    "section": "F",
-   "q": "Which is an ethical conduct item on slide 26?",
+   "q": "Which is an ethical conduct item?",
    "answer": "Whistleblowing",
    "wrong": [
     "Insider trading",
     "Sharing balances",
     "Bypassing KYC"
    ],
-   "why": "Slide 26.",
+   "why": "Correct answer: Whistleblowing.",
    "level": 2
   },
   {
@@ -6403,7 +6312,7 @@
     "Marketing policy",
     "Branch hours"
    ],
-   "why": "Slide 26 notes: Trust Test.",
+   "why": "Correct answer: KYC and AML obligations.",
    "level": 3
   },
   {
@@ -6416,7 +6325,7 @@
     "10 March 2026",
     "3 June 2024"
    ],
-   "why": "Slide 27.",
+   "why": "Correct answer: 31 May 2024.",
    "level": 1
   },
   {
@@ -6429,7 +6338,7 @@
     "1 January 2025",
     "10 September 2027"
    ],
-   "why": "Slide 27.",
+   "why": "Correct answer: 1 July 2024.",
    "level": 1
   },
   {
@@ -6442,7 +6351,7 @@
     "The 2014 version",
     "None"
    ],
-   "why": "Slide 27 notes.",
+   "why": "Correct answer: The 2018 version.",
    "level": 2
   },
   {
@@ -6455,7 +6364,7 @@
     "Only microfinance banks",
     "Only NIBSS"
    ],
-   "why": "Slide 27.",
+   "why": "Correct answer: Deposit money banks and payment service banks.",
    "level": 2
   },
   {
@@ -6468,7 +6377,7 @@
     "72",
     "168"
    ],
-   "why": "Slide 27.",
+   "why": "Correct answer: 24.",
    "level": 1
   },
   {
@@ -6481,7 +6390,7 @@
     "A vendor manager",
     "A branch to run"
    ],
-   "why": "Slide 27.",
+   "why": "Correct answer: An independent reporting line.",
    "level": 2
   },
   {
@@ -6494,7 +6403,7 @@
     "NIP and BVN",
     "MPR and CRR"
    ],
-   "why": "Slide 27 notes.",
+   "why": "Correct answer: PCI DSS and ISO 27001.",
    "level": 2
   },
   {
@@ -6507,7 +6416,7 @@
     "₦20m",
     "₦5,000"
    ],
-   "why": "Slide 28.",
+   "why": "Correct answer: ₦480,000.",
    "level": 1
   },
   {
@@ -6520,7 +6429,7 @@
     "140",
     "1"
    ],
-   "why": "Slide 28.",
+   "why": "Correct answer: 14.",
    "level": 1
   },
   {
@@ -6533,7 +6442,7 @@
     "Never",
     "Within a year"
    ],
-   "why": "Slide 28 notes.",
+   "why": "Correct answer: Within 24 hours.",
    "level": 3
   },
   {
@@ -6546,7 +6455,7 @@
     "A KYC upgrade",
     "A recap plan"
    ],
-   "why": "Slide 28 notes.",
+   "why": "Correct answer: A suspicious transaction report.",
    "level": 3
   },
   {
@@ -6559,7 +6468,7 @@
     "₦15m",
     "₦1.2m"
    ],
-   "why": "Slide 29.",
+   "why": "Correct answer: ₦20m.",
    "level": 1
   },
   {
@@ -6572,7 +6481,7 @@
     "33 percent",
     "45 percent"
    ],
-   "why": "Slide 29.",
+   "why": "Correct answer: 28 percent.",
    "level": 1
   },
   {
@@ -6585,7 +6494,7 @@
     "₦1.5m",
     "₦2.7m"
    ],
-   "why": "Slide 29.",
+   "why": "Correct answer: ₦15m.",
    "level": 2
   },
   {
@@ -6598,7 +6507,7 @@
     "45 percent",
     "5 percent"
    ],
-   "why": "Slide 29.",
+   "why": "Correct answer: 18 percent.",
    "level": 2
   },
   {
@@ -6611,7 +6520,7 @@
     "₦2.13m",
     "₦15m"
    ],
-   "why": "Slide 29 notes.",
+   "why": "Correct answer: ₦1.5m.",
    "level": 3
   },
   {
@@ -6624,7 +6533,7 @@
     "About ₦1.5m",
     "About ₦5.6m"
    ],
-   "why": "Slide 29 notes.",
+   "why": "Correct answer: About ₦2.13m.",
    "level": 3
   },
   {
@@ -6637,20 +6546,20 @@
     "Collateral",
     "Conditions"
    ],
-   "why": "Slide 29 notes.",
+   "why": "Correct answer: Capacity.",
    "level": 3
   },
   {
    "id": "ub5-u405",
    "section": "F",
-   "q": "What restructure do slide 29 notes suggest?",
+   "q": "A trader cannot repay a ₦10m loan on time. Which restructure is suggested?",
    "answer": "₦10m over 12 months at 28% flat, about ₦1.07m a month",
    "wrong": [
     "₦30m over 6 months",
     "No loan ever",
     "₦20m at 0%"
    ],
-   "why": "Slide 29 notes.",
+   "why": "Correct answer: ₦10m over 12 months at 28% flat, about ₦1.07m a month.",
    "level": 3
   },
   {
@@ -6663,20 +6572,20 @@
     "Banks never sell collateral",
     "Cash flow is cheaper"
    ],
-   "why": "Slide 29 notes: Capacity.",
+   "why": "Correct answer: It shows the borrower can repay.",
    "level": 3
   },
   {
    "id": "ub5-u407",
    "section": "F",
-   "q": "In the requirements lab, what must be written before anyone builds?",
+   "q": "In a requirements exercise, what must be written before anyone builds?",
    "answer": "Test scenarios and success measures",
    "wrong": [
     "Marketing copy",
     "The press release",
     "The invoice"
    ],
-   "why": "Slide 31.",
+   "why": "Correct answer: Test scenarios and success measures.",
    "level": 2
   },
   {
@@ -6689,20 +6598,20 @@
     "Cut costs first",
     "Avoid regulators"
    ],
-   "why": "Slide 35.",
+   "why": "Correct answer: Protect customer funds, maintain data integrity, and keep channels available.",
    "level": 2
   },
   {
    "id": "ub5-u409",
    "section": "F",
-   "q": "Slide 32 says banking is regulated intermediation built on:",
+   "q": "Banking is regulated intermediation built on:",
    "answer": "Trust",
    "wrong": [
     "Technology",
     "Cash",
     "Branches"
    ],
-   "why": "Slide 32.",
+   "why": "Correct answer: Trust.",
    "level": 2
   },
   {
@@ -6715,7 +6624,7 @@
     "Only cost",
     "Only technical"
    ],
-   "why": "Slide 32.",
+   "why": "Correct answer: Business, risk and regulatory.",
    "level": 2
   },
   {
@@ -6728,20 +6637,7 @@
     "Rounded",
     "Ignored"
    ],
-   "why": "Slide 30.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u412",
-   "section": "F",
-   "q": "What comes next after this session, per slide 35?",
-   "answer": "Fraud, AML and KYC; competitive analysis; technology sessions",
-   "wrong": [
-    "Graduation",
-    "Holiday",
-    "Nothing"
-   ],
-   "why": "Slide 35.",
+   "why": "Correct answer: Traceable.",
    "level": 2
   }
  ],
