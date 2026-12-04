@@ -7524,7 +7524,7 @@
     "100 and 100.01",
     "0 and 0.01"
    ],
-   "why": "Correct answer: 500 and 500.01.",
+   "why": "500 is the first value in the 10% partition and 500.01 is just above it.",
    "level": 3
   },
   {
@@ -7537,7 +7537,7 @@
     "Total × 0.90",
     "ValueError"
    ],
-   "why": "Correct answer: Total × 0.95.",
+   "why": "100.01 is in the 5% partition (100 to 499.99), so the result is total × 0.95.",
    "level": 3
   },
   {

@@ -3689,7 +3689,7 @@
     "N1.00",
     "N2.00"
    ],
-   "why": "55 / 40 = 1.37.",
+   "why": "1 ÷ 0.73 ≈ N1.37 for every N1 of value.",
    "level": 3
   },
   {
@@ -9019,7 +9019,7 @@
     "1.25",
     "1.37"
    ],
-   "why": "40/50 = 0.80.",
+   "why": "SPI = EV ÷ PV = 40 ÷ 50 = 0.80.",
    "level": 3
   },
   {
@@ -9032,7 +9032,7 @@
     "1.37",
     "1.10"
    ],
-   "why": "40/55 = 0.73.",
+   "why": "CPI = EV ÷ AC = 40 ÷ 55 = 0.73.",
    "level": 3
   },
   {
@@ -9045,7 +9045,7 @@
     "N55m",
     "N100m"
    ],
-   "why": "Correct answer: N50m.",
+   "why": "Planned Value is the work that should be done by now: N50m.",
    "level": 3
   },
   {
@@ -9058,7 +9058,7 @@
     "N55m",
     "N100m"
    ],
-   "why": "Correct answer: N40m.",
+   "why": "Earned Value is the value of work actually completed: N40m.",
    "level": 3
   },
   {
@@ -9071,7 +9071,7 @@
     "N50m",
     "N100m"
    ],
-   "why": "Correct answer: N55m.",
+   "why": "Actual Cost is what has been spent: N55m.",
    "level": 3
   },
   {
@@ -9084,7 +9084,7 @@
     "N0.80",
     "N1.00"
    ],
-   "why": "Correct answer: N1.37.",
+   "why": "AC ÷ EV = 55 ÷ 40 ≈ N1.37 spent for every N1 of value.",
    "level": 3
   },
   {
@@ -9097,7 +9097,7 @@
     "37%",
     "50%"
    ],
-   "why": "Correct answer: 20%.",
+   "why": "SPI is 0.80, so the project has done 80% of the planned work: 20% behind.",
    "level": 3
   },
   {

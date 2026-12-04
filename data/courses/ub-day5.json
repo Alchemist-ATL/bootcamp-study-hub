@@ -5597,7 +5597,7 @@
     "₦78bn",
     "₦250bn"
    ],
-   "why": "Correct answer: ₦90bn.",
+   "why": "NII = 300 − 120 = ₦180bn. Add fees: ₦250bn. Less costs: ₦120bn. Less impairments: ₦90bn profit before tax.",
    "level": 3
   },
   {
@@ -5610,7 +5610,7 @@
     "₦130bn",
     "₦150bn"
    ],
-   "why": "Correct answer: ₦132bn.",
+   "why": "₦120bn × 1.10 = ₦132bn.",
    "level": 3
   },
   {
@@ -5623,7 +5623,7 @@
     "₦68bn",
     "₦102bn"
    ],
-   "why": "Correct answer: ₦78bn.",
+   "why": "NII = 300 − 132 = ₦168bn; 168 + 70 − 130 − 30 = ₦78bn.",
    "level": 3
   },
   {
@@ -6221,7 +6221,7 @@
     "₦80m",
     "₦600m"
    ],
-   "why": "Correct answer: ₦260m.",
+   "why": "Loans: 30% × ₦600m = ₦180m. T-bills: 20% × ₦400m = ₦80m. Total ₦260m.",
    "level": 3
   },
   {
@@ -6234,7 +6234,7 @@
     "₦180m",
     "₦400m"
    ],
-   "why": "Correct answer: ₦80m.",
+   "why": "8% × ₦1,000m = ₦80m.",
    "level": 3
   },
   {
@@ -6247,7 +6247,7 @@
     "About 30 percent",
     "About 26 percent"
    ],
-   "why": "Correct answer: About 18 percent.",
+   "why": "NII = ₦260m − ₦80m = ₦180m; ₦180m ÷ ₦1,000m earning assets ≈ 18%.",
    "level": 3
   },
   {
