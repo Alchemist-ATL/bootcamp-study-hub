@@ -4963,33 +4963,33 @@
   {
    "id": "eis1",
    "module": "Goals & priorities",
-   "title": "Sort tasks into the Eisenhower matrix",
-   "problem": "(a) A system outage blocking payments now. (b) Planning next quarter's training. (c) A colleague's urgent request to reformat a slide. (d) Scrolling social media.",
-   "ask": "Put each into a quadrant, then reveal.",
+   "title": "The Eisenhower matrix actions",
+   "problem": "The slide's four quadrants: (a) Urgent and important. (b) Important, not urgent. (c) Urgent, not important. (d) Neither.",
+   "ask": "Give the action for each quadrant, then reveal.",
    "input": null,
    "steps": [
-    "(a) Urgent + important → **Q1: do now**.",
-    "(b) Important, not urgent → **Q2: schedule** (where growth happens).",
-    "(c) Urgent, not important → **Q3: delegate or limit**.",
-    "(d) Neither → **Q4: eliminate**."
+    "(a) Quadrant 1 → **do now**.",
+    "(b) Quadrant 2 → **schedule**. This is where growth happens.",
+    "(c) Quadrant 3 → **delegate or limit**.",
+    "(d) Quadrant 4 → **eliminate**."
    ],
-   "answer": "Q1 · Q2 · Q3 · Q4.",
+   "answer": "Do now · Schedule · Delegate or limit · Eliminate.",
    "why": "Quadrant 2 work (planning, learning, relationships, prevention) is what stops crises. Protect it first."
   },
   {
    "id": "no1",
    "module": "Goals & priorities",
    "title": "Say no well",
-   "problem": "Your manager asks you to take on a new report this week, but you are finishing the client analysis.",
+   "problem": "Someone asks you to take on more work, and saying yes would delay task X.",
    "ask": "Write your reply, then reveal the model answer.",
    "input": null,
    "steps": [
     "**Pause**: 'Let me check my priorities and come back to you.'",
-    "**Explain the trade-off**: 'I can do it, but the client analysis would slip to Friday.'",
-    "**Offer an alternative**: 'Which matters more? Or I could do a short version by Thursday.'",
+    "**Explain the trade-off**: 'I can do this, but then X will be delayed. Which matters more?'",
+    "**Offer an alternative**: a later date, a smaller version, or another person.",
     "Be **brief and kind**. Do not over-apologise."
    ],
-   "answer": "'I can do this, but then the client analysis will be delayed. Which matters more?'",
+   "answer": "'I can do this, but then X will be delayed. Which matters more?'",
    "why": "Every yes is a no to something else. A polite no protects your priorities and your reputation."
   },
   {

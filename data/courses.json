@@ -13,7 +13,7 @@
       "file": "data/courses/pm-day2.json",
       "counts": {
         "flashcards": 107,
-        "questions": 246
+        "questions": 241
       },
       "slides": "data/slides/pm-day2.json"
     },
@@ -42,8 +42,8 @@
       "color": "#0f9d8a",
       "file": "data/courses/btl-day3.json",
       "counts": {
-        "flashcards": 70,
-        "questions": 297
+        "flashcards": 63,
+        "questions": 278
       },
       "slides": "data/slides/btl-day3.json"
     },
@@ -57,8 +57,8 @@
       "color": "#d6334a",
       "file": "data/courses/grc-day3.json",
       "counts": {
-        "flashcards": 66,
-        "questions": 241
+        "flashcards": 46,
+        "questions": 163
       },
       "slides": "data/slides/grc-day3.json"
     }

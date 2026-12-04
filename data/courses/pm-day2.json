@@ -1579,7 +1579,7 @@
  "examples": [
   {
    "type": "p",
-   "text": "Every example, calculation, case study and activity from the Project Management slides, in slide order. Where the slide only gave a formula, a clearly marked practice calculation has been added so you can see the method."
+   "text": "Every example, calculation, case study and activity from the Project Management slides, in slide order. Only the slides' own numbers are used."
   },
   {
    "type": "h1",
@@ -1630,14 +1630,6 @@
    ]
   },
   {
-   "type": "h3",
-   "text": "Practice (not from the slide, same method)"
-  },
-  {
-   "type": "p",
-   "text": "Budget N200m. Planned 60% done, actually 66% done, spent N110m. PV = 120m, EV = 132m, AC = 110m. SPI = 132/120 = **1.10** (ahead of schedule). CPI = 132/110 = **1.20** (under budget)."
-  },
-  {
    "type": "h1",
    "text": "2. Estimating examples"
   },
@@ -1667,25 +1659,9 @@
     [
      "Three-point (PERT)",
      "(Optimistic + 4 x Most likely + Pessimistic) / 6",
-     "See practice below."
+     "The slide gives the formula only. It forces people to state their uncertainty."
     ]
    ]
-  },
-  {
-   "type": "h3",
-   "text": "PERT practice (not from the slide)"
-  },
-  {
-   "type": "p",
-   "text": "Testing: Optimistic 4 weeks, Most likely 6 weeks, Pessimistic 14 weeks. (4 + 4x6 + 14) / 6 = (4 + 24 + 14) / 6 = 42 / 6 = **7 weeks**."
-  },
-  {
-   "type": "h3",
-   "text": "Contingency practice (not from the slide)"
-  },
-  {
-   "type": "p",
-   "text": "Estimate N500m. Contingency at 10 to 15% = **N50m to N75m**."
   },
   {
    "type": "h1",
@@ -1693,51 +1669,32 @@
   },
   {
    "type": "p",
-   "text": "Risk score = Probability (1 to 5) x Impact (1 to 5). The slide grid runs from 1 (very low x very low) to **25** (very high x very high)."
+   "text": "The slide's probability × impact grid runs from 1 (very low × very low) to **25** (very high × very high). The four responses, with the slide's own examples:"
   },
   {
    "type": "table",
    "header": [
-    "Risk (from slide list)",
-    "Probability",
-    "Impact",
-    "Score",
-    "Possible response"
+    "Response",
+    "Slide example"
    ],
    "rows": [
     [
-     "Vendor underperformance",
-     "High (4)",
-     "High (4)",
-     "16",
-     "Transfer: penalty clauses / fixed-price contract"
+     "**Avoid**: change the plan so the risk cannot occur",
+     "Drop the feature that needs the untested integration"
     ],
     [
-     "Security review fails late",
-     "Medium (3)",
-     "Very high (5)",
-     "15",
-     "Mitigate: run security review in month 2 instead of month 5"
+     "**Transfer**: move the impact to someone else",
+     "Vendor penalty clauses, insurance, fixed-price contracts"
     ],
     [
-     "Untested integration breaks",
-     "High (4)",
-     "Very high (5)",
-     "20",
-     "Avoid: drop the feature that needs it"
+     "**Mitigate**: reduce probability or impact",
+     "Run the security review in month two instead of month five"
     ],
     [
-     "Key person leaves",
-     "Low (2)",
-     "High (4)",
-     "8",
-     "Accept: contingency + named trigger"
+     "**Accept**: consciously live with it",
+     "With a contingency reserve and a named trigger for action"
     ]
    ]
-  },
-  {
-   "type": "p",
-   "text": "The scores in this table are illustrations of the method. The four responses and their examples come straight from the slide."
   },
   {
    "type": "h1",
@@ -2245,11 +2202,11 @@
    "rows": [
     [
      "SPI = EV / PV",
-     "< 1.0 behind schedule; > 1.0 ahead"
+     "Below 1.0 = behind schedule"
     ],
     [
      "CPI = EV / AC",
-     "< 1.0 over budget; > 1.0 under budget"
+     "Below 1.0 = over budget"
     ],
     [
      "PERT = (O + 4M + P) / 6",
@@ -3357,19 +3314,6 @@
    ],
    "why": "Slide formula.",
    "level": 1
-  },
-  {
-   "id": "pm2-084",
-   "section": "D",
-   "q": "Using PERT, O = 4, M = 6, P = 14 weeks. The estimate is:",
-   "answer": "7 weeks",
-   "wrong": [
-    "6 weeks",
-    "8 weeks",
-    "24 weeks"
-   ],
-   "why": "(4 + 24 + 14) / 6 = 42 / 6 = 7.",
-   "level": 2
   },
   {
    "id": "pm2-085",
@@ -4672,19 +4616,6 @@
    "level": 1
   },
   {
-   "id": "pm2-185",
-   "section": "E",
-   "q": "An SPI of 1.10 means:",
-   "answer": "Ahead of schedule",
-   "wrong": [
-    "Behind schedule",
-    "Over budget",
-    "Exactly on budget"
-   ],
-   "why": "SPI above 1 = ahead.",
-   "level": 1
-  },
-  {
    "id": "pm2-186",
    "section": "E",
    "q": "Escalating because a decision needs a budget or policy exception is the trigger:",
@@ -5192,32 +5123,6 @@
    "level": 3
   },
   {
-   "id": "pm2-h25",
-   "section": "D",
-   "q": "PERT estimate: optimistic 4 weeks, most likely 7 weeks, pessimistic 16 weeks. What is the estimate?",
-   "answer": "8 weeks",
-   "wrong": [
-    "7 weeks",
-    "9 weeks",
-    "9.5 weeks"
-   ],
-   "why": "(4 + 4×7 + 16) ÷ 6 = 48 ÷ 6 = 8 weeks.",
-   "level": 3
-  },
-  {
-   "id": "pm2-h26",
-   "section": "D",
-   "q": "PERT estimate: O = 10 days, M = 13 days, P = 22 days. What is the estimate?",
-   "answer": "14 days",
-   "wrong": [
-    "13 days",
-    "15 days",
-    "15.7 days"
-   ],
-   "why": "(10 + 52 + 22) ÷ 6 = 84 ÷ 6 = 14 days.",
-   "level": 3
-  },
-  {
    "id": "pm2-h27",
    "section": "D",
    "q": "Signage costs N180,000 per branch for 25 branches. What is the parametric estimate, and why is the technique suitable?",
@@ -5332,19 +5237,6 @@
     "On schedule and on budget"
    ],
    "why": "SPI = 40/50 = 0.8 (behind). CPI = 40/55 ≈ 0.73 (over budget).",
-   "level": 3
-  },
-  {
-   "id": "pm2-h36",
-   "section": "E",
-   "q": "EV = N60m, PV = N50m, AC = N75m. What are SPI and CPI?",
-   "answer": "SPI 1.2, CPI 0.8",
-   "wrong": [
-    "SPI 0.83, CPI 1.25",
-    "SPI 1.2, CPI 1.25",
-    "SPI 0.8, CPI 0.8"
-   ],
-   "why": "SPI = 60/50 = 1.2 (ahead). CPI = 60/75 = 0.8 (over budget).",
    "level": 3
   },
   {
@@ -5600,74 +5492,6 @@
    "why": "CPI below 1.0 means you are paying more than the value of the work done: about 73 kobo of value for every naira spent."
   },
   {
-   "id": "ev3",
-   "module": "Execution & control",
-   "title": "Earned value: ahead or behind?",
-   "problem": "Budget N200m. You planned to be 60% done and are actually 66% done. You have spent N110m.",
-   "ask": "Is the project ahead or behind schedule, and over or under budget?",
-   "input": {
-    "type": "choice",
-    "options": [
-     "Ahead of schedule, under budget",
-     "Ahead of schedule, over budget",
-     "Behind schedule, under budget",
-     "Behind schedule, over budget"
-    ],
-    "answer": "Ahead of schedule, under budget"
-   },
-   "steps": [
-    "PV = 200m × 60% = **N120m**.",
-    "EV = 200m × 66% = **N132m**.",
-    "AC = **N110m**.",
-    "SPI = 132 ÷ 120 = **1.10** (above 1, so ahead).",
-    "CPI = 132 ÷ 110 = **1.20** (above 1, so under budget)."
-   ],
-   "answer": "Ahead of schedule (SPI 1.10) and under budget (CPI 1.20).",
-   "why": "Above 1.0 is good for both indices. Always work out PV, EV and AC first, then divide."
-  },
-  {
-   "id": "pert1",
-   "module": "Planning",
-   "title": "Three-point (PERT) estimate",
-   "problem": "Testing: optimistic 4 weeks, most likely 6 weeks, pessimistic 14 weeks.",
-   "ask": "What is the PERT estimate in weeks?",
-   "input": {
-    "type": "number",
-    "answer": 7,
-    "tol": 0.01,
-    "unit": "weeks"
-   },
-   "steps": [
-    "Formula: (O + 4 × M + P) ÷ 6.",
-    "4 × 6 = 24.",
-    "4 + 24 + 14 = 42.",
-    "42 ÷ 6 = **7 weeks**."
-   ],
-   "answer": "7 weeks.",
-   "why": "The most likely value gets 4 times the weight. The answer is pulled above 6 because the pessimistic case (14) is far out. PERT makes people state their uncertainty."
-  },
-  {
-   "id": "pert2",
-   "module": "Planning",
-   "title": "PERT with days",
-   "problem": "Data migration: optimistic 10 days, most likely 13 days, pessimistic 22 days.",
-   "ask": "What is the PERT estimate in days?",
-   "input": {
-    "type": "number",
-    "answer": 14,
-    "tol": 0.01,
-    "unit": "days"
-   },
-   "steps": [
-    "(10 + 4 × 13 + 22) ÷ 6.",
-    "4 × 13 = 52.",
-    "10 + 52 + 22 = 84.",
-    "84 ÷ 6 = **14 days**."
-   ],
-   "answer": "14 days.",
-   "why": "Same formula every time. Do the multiplication first, then add, then divide by 6."
-  },
-  {
    "id": "param1",
    "module": "Planning",
    "title": "Parametric estimate",
@@ -5685,39 +5509,6 @@
    ],
    "answer": "N4.5m.",
    "why": "Parametric works when the unit of work is genuinely repeatable, like identical signs. It would be poor for a one-off software build."
-  },
-  {
-   "id": "cont1",
-   "module": "Planning",
-   "title": "Contingency buffer",
-   "problem": "Your estimate is N500m. You hold contingency openly at 10 to 15%.",
-   "ask": "What range of contingency should you hold? (Write it, then reveal.)",
-   "input": null,
-   "steps": [
-    "10% of 500m = **N50m**.",
-    "15% of 500m = **N75m**."
-   ],
-   "answer": "N50m to N75m, held openly at project level.",
-   "why": "Buffer, not padding: hidden padding inside every task gets used up silently."
-  },
-  {
-   "id": "risk1",
-   "module": "Planning",
-   "title": "Risk score and response",
-   "problem": "Risk: the vendor underperforms. Probability: High (4). Impact: High (4). You plan to add penalty clauses and a fixed-price contract.",
-   "ask": "What is the risk score, out of the maximum of 25?",
-   "input": {
-    "type": "number",
-    "answer": 16,
-    "tol": 0.01
-   },
-   "steps": [
-    "Risk score = probability × impact.",
-    "4 × 4 = **16** out of 25.",
-    "Penalty clauses and fixed price move the impact to the vendor, so the response is **Transfer**."
-   ],
-   "answer": "16 out of 25. Response: Transfer.",
-   "why": "Avoid = change the plan so it cannot happen. Transfer = move the impact to someone else. Mitigate = reduce probability or impact. Accept = live with it, with contingency and a trigger."
   },
   {
    "id": "raci1",

@@ -400,7 +400,7 @@
   },
   {
    "type": "warn",
-   "text": "Myth: 'Cloud is less secure.' Fact: well-governed cloud can exceed on-site security through **shared responsibility**. The provider secures the platform; the bank secures its data, access and configuration."
+   "text": "Myth: 'Cloud is less secure.' Fact: well-governed cloud can exceed on-site security through **shared responsibility**."
   },
   {
    "type": "h1",
@@ -509,10 +509,6 @@
     "Think of it like **a spare generator when the power fails**.",
     "In the story: If the main data centre fails, systems switch to a backup site within minutes."
    ]
-  },
-  {
-   "type": "p",
-   "text": "The two recovery targets are usually called **RTO** (Recovery Time Objective: how fast the service must be back) and **RPO** (Recovery Point Objective: how much data, in time, you can afford to lose)."
   },
   {
    "type": "h3",
@@ -699,55 +695,51 @@
   },
   {
    "term": "Batch processing",
-   "meaning": "Collecting transactions and processing them together later, often overnight. Typical of early mainframes."
+   "meaning": "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs."
   },
   {
    "term": "Real-time posting",
-   "meaning": "Each transaction updates the balance immediately. The mark of a modern core."
+   "meaning": "The feature that distinguishes modern cores from older batch systems."
   },
   {
    "term": "Monolithic",
-   "meaning": "One tightly coupled block of code. Hard to change one part without touching the rest."
+   "meaning": "Legacy systems: one tightly coupled block of code."
   },
   {
    "term": "Modular",
-   "meaning": "Built from independent parts (accounts, lending, payments) that can be upgraded separately."
+   "meaning": "Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately."
   },
   {
    "term": "COBOL",
-   "meaning": "Common Business-Oriented Language. The language of many legacy mainframe cores."
+   "meaning": "Common Business-Oriented Language. Legacy mainframe cores are built on it."
   },
   {
    "term": "Technical debt",
-   "meaning": "The growing cost of old shortcuts and outdated design that make change slow and risky."
+   "meaning": "With rigidity, it makes legacy cores costly to maintain and slow to evolve."
   },
   {
    "term": "Strangler approach",
-   "meaning": "Wrap the legacy core with APIs and gradually add new components until the old core can retire."
+   "meaning": "Wrapping legacy cores with APIs and gradually adding new components."
   },
   {
    "term": "API",
-   "meaning": "Application Programming Interface. A standard way for one system to request data or actions from another."
+   "meaning": "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture."
   },
   {
    "term": "Open banking",
-   "meaning": "Banks securely sharing data and services with approved third parties through APIs."
-  },
-  {
-   "term": "Banking-as-a-service",
-   "meaning": "A bank offering its licensed services (accounts, payments) to other firms through APIs."
+   "meaning": "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service."
   },
   {
    "term": "Event-driven architecture",
-   "meaning": "Systems publish events (\"transfer done\") that others react to instantly."
+   "meaning": "One of the three things modern integration relies on, with APIs and middleware."
   },
   {
    "term": "Single source of truth",
-   "meaning": "One authoritative record (the core's account ledger) that every channel uses."
+   "meaning": "The centralised account ledger: every channel, from ATMs to mobile apps, works off it."
   },
   {
-   "term": "General ledger (GL)",
-   "meaning": "The bank's master accounting record, which the core keeps in balance."
+   "term": "General ledger",
+   "meaning": "The core integrates with it as part of managing ledgers and posting."
   },
   {
    "term": "End-of-Day (EOD)",
@@ -755,7 +747,7 @@
   },
   {
    "term": "Presentation layer",
-   "meaning": "Where the bank meets the customer: apps, ATMs, web portals, wearables."
+   "meaning": "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront."
   },
   {
    "term": "Middleware layer",
@@ -763,7 +755,7 @@
   },
   {
    "term": "Backend layer",
-   "meaning": "Core ledgers, payment engines, risk systems and ERP: the heart of banking."
+   "meaning": "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking."
   },
   {
    "term": "Orchestration",
@@ -775,31 +767,31 @@
   },
   {
    "term": "USSD",
-   "meaning": "Unstructured Supplementary Service Data. Short-code banking on any phone, no internet needed."
+   "meaning": "One of the digital channels: mobile, web, USSD and agents."
   },
   {
    "term": "NIBSS",
-   "meaning": "Nigeria Inter-Bank Settlement System. Instant payments and central switching."
+   "meaning": "Instant payment and central switching infrastructure."
   },
   {
    "term": "Interswitch",
-   "meaning": "Nigerian switch behind Verve cards and Quickteller."
+   "meaning": "Behind Verve cards and Quickteller."
   },
   {
    "term": "SWIFT",
-   "meaning": "Global messaging network for cross-border payments."
+   "meaning": "Messaging network for cross-border payments."
   },
   {
-   "term": "ISO 8583",
-   "meaning": "The message standard for card authorisation requests (for example from an ATM)."
+   "term": "ISO8583",
+   "meaning": "The format of the authorisation request the ATM sends."
   },
   {
    "term": "BIN",
-   "meaning": "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it."
+   "meaning": "What the switch reads to identify the issuer."
   },
   {
    "term": "Issuer",
-   "meaning": "The bank that issued the card and approves or declines the transaction."
+   "meaning": "The card's bank, which approves or declines the transaction."
   },
   {
    "term": "Response code 00",
@@ -815,19 +807,15 @@
   },
   {
    "term": "STAN",
-   "meaning": "System Trace Audit Number. Logs each leg of a transaction for reconciliation."
+   "meaning": "Every leg of a transaction is logged for reconciliation (STAN)."
   },
   {
    "term": "Clearing and settlement",
-   "meaning": "Working out who owes whom and moving the money between banks, usually at end of day."
+   "meaning": "Usually at the end of the day."
   },
   {
    "term": "OLAP",
-   "meaning": "Online Analytical Processing. Analysis and reporting work, done in the data warehouse."
-  },
-  {
-   "term": "OLTP",
-   "meaning": "Online Transaction Processing. Live transaction work, done in the core."
+   "meaning": "Analysis and reporting: what the data warehouse is built for."
   },
   {
    "term": "Full extract",
@@ -838,16 +826,12 @@
    "meaning": "Copying only rows changed since the last load, using a timestamp."
   },
   {
-   "term": "Change data capture (CDC)",
+   "term": "Change data capture",
    "meaning": "Reading the database log and streaming every insert, update and delete."
   },
   {
    "term": "Staging area",
-   "meaning": "A safe holding copy: reprocess on failure, audit trail, and bad data never touches the warehouse."
-  },
-  {
-   "term": "ETL",
-   "meaning": "Extract, Transform, Load. Moving data from source systems into the warehouse."
+   "meaning": "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse."
   },
   {
    "term": "Fact table",
@@ -859,65 +843,49 @@
   },
   {
    "term": "Tight coupling",
-   "meaning": "Systems so dependent on each other that changing one breaks the other. Middleware reduces it."
+   "meaning": "Middleware reduces it."
   },
   {
    "term": "Shared responsibility",
-   "meaning": "In cloud, the provider secures the platform; the bank secures its data, access and settings."
-  },
-  {
-   "term": "Scalability",
-   "meaning": "Adding or removing capacity as demand changes, such as on salary day."
+   "meaning": "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it."
   },
   {
    "term": "OPEX",
-   "meaning": "Operating expenditure. Pay-as-you-go running costs, as with cloud and modern cores."
+   "meaning": "Operating Expenditure. Modern cores shift to flexible OPEX models."
   },
   {
    "term": "AML",
-   "meaning": "Anti-Money Laundering. Controls to detect and report illegal money flows."
+   "meaning": "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements."
   },
   {
    "term": "KYC",
-   "meaning": "Know Your Customer. Verifying who a customer is."
+   "meaning": "Know Your Customer. Core audit trails and controls help banks meet KYC requirements."
   },
   {
    "term": "ERP",
-   "meaning": "Enterprise Resource Planning. Back-office systems such as finance and procurement."
+   "meaning": "Enterprise Resource Planning. ERP platforms sit in the backend layer."
   },
   {
    "term": "Encryption",
-   "meaning": "Scrambling data so only authorised parties can read it, protecting it in transit."
-  },
-  {
-   "term": "RTO",
-   "meaning": "Recovery Time Objective. How quickly a service must be restored."
-  },
-  {
-   "term": "RPO",
-   "meaning": "Recovery Point Objective. How much data (in time) you can afford to lose."
-  },
-  {
-   "term": "Neobank",
-   "meaning": "A digital-only bank with no branches, built on modern technology."
+   "meaning": "In the story, encryption and monitoring protect Ife's transfer from interception."
   },
   {
    "term": "PSD2",
-   "meaning": "Payment Services Directive 2. EU rule that opened payments and account data to third parties."
+   "meaning": "Payment Services Directive 2. Named with GDPR and Basel as frameworks that require banks to automate reporting."
   },
   {
    "term": "GDPR",
-   "meaning": "General Data Protection Regulation. EU data protection law."
+   "meaning": "General Data Protection Regulation. Named with PSD2 and Basel on the regulation slide."
   },
   {
    "term": "Basel",
-   "meaning": "International banking standards on capital and risk, which demand strong data and reporting."
+   "meaning": "Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale."
   }
  ],
  "examples": [
   {
    "type": "p",
-   "text": "Every story, activity, lab and exercise from the Bank Technology Landscape slides, worked through."
+   "text": "Every story, activity, lab and exercise from the Bank Technology Landscape slides, laid out using only what the slides say."
   },
   {
    "type": "h1",
@@ -1005,7 +973,7 @@
     ],
     [
      "Message creation",
-     "The ATM builds an ISO 8583 authorisation request"
+     "The ATM sends an authorisation request (ISO8583)"
     ],
     [
      "Validation",
@@ -1017,7 +985,7 @@
     ],
     [
      "Issuer authorisation",
-     "Bank A's core checks balance and PIN"
+     "The request goes to Bank A's core banking system"
     ],
     [
      "Response",
@@ -1035,64 +1003,46 @@
   },
   {
    "type": "h1",
-   "text": "3. Part activities: model answers"
+   "text": "3. Part activities"
   },
   {
    "type": "table",
    "header": [
     "Activity",
-    "Model answer"
+    "What the slides give you to answer it"
    ],
    "rows": [
     [
-     "Part 1: what does the customer see?",
-     "Sees: app, web, USSD menu, ATM, POS. Never sees: core, middleware, switch, warehouse, fraud engine"
+     "Part 1: which systems does the customer see, and which do they never see?",
+     "Customers use the **channels** (mobile, web, USSD, agents, ATM and POS). The core, middleware and switch work behind them: 'the app is only the front door'"
     ],
     [
-     "Part 2: channels used this week",
-     "Mobile app (middleware, core, switch), POS at a shop (switch, issuer core), USSD top-up (telco, middleware, core)"
+     "Part 2: which channels did you use this week and what sits behind each?",
+     "Your own answer. Behind every channel sit the same layers: middleware, core, switch, reports"
     ],
     [
-     "Part 3: trace a card swipe",
-     "POS → acquirer → switch (route by BIN) → issuer core (authorise) → back to POS; settled at end of day"
+     "Part 3: trace a card swipe from POS to switch to core",
+     "POS → payment switch (reads the BIN) → issuer's core (authorises) → response back through the switch → logged (STAN) → settled at end of day"
     ],
     [
-     "Part 4: which fraud rule fired?",
-     "Example: 'transfer above N1m from a new device at night' or 'many failed PINs then a large withdrawal'"
+     "Part 4: look at a fraud alert and say which rule triggered it",
+     "Fraud management: rules and models score each transaction, then block or add extra checks. The story's rule flags **unusual large transfers** and pauses them for a check"
     ]
    ]
   },
   {
    "type": "h1",
-   "text": "4. Lab: inject a failure"
+   "text": "4. Lab: the six steps"
   },
   {
-   "type": "table",
-   "header": [
-    "Failure card",
-    "What breaks",
-    "What the customer sees",
-    "Recovery"
-   ],
-   "rows": [
-    [
-     "Core down",
-     "No posting or balance checks",
-     "Transfers and withdrawals fail",
-     "Fail over to DR; queue transactions; inform customers"
-    ],
-    [
-     "Fraud spike",
-     "Many suspicious transfers",
-     "Extra checks or blocked transfers",
-     "Tighten rules, call-backs, alert the fraud team"
-    ],
-    [
-     "Data centre outage",
-     "Everything at that site",
-     "Short outage, then service resumes",
-     "Switch to the DR site within the RTO; manual fallback"
-    ]
+   "type": "n",
+   "items": [
+    "**Draw the landscape:** channels, middleware, core, payment switch, data warehouse, security.",
+    "**Trace the N5,000 transfer** from the app to the receiving bank, numbering each system touched.",
+    "**Add controls:** mark where fraud checks, encryption and regulatory reporting happen.",
+    "**Inject a failure:** draw a failure card (**core down, fraud spike, data centre outage**). Say what breaks and what the customer sees.",
+    "**Plan the recovery:** show the backup route: **disaster recovery site, redundancy, manual fallback**. Name who is alerted.",
+    "**Present in 2 minutes.**"
    ]
   },
   {
@@ -1100,15 +1050,15 @@
    "text": "5. Exercise: card payment from POS to statement"
   },
   {
+   "type": "p",
+   "text": "The challenge: draw every system a card payment touches, from POS to statement. A strong answer does all three steps and explains one decision using a concept from the day."
+  },
+  {
    "type": "n",
    "items": [
-    "POS terminal reads card and PIN (fraud check: chip and PIN).",
-    "Acquiring bank and payment switch route the message (security: encryption).",
-    "Issuer core authorises and posts the debit (fraud: real-time scoring).",
-    "Response returns to the POS; receipt printed.",
-    "End of day: clearing and settlement.",
-    "Data warehouse loads the transaction; statement and reports produced.",
-    "**Failure point:** the switch. **Backup:** a redundant switch link or DR site."
+    "**List each system in order.** Use the slide's card flow: terminal → switch (validation, routing by BIN) → issuer's core (authorisation) → response back → logging (STAN) → clearing and settlement at end of day → data warehouse for reports.",
+    "**Mark where fraud and security checks happen:** fraud management scores the transaction; encryption and monitoring protect it.",
+    "**Identify one failure point and its backup:** for example a data centre outage, with the disaster recovery backup site."
    ]
   }
  ],
@@ -1240,7 +1190,7 @@
     ],
     [
      "Warehouse steps",
-     "EOD → extract (full, incremental, CDC) → staging → transform → load (facts, dimensions)"
+     "EOD → extract (full, incremental, change data capture) → staging → transform → load (facts, dimensions)"
     ],
     [
      "Myths",
@@ -2096,19 +2046,6 @@
    "level": 1
   },
   {
-   "id": "btl3-066",
-   "section": "C",
-   "q": "USSD banking works on:",
-   "answer": "Basic phones using short codes, without internet",
-   "wrong": [
-    "Only smartphones with data",
-    "Only ATMs",
-    "Only internet banking"
-   ],
-   "why": "USSD reaches customers on any handset, which is why it matters in Nigeria.",
-   "level": 1
-  },
-  {
    "id": "btl3-067",
    "section": "C",
    "q": "Why must all digital channels feel consistent?",
@@ -2170,7 +2107,7 @@
     "ISACA",
     "PCI SSC"
    ],
-   "why": "NIBSS = Nigeria Inter-Bank Settlement System.",
+   "why": "Slide 20: NIBSS, instant payment and central switching infrastructure.",
    "level": 1
   },
   {
@@ -2209,7 +2146,7 @@
     "PCI DSS",
     "COBOL"
    ],
-   "why": "ISO 8583 is the card message standard; ISO 27001 is security management.",
+   "why": "Slide 20: message creation, the ATM sends an authorisation request (ISO8583).",
    "level": 2
   },
   {
@@ -2222,7 +2159,7 @@
     "It checks the CRM",
     "It reads the STAN"
    ],
-   "why": "BIN = Bank Identification Number, the first digits of the card number.",
+   "why": "Slide 20: routing, the switch reads the BIN to identify the issuer.",
    "level": 2
   },
   {
@@ -2300,7 +2237,7 @@
     "Choosing the interest rate",
     "Identifying the issuer"
    ],
-   "why": "Slide 20: every leg is logged for reconciliation (STAN, the System Trace Audit Number).",
+   "why": "Slide 20: every leg is logged for reconciliation (STAN).",
    "level": 2
   },
   {
@@ -2340,19 +2277,6 @@
     "Interpreters at a conference"
    ],
    "why": "ATM and POS analogy.",
-   "level": 1
-  },
-  {
-   "id": "btl3-085",
-   "section": "C",
-   "q": "POS stands for:",
-   "answer": "Point of Sale",
-   "wrong": [
-    "Payment Online System",
-    "Post Office Switch",
-    "Point of Settlement"
-   ],
-   "why": "POS = Point of Sale.",
    "level": 1
   },
   {
@@ -2431,19 +2355,6 @@
     "Routing card messages"
    ],
    "why": "Slide 24: a separate repository built for analysis and reporting.",
-   "level": 1
-  },
-  {
-   "id": "btl3-092",
-   "section": "D",
-   "q": "OLAP stands for:",
-   "answer": "Online Analytical Processing",
-   "wrong": [
-    "Online Ledger Account Posting",
-    "Open Loan Application Process",
-    "Operational Logging and Protection"
-   ],
-   "why": "OLAP = analysis; OLTP = live transaction processing (the core).",
    "level": 1
   },
   {
@@ -2668,19 +2579,6 @@
    "level": 2
   },
   {
-   "id": "btl3-110",
-   "section": "D",
-   "q": "Why does 'reducing tight coupling' matter?",
-   "answer": "Systems can change without breaking each other",
-   "wrong": [
-    "It makes the core bigger",
-    "It removes the need for security",
-    "It stops customers using USSD"
-   ],
-   "why": "Loose coupling: the app and core can evolve separately through middleware.",
-   "level": 3
-  },
-  {
    "id": "btl3-111",
    "section": "D",
    "q": "Cloud computing is like:",
@@ -2704,19 +2602,6 @@
     "The regulator asks"
    ],
    "why": "Cloud: scales up and down on demand.",
-   "level": 2
-  },
-  {
-   "id": "btl3-113",
-   "section": "D",
-   "q": "'Security is a shared responsibility' in cloud means:",
-   "answer": "The provider secures the platform; the bank still secures its data, access and configuration",
-   "wrong": [
-    "The provider is responsible for everything",
-    "The bank is responsible for nothing",
-    "Nobody is responsible"
-   ],
-   "why": "Shared responsibility model.",
    "level": 2
   },
   {
@@ -2746,22 +2631,9 @@
    "level": 3
   },
   {
-   "id": "btl3-116",
+   "id": "btl3-s001",
    "section": "D",
-   "q": "Why not run heavy analytics reports directly on the live core?",
-   "answer": "It could slow down live transaction processing; the warehouse is built for analysis",
-   "wrong": [
-    "The core has no data",
-    "Reports are illegal",
-    "The core deletes data daily"
-   ],
-   "why": "The warehouse is a separate repository so OLAP work does not burden OLTP.",
-   "level": 3
-  },
-  {
-   "id": "btl3-117",
-   "section": "D",
-   "q": "The app speaks JSON over APIs but the legacy core expects a different message format. What fixes this?",
+   "q": "The app's request must be turned into messages the core understands. Which concept does this?",
    "answer": "Middleware translating between them",
    "wrong": [
     "A new ATM",
@@ -2796,19 +2668,6 @@
    ],
    "why": "Cybersecurity 'How it works'.",
    "level": 1
-  },
-  {
-   "id": "btl3-120",
-   "section": "E",
-   "q": "'People are part of the defence' means:",
-   "answer": "Staff and customers must be trained, because attacks like phishing target people",
-   "wrong": [
-    "Only IT staff matter",
-    "Guards replace firewalls",
-    "Customers handle all security"
-   ],
-   "why": "Layers include people, not just technology.",
-   "level": 2
   },
   {
    "id": "btl3-121",
@@ -2861,19 +2720,6 @@
    ],
    "why": "Fraud 'How it works', point 2.",
    "level": 2
-  },
-  {
-   "id": "btl3-125",
-   "section": "E",
-   "q": "Why must fraud tools 'learn from new patterns'?",
-   "answer": "Fraudsters change tactics, so fixed rules go stale",
-   "wrong": [
-    "To reduce staff",
-    "To speed up EOD",
-    "To meet ISO 8583"
-   ],
-   "why": "Fraud 'How it works', point 3.",
-   "level": 3
   },
   {
    "id": "btl3-126",
@@ -2967,22 +2813,9 @@
    "level": 3
   },
   {
-   "id": "btl3-133",
+   "id": "btl3-s002",
    "section": "E",
-   "q": "A customer receives a phishing SMS asking for their PIN. Which concept's 'people' layer is being tested?",
-   "answer": "Cybersecurity",
-   "wrong": [
-    "Data warehouse",
-    "Microservices",
-    "Payment switch"
-   ],
-   "why": "People are part of the defence.",
-   "level": 3
-  },
-  {
-   "id": "btl3-134",
-   "section": "E",
-   "q": "A transfer of N4.9m from a new device at 3 a.m. is paused for a call-back. Which system did this?",
+   "q": "A rule flags an unusual large transfer and pauses it for a check. Which system did this?",
    "answer": "Fraud management",
    "wrong": [
     "RegTech",
@@ -3055,45 +2888,6 @@
     "Channels, switch and core"
    ],
    "why": "DR 'How it works'.",
-   "level": 2
-  },
-  {
-   "id": "btl3-140",
-   "section": "F",
-   "q": "RTO (Recovery Time Objective) is:",
-   "answer": "How quickly a service must be back after an outage",
-   "wrong": [
-    "How much data you can afford to lose",
-    "The name of the backup site",
-    "A fraud rule"
-   ],
-   "why": "DR targets: recovery time (RTO) and data loss (RPO).",
-   "level": 2
-  },
-  {
-   "id": "btl3-141",
-   "section": "F",
-   "q": "RPO (Recovery Point Objective) is:",
-   "answer": "How much data, measured in time, you can afford to lose",
-   "wrong": [
-    "How fast the service returns",
-    "The number of drills a year",
-    "The switch's response code"
-   ],
-   "why": "An RPO of 15 minutes means at most 15 minutes of data can be lost.",
-   "level": 2
-  },
-  {
-   "id": "btl3-142",
-   "section": "F",
-   "q": "Why are DR plans 'practised in regular drills'?",
-   "answer": "An untested plan may fail when it is really needed",
-   "wrong": [
-    "Regulators enjoy drills",
-    "Drills speed up EOD",
-    "Drills replace backups"
-   ],
-   "why": "DR 'How it works', point 3.",
    "level": 2
   },
   {
@@ -4413,169 +4207,156 @@
    "id": "btl3-c001",
    "section": "B",
    "q": "Which best describes **Batch processing**?",
-   "answer": "Collecting transactions and processing them together later, often overnight. Typical of early mainframes.",
+   "answer": "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
    "wrong": [
-    "General Data Protection Regulation. EU data protection law.",
-    "Recovery Time Objective. How quickly a service must be restored.",
-    "Online Transaction Processing. Live transaction work, done in the core."
+    "Copying only rows changed since the last load, using a timestamp.",
+    "Behind Verve cards and Quickteller.",
+    "Legacy systems: one tightly coupled block of code."
    ],
-   "why": "Batch processing: Collecting transactions and processing them together later, often overnight. Typical of early mainframes.",
+   "why": "Batch processing: Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
    "level": 1
   },
   {
    "id": "btl3-c002",
    "section": "B",
    "q": "Which best describes **Real-time posting**?",
-   "answer": "Each transaction updates the balance immediately. The mark of a modern core.",
+   "answer": "The feature that distinguishes modern cores from older batch systems.",
    "wrong": [
-    "Nigeria Inter-Bank Settlement System. Instant payments and central switching.",
-    "One tightly coupled block of code. Hard to change one part without touching the rest.",
-    "Recovery Point Objective. How much data (in time) you can afford to lose."
+    "In the story, encryption and monitoring protect Ife's transfer from interception.",
+    "Legacy systems: one tightly coupled block of code.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs."
    ],
-   "why": "Real-time posting: Each transaction updates the balance immediately. The mark of a modern core.",
+   "why": "Real-time posting: The feature that distinguishes modern cores from older batch systems.",
    "level": 1
   },
   {
    "id": "btl3-c003",
    "section": "B",
    "q": "Which best describes **Monolithic**?",
-   "answer": "One tightly coupled block of code. Hard to change one part without touching the rest.",
+   "answer": "Legacy systems: one tightly coupled block of code.",
    "wrong": [
-    "Operating expenditure. Pay-as-you-go running costs, as with cloud and modern cores.",
-    "Each transaction updates the balance immediately. The mark of a modern core.",
-    "General Data Protection Regulation. EU data protection law."
+    "Copying only rows changed since the last load, using a timestamp.",
+    "Instant payment and central switching infrastructure.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements."
    ],
-   "why": "Monolithic: One tightly coupled block of code. Hard to change one part without touching the rest.",
+   "why": "Monolithic: Legacy systems: one tightly coupled block of code.",
    "level": 1
   },
   {
    "id": "btl3-c004",
    "section": "B",
    "q": "Which best describes **Modular**?",
-   "answer": "Built from independent parts (accounts, lending, payments) that can be upgraded separately.",
+   "answer": "Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately.",
    "wrong": [
-    "Collecting transactions and processing them together later, often overnight. Typical of early mainframes.",
-    "Online Transaction Processing. Live transaction work, done in the core.",
-    "Unstructured Supplementary Service Data. Short-code banking on any phone, no internet needed."
+    "The format of the authorisation request the ATM sends.",
+    "Messaging network for cross-border payments.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse."
    ],
-   "why": "Modular: Built from independent parts (accounts, lending, payments) that can be upgraded separately.",
+   "why": "Modular: Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately.",
    "level": 1
   },
   {
    "id": "btl3-c005",
    "section": "B",
    "q": "Which best describes **COBOL**?",
-   "answer": "Common Business-Oriented Language. The language of many legacy mainframe cores.",
+   "answer": "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
    "wrong": [
-    "Systems so dependent on each other that changing one breaks the other. Middleware reduces it.",
-    "Global messaging network for cross-border payments.",
-    "Nigerian switch behind Verve cards and Quickteller."
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "The format of the authorisation request the ATM sends.",
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture."
    ],
-   "why": "COBOL: Common Business-Oriented Language. The language of many legacy mainframe cores.",
+   "why": "COBOL: Common Business-Oriented Language. Legacy mainframe cores are built on it.",
    "level": 1
   },
   {
    "id": "btl3-c006",
    "section": "B",
    "q": "Which best describes **Technical debt**?",
-   "answer": "The growing cost of old shortcuts and outdated design that make change slow and risky.",
+   "answer": "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
    "wrong": [
-    "Copying only rows changed since the last load, using a timestamp.",
-    "A bank offering its licensed services (accounts, payments) to other firms through APIs.",
-    "Scrambling data so only authorised parties can read it, protecting it in transit."
+    "The format of the authorisation request the ATM sends.",
+    "Approved.",
+    "Copying only rows changed since the last load, using a timestamp."
    ],
-   "why": "Technical debt: The growing cost of old shortcuts and outdated design that make change slow and risky.",
+   "why": "Technical debt: With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
    "level": 1
   },
   {
    "id": "btl3-c007",
    "section": "B",
    "q": "Which best describes **Strangler approach**?",
-   "answer": "Wrap the legacy core with APIs and gradually add new components until the old core can retire.",
+   "answer": "Wrapping legacy cores with APIs and gradually adding new components.",
    "wrong": [
-    "Global messaging network for cross-border payments.",
-    "Application Programming Interface. A standard way for one system to request data or actions from another.",
-    "The bank that issued the card and approves or declines the transaction."
+    "Usually at the end of the day.",
+    "One of the digital channels: mobile, web, USSD and agents.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront."
    ],
-   "why": "Strangler approach: Wrap the legacy core with APIs and gradually add new components until the old core can retire.",
+   "why": "Strangler approach: Wrapping legacy cores with APIs and gradually adding new components.",
    "level": 1
   },
   {
    "id": "btl3-c008",
    "section": "B",
    "q": "Which best describes **API**?",
-   "answer": "Application Programming Interface. A standard way for one system to request data or actions from another.",
+   "answer": "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
    "wrong": [
-    "Online Transaction Processing. Live transaction work, done in the core.",
-    "Recovery Point Objective. How much data (in time) you can afford to lose.",
-    "System Trace Audit Number. Logs each leg of a transaction for reconciliation."
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront."
    ],
-   "why": "API: Application Programming Interface. A standard way for one system to request data or actions from another.",
+   "why": "API: Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
    "level": 1
   },
   {
    "id": "btl3-c009",
    "section": "B",
    "q": "Which best describes **Open banking**?",
-   "answer": "Banks securely sharing data and services with approved third parties through APIs.",
+   "answer": "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
    "wrong": [
+    "One of the three things modern integration relies on, with APIs and middleware.",
     "Prevents unauthorised access to the technology stack.",
-    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
-    "The growing cost of old shortcuts and outdated design that make change slow and risky."
+    "Wrapping legacy cores with APIs and gradually adding new components."
    ],
-   "why": "Open banking: Banks securely sharing data and services with approved third parties through APIs.",
-   "level": 1
-  },
-  {
-   "id": "btl3-c010",
-   "section": "B",
-   "q": "Which best describes **Banking-as-a-service**?",
-   "answer": "A bank offering its licensed services (accounts, payments) to other firms through APIs.",
-   "wrong": [
-    "Copying only rows changed since the last load, using a timestamp.",
-    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
-    "Banks securely sharing data and services with approved third parties through APIs."
-   ],
-   "why": "Banking-as-a-service: A bank offering its licensed services (accounts, payments) to other firms through APIs.",
+   "why": "Open banking: With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
    "level": 1
   },
   {
    "id": "btl3-c011",
    "section": "B",
    "q": "Which best describes **Event-driven architecture**?",
-   "answer": "Systems publish events (\"transfer done\") that others react to instantly.",
+   "answer": "One of the three things modern integration relies on, with APIs and middleware.",
    "wrong": [
-    "Rules engines applying business logic, such as how payments are routed.",
-    "Wrap the legacy core with APIs and gradually add new components until the old core can retire.",
-    "The bank's master accounting record, which the core keeps in balance."
+    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
+    "Incorrect PIN.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse."
    ],
-   "why": "Event-driven architecture: Systems publish events (\"transfer done\") that others react to instantly.",
+   "why": "Event-driven architecture: One of the three things modern integration relies on, with APIs and middleware.",
    "level": 1
   },
   {
    "id": "btl3-c012",
    "section": "B",
    "q": "Which best describes **Single source of truth**?",
-   "answer": "One authoritative record (the core's account ledger) that every channel uses.",
+   "answer": "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
    "wrong": [
-    "Insufficient funds.",
-    "Copying only rows changed since the last load, using a timestamp.",
-    "Banks securely sharing data and services with approved third parties through APIs."
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
+    "Copying an entire table into the warehouse.",
+    "Records measurable events or states, such as one row per transaction."
    ],
-   "why": "Single source of truth: One authoritative record (the core's account ledger) that every channel uses.",
+   "why": "Single source of truth: The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
    "level": 1
   },
   {
-   "id": "btl3-c013",
+   "id": "btl3-s003",
    "section": "B",
-   "q": "Which best describes **General ledger (GL)**?",
-   "answer": "The bank's master accounting record, which the core keeps in balance.",
+   "q": "Which best describes **General ledger**?",
+   "answer": "The core integrates with it as part of managing ledgers and posting.",
    "wrong": [
-    "Banks securely sharing data and services with approved third parties through APIs.",
-    "General Data Protection Regulation. EU data protection law.",
-    "Online Analytical Processing. Analysis and reporting work, done in the data warehouse."
+    "Analysis and reporting: what the data warehouse is built for.",
+    "Messaging network for cross-border payments.",
+    "Know Your Customer. Core audit trails and controls help banks meet KYC requirements."
    ],
-   "why": "General ledger (GL): The bank's master accounting record, which the core keeps in balance.",
+   "why": "General ledger: The core integrates with it as part of managing ledgers and posting.",
    "level": 1
   },
   {
@@ -4584,9 +4365,9 @@
    "q": "Which best describes **End-of-Day (EOD)**?",
    "answer": "Core processing that posts interest and charges, rolls the business date and balances the GL.",
    "wrong": [
-    "Reading the database log and streaming every insert, update and delete.",
-    "Working out who owes whom and moving the money between banks, usually at end of day.",
-    "Nigerian switch behind Verve cards and Quickteller."
+    "Rules engines applying business logic, such as how payments are routed.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "The feature that distinguishes modern cores from older batch systems."
    ],
    "why": "End-of-Day (EOD): Core processing that posts interest and charges, rolls the business date and balances the GL.",
    "level": 1
@@ -4595,13 +4376,13 @@
    "id": "btl3-c015",
    "section": "B",
    "q": "Which best describes **Presentation layer**?",
-   "answer": "Where the bank meets the customer: apps, ATMs, web portals, wearables.",
+   "answer": "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.",
    "wrong": [
-    "In cloud, the provider secures the platform; the bank secures its data, access and settings.",
-    "Recovery Time Objective. How quickly a service must be restored.",
-    "Core ledgers, payment engines, risk systems and ERP: the heart of banking."
+    "The feature that distinguishes modern cores from older batch systems.",
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
+    "One of the three things modern integration relies on, with APIs and middleware."
    ],
-   "why": "Presentation layer: Where the bank meets the customer: apps, ATMs, web portals, wearables.",
+   "why": "Presentation layer: Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.",
    "level": 1
   },
   {
@@ -4610,9 +4391,9 @@
    "q": "Which best describes **Middleware layer**?",
    "answer": "The traffic controller: authentication, integration and orchestration.",
    "wrong": [
-    "Collecting transactions and processing them together later, often overnight. Typical of early mainframes.",
-    "Each transaction updates the balance immediately. The mark of a modern core.",
-    "The growing cost of old shortcuts and outdated design that make change slow and risky."
+    "The format of the authorisation request the ATM sends.",
+    "The core integrates with it as part of managing ledgers and posting.",
+    "The card's bank, which approves or declines the transaction."
    ],
    "why": "Middleware layer: The traffic controller: authentication, integration and orchestration.",
    "level": 1
@@ -4621,13 +4402,13 @@
    "id": "btl3-c017",
    "section": "B",
    "q": "Which best describes **Backend layer**?",
-   "answer": "Core ledgers, payment engines, risk systems and ERP: the heart of banking.",
+   "answer": "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
    "wrong": [
-    "A bank offering its licensed services (accounts, payments) to other firms through APIs.",
-    "Global messaging network for cross-border payments.",
-    "One authoritative record (the core's account ledger) that every channel uses."
+    "Prevents unauthorised access to the technology stack.",
+    "Rules engines applying business logic, such as how payments are routed.",
+    "Behind Verve cards and Quickteller."
    ],
-   "why": "Backend layer: Core ledgers, payment engines, risk systems and ERP: the heart of banking.",
+   "why": "Backend layer: Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
    "level": 1
   },
   {
@@ -4636,9 +4417,9 @@
    "q": "Which best describes **Orchestration**?",
    "answer": "Rules engines applying business logic, such as how payments are routed.",
    "wrong": [
-    "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it.",
-    "Recovery Time Objective. How quickly a service must be restored.",
-    "Core ledgers, payment engines, risk systems and ERP: the heart of banking."
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "Copying only rows changed since the last load, using a timestamp."
    ],
    "why": "Orchestration: Rules engines applying business logic, such as how payments are routed.",
    "level": 1
@@ -4649,9 +4430,9 @@
    "q": "Which best describes **Firewall**?",
    "answer": "Prevents unauthorised access to the technology stack.",
    "wrong": [
-    "The traffic controller: authentication, integration and orchestration.",
-    "Nigeria Inter-Bank Settlement System. Instant payments and central switching.",
-    "Systems so dependent on each other that changing one breaks the other. Middleware reduces it."
+    "Usually at the end of the day.",
+    "Operating Expenditure. Modern cores shift to flexible OPEX models.",
+    "Approved."
    ],
    "why": "Firewall: Prevents unauthorised access to the technology stack.",
    "level": 1
@@ -4660,91 +4441,91 @@
    "id": "btl3-c020",
    "section": "C",
    "q": "Which best describes **USSD**?",
-   "answer": "Unstructured Supplementary Service Data. Short-code banking on any phone, no internet needed.",
+   "answer": "One of the digital channels: mobile, web, USSD and agents.",
    "wrong": [
-    "International banking standards on capital and risk, which demand strong data and reporting.",
-    "Collecting transactions and processing them together later, often overnight. Typical of early mainframes.",
-    "Online Transaction Processing. Live transaction work, done in the core."
+    "Middleware reduces it.",
+    "Instant payment and central switching infrastructure.",
+    "Prevents unauthorised access to the technology stack."
    ],
-   "why": "USSD: Unstructured Supplementary Service Data. Short-code banking on any phone, no internet needed.",
+   "why": "USSD: One of the digital channels: mobile, web, USSD and agents.",
    "level": 1
   },
   {
    "id": "btl3-c021",
    "section": "C",
    "q": "Which best describes **NIBSS**?",
-   "answer": "Nigeria Inter-Bank Settlement System. Instant payments and central switching.",
+   "answer": "Instant payment and central switching infrastructure.",
    "wrong": [
-    "System Trace Audit Number. Logs each leg of a transaction for reconciliation.",
-    "Describes context: customer, account, product, branch, date.",
-    "The bank that issued the card and approves or declines the transaction."
+    "The traffic controller: authentication, integration and orchestration.",
+    "Legacy systems: one tightly coupled block of code.",
+    "One of the digital channels: mobile, web, USSD and agents."
    ],
-   "why": "NIBSS: Nigeria Inter-Bank Settlement System. Instant payments and central switching.",
+   "why": "NIBSS: Instant payment and central switching infrastructure.",
    "level": 1
   },
   {
    "id": "btl3-c022",
    "section": "C",
    "q": "Which best describes **Interswitch**?",
-   "answer": "Nigerian switch behind Verve cards and Quickteller.",
+   "answer": "Behind Verve cards and Quickteller.",
    "wrong": [
-    "Extract, Transform, Load. Moving data from source systems into the warehouse.",
-    "Prevents unauthorised access to the technology stack.",
-    "Scrambling data so only authorised parties can read it, protecting it in transit."
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
+    "Insufficient funds.",
+    "The feature that distinguishes modern cores from older batch systems."
    ],
-   "why": "Interswitch: Nigerian switch behind Verve cards and Quickteller.",
+   "why": "Interswitch: Behind Verve cards and Quickteller.",
    "level": 1
   },
   {
    "id": "btl3-c023",
    "section": "C",
    "q": "Which best describes **SWIFT**?",
-   "answer": "Global messaging network for cross-border payments.",
+   "answer": "Messaging network for cross-border payments.",
    "wrong": [
-    "Rules engines applying business logic, such as how payments are routed.",
-    "Where the bank meets the customer: apps, ATMs, web portals, wearables.",
-    "Recovery Point Objective. How much data (in time) you can afford to lose."
+    "What the switch reads to identify the issuer.",
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture."
    ],
-   "why": "SWIFT: Global messaging network for cross-border payments.",
+   "why": "SWIFT: Messaging network for cross-border payments.",
    "level": 1
   },
   {
-   "id": "btl3-c024",
-   "section": "C",
-   "q": "Which best describes **ISO 8583**?",
-   "answer": "The message standard for card authorisation requests (for example from an ATM).",
+   "id": "btl3-s004",
+   "section": "B",
+   "q": "Which best describes **ISO8583**?",
+   "answer": "The format of the authorisation request the ATM sends.",
    "wrong": [
-    "One tightly coupled block of code. Hard to change one part without touching the rest.",
-    "Prevents unauthorised access to the technology stack.",
-    "Systems publish events (\"transfer done\") that others react to instantly."
+    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
+    "Enterprise Resource Planning. ERP platforms sit in the backend layer.",
+    "Approved."
    ],
-   "why": "ISO 8583: The message standard for card authorisation requests (for example from an ATM).",
+   "why": "ISO8583: The format of the authorisation request the ATM sends.",
    "level": 1
   },
   {
    "id": "btl3-c025",
    "section": "C",
    "q": "Which best describes **BIN**?",
-   "answer": "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it.",
+   "answer": "What the switch reads to identify the issuer.",
    "wrong": [
-    "Approved.",
-    "Each transaction updates the balance immediately. The mark of a modern core.",
-    "Global messaging network for cross-border payments."
+    "Messaging network for cross-border payments.",
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "Approved."
    ],
-   "why": "BIN: Bank Identification Number. The first digits of a card number; tells the switch which bank issued it.",
+   "why": "BIN: What the switch reads to identify the issuer.",
    "level": 1
   },
   {
    "id": "btl3-c026",
    "section": "C",
    "q": "Which best describes **Issuer**?",
-   "answer": "The bank that issued the card and approves or declines the transaction.",
+   "answer": "The card's bank, which approves or declines the transaction.",
    "wrong": [
-    "The growing cost of old shortcuts and outdated design that make change slow and risky.",
-    "Application Programming Interface. A standard way for one system to request data or actions from another.",
-    "International banking standards on capital and risk, which demand strong data and reporting."
+    "Legacy systems: one tightly coupled block of code.",
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "Payment Services Directive 2. Named with GDPR and Basel as frameworks that require banks to automate reporting."
    ],
-   "why": "Issuer: The bank that issued the card and approves or declines the transaction.",
+   "why": "Issuer: The card's bank, which approves or declines the transaction.",
    "level": 1
   },
   {
@@ -4753,9 +4534,9 @@
    "q": "Which best describes **Response code 00**?",
    "answer": "Approved.",
    "wrong": [
-    "The bank's master accounting record, which the core keeps in balance.",
-    "Adding or removing capacity as demand changes, such as on salary day.",
-    "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it."
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it."
    ],
    "why": "Response code 00: Approved.",
    "level": 1
@@ -4766,9 +4547,9 @@
    "q": "Which best describes **Response code 51**?",
    "answer": "Insufficient funds.",
    "wrong": [
-    "Nigerian switch behind Verve cards and Quickteller.",
-    "The traffic controller: authentication, integration and orchestration.",
-    "General Data Protection Regulation. EU data protection law."
+    "The card's bank, which approves or declines the transaction.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it."
    ],
    "why": "Response code 51: Insufficient funds.",
    "level": 1
@@ -4779,9 +4560,9 @@
    "q": "Which best describes **Response code 55**?",
    "answer": "Incorrect PIN.",
    "wrong": [
-    "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it.",
-    "One tightly coupled block of code. Hard to change one part without touching the rest.",
-    "The traffic controller: authentication, integration and orchestration."
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
+    "Copying only rows changed since the last load, using a timestamp.",
+    "Core processing that posts interest and charges, rolls the business date and balances the GL."
    ],
    "why": "Response code 55: Incorrect PIN.",
    "level": 1
@@ -4790,52 +4571,39 @@
    "id": "btl3-c030",
    "section": "C",
    "q": "Which best describes **STAN**?",
-   "answer": "System Trace Audit Number. Logs each leg of a transaction for reconciliation.",
+   "answer": "Every leg of a transaction is logged for reconciliation (STAN).",
    "wrong": [
-    "Anti-Money Laundering. Controls to detect and report illegal money flows.",
-    "Payment Services Directive 2. EU rule that opened payments and account data to third parties.",
-    "Banks securely sharing data and services with approved third parties through APIs."
+    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
+    "Incorrect PIN.",
+    "Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale."
    ],
-   "why": "STAN: System Trace Audit Number. Logs each leg of a transaction for reconciliation.",
+   "why": "STAN: Every leg of a transaction is logged for reconciliation (STAN).",
    "level": 1
   },
   {
    "id": "btl3-c031",
    "section": "C",
    "q": "Which best describes **Clearing and settlement**?",
-   "answer": "Working out who owes whom and moving the money between banks, usually at end of day.",
+   "answer": "Usually at the end of the day.",
    "wrong": [
-    "Copying only rows changed since the last load, using a timestamp.",
-    "Systems publish events (\"transfer done\") that others react to instantly.",
-    "Payment Services Directive 2. EU rule that opened payments and account data to third parties."
+    "One of the digital channels: mobile, web, USSD and agents.",
+    "The card's bank, which approves or declines the transaction.",
+    "Instant payment and central switching infrastructure."
    ],
-   "why": "Clearing and settlement: Working out who owes whom and moving the money between banks, usually at end of day.",
+   "why": "Clearing and settlement: Usually at the end of the day.",
    "level": 1
   },
   {
    "id": "btl3-c032",
    "section": "D",
    "q": "Which best describes **OLAP**?",
-   "answer": "Online Analytical Processing. Analysis and reporting work, done in the data warehouse.",
+   "answer": "Analysis and reporting: what the data warehouse is built for.",
    "wrong": [
-    "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it.",
-    "Systems so dependent on each other that changing one breaks the other. Middleware reduces it.",
-    "Recovery Point Objective. How much data (in time) you can afford to lose."
+    "Know Your Customer. Core audit trails and controls help banks meet KYC requirements.",
+    "Incorrect PIN.",
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking."
    ],
-   "why": "OLAP: Online Analytical Processing. Analysis and reporting work, done in the data warehouse.",
-   "level": 1
-  },
-  {
-   "id": "btl3-c033",
-   "section": "D",
-   "q": "Which best describes **OLTP**?",
-   "answer": "Online Transaction Processing. Live transaction work, done in the core.",
-   "wrong": [
-    "Common Business-Oriented Language. The language of many legacy mainframe cores.",
-    "Systems so dependent on each other that changing one breaks the other. Middleware reduces it.",
-    "Online Analytical Processing. Analysis and reporting work, done in the data warehouse."
-   ],
-   "why": "OLTP: Online Transaction Processing. Live transaction work, done in the core.",
+   "why": "OLAP: Analysis and reporting: what the data warehouse is built for.",
    "level": 1
   },
   {
@@ -4844,9 +4612,9 @@
    "q": "Which best describes **Full extract**?",
    "answer": "Copying an entire table into the warehouse.",
    "wrong": [
-    "The bank's master accounting record, which the core keeps in balance.",
-    "A digital-only bank with no branches, built on modern technology.",
-    "International banking standards on capital and risk, which demand strong data and reporting."
+    "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it.",
+    "In the story, encryption and monitoring protect Ife's transfer from interception.",
+    "Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale."
    ],
    "why": "Full extract: Copying an entire table into the warehouse.",
    "level": 1
@@ -4857,50 +4625,37 @@
    "q": "Which best describes **Incremental extract**?",
    "answer": "Copying only rows changed since the last load, using a timestamp.",
    "wrong": [
-    "Insufficient funds.",
-    "International banking standards on capital and risk, which demand strong data and reporting.",
-    "Enterprise Resource Planning. Back-office systems such as finance and procurement."
+    "The card's bank, which approves or declines the transaction.",
+    "Usually at the end of the day.",
+    "Every leg of a transaction is logged for reconciliation (STAN)."
    ],
    "why": "Incremental extract: Copying only rows changed since the last load, using a timestamp.",
    "level": 1
   },
   {
-   "id": "btl3-c036",
+   "id": "btl3-s005",
    "section": "D",
-   "q": "Which best describes **Change data capture (CDC)**?",
+   "q": "Which best describes **Change data capture**?",
    "answer": "Reading the database log and streaming every insert, update and delete.",
    "wrong": [
-    "Prevents unauthorised access to the technology stack.",
-    "Scrambling data so only authorised parties can read it, protecting it in transit.",
-    "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it."
+    "Know Your Customer. Core audit trails and controls help banks meet KYC requirements.",
+    "Approved.",
+    "Wrapping legacy cores with APIs and gradually adding new components."
    ],
-   "why": "Change data capture (CDC): Reading the database log and streaming every insert, update and delete.",
+   "why": "Change data capture: Reading the database log and streaming every insert, update and delete.",
    "level": 1
   },
   {
    "id": "btl3-c037",
    "section": "D",
    "q": "Which best describes **Staging area**?",
-   "answer": "A safe holding copy: reprocess on failure, audit trail, and bad data never touches the warehouse.",
+   "answer": "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
    "wrong": [
-    "Unstructured Supplementary Service Data. Short-code banking on any phone, no internet needed.",
-    "In cloud, the provider secures the platform; the bank secures its data, access and settings.",
-    "Insufficient funds."
+    "What the switch reads to identify the issuer.",
+    "Every leg of a transaction is logged for reconciliation (STAN).",
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it."
    ],
-   "why": "Staging area: A safe holding copy: reprocess on failure, audit trail, and bad data never touches the warehouse.",
-   "level": 1
-  },
-  {
-   "id": "btl3-c038",
-   "section": "D",
-   "q": "Which best describes **ETL**?",
-   "answer": "Extract, Transform, Load. Moving data from source systems into the warehouse.",
-   "wrong": [
-    "The traffic controller: authentication, integration and orchestration.",
-    "Records measurable events or states, such as one row per transaction.",
-    "Operating expenditure. Pay-as-you-go running costs, as with cloud and modern cores."
-   ],
-   "why": "ETL: Extract, Transform, Load. Moving data from source systems into the warehouse.",
+   "why": "Staging area: A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
    "level": 1
   },
   {
@@ -4909,9 +4664,9 @@
    "q": "Which best describes **Fact table**?",
    "answer": "Records measurable events or states, such as one row per transaction.",
    "wrong": [
-    "Enterprise Resource Planning. Back-office systems such as finance and procurement.",
-    "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it.",
-    "General Data Protection Regulation. EU data protection law."
+    "Prevents unauthorised access to the technology stack.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.",
+    "Legacy systems: one tightly coupled block of code."
    ],
    "why": "Fact table: Records measurable events or states, such as one row per transaction.",
    "level": 1
@@ -4922,9 +4677,9 @@
    "q": "Which best describes **Dimension table**?",
    "answer": "Describes context: customer, account, product, branch, date.",
    "wrong": [
-    "System Trace Audit Number. Logs each leg of a transaction for reconciliation.",
-    "Incorrect PIN.",
-    "In cloud, the provider secures the platform; the bank secures its data, access and settings."
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
+    "The core integrates with it as part of managing ledgers and posting."
    ],
    "why": "Dimension table: Describes context: customer, account, product, branch, date.",
    "level": 1
@@ -4933,182 +4688,130 @@
    "id": "btl3-c041",
    "section": "D",
    "q": "Which best describes **Tight coupling**?",
-   "answer": "Systems so dependent on each other that changing one breaks the other. Middleware reduces it.",
+   "answer": "Middleware reduces it.",
    "wrong": [
-    "The bank that issued the card and approves or declines the transaction.",
-    "Wrap the legacy core with APIs and gradually add new components until the old core can retire.",
-    "The message standard for card authorisation requests (for example from an ATM)."
+    "The card's bank, which approves or declines the transaction.",
+    "Messaging network for cross-border payments.",
+    "Analysis and reporting: what the data warehouse is built for."
    ],
-   "why": "Tight coupling: Systems so dependent on each other that changing one breaks the other. Middleware reduces it.",
+   "why": "Tight coupling: Middleware reduces it.",
    "level": 1
   },
   {
    "id": "btl3-c042",
    "section": "D",
    "q": "Which best describes **Shared responsibility**?",
-   "answer": "In cloud, the provider secures the platform; the bank secures its data, access and settings.",
+   "answer": "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it.",
    "wrong": [
-    "A digital-only bank with no branches, built on modern technology.",
+    "The core integrates with it as part of managing ledgers and posting.",
     "Incorrect PIN.",
-    "Systems publish events (\"transfer done\") that others react to instantly."
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service."
    ],
-   "why": "Shared responsibility: In cloud, the provider secures the platform; the bank secures its data, access and settings.",
-   "level": 1
-  },
-  {
-   "id": "btl3-c043",
-   "section": "D",
-   "q": "Which best describes **Scalability**?",
-   "answer": "Adding or removing capacity as demand changes, such as on salary day.",
-   "wrong": [
-    "Rules engines applying business logic, such as how payments are routed.",
-    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
-    "International banking standards on capital and risk, which demand strong data and reporting."
-   ],
-   "why": "Scalability: Adding or removing capacity as demand changes, such as on salary day.",
+   "why": "Shared responsibility: In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it.",
    "level": 1
   },
   {
    "id": "btl3-c044",
    "section": "B",
    "q": "Which best describes **OPEX**?",
-   "answer": "Operating expenditure. Pay-as-you-go running costs, as with cloud and modern cores.",
+   "answer": "Operating Expenditure. Modern cores shift to flexible OPEX models.",
    "wrong": [
-    "One tightly coupled block of code. Hard to change one part without touching the rest.",
-    "Wrap the legacy core with APIs and gradually add new components until the old core can retire.",
-    "Systems publish events (\"transfer done\") that others react to instantly."
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service."
    ],
-   "why": "OPEX: Operating expenditure. Pay-as-you-go running costs, as with cloud and modern cores.",
+   "why": "OPEX: Operating Expenditure. Modern cores shift to flexible OPEX models.",
    "level": 1
   },
   {
    "id": "btl3-c045",
    "section": "E",
    "q": "Which best describes **AML**?",
-   "answer": "Anti-Money Laundering. Controls to detect and report illegal money flows.",
+   "answer": "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
    "wrong": [
-    "One authoritative record (the core's account ledger) that every channel uses.",
-    "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it.",
-    "Nigerian switch behind Verve cards and Quickteller."
+    "Reading the database log and streaming every insert, update and delete.",
+    "Insufficient funds.",
+    "One of the three things modern integration relies on, with APIs and middleware."
    ],
-   "why": "AML: Anti-Money Laundering. Controls to detect and report illegal money flows.",
+   "why": "AML: Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
    "level": 1
   },
   {
    "id": "btl3-c046",
    "section": "E",
    "q": "Which best describes **KYC**?",
-   "answer": "Know Your Customer. Verifying who a customer is.",
+   "answer": "Know Your Customer. Core audit trails and controls help banks meet KYC requirements.",
    "wrong": [
-    "Working out who owes whom and moving the money between banks, usually at end of day.",
-    "One authoritative record (the core's account ledger) that every channel uses.",
-    "Insufficient funds."
+    "Describes context: customer, account, product, branch, date.",
+    "Copying only rows changed since the last load, using a timestamp.",
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve."
    ],
-   "why": "KYC: Know Your Customer. Verifying who a customer is.",
+   "why": "KYC: Know Your Customer. Core audit trails and controls help banks meet KYC requirements.",
    "level": 1
   },
   {
    "id": "btl3-c047",
    "section": "B",
    "q": "Which best describes **ERP**?",
-   "answer": "Enterprise Resource Planning. Back-office systems such as finance and procurement.",
+   "answer": "Enterprise Resource Planning. ERP platforms sit in the backend layer.",
    "wrong": [
-    "Banks securely sharing data and services with approved third parties through APIs.",
-    "Recovery Point Objective. How much data (in time) you can afford to lose.",
-    "The traffic controller: authentication, integration and orchestration."
+    "Approved.",
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "Describes context: customer, account, product, branch, date."
    ],
-   "why": "ERP: Enterprise Resource Planning. Back-office systems such as finance and procurement.",
+   "why": "ERP: Enterprise Resource Planning. ERP platforms sit in the backend layer.",
    "level": 1
   },
   {
    "id": "btl3-c048",
    "section": "E",
    "q": "Which best describes **Encryption**?",
-   "answer": "Scrambling data so only authorised parties can read it, protecting it in transit.",
+   "answer": "In the story, encryption and monitoring protect Ife's transfer from interception.",
    "wrong": [
-    "Wrap the legacy core with APIs and gradually add new components until the old core can retire.",
-    "General Data Protection Regulation. EU data protection law.",
-    "Banks securely sharing data and services with approved third parties through APIs."
+    "Reading the database log and streaming every insert, update and delete.",
+    "Every leg of a transaction is logged for reconciliation (STAN).",
+    "The card's bank, which approves or declines the transaction."
    ],
-   "why": "Encryption: Scrambling data so only authorised parties can read it, protecting it in transit.",
-   "level": 1
-  },
-  {
-   "id": "btl3-c049",
-   "section": "F",
-   "q": "Which best describes **RTO**?",
-   "answer": "Recovery Time Objective. How quickly a service must be restored.",
-   "wrong": [
-    "Copying an entire table into the warehouse.",
-    "Approved.",
-    "A bank offering its licensed services (accounts, payments) to other firms through APIs."
-   ],
-   "why": "RTO: Recovery Time Objective. How quickly a service must be restored.",
-   "level": 1
-  },
-  {
-   "id": "btl3-c050",
-   "section": "F",
-   "q": "Which best describes **RPO**?",
-   "answer": "Recovery Point Objective. How much data (in time) you can afford to lose.",
-   "wrong": [
-    "A safe holding copy: reprocess on failure, audit trail, and bad data never touches the warehouse.",
-    "Online Transaction Processing. Live transaction work, done in the core.",
-    "The growing cost of old shortcuts and outdated design that make change slow and risky."
-   ],
-   "why": "RPO: Recovery Point Objective. How much data (in time) you can afford to lose.",
-   "level": 1
-  },
-  {
-   "id": "btl3-c051",
-   "section": "F",
-   "q": "Which best describes **Neobank**?",
-   "answer": "A digital-only bank with no branches, built on modern technology.",
-   "wrong": [
-    "Payment Services Directive 2. EU rule that opened payments and account data to third parties.",
-    "The bank that issued the card and approves or declines the transaction.",
-    "Wrap the legacy core with APIs and gradually add new components until the old core can retire."
-   ],
-   "why": "Neobank: A digital-only bank with no branches, built on modern technology.",
+   "why": "Encryption: In the story, encryption and monitoring protect Ife's transfer from interception.",
    "level": 1
   },
   {
    "id": "btl3-c052",
    "section": "A",
    "q": "Which best describes **PSD2**?",
-   "answer": "Payment Services Directive 2. EU rule that opened payments and account data to third parties.",
+   "answer": "Payment Services Directive 2. Named with GDPR and Basel as frameworks that require banks to automate reporting.",
    "wrong": [
-    "A safe holding copy: reprocess on failure, audit trail, and bad data never touches the warehouse.",
-    "Copying an entire table into the warehouse.",
-    "Incorrect PIN."
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "Middleware reduces it.",
+    "Wrapping legacy cores with APIs and gradually adding new components."
    ],
-   "why": "PSD2: Payment Services Directive 2. EU rule that opened payments and account data to third parties.",
+   "why": "PSD2: Payment Services Directive 2. Named with GDPR and Basel as frameworks that require banks to automate reporting.",
    "level": 1
   },
   {
    "id": "btl3-c053",
    "section": "A",
    "q": "Which best describes **GDPR**?",
-   "answer": "General Data Protection Regulation. EU data protection law.",
+   "answer": "General Data Protection Regulation. Named with PSD2 and Basel on the regulation slide.",
    "wrong": [
-    "Bank Identification Number. The first digits of a card number; tells the switch which bank issued it.",
-    "Collecting transactions and processing them together later, often overnight. Typical of early mainframes.",
-    "Extract, Transform, Load. Moving data from source systems into the warehouse."
+    "Every leg of a transaction is logged for reconciliation (STAN).",
+    "Copying an entire table into the warehouse.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront."
    ],
-   "why": "GDPR: General Data Protection Regulation. EU data protection law.",
+   "why": "GDPR: General Data Protection Regulation. Named with PSD2 and Basel on the regulation slide.",
    "level": 1
   },
   {
    "id": "btl3-c054",
    "section": "A",
    "q": "Which best describes **Basel**?",
-   "answer": "International banking standards on capital and risk, which demand strong data and reporting.",
+   "answer": "Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale.",
    "wrong": [
-    "Wrap the legacy core with APIs and gradually add new components until the old core can retire.",
-    "A digital-only bank with no branches, built on modern technology.",
-    "Incorrect PIN."
+    "Copying only rows changed since the last load, using a timestamp.",
+    "Instant payment and central switching infrastructure.",
+    "The core integrates with it as part of managing ledgers and posting."
    ],
-   "why": "Basel: International banking standards on capital and risk, which demand strong data and reporting.",
+   "why": "Basel: Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale.",
    "level": 1
   }
  ],
@@ -5157,7 +4860,7 @@
    "remember": "Data is stored, customers are known, systems talk, capacity is rented.",
    "points": [
     "**Data warehouse:** cleaned historical data for reporting (**OLAP**). Analogy: an **archive room**.",
-    "Warehouse flow: core **EOD** → extraction (full, incremental, **CDC**) → **staging** → transformation → loading.",
+    "Warehouse flow: core **EOD** → extraction (full, incremental, **change data capture**) → **staging** → transformation → loading.",
     "**Fact tables** = measurable events (Fact_Transaction); **dimension tables** = context (customer, branch, date).",
     "**CRM:** every customer interaction in one view. Analogy: a **shopkeeper's notebook**.",
     "**Middleware:** translates, queues and routes messages; **reduces tight coupling**. Analogy: **interpreters**.",
@@ -5180,7 +4883,7 @@
    "remember": "Channel → Middleware → Core → Switch → Reports.",
    "points": [
     "**Microservices:** small services, one job each, deployed and **scaled independently**; need monitoring. Analogy: **food court**.",
-    "**Disaster recovery:** backup site, recovery targets (**RTO**, **RPO**), regular drills. Analogy: **spare generator**.",
+    "**Disaster recovery:** backup site, targets for recovery time and data loss, regular drills. Analogy: **spare generator**.",
     "**Fintech:** one customer problem, APIs and cloud, partner or compete. Analogy: **start-ups on the bank's street**.",
     "**Core modernisation:** piece by piece, run old and new together, migrate data carefully. Analogy: **renovate room by room**.",
     "**Five-step flow:** Channel, Middleware, Core, Switch, Reports.",
@@ -5230,7 +4933,7 @@
     "55 = incorrect PIN."
    ],
    "answer": "Insufficient funds.",
-   "why": "Exam tip: 00 good, 51 money, 55 PIN. The cashier should not tell the customer the PIN was wrong."
+   "why": "Slide 20: 00 approved, 51 insufficient funds, 55 incorrect PIN."
   },
   {
    "id": "b3",
@@ -5241,7 +4944,7 @@
    "input": null,
    "steps": [
     "**Initiation**: card and PIN.",
-    "**Message creation**: ISO 8583 authorisation request.",
+    "**Message creation**: authorisation request (ISO8583).",
     "**Validation**: format, terminal ID, card number.",
     "**Routing**: switch reads the **BIN** → Bank A.",
     "**Issuer authorisation**: Bank A's core decides.",
@@ -5249,7 +4952,7 @@
     "**Return path** → **fulfilment** (cash) → **logging** (STAN) → **settlement** at end of day."
    ],
    "answer": "Initiate, message, validate, route (BIN), authorise, respond, return, dispense, log, settle.",
-   "why": "The switch never decides on the balance. The issuer's core does."
+   "why": "Slide 20: the issuer authorisation step sends the request to the issuer's core banking system."
   },
   {
    "id": "b4",
@@ -5270,32 +4973,32 @@
    "steps": [
     "Full extract copies the **whole table**.",
     "Incremental copies rows **changed since the last load**, using a timestamp.",
-    "Reading the **log** and streaming each change = **change data capture (CDC)**."
+    "Reading the **log** and streaming each change = **change data capture**."
    ],
    "answer": "Change data capture.",
-   "why": "CDC gives near real-time data without copying whole tables."
+   "why": "Slide 24, step 2: the three extraction types."
   },
   {
    "id": "b5",
    "module": "Data",
    "title": "Fact or dimension?",
-   "problem": "Classify: (a) one row per transaction with amount and fee, (b) branch name and city, (c) one row per account per day with closing balance, (d) customer age band.",
+   "problem": "Classify: (a) one row per transaction with amount and fee, (b) branch name and city, (c) one row per account per day with closing balance, (d) date.",
    "ask": "Write fact or dimension for each, then reveal.",
    "input": null,
    "steps": [
     "(a) Measurable event → **fact** (Fact_Transaction).",
     "(b) Context → **dimension** (branch).",
     "(c) Measurable state → **fact** (Fact_Account_Balance_Daily).",
-    "(d) Context → **dimension** (customer)."
+    "(d) Context → **dimension** (date)."
    ],
    "answer": "Fact · Dimension · Fact · Dimension.",
-   "why": "Facts are numbers you add up; dimensions are what you slice them by."
+   "why": "Slide 24: fact tables record measurable events or states; dimension tables describe customer, account, product, branch and date."
   },
   {
    "id": "b6",
    "module": "Core banking",
    "title": "Choose the modernisation approach",
-   "problem": "A bank's 25-year-old COBOL core is reliable but every product change takes months. The board wants new digital products this year without risking a big outage.",
+   "problem": "A bank's old COBOL core is reliable but every product change takes months. The board wants new digital products this year without risking a big outage.",
    "ask": "Which approach fits best?",
    "input": {
     "type": "choice",
@@ -5314,7 +5017,7 @@
     "This is the **strangler approach**."
    ],
    "answer": "Wrap the core with APIs and replace parts gradually (strangler approach).",
-   "why": "Like renovating a house room by room while living in it. Big-bang replacement is the riskiest option."
+   "why": "Slide quiz Q4 and core modernisation: replace piece by piece, run old and new together, like renovating a house room by room while living in it."
   },
   {
    "id": "b7",
@@ -5332,25 +5035,6 @@
    ],
    "answer": "Presentation · Middleware · Backend · Middleware · Backend.",
    "why": "Presentation meets the customer, middleware controls traffic, backend records and reconciles."
-  },
-  {
-   "id": "b8",
-   "module": "Resilience",
-   "title": "Recovery targets",
-   "problem": "The bank's DR plan says: service back within 2 hours, and no more than 15 minutes of transactions may be lost.",
-   "ask": "Which number is the RPO, in minutes?",
-   "input": {
-    "type": "number",
-    "answer": 15,
-    "tol": 0.01,
-    "unit": "minutes"
-   },
-   "steps": [
-    "**RTO** = how fast service must be back → 2 hours.",
-    "**RPO** = how much data, in time, you can lose → **15 minutes**."
-   ],
-   "answer": "RPO = 15 minutes (RTO = 2 hours).",
-   "why": "DR has 'targets for recovery time and data loss', and both must be practised in drills."
   },
   {
    "id": "b9",
@@ -5385,10 +5069,10 @@
    "steps": [
     "The slide lists this as a **myth**.",
     "Fact: **well-governed** cloud can exceed on-site security.",
-    "Reason: **shared responsibility**. The provider secures the platform; the bank secures data, access and settings."
+    "Reason given on the slide: **shared responsibility**."
    ],
    "answer": "Myth.",
-   "why": "The risk is poor governance, not the cloud itself."
+   "why": "Myth vs fact slide."
   }
  ]
 }

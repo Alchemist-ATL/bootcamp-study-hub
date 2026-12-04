@@ -445,10 +445,6 @@
      "meaning": "Enterprise Resource Planning"
     },
     {
-     "term": "GL",
-     "meaning": "General Ledger"
-    },
-    {
      "term": "EOD",
      "meaning": "End-of-Day"
     },
@@ -472,35 +468,27 @@
     },
     {
      "term": "POS",
-     "meaning": "Point of Sale"
-    },
-    {
-     "term": "USSD",
-     "meaning": "Unstructured Supplementary Service Data"
+     "meaning": "Shop till / card payment terminal (slides: ATM and POS)"
     },
     {
      "term": "NIBSS",
-     "meaning": "Nigeria Inter-Bank Settlement System"
+     "meaning": "Instant payment and central switching infrastructure"
     },
     {
      "term": "SWIFT",
-     "meaning": "Society for Worldwide Interbank Financial Telecommunication"
+     "meaning": "Network for cross-border payments"
     },
     {
      "term": "BIN",
-     "meaning": "Bank Identification Number"
+     "meaning": "What the switch reads to identify the issuer"
     },
     {
      "term": "STAN",
-     "meaning": "System Trace Audit Number"
+     "meaning": "Logs every leg for reconciliation"
     },
     {
-     "term": "PIN",
-     "meaning": "Personal Identification Number"
-    },
-    {
-     "term": "ISO 8583",
-     "meaning": "Card transaction message standard"
+     "term": "ISO8583",
+     "meaning": "Format of the ATM's authorisation request"
     }
    ]
   },
@@ -514,19 +502,7 @@
     },
     {
      "term": "OLAP",
-     "meaning": "Online Analytical Processing"
-    },
-    {
-     "term": "OLTP",
-     "meaning": "Online Transaction Processing"
-    },
-    {
-     "term": "ETL",
-     "meaning": "Extract, Transform, Load"
-    },
-    {
-     "term": "CDC",
-     "meaning": "Change Data Capture"
+     "meaning": "Analysis and reporting"
     },
     {
      "term": "CRM",
@@ -553,44 +529,16 @@
     {
      "term": "GDPR",
      "meaning": "General Data Protection Regulation"
-    },
-    {
-     "term": "AI",
-     "meaning": "Artificial Intelligence"
-    },
-    {
-     "term": "DR",
-     "meaning": "Disaster Recovery"
-    },
-    {
-     "term": "RTO",
-     "meaning": "Recovery Time Objective"
-    },
-    {
-     "term": "RPO",
-     "meaning": "Recovery Point Objective"
     }
    ]
   },
   {
    "course": "grc-day3",
-   "topic": "GRC basics and governance",
+   "topic": "Tech GRC",
    "items": [
     {
-     "term": "GRC",
-     "meaning": "Governance, Risk and Compliance"
-    },
-    {
-     "term": "IT",
-     "meaning": "Information Technology"
-    },
-    {
-     "term": "CISO",
-     "meaning": "Chief Information Security Officer"
-    },
-    {
-     "term": "MFA",
-     "meaning": "Multi-Factor Authentication"
+     "term": "Tech GRC",
+     "meaning": "Technology Governance, Risk and Compliance"
     }
    ]
   },
@@ -607,54 +555,38 @@
      "meaning": "Nigeria Data Protection Commission"
     },
     {
-     "term": "CBN",
-     "meaning": "Central Bank of Nigeria"
-    },
-    {
      "term": "DPO",
      "meaning": "Data Protection Officer"
     },
     {
-     "term": "DPIA",
-     "meaning": "Data Protection Impact Assessment"
+     "term": "CBN guidelines",
+     "meaning": "Slide: banks must have cybersecurity frameworks"
     }
    ]
   },
   {
    "course": "grc-day3",
-   "topic": "Standards and frameworks",
+   "topic": "Standards and frameworks (as described on the slides)",
    "items": [
     {
-     "term": "ISO",
-     "meaning": "International Organization for Standardization"
-    },
-    {
-     "term": "ISMS",
-     "meaning": "Information Security Management System"
+     "term": "ISO 27001",
+     "meaning": "International standard for information security"
     },
     {
      "term": "PCI DSS",
-     "meaning": "Payment Card Industry Data Security Standard"
+     "meaning": "Standard for companies that handle card payments"
     },
     {
      "term": "COBIT",
-     "meaning": "Control Objectives for Information and Related Technologies"
+     "meaning": "IT governance framework from ISACA"
     },
     {
-     "term": "ISACA",
-     "meaning": "Information Systems Audit and Control Association (now just ISACA)"
-    },
-    {
-     "term": "NIST",
-     "meaning": "National Institute of Standards and Technology"
-    },
-    {
-     "term": "CSF",
-     "meaning": "Cybersecurity Framework"
+     "term": "NIST CSF",
+     "meaning": "NIST Cybersecurity Framework, from the USA"
     },
     {
      "term": "ITIL",
-     "meaning": "Information Technology Infrastructure Library"
+     "meaning": "IT service management framework"
     }
    ]
   }
