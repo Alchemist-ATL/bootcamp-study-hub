@@ -539,7 +539,7 @@
       if (fresh) { msg = 'Start <strong>' + esc(fresh.title) + '</strong>. Read the key points first, then try the flashcards.'; href = '#/course/' + fresh.id + '/keypoints'; btn = 'Read key points'; }
       else if (weak && weak.a < .8) { msg = 'Your weakest area is <strong>' + esc(weak.c.sections[weak.k]) + '</strong> in ' + esc(weak.c.title) + ', at ' + Math.round(weak.a * 100) + '% correct.'; href = '#/course/' + weak.c.id + '/quiz?section=' + weak.k; btn = 'Practise it'; }
       else if (fix) { msg = 'You have <strong>' + st[fix.id].mistakes + ' questions</strong> to fix in ' + esc(fix.title) + '.'; href = '#/course/' + fix.id + '/mistakes'; btn = 'Fix mistakes'; }
-      else { var c2 = cs.slice().sort(function (a, b) { return st[a.id].best - st[b.id].best; })[0]; msg = 'Sit a timed 100-question exam in <strong>' + esc(c2.title) + '</strong> and aim for 85% or more.'; href = '#/course/' + c2.id + '/quiz?mode=exam'; btn = 'Start exam'; }
+      else { var c2 = cs.slice().sort(function (a, b) { return st[a.id].best - st[b.id].best; })[0]; msg = 'Sit a timed exam of 70 or more questions in <strong>' + esc(c2.title) + '</strong> and aim for 85% or more.'; href = '#/course/' + c2.id + '/quiz?mode=exam'; btn = 'Start exam'; }
     }
     return '<div class="nextup"><span class="ic">' + IC.target + '</span><div style="flex:1"><span class="eyebrow">Next up</span><p>' + msg + '</p></div><a class="btn btn-ink" href="' + href + '">' + btn + ' ' + ARROW + '</a></div>';
   }
@@ -741,7 +741,7 @@
       '<div class="field"><span class="eyebrow">When to see answers</span><div class="seg wide" id="mode"><button data-m="practice">After each question<small>Answer and explanation straight away</small></button><button data-m="exam">At the end<small>Exam style, then a full review</small></button></div></div>' +
       '<div class="field"><span class="eyebrow">Timer</span><div class="seg" id="tmr"><button data-t="off">No timer</button><button data-t="per">Time per question</button><button data-t="total">Total time</button></div><div id="tmOpts" style="margin-top:12px"></div></div>' +
       '<div class="field"><span class="eyebrow">How many questions</span><div class="how-many"><div class="stepper"><button type="button" data-step="-5" aria-label="Five fewer">−</button><input id="n" type="number" inputmode="numeric" min="1" aria-label="Number of questions"><button type="button" data-step="5" aria-label="Five more">+</button></div>' +
-      '<div class="chips" id="chips">' + [10, 20, 50, 100, 200].map(function (n) { return '<button class="chip" data-n="' + n + '">' + n + '</button>'; }).join('') + '<button class="chip" data-n="all">All</button></div></div>' +
+      '<div class="chips" id="chips">' + [10, 20, 50, 70].map(function (n) { return '<button class="chip" data-n="' + n + '">' + n + '</button>'; }).join('') + '<button class="chip" data-n="all">All</button></div></div>' +
       '<input type="range" id="range" min="1" style="margin-top:16px" aria-label="Number of questions"></div>' +
       '<div class="field"><span class="eyebrow">Difficulty</span><div class="seg" id="diff"><button data-d="all">Mixed</button><button data-d="1">Easy</button><button data-d="2">Medium</button><button data-d="3">Hard</button><button data-d="adapt">Adaptive</button></div><p class="small muted" id="diffHelp" style="margin:10px 0 0;font-weight:700"></p></div>' +
       '<div class="field"><span class="eyebrow">Which questions</span><div class="seg" id="pool"><button data-p="all">All</button><button data-p="new">Not tried yet</button><button data-p="wrong">Ones I got wrong</button></div></div>' +
@@ -1055,7 +1055,7 @@
         ['Know 80% of the flashcards', pct(s.known, s.cards) >= 80, s.known + '/' + s.cards, 'flashcards'],
         ['Get every question right at least once', s.solved === s.qn, s.solved + '/' + s.qn, 'quiz'],
         ['Clear the mistakes list', s.tried > 0 && !s.mistakes, s.mistakes + ' left', 'mistakes'],
-        ['Score 85%+ on a 100-question timed exam', s.exams.some(function (e) { return e.mode === 'exam' && e.total >= 100 && pct(e.score, e.total) >= 85; }), s.best ? 'best ' + s.best + '%' : '—', 'quiz?mode=exam']
+        ['Score 85%+ on a timed exam of 70+ questions', s.exams.some(function (e) { return e.mode === 'exam' && e.total >= Math.min(70, s.qn) && pct(e.score, e.total) >= 85; }), s.best ? 'best ' + s.best + '%' : '—', 'quiz?mode=exam']
       ];
       var n = T.filter(function (t) { return t[1]; }).length;
       html += '<div class="plan-card" style="' + tint(c.color) + '"><div class="row" style="margin:0 0 10px"><span class="swatch"></span><h3 class="h3">' + esc(c.title) + '</h3><span class="spacer"></span><span class="num small muted">' + n + '/5</span></div>' + meter(pct(n, 5)) +

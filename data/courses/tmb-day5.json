@@ -1342,97 +1342,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u002",
-   "section": "B",
-   "q": "Which term matches this description: “Delivering banking services through online and mobile channels.”",
-   "answer": "Digital Banking",
-   "wrong": [
-    "Blockchain",
-    "CBDC",
-    "Biometrics"
-   ],
-   "why": "Correct answer: Digital Banking.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u003",
-   "section": "B",
-   "q": "“Like a branch that is open on every phone.” Which concept does this analogy explain?",
-   "answer": "Digital Banking",
-   "wrong": [
-    "Mobile Banking",
-    "Blockchain",
-    "Biometrics"
-   ],
-   "why": "Digital Banking is like a branch that is open on every phone.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u004",
-   "section": "B",
-   "q": "Which analogy best describes **Digital Banking**?",
-   "answer": "Like a branch that is open on every phone",
-   "wrong": [
-    "Like a robot arm on a factory line",
-    "Like handing cash to a friend, but over the network",
-    "Like a tailor who knows your size"
-   ],
-   "why": "Correct answer: Like a branch that is open on every phone.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u005",
-   "section": "B",
-   "q": "“A trader manages money from her phone without visiting a branch.” Which concept is at work?",
-   "answer": "Digital Banking",
-   "wrong": [
-    "CBDC",
-    "Robotic Process Automation",
-    "Chatbot"
-   ],
-   "why": "Correct answer: Digital Banking.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u006",
-   "section": "B",
-   "q": "“Online and mobile services” is a ‘how it works’ point of which concept?",
-   "answer": "Digital Banking",
-   "wrong": [
-    "Personalisation",
-    "Blockchain",
-    "Digital KYC"
-   ],
-   "why": "Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u007",
-   "section": "B",
-   "q": "“Available 24/7” is a ‘how it works’ point of which concept?",
-   "answer": "Digital Banking",
-   "wrong": [
-    "Personalisation",
-    "Cyber Resilience",
-    "Robotic Process Automation"
-   ],
-   "why": "Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u008",
-   "section": "B",
-   "q": "“Lower cost per transaction” is a ‘how it works’ point of which concept?",
-   "answer": "Digital Banking",
-   "wrong": [
-    "Cloud Banking",
-    "Artificial Intelligence",
-    "Chatbot"
-   ],
-   "why": "Digital Banking: Online and mobile services; Available 24/7; Lower cost per transaction.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u009",
    "section": "B",
    "q": "Which of these is a ‘how it works’ point of **Digital Banking**?",
@@ -1443,19 +1352,6 @@
     "Predicts and recommends"
    ],
    "why": "Online and mobile services; Available 24/7; Lower cost per transaction.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u010",
-   "section": "B",
-   "q": "Which concept works like this: online and mobile services; available 24/7; lower cost per transaction?",
-   "answer": "Digital Banking",
-   "wrong": [
-    "Digital KYC",
-    "Robotic Process Automation",
-    "Artificial Intelligence"
-   ],
-   "why": "Correct answer: Digital Banking.",
    "level": 3
   },
   {
@@ -1472,45 +1368,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u012",
-   "section": "B",
-   "q": "Which term matches this description: “Banking through a smartphone app, anytime and anywhere.”",
-   "answer": "Mobile Banking",
-   "wrong": [
-    "Artificial Intelligence",
-    "Personalisation",
-    "Biometrics"
-   ],
-   "why": "Correct answer: Mobile Banking.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u013",
-   "section": "B",
-   "q": "“Like having a bank teller in your pocket.” Which concept does this analogy explain?",
-   "answer": "Mobile Banking",
-   "wrong": [
-    "Artificial Intelligence",
-    "Digital KYC",
-    "Blockchain"
-   ],
-   "why": "Mobile Banking is like having a bank teller in your pocket.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u014",
-   "section": "B",
-   "q": "Which analogy best describes **Mobile Banking**?",
-   "answer": "Like having a bank teller in your pocket",
-   "wrong": [
-    "Like a lock that opens to you, not to a key",
-    "Like a wallet that lives on a phone number",
-    "Like a receptionist who never sleeps"
-   ],
-   "why": "Correct answer: Like having a bank teller in your pocket.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u015",
    "section": "B",
    "q": "“She checks her balance and pays suppliers from the app between customers.” Which concept is at work?",
@@ -1521,45 +1378,6 @@
     "Cyber Resilience"
    ],
    "why": "Correct answer: Mobile Banking.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u016",
-   "section": "B",
-   "q": "“An app on the smartphone” is a ‘how it works’ point of which concept?",
-   "answer": "Mobile Banking",
-   "wrong": [
-    "Cloud Banking",
-    "Digital Banking",
-    "Artificial Intelligence"
-   ],
-   "why": "Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u017",
-   "section": "B",
-   "q": "“Biometric login” is a ‘how it works’ point of which concept?",
-   "answer": "Mobile Banking",
-   "wrong": [
-    "Financial Inclusion",
-    "Neobank",
-    "CBDC"
-   ],
-   "why": "Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u018",
-   "section": "B",
-   "q": "“Real-time notifications” is a ‘how it works’ point of which concept?",
-   "answer": "Mobile Banking",
-   "wrong": [
-    "Neobank",
-    "Blockchain",
-    "Financial Inclusion"
-   ],
-   "why": "Mobile Banking: An app on the smartphone; Biometric login; Real-time notifications.",
    "level": 2
   },
   {
@@ -1576,19 +1394,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u020",
-   "section": "B",
-   "q": "Which concept works like this: an app on the smartphone; biometric login; real-time notifications?",
-   "answer": "Mobile Banking",
-   "wrong": [
-    "Personalisation",
-    "Cyber Resilience",
-    "Chatbot"
-   ],
-   "why": "Correct answer: Mobile Banking.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u021",
    "section": "B",
    "q": "Which of the following best describes **Instant Payments**?",
@@ -1602,45 +1407,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u022",
-   "section": "B",
-   "q": "Which term matches this description: “Transfers that settle within seconds, around the clock.”",
-   "answer": "Instant Payments",
-   "wrong": [
-    "Mobile Money",
-    "Neobank",
-    "Cloud Banking"
-   ],
-   "why": "Correct answer: Instant Payments.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u023",
-   "section": "B",
-   "q": "“Like handing cash to a friend, but over the network.” Which concept does this analogy explain?",
-   "answer": "Instant Payments",
-   "wrong": [
-    "Financial Inclusion",
-    "Robotic Process Automation",
-    "Biometrics"
-   ],
-   "why": "Instant Payments is like handing cash to a friend, but over the network.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u024",
-   "section": "B",
-   "q": "Which analogy best describes **Instant Payments**?",
-   "answer": "Like handing cash to a friend, but over the network",
-   "wrong": [
-    "Like having a bank teller in your pocket",
-    "Like a shared notebook everyone can read but no one can erase",
-    "Like a wallet that lives on a phone number"
-   ],
-   "why": "Correct answer: Like handing cash to a friend, but over the network.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u025",
    "section": "B",
    "q": "“Buyers pay by transfer and the money arrives in seconds, day or night.” Which concept is at work?",
@@ -1651,45 +1417,6 @@
     "Cyber Resilience"
    ],
    "why": "Correct answer: Instant Payments.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u026",
-   "section": "B",
-   "q": "“Settles in seconds” is a ‘how it works’ point of which concept?",
-   "answer": "Instant Payments",
-   "wrong": [
-    "Digital KYC",
-    "Personalisation",
-    "Blockchain"
-   ],
-   "why": "Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u027",
-   "section": "B",
-   "q": "“Works 24/7/365” is a ‘how it works’ point of which concept?",
-   "answer": "Instant Payments",
-   "wrong": [
-    "Blockchain",
-    "Financial Inclusion",
-    "Mobile Money"
-   ],
-   "why": "Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u028",
-   "section": "B",
-   "q": "“Hard to reverse, so verify the recipient” is a ‘how it works’ point of which concept?",
-   "answer": "Instant Payments",
-   "wrong": [
-    "Cloud Banking",
-    "Financial Inclusion",
-    "Biometrics"
-   ],
-   "why": "Instant Payments: Settles in seconds; Works 24/7/365; Hard to reverse, so verify the recipient.",
    "level": 2
   },
   {
@@ -1706,19 +1433,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u030",
-   "section": "B",
-   "q": "Which concept works like this: settles in seconds; works 24/7/365; hard to reverse, so verify the recipient?",
-   "answer": "Instant Payments",
-   "wrong": [
-    "Artificial Intelligence",
-    "Cyber Resilience",
-    "Neobank"
-   ],
-   "why": "Correct answer: Instant Payments.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u031",
    "section": "B",
    "q": "Which of the following best describes **Mobile Money**?",
@@ -1732,58 +1446,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u032",
-   "section": "B",
-   "q": "Which term matches this description: “Financial services delivered through mobile phones, expanding inclusion.”",
-   "answer": "Mobile Money",
-   "wrong": [
-    "CBDC",
-    "Robotic Process Automation",
-    "Neobank"
-   ],
-   "why": "Correct answer: Mobile Money.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u033",
-   "section": "B",
-   "q": "“Like a wallet that lives on a phone number.” Which concept does this analogy explain?",
-   "answer": "Mobile Money",
-   "wrong": [
-    "Cyber Resilience",
-    "Artificial Intelligence",
-    "Personalisation"
-   ],
-   "why": "Mobile Money is like a wallet that lives on a phone number.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u034",
-   "section": "B",
-   "q": "Which analogy best describes **Mobile Money**?",
-   "answer": "Like a wallet that lives on a phone number",
-   "wrong": [
-    "Like showing your ID through your phone camera",
-    "Like a trainee who learns from many examples",
-    "Like a restaurant that only does delivery"
-   ],
-   "why": "Correct answer: Like a wallet that lives on a phone number.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u035",
-   "section": "B",
-   "q": "“Agents near the market let her deposit and withdraw cash in her community.” Which concept is at work?",
-   "answer": "Mobile Money",
-   "wrong": [
-    "Chatbot",
-    "Blockchain",
-    "Digital KYC"
-   ],
-   "why": "Correct answer: Mobile Money.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u036",
    "section": "B",
    "q": "“Agents cash in and out” is a ‘how it works’ point of which concept?",
@@ -1792,32 +1454,6 @@
     "CBDC",
     "Mobile Banking",
     "Chatbot"
-   ],
-   "why": "Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u037",
-   "section": "B",
-   "q": "“Works on basic phones” is a ‘how it works’ point of which concept?",
-   "answer": "Mobile Money",
-   "wrong": [
-    "Personalisation",
-    "Mobile Banking",
-    "Digital Banking"
-   ],
-   "why": "Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u038",
-   "section": "B",
-   "q": "“Drives inclusion” is a ‘how it works’ point of which concept?",
-   "answer": "Mobile Money",
-   "wrong": [
-    "Personalisation",
-    "Digital Banking",
-    "Financial Inclusion"
    ],
    "why": "Mobile Money: Agents cash in and out; Works on basic phones; Drives inclusion.",
    "level": 2
@@ -1836,19 +1472,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u040",
-   "section": "B",
-   "q": "Which concept works like this: agents cash in and out; works on basic phones; drives inclusion?",
-   "answer": "Mobile Money",
-   "wrong": [
-    "Mobile Banking",
-    "Financial Inclusion",
-    "Chatbot"
-   ],
-   "why": "Correct answer: Mobile Money.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u041",
    "section": "C",
    "q": "Which of the following best describes **Artificial Intelligence**?",
@@ -1862,45 +1485,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u042",
-   "section": "C",
-   "q": "Which term matches this description: “Systems that learn from data to predict, recommend or automate.”",
-   "answer": "Artificial Intelligence",
-   "wrong": [
-    "Financial Inclusion",
-    "Chatbot",
-    "Robotic Process Automation"
-   ],
-   "why": "Correct answer: Artificial Intelligence.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u043",
-   "section": "C",
-   "q": "“Like a trainee who learns from many examples.” Which concept does this analogy explain?",
-   "answer": "Artificial Intelligence",
-   "wrong": [
-    "Instant Payments",
-    "Mobile Banking",
-    "Digital Banking"
-   ],
-   "why": "Artificial Intelligence is like a trainee who learns from many examples.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u044",
-   "section": "C",
-   "q": "Which analogy best describes **Artificial Intelligence**?",
-   "answer": "Like a trainee who learns from many examples",
-   "wrong": [
-    "Like handing cash to a friend, but over the network",
-    "Like a robot arm on a factory line",
-    "Like building a road to a village"
-   ],
-   "why": "Correct answer: Like a trainee who learns from many examples.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u045",
    "section": "C",
    "q": "“AI studies her sales pattern and suggests a loan limit she can afford.” Which concept is at work?",
@@ -1911,45 +1495,6 @@
     "Instant Payments"
    ],
    "why": "Correct answer: Artificial Intelligence.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u046",
-   "section": "C",
-   "q": "“Learns patterns from data” is a ‘how it works’ point of which concept?",
-   "answer": "Artificial Intelligence",
-   "wrong": [
-    "Digital Banking",
-    "Cyber Resilience",
-    "Cloud Banking"
-   ],
-   "why": "Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u047",
-   "section": "C",
-   "q": "“Predicts and recommends” is a ‘how it works’ point of which concept?",
-   "answer": "Artificial Intelligence",
-   "wrong": [
-    "Financial Inclusion",
-    "Personalisation",
-    "Cloud Banking"
-   ],
-   "why": "Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u048",
-   "section": "C",
-   "q": "“Needs human oversight” is a ‘how it works’ point of which concept?",
-   "answer": "Artificial Intelligence",
-   "wrong": [
-    "Cloud Banking",
-    "Instant Payments",
-    "Biometrics"
-   ],
-   "why": "Artificial Intelligence: Learns patterns from data; Predicts and recommends; Needs human oversight.",
    "level": 2
   },
   {
@@ -1966,19 +1511,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u050",
-   "section": "C",
-   "q": "Which concept works like this: learns patterns from data; predicts and recommends; needs human oversight?",
-   "answer": "Artificial Intelligence",
-   "wrong": [
-    "Neobank",
-    "Digital KYC",
-    "Mobile Money"
-   ],
-   "why": "Correct answer: Artificial Intelligence.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u051",
    "section": "C",
    "q": "Which of the following best describes **Chatbot**?",
@@ -1990,45 +1522,6 @@
    ],
    "why": "Chatbot: An automated assistant that answers customer questions in chat.",
    "level": 1
-  },
-  {
-   "id": "tmb5-u052",
-   "section": "C",
-   "q": "Which term matches this description: “An automated assistant that answers customer questions in chat.”",
-   "answer": "Chatbot",
-   "wrong": [
-    "Financial Inclusion",
-    "Personalisation",
-    "Robotic Process Automation"
-   ],
-   "why": "Correct answer: Chatbot.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u053",
-   "section": "C",
-   "q": "“Like a receptionist who never sleeps.” Which concept does this analogy explain?",
-   "answer": "Chatbot",
-   "wrong": [
-    "Artificial Intelligence",
-    "Biometrics",
-    "Neobank"
-   ],
-   "why": "Chatbot is like a receptionist who never sleeps.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u054",
-   "section": "C",
-   "q": "Which analogy best describes **Chatbot**?",
-   "answer": "Like a receptionist who never sleeps",
-   "wrong": [
-    "Like a tailor who knows your size",
-    "Like having a bank teller in your pocket",
-    "Like a restaurant that only does delivery"
-   ],
-   "why": "Correct answer: Like a receptionist who never sleeps.",
-   "level": 2
   },
   {
    "id": "tmb5-u055",
@@ -2044,19 +1537,6 @@
    "level": 2
   },
   {
-   "id": "tmb5-u056",
-   "section": "C",
-   "q": "“Answers common questions” is a ‘how it works’ point of which concept?",
-   "answer": "Chatbot",
-   "wrong": [
-    "Cloud Banking",
-    "Financial Inclusion",
-    "Neobank"
-   ],
-   "why": "Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u057",
    "section": "C",
    "q": "“Hands over to humans” is a ‘how it works’ point of which concept?",
@@ -2065,19 +1545,6 @@
     "Artificial Intelligence",
     "Instant Payments",
     "CBDC"
-   ],
-   "why": "Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u058",
-   "section": "C",
-   "q": "“Improves from conversations” is a ‘how it works’ point of which concept?",
-   "answer": "Chatbot",
-   "wrong": [
-    "CBDC",
-    "Mobile Money",
-    "Personalisation"
    ],
    "why": "Chatbot: Answers common questions; Hands over to humans; Improves from conversations.",
    "level": 2
@@ -2096,19 +1563,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u060",
-   "section": "C",
-   "q": "Which concept works like this: answers common questions; hands over to humans; improves from conversations?",
-   "answer": "Chatbot",
-   "wrong": [
-    "Cyber Resilience",
-    "Biometrics",
-    "Instant Payments"
-   ],
-   "why": "Correct answer: Chatbot.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u061",
    "section": "C",
    "q": "Which of the following best describes **Biometrics**?",
@@ -2122,45 +1576,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u062",
-   "section": "C",
-   "q": "Which term matches this description: “Authentication using fingerprints, face or voice.”",
-   "answer": "Biometrics",
-   "wrong": [
-    "Cyber Resilience",
-    "Personalisation",
-    "CBDC"
-   ],
-   "why": "Correct answer: Biometrics.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u063",
-   "section": "C",
-   "q": "“Like a lock that opens to you, not to a key.” Which concept does this analogy explain?",
-   "answer": "Biometrics",
-   "wrong": [
-    "Neobank",
-    "Instant Payments",
-    "Artificial Intelligence"
-   ],
-   "why": "Biometrics is like a lock that opens to you, not to a key.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u064",
-   "section": "C",
-   "q": "Which analogy best describes **Biometrics**?",
-   "answer": "Like a lock that opens to you, not to a key",
-   "wrong": [
-    "Like a wallet that lives on a phone number",
-    "Like leasing space in a big, secure warehouse",
-    "Like a trainee who learns from many examples"
-   ],
-   "why": "Correct answer: Like a lock that opens to you, not to a key.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u065",
    "section": "C",
    "q": "“Fingerprint login keeps her account safe even if the phone is lost.” Which concept is at work?",
@@ -2171,45 +1586,6 @@
     "Chatbot"
    ],
    "why": "Correct answer: Biometrics.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u066",
-   "section": "C",
-   "q": "“Fingerprint, face or voice” is a ‘how it works’ point of which concept?",
-   "answer": "Biometrics",
-   "wrong": [
-    "Cyber Resilience",
-    "Blockchain",
-    "Digital Banking"
-   ],
-   "why": "Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u067",
-   "section": "C",
-   "q": "“Harder to steal” is a ‘how it works’ point of which concept?",
-   "answer": "Biometrics",
-   "wrong": [
-    "Instant Payments",
-    "Digital KYC",
-    "Blockchain"
-   ],
-   "why": "Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u068",
-   "section": "C",
-   "q": "“Needs liveness checks” is a ‘how it works’ point of which concept?",
-   "answer": "Biometrics",
-   "wrong": [
-    "Financial Inclusion",
-    "CBDC",
-    "Digital KYC"
-   ],
-   "why": "Biometrics: Fingerprint, face or voice; Harder to steal; Needs liveness checks.",
    "level": 2
   },
   {
@@ -2226,19 +1602,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u070",
-   "section": "C",
-   "q": "Which concept works like this: fingerprint, face or voice; harder to steal; needs liveness checks?",
-   "answer": "Biometrics",
-   "wrong": [
-    "Mobile Money",
-    "Robotic Process Automation",
-    "CBDC"
-   ],
-   "why": "Correct answer: Biometrics.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u071",
    "section": "C",
    "q": "Which of the following best describes **Blockchain**?",
@@ -2252,45 +1615,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u072",
-   "section": "C",
-   "q": "Which term matches this description: “A shared, tamper-resistant ledger of transactions.”",
-   "answer": "Blockchain",
-   "wrong": [
-    "Robotic Process Automation",
-    "Instant Payments",
-    "Artificial Intelligence"
-   ],
-   "why": "Correct answer: Blockchain.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u073",
-   "section": "C",
-   "q": "“Like a shared notebook everyone can read but no one can erase.” Which concept does this analogy explain?",
-   "answer": "Blockchain",
-   "wrong": [
-    "Mobile Banking",
-    "Chatbot",
-    "Personalisation"
-   ],
-   "why": "Blockchain is like a shared notebook everyone can read but no one can erase.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u074",
-   "section": "C",
-   "q": "Which analogy best describes **Blockchain**?",
-   "answer": "Like a shared notebook everyone can read but no one can erase",
-   "wrong": [
-    "Like handing cash to a friend, but over the network",
-    "Like leasing space in a big, secure warehouse",
-    "Like having locks, alarms and an evacuation plan"
-   ],
-   "why": "Correct answer: Like a shared notebook everyone can read but no one can erase.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u075",
    "section": "C",
    "q": "“Her cross-border supplier payments settle on a shared ledger, cutting costs.” Which concept is at work?",
@@ -2301,45 +1625,6 @@
     "Mobile Banking"
    ],
    "why": "Correct answer: Blockchain.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u076",
-   "section": "C",
-   "q": "“Linked blocks of records” is a ‘how it works’ point of which concept?",
-   "answer": "Blockchain",
-   "wrong": [
-    "Robotic Process Automation",
-    "Chatbot",
-    "Mobile Banking"
-   ],
-   "why": "Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u077",
-   "section": "C",
-   "q": "“Parties agree by consensus” is a ‘how it works’ point of which concept?",
-   "answer": "Blockchain",
-   "wrong": [
-    "Biometrics",
-    "Mobile Money",
-    "Mobile Banking"
-   ],
-   "why": "Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u078",
-   "section": "C",
-   "q": "“Used in settlement and trade” is a ‘how it works’ point of which concept?",
-   "answer": "Blockchain",
-   "wrong": [
-    "Cyber Resilience",
-    "Digital KYC",
-    "Artificial Intelligence"
-   ],
-   "why": "Blockchain: Linked blocks of records; Parties agree by consensus; Used in settlement and trade.",
    "level": 2
   },
   {
@@ -2356,19 +1641,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u080",
-   "section": "C",
-   "q": "Which concept works like this: linked blocks of records; parties agree by consensus; used in settlement and trade?",
-   "answer": "Blockchain",
-   "wrong": [
-    "Artificial Intelligence",
-    "Biometrics",
-    "Digital KYC"
-   ],
-   "why": "Correct answer: Blockchain.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u081",
    "section": "D",
    "q": "Which of the following best describes **CBDC**?",
@@ -2382,45 +1654,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u082",
-   "section": "D",
-   "q": "Which term matches this description: “A Central Bank Digital Currency, a digital form of national money.”",
-   "answer": "CBDC",
-   "wrong": [
-    "Artificial Intelligence",
-    "Cyber Resilience",
-    "Personalisation"
-   ],
-   "why": "Correct answer: CBDC.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u083",
-   "section": "D",
-   "q": "“Like a digital version of the banknote issued by the central bank.” Which concept does this analogy explain?",
-   "answer": "CBDC",
-   "wrong": [
-    "Cyber Resilience",
-    "Digital KYC",
-    "Neobank"
-   ],
-   "why": "CBDC is like a digital version of the banknote issued by the central bank.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u084",
-   "section": "D",
-   "q": "Which analogy best describes **CBDC**?",
-   "answer": "Like a digital version of the banknote issued by the central bank",
-   "wrong": [
-    "Like a trainee who learns from many examples",
-    "Like a restaurant that only does delivery",
-    "Like a branch that is open on every phone"
-   ],
-   "why": "Correct answer: Like a digital version of the banknote issued by the central bank.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u085",
    "section": "D",
    "q": "“A digital naira could let her receive payments directly in a central bank wallet.” Which concept is at work?",
@@ -2431,45 +1664,6 @@
     "Digital KYC"
    ],
    "why": "Correct answer: CBDC.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u086",
-   "section": "D",
-   "q": "“A liability of the central bank” is a ‘how it works’ point of which concept?",
-   "answer": "CBDC",
-   "wrong": [
-    "Chatbot",
-    "Neobank",
-    "Financial Inclusion"
-   ],
-   "why": "CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u087",
-   "section": "D",
-   "q": "“Retail or wholesale” is a ‘how it works’ point of which concept?",
-   "answer": "CBDC",
-   "wrong": [
-    "Cloud Banking",
-    "Digital Banking",
-    "Digital KYC"
-   ],
-   "why": "CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u088",
-   "section": "D",
-   "q": "“Must be designed for privacy” is a ‘how it works’ point of which concept?",
-   "answer": "CBDC",
-   "wrong": [
-    "Biometrics",
-    "Financial Inclusion",
-    "Mobile Money"
-   ],
-   "why": "CBDC: A liability of the central bank; Retail or wholesale; Must be designed for privacy.",
    "level": 2
   },
   {
@@ -2486,19 +1680,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u090",
-   "section": "D",
-   "q": "Which concept works like this: a liability of the central bank; retail or wholesale; must be designed for privacy?",
-   "answer": "CBDC",
-   "wrong": [
-    "Instant Payments",
-    "Digital KYC",
-    "Cyber Resilience"
-   ],
-   "why": "Correct answer: CBDC.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u091",
    "section": "D",
    "q": "Which of the following best describes **Robotic Process Automation**?",
@@ -2512,45 +1693,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u092",
-   "section": "D",
-   "q": "Which term matches this description: “Software bots that perform repetitive rule-based tasks.”",
-   "answer": "Robotic Process Automation",
-   "wrong": [
-    "Digital Banking",
-    "Cloud Banking",
-    "Biometrics"
-   ],
-   "why": "Correct answer: Robotic Process Automation.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u093",
-   "section": "D",
-   "q": "“Like a robot arm on a factory line.” Which concept does this analogy explain?",
-   "answer": "Robotic Process Automation",
-   "wrong": [
-    "Instant Payments",
-    "CBDC",
-    "Cyber Resilience"
-   ],
-   "why": "Robotic Process Automation is like a robot arm on a factory line.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u094",
-   "section": "D",
-   "q": "Which analogy best describes **Robotic Process Automation**?",
-   "answer": "Like a robot arm on a factory line",
-   "wrong": [
-    "Like a shared notebook everyone can read but no one can erase",
-    "Like handing cash to a friend, but over the network",
-    "Like a trainee who learns from many examples"
-   ],
-   "why": "Correct answer: Like a robot arm on a factory line.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u095",
    "section": "D",
    "q": "“A bot, not a clerk, matches her loan documents behind the scenes.” Which concept is at work?",
@@ -2561,45 +1703,6 @@
     "Cyber Resilience"
    ],
    "why": "Correct answer: Robotic Process Automation.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u096",
-   "section": "D",
-   "q": "“Bots mimic clicks and keystrokes” is a ‘how it works’ point of which concept?",
-   "answer": "Robotic Process Automation",
-   "wrong": [
-    "Biometrics",
-    "Instant Payments",
-    "Cloud Banking"
-   ],
-   "why": "Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u097",
-   "section": "D",
-   "q": "“Handle rule-based tasks” is a ‘how it works’ point of which concept?",
-   "answer": "Robotic Process Automation",
-   "wrong": [
-    "Cloud Banking",
-    "Neobank",
-    "Digital KYC"
-   ],
-   "why": "Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u098",
-   "section": "D",
-   "q": "“Free staff for judgement work” is a ‘how it works’ point of which concept?",
-   "answer": "Robotic Process Automation",
-   "wrong": [
-    "Mobile Money",
-    "Neobank",
-    "Digital KYC"
-   ],
-   "why": "Robotic Process Automation: Bots mimic clicks and keystrokes; Handle rule-based tasks; Free staff for judgement work.",
    "level": 2
   },
   {
@@ -2616,19 +1719,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u100",
-   "section": "D",
-   "q": "Which concept works like this: bots mimic clicks and keystrokes; handle rule-based tasks; free staff for judgement work?",
-   "answer": "Robotic Process Automation",
-   "wrong": [
-    "Artificial Intelligence",
-    "Instant Payments",
-    "Neobank"
-   ],
-   "why": "Correct answer: Robotic Process Automation.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u101",
    "section": "D",
    "q": "Which of the following best describes **Neobank**?",
@@ -2640,45 +1730,6 @@
    ],
    "why": "Neobank: A digital-only bank with no physical branches.",
    "level": 1
-  },
-  {
-   "id": "tmb5-u102",
-   "section": "D",
-   "q": "Which term matches this description: “A digital-only bank with no physical branches.”",
-   "answer": "Neobank",
-   "wrong": [
-    "CBDC",
-    "Cyber Resilience",
-    "Blockchain"
-   ],
-   "why": "Correct answer: Neobank.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u103",
-   "section": "D",
-   "q": "“Like a restaurant that only does delivery.” Which concept does this analogy explain?",
-   "answer": "Neobank",
-   "wrong": [
-    "Cloud Banking",
-    "Cyber Resilience",
-    "Personalisation"
-   ],
-   "why": "Neobank is like a restaurant that only does delivery.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u104",
-   "section": "D",
-   "q": "Which analogy best describes **Neobank**?",
-   "answer": "Like a restaurant that only does delivery",
-   "wrong": [
-    "Like a robot arm on a factory line",
-    "Like a receptionist who never sleeps",
-    "Like showing your ID through your phone camera"
-   ],
-   "why": "Correct answer: Like a restaurant that only does delivery.",
-   "level": 2
   },
   {
    "id": "tmb5-u105",
@@ -2694,71 +1745,6 @@
    "level": 2
   },
   {
-   "id": "tmb5-u106",
-   "section": "D",
-   "q": "“App only, no branches” is a ‘how it works’ point of which concept?",
-   "answer": "Neobank",
-   "wrong": [
-    "Mobile Banking",
-    "Financial Inclusion",
-    "Cloud Banking"
-   ],
-   "why": "Neobank: App only, no branches; Low fees; Often partners for the licence.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u107",
-   "section": "D",
-   "q": "“Low fees” is a ‘how it works’ point of which concept?",
-   "answer": "Neobank",
-   "wrong": [
-    "Biometrics",
-    "Cloud Banking",
-    "Mobile Money"
-   ],
-   "why": "Neobank: App only, no branches; Low fees; Often partners for the licence.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u108",
-   "section": "D",
-   "q": "“Often partners for the licence” is a ‘how it works’ point of which concept?",
-   "answer": "Neobank",
-   "wrong": [
-    "Financial Inclusion",
-    "Biometrics",
-    "Cloud Banking"
-   ],
-   "why": "Neobank: App only, no branches; Low fees; Often partners for the licence.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u109",
-   "section": "D",
-   "q": "Which of these is a ‘how it works’ point of **Neobank**?",
-   "answer": "Low fees",
-   "wrong": [
-    "Offers relevant products",
-    "Respects consent",
-    "Harder to steal"
-   ],
-   "why": "App only, no branches; Low fees; Often partners for the licence.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u110",
-   "section": "D",
-   "q": "Which concept works like this: app only, no branches; low fees; often partners for the licence?",
-   "answer": "Neobank",
-   "wrong": [
-    "Financial Inclusion",
-    "Mobile Banking",
-    "Blockchain"
-   ],
-   "why": "Correct answer: Neobank.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u111",
    "section": "D",
    "q": "Which of the following best describes **Financial Inclusion**?",
@@ -2770,45 +1756,6 @@
    ],
    "why": "Financial Inclusion: Giving people access to affordable financial services.",
    "level": 1
-  },
-  {
-   "id": "tmb5-u112",
-   "section": "D",
-   "q": "Which term matches this description: “Giving people access to affordable financial services.”",
-   "answer": "Financial Inclusion",
-   "wrong": [
-    "Personalisation",
-    "Blockchain",
-    "Digital KYC"
-   ],
-   "why": "Correct answer: Financial Inclusion.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u113",
-   "section": "D",
-   "q": "“Like building a road to a village.” Which concept does this analogy explain?",
-   "answer": "Financial Inclusion",
-   "wrong": [
-    "Blockchain",
-    "Digital Banking",
-    "Robotic Process Automation"
-   ],
-   "why": "Financial Inclusion is like building a road to a village.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u114",
-   "section": "D",
-   "q": "Which analogy best describes **Financial Inclusion**?",
-   "answer": "Like building a road to a village",
-   "wrong": [
-    "Like a tailor who knows your size",
-    "Like a robot arm on a factory line",
-    "Like a digital version of the banknote issued by the central bank"
-   ],
-   "why": "Correct answer: Like building a road to a village.",
-   "level": 2
   },
   {
    "id": "tmb5-u115",
@@ -2824,71 +1771,6 @@
    "level": 2
   },
   {
-   "id": "tmb5-u116",
-   "section": "D",
-   "q": "“Access for the unbanked” is a ‘how it works’ point of which concept?",
-   "answer": "Financial Inclusion",
-   "wrong": [
-    "Blockchain",
-    "Digital KYC",
-    "Cyber Resilience"
-   ],
-   "why": "Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u117",
-   "section": "D",
-   "q": "“Affordable products” is a ‘how it works’ point of which concept?",
-   "answer": "Financial Inclusion",
-   "wrong": [
-    "Biometrics",
-    "Cloud Banking",
-    "Digital Banking"
-   ],
-   "why": "Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u118",
-   "section": "D",
-   "q": "“Needs trust and financial literacy” is a ‘how it works’ point of which concept?",
-   "answer": "Financial Inclusion",
-   "wrong": [
-    "Cloud Banking",
-    "Digital Banking",
-    "Personalisation"
-   ],
-   "why": "Financial Inclusion: Access for the unbanked; Affordable products; Needs trust and financial literacy.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u119",
-   "section": "D",
-   "q": "Which of these is a ‘how it works’ point of **Financial Inclusion**?",
-   "answer": "Needs trust and financial literacy",
-   "wrong": [
-    "Real-time notifications",
-    "Predicts and recommends",
-    "Improves from conversations"
-   ],
-   "why": "Access for the unbanked; Affordable products; Needs trust and financial literacy.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u120",
-   "section": "D",
-   "q": "Which concept works like this: access for the unbanked; affordable products; needs trust and financial literacy?",
-   "answer": "Financial Inclusion",
-   "wrong": [
-    "Mobile Money",
-    "Cloud Banking",
-    "Instant Payments"
-   ],
-   "why": "Correct answer: Financial Inclusion.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u121",
    "section": "E",
    "q": "Which of the following best describes **Digital KYC**?",
@@ -2902,45 +1784,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u122",
-   "section": "E",
-   "q": "Which term matches this description: “Verifying customer identity electronically during onboarding.”",
-   "answer": "Digital KYC",
-   "wrong": [
-    "Biometrics",
-    "Digital Banking",
-    "Cloud Banking"
-   ],
-   "why": "Correct answer: Digital KYC.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u123",
-   "section": "E",
-   "q": "“Like showing your ID through your phone camera.” Which concept does this analogy explain?",
-   "answer": "Digital KYC",
-   "wrong": [
-    "CBDC",
-    "Mobile Banking",
-    "Chatbot"
-   ],
-   "why": "Digital KYC is like showing your ID through your phone camera.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u124",
-   "section": "E",
-   "q": "Which analogy best describes **Digital KYC**?",
-   "answer": "Like showing your ID through your phone camera",
-   "wrong": [
-    "Like a digital version of the banknote issued by the central bank",
-    "Like a tailor who knows your size",
-    "Like having a bank teller in your pocket"
-   ],
-   "why": "Correct answer: Like showing your ID through your phone camera.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u125",
    "section": "E",
    "q": "“A selfie and national ID verified her identity in four minutes.” Which concept is at work?",
@@ -2951,45 +1794,6 @@
     "Artificial Intelligence"
    ],
    "why": "Correct answer: Digital KYC.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u126",
-   "section": "E",
-   "q": "“Capture the ID and a selfie” is a ‘how it works’ point of which concept?",
-   "answer": "Digital KYC",
-   "wrong": [
-    "Digital Banking",
-    "Personalisation",
-    "Robotic Process Automation"
-   ],
-   "why": "Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u127",
-   "section": "E",
-   "q": "“Verify against databases” is a ‘how it works’ point of which concept?",
-   "answer": "Digital KYC",
-   "wrong": [
-    "Artificial Intelligence",
-    "Cyber Resilience",
-    "Mobile Money"
-   ],
-   "why": "Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u128",
-   "section": "E",
-   "q": "“Detect liveness” is a ‘how it works’ point of which concept?",
-   "answer": "Digital KYC",
-   "wrong": [
-    "Personalisation",
-    "CBDC",
-    "Biometrics"
-   ],
-   "why": "Digital KYC: Capture the ID and a selfie; Verify against databases; Detect liveness.",
    "level": 2
   },
   {
@@ -3006,19 +1810,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u130",
-   "section": "E",
-   "q": "Which concept works like this: capture the id and a selfie; verify against databases; detect liveness?",
-   "answer": "Digital KYC",
-   "wrong": [
-    "Cyber Resilience",
-    "Blockchain",
-    "Mobile Money"
-   ],
-   "why": "Correct answer: Digital KYC.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u131",
    "section": "E",
    "q": "Which of the following best describes **Personalisation**?",
@@ -3032,45 +1823,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u132",
-   "section": "E",
-   "q": "Which term matches this description: “Tailoring offers and experiences to each customer's data.”",
-   "answer": "Personalisation",
-   "wrong": [
-    "Robotic Process Automation",
-    "Digital KYC",
-    "CBDC"
-   ],
-   "why": "Correct answer: Personalisation.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u133",
-   "section": "E",
-   "q": "“Like a tailor who knows your size.” Which concept does this analogy explain?",
-   "answer": "Personalisation",
-   "wrong": [
-    "Biometrics",
-    "Blockchain",
-    "Instant Payments"
-   ],
-   "why": "Personalisation is like a tailor who knows your size.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u134",
-   "section": "E",
-   "q": "Which analogy best describes **Personalisation**?",
-   "answer": "Like a tailor who knows your size",
-   "wrong": [
-    "Like showing your ID through your phone camera",
-    "Like a receptionist who never sleeps",
-    "Like a wallet that lives on a phone number"
-   ],
-   "why": "Correct answer: Like a tailor who knows your size.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u135",
    "section": "E",
    "q": "“The app offers her a business savings goal based on her income pattern.” Which concept is at work?",
@@ -3081,45 +1833,6 @@
     "Blockchain"
    ],
    "why": "Correct answer: Personalisation.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u136",
-   "section": "E",
-   "q": "“Uses customer data” is a ‘how it works’ point of which concept?",
-   "answer": "Personalisation",
-   "wrong": [
-    "Digital KYC",
-    "Chatbot",
-    "CBDC"
-   ],
-   "why": "Personalisation: Uses customer data; Offers relevant products; Respects consent.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u137",
-   "section": "E",
-   "q": "“Offers relevant products” is a ‘how it works’ point of which concept?",
-   "answer": "Personalisation",
-   "wrong": [
-    "Robotic Process Automation",
-    "Digital Banking",
-    "Cyber Resilience"
-   ],
-   "why": "Personalisation: Uses customer data; Offers relevant products; Respects consent.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u138",
-   "section": "E",
-   "q": "“Respects consent” is a ‘how it works’ point of which concept?",
-   "answer": "Personalisation",
-   "wrong": [
-    "Biometrics",
-    "Instant Payments",
-    "Robotic Process Automation"
-   ],
-   "why": "Personalisation: Uses customer data; Offers relevant products; Respects consent.",
    "level": 2
   },
   {
@@ -3136,19 +1849,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u140",
-   "section": "E",
-   "q": "Which concept works like this: uses customer data; offers relevant products; respects consent?",
-   "answer": "Personalisation",
-   "wrong": [
-    "Artificial Intelligence",
-    "Neobank",
-    "CBDC"
-   ],
-   "why": "Correct answer: Personalisation.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u141",
    "section": "E",
    "q": "Which of the following best describes **Cloud Banking**?",
@@ -3162,45 +1862,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u142",
-   "section": "E",
-   "q": "Which term matches this description: “Running banking platforms on cloud infrastructure for agility and scale.”",
-   "answer": "Cloud Banking",
-   "wrong": [
-    "Instant Payments",
-    "Biometrics",
-    "Robotic Process Automation"
-   ],
-   "why": "Correct answer: Cloud Banking.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u143",
-   "section": "E",
-   "q": "“Like leasing space in a big, secure warehouse.” Which concept does this analogy explain?",
-   "answer": "Cloud Banking",
-   "wrong": [
-    "Financial Inclusion",
-    "Digital Banking",
-    "Chatbot"
-   ],
-   "why": "Cloud Banking is like leasing space in a big, secure warehouse.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u144",
-   "section": "E",
-   "q": "Which analogy best describes **Cloud Banking**?",
-   "answer": "Like leasing space in a big, secure warehouse",
-   "wrong": [
-    "Like a tailor who knows your size",
-    "Like a trainee who learns from many examples",
-    "Like a wallet that lives on a phone number"
-   ],
-   "why": "Correct answer: Like leasing space in a big, secure warehouse.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u145",
    "section": "E",
    "q": "“The bank scales its platform in the cloud when thousands onboard at once.” Which concept is at work?",
@@ -3211,45 +1872,6 @@
     "Neobank"
    ],
    "why": "Correct answer: Cloud Banking.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u146",
-   "section": "E",
-   "q": "“Scale on demand” is a ‘how it works’ point of which concept?",
-   "answer": "Cloud Banking",
-   "wrong": [
-    "Instant Payments",
-    "Mobile Money",
-    "Artificial Intelligence"
-   ],
-   "why": "Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u147",
-   "section": "E",
-   "q": "“Faster releases” is a ‘how it works’ point of which concept?",
-   "answer": "Cloud Banking",
-   "wrong": [
-    "Artificial Intelligence",
-    "Instant Payments",
-    "Robotic Process Automation"
-   ],
-   "why": "Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u148",
-   "section": "E",
-   "q": "“Needs governance and resilience” is a ‘how it works’ point of which concept?",
-   "answer": "Cloud Banking",
-   "wrong": [
-    "Chatbot",
-    "Digital KYC",
-    "Artificial Intelligence"
-   ],
-   "why": "Cloud Banking: Scale on demand; Faster releases; Needs governance and resilience.",
    "level": 2
   },
   {
@@ -3266,19 +1888,6 @@
    "level": 3
   },
   {
-   "id": "tmb5-u150",
-   "section": "E",
-   "q": "Which concept works like this: scale on demand; faster releases; needs governance and resilience?",
-   "answer": "Cloud Banking",
-   "wrong": [
-    "Mobile Banking",
-    "Instant Payments",
-    "Robotic Process Automation"
-   ],
-   "why": "Correct answer: Cloud Banking.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u151",
    "section": "E",
    "q": "Which of the following best describes **Cyber Resilience**?",
@@ -3290,45 +1899,6 @@
    ],
    "why": "Cyber Resilience: The ability to prevent, withstand and recover from cyber attacks.",
    "level": 1
-  },
-  {
-   "id": "tmb5-u152",
-   "section": "E",
-   "q": "Which term matches this description: “The ability to prevent, withstand and recover from cyber attacks.”",
-   "answer": "Cyber Resilience",
-   "wrong": [
-    "Mobile Money",
-    "Neobank",
-    "Personalisation"
-   ],
-   "why": "Correct answer: Cyber Resilience.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u153",
-   "section": "E",
-   "q": "“Like having locks, alarms and an evacuation plan.” Which concept does this analogy explain?",
-   "answer": "Cyber Resilience",
-   "wrong": [
-    "Biometrics",
-    "Robotic Process Automation",
-    "Digital KYC"
-   ],
-   "why": "Cyber Resilience is like having locks, alarms and an evacuation plan.",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u154",
-   "section": "E",
-   "q": "Which analogy best describes **Cyber Resilience**?",
-   "answer": "Like having locks, alarms and an evacuation plan",
-   "wrong": [
-    "Like a wallet that lives on a phone number",
-    "Like having a bank teller in your pocket",
-    "Like a digital version of the banknote issued by the central bank"
-   ],
-   "why": "Correct answer: Like having locks, alarms and an evacuation plan.",
-   "level": 2
   },
   {
    "id": "tmb5-u155",
@@ -3344,45 +1914,6 @@
    "level": 2
   },
   {
-   "id": "tmb5-u156",
-   "section": "E",
-   "q": "“Prevent and detect” is a ‘how it works’ point of which concept?",
-   "answer": "Cyber Resilience",
-   "wrong": [
-    "Chatbot",
-    "Artificial Intelligence",
-    "Mobile Banking"
-   ],
-   "why": "Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u157",
-   "section": "E",
-   "q": "“Respond and recover” is a ‘how it works’ point of which concept?",
-   "answer": "Cyber Resilience",
-   "wrong": [
-    "Digital Banking",
-    "Personalisation",
-    "Neobank"
-   ],
-   "why": "Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u158",
-   "section": "E",
-   "q": "“Test regularly” is a ‘how it works’ point of which concept?",
-   "answer": "Cyber Resilience",
-   "wrong": [
-    "Biometrics",
-    "Financial Inclusion",
-    "CBDC"
-   ],
-   "why": "Cyber Resilience: Prevent and detect; Respond and recover; Test regularly.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u159",
    "section": "E",
    "q": "Which of these is a ‘how it works’ point of **Cyber Resilience**?",
@@ -3393,19 +1924,6 @@
     "Access for the unbanked"
    ],
    "why": "Prevent and detect; Respond and recover; Test regularly.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u160",
-   "section": "E",
-   "q": "Which concept works like this: prevent and detect; respond and recover; test regularly?",
-   "answer": "Cyber Resilience",
-   "wrong": [
-    "Mobile Money",
-    "Digital Banking",
-    "Cloud Banking"
-   ],
-   "why": "Correct answer: Cyber Resilience.",
    "level": 3
   },
   {
@@ -3695,136 +2213,6 @@
    "level": 2
   },
   {
-   "id": "tmb5-u218",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes first?",
-   "answer": "Onboard",
-   "wrong": [
-    "Understand",
-    "Transact",
-    "Offer"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u219",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes last?",
-   "answer": "Protect",
-   "wrong": [
-    "Understand",
-    "Onboard",
-    "Transact"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u220",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes straight after **Onboard**?",
-   "answer": "Transact",
-   "wrong": [
-    "Understand",
-    "Offer",
-    "Protect"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u221",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes straight after **Transact**?",
-   "answer": "Understand",
-   "wrong": [
-    "Protect",
-    "Offer",
-    "Onboard"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u222",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes straight after **Understand**?",
-   "answer": "Offer",
-   "wrong": [
-    "Onboard",
-    "Transact",
-    "Protect"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u223",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes straight after **Offer**?",
-   "answer": "Protect",
-   "wrong": [
-    "Understand",
-    "Onboard",
-    "Transact"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u224",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes straight before **Transact**?",
-   "answer": "Onboard",
-   "wrong": [
-    "Offer",
-    "Protect",
-    "Understand"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u225",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes straight before **Understand**?",
-   "answer": "Transact",
-   "wrong": [
-    "Offer",
-    "Protect",
-    "Onboard"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u226",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes straight before **Offer**?",
-   "answer": "Understand",
-   "wrong": [
-    "Protect",
-    "Onboard",
-    "Transact"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u227",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, which step comes straight before **Protect**?",
-   "answer": "Offer",
-   "wrong": [
-    "Transact",
-    "Onboard",
-    "Understand"
-   ],
-   "why": "Onboard → Transact → Understand → Offer → Protect.",
-   "level": 3
-  },
-  {
    "id": "tmb5-u228",
    "section": "F",
    "q": "When digital banking concepts work together for one customer, what happens at **Onboard**?",
@@ -3838,58 +2226,6 @@
    "level": 1
   },
   {
-   "id": "tmb5-u229",
-   "section": "F",
-   "q": "Which step matches this: “Digital KYC in minutes”?",
-   "answer": "Onboard",
-   "wrong": [
-    "Offer",
-    "Transact",
-    "Protect"
-   ],
-   "why": "Onboard: Digital KYC in minutes",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u230",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, what happens at **Transact**?",
-   "answer": "Instant payments and QR",
-   "wrong": [
-    "AI reads her patterns",
-    "Biometrics and fraud checks",
-    "Personalised savings and loan"
-   ],
-   "why": "Transact: Instant payments and QR",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u231",
-   "section": "F",
-   "q": "Which step matches this: “Instant payments and QR”?",
-   "answer": "Transact",
-   "wrong": [
-    "Understand",
-    "Protect",
-    "Offer"
-   ],
-   "why": "Transact: Instant payments and QR",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u232",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, what happens at **Understand**?",
-   "answer": "AI reads the customer's patterns",
-   "wrong": [
-    "Personalised savings and loan",
-    "Biometrics and fraud checks",
-    "Instant payments and QR"
-   ],
-   "why": "Understand: AI reads the customer's patterns.",
-   "level": 1
-  },
-  {
    "id": "tmb5-u233",
    "section": "F",
    "q": "Which step matches this: “AI reads the customer's patterns”?",
@@ -3900,136 +2236,6 @@
     "Transact"
    ],
    "why": "Understand: AI reads the customer's patterns.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u234",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, what happens at **Offer**?",
-   "answer": "Personalised savings and loan",
-   "wrong": [
-    "Digital KYC in minutes",
-    "Biometrics and fraud checks",
-    "AI reads her patterns"
-   ],
-   "why": "Offer: Personalised savings and loan",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u235",
-   "section": "F",
-   "q": "Which step matches this: “Personalised savings and loan”?",
-   "answer": "Offer",
-   "wrong": [
-    "Transact",
-    "Onboard",
-    "Protect"
-   ],
-   "why": "Offer: Personalised savings and loan",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u236",
-   "section": "F",
-   "q": "When digital banking concepts work together for one customer, what happens at **Protect**?",
-   "answer": "Biometrics and fraud checks",
-   "wrong": [
-    "Digital KYC in minutes",
-    "AI reads her patterns",
-    "Personalised savings and loan"
-   ],
-   "why": "Protect: Biometrics and fraud checks",
-   "level": 1
-  },
-  {
-   "id": "tmb5-u237",
-   "section": "F",
-   "q": "Which step matches this: “Biometrics and fraud checks”?",
-   "answer": "Protect",
-   "wrong": [
-    "Offer",
-    "Onboard",
-    "Transact"
-   ],
-   "why": "Protect: Biometrics and fraud checks",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u238",
-   "section": "F",
-   "q": "“Digital banking replaces all human service” is a:",
-   "answer": "Myth",
-   "wrong": [
-    "Rule",
-    "Rumour",
-    "Opinion"
-   ],
-   "why": "Digital banking replaces all human service → Myth.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u239",
-   "section": "F",
-   "q": "“AI decisions need no oversight” is a:",
-   "answer": "Myth",
-   "wrong": [
-    "Rule",
-    "Rumour",
-    "Fact"
-   ],
-   "why": "AI decisions need no oversight → Myth.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u240",
-   "section": "F",
-   "q": "“Innovation comes before security” is a:",
-   "answer": "Myth",
-   "wrong": [
-    "Rumour",
-    "Rule",
-    "Opinion"
-   ],
-   "why": "Innovation comes before security → Myth.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u241",
-   "section": "F",
-   "q": "“Digital and human support work together, especially for complex needs.” is a:",
-   "answer": "Fact",
-   "wrong": [
-    "Myth",
-    "Rule",
-    "Rumour"
-   ],
-   "why": "Digital and human support work together, especially for complex needs. → Fact.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u242",
-   "section": "F",
-   "q": "“Banks govern models for fairness, accuracy and explainability.” is a:",
-   "answer": "Fact",
-   "wrong": [
-    "Opinion",
-    "Rumour",
-    "Rule"
-   ],
-   "why": "Banks govern models for fairness, accuracy and explainability. → Fact.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u243",
-   "section": "F",
-   "q": "“Trust is the foundation; security is designed in from the start.” is a:",
-   "answer": "Fact",
-   "wrong": [
-    "Opinion",
-    "Rule",
-    "Rumour"
-   ],
-   "why": "Trust is the foundation; security is designed in from the start. → Fact.",
    "level": 2
   },
   {
@@ -4070,162 +2276,6 @@
    ],
    "why": "Innovation comes before security → Trust is the foundation; security is designed in from the start..",
    "level": 2
-  },
-  {
-   "id": "tmb5-u271",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes first?",
-   "answer": "Discover",
-   "wrong": [
-    "Download",
-    "Verify",
-    "Sign up"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u272",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes last?",
-   "answer": "First payment",
-   "wrong": [
-    "Download",
-    "Verify",
-    "First deposit"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u273",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight after **Discover**?",
-   "answer": "Download",
-   "wrong": [
-    "First payment",
-    "First deposit",
-    "Sign up"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u274",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight after **Download**?",
-   "answer": "Sign up",
-   "wrong": [
-    "Verify",
-    "First deposit",
-    "Discover"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u275",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight after **Sign up**?",
-   "answer": "Verify",
-   "wrong": [
-    "Discover",
-    "First payment",
-    "First deposit"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u276",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight after **Verify**?",
-   "answer": "First deposit",
-   "wrong": [
-    "Download",
-    "Discover",
-    "Sign up"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u277",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight after **First deposit**?",
-   "answer": "First payment",
-   "wrong": [
-    "Download",
-    "Discover",
-    "Sign up"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u278",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight before **Download**?",
-   "answer": "Discover",
-   "wrong": [
-    "Verify",
-    "Sign up",
-    "First payment"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u279",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight before **Sign up**?",
-   "answer": "Download",
-   "wrong": [
-    "Verify",
-    "Discover",
-    "First payment"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u280",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight before **Verify**?",
-   "answer": "Sign up",
-   "wrong": [
-    "Download",
-    "Discover",
-    "First deposit"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u281",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight before **First deposit**?",
-   "answer": "Verify",
-   "wrong": [
-    "Discover",
-    "Sign up",
-    "Download"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u282",
-   "section": "F",
-   "q": "In the onboarding journey, which step comes straight before **First payment**?",
-   "answer": "First deposit",
-   "wrong": [
-    "Verify",
-    "Sign up",
-    "Discover"
-   ],
-   "why": "Discover → Download → Sign up → Verify → First deposit → First payment.",
-   "level": 3
   },
   {
    "id": "tmb5-u294",
@@ -4290,6 +2340,32 @@
     "Onboard"
    ],
    "why": "Correct answer: Understand.",
+   "level": 3
+  },
+  {
+   "id": "tmb5-x001",
+   "section": "F",
+   "q": "When digital banking concepts work together for one customer, which order is correct?",
+   "answer": "Onboard, Transact, Understand, Offer, Protect",
+   "wrong": [
+    "Transact, Onboard, Offer, Understand, Protect",
+    "Onboard, Understand, Transact, Protect, Offer",
+    "Protect, Onboard, Transact, Offer, Understand"
+   ],
+   "why": "Onboard (digital KYC in minutes), Transact (instant payments and QR), Understand (AI reads the customer's patterns), Offer (personalised savings and loan), Protect (biometrics and fraud checks).",
+   "level": 3
+  },
+  {
+   "id": "tmb5-x002",
+   "section": "F",
+   "q": "Which order shows a customer's digital onboarding journey?",
+   "answer": "Discover, Download, Sign up, Verify, First deposit, First payment",
+   "wrong": [
+    "Download, Discover, Verify, Sign up, First payment, First deposit",
+    "Sign up, Discover, Download, First deposit, Verify, First payment",
+    "Discover, Sign up, Download, Verify, First payment, First deposit"
+   ],
+   "why": "The journey runs Discover, Download, Sign up, Verify, First deposit, then First payment.",
    "level": 3
   }
  ],

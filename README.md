@@ -4,7 +4,7 @@ A study website for the Tech Bootcamp. Courses so far: Day 2 Project Management 
 
 - **Key points**: the few lines per module worth remembering, with a "mark as done" tracker (full notes are one tab away)
 - **Flashcards both ways**: term first or meaning first, with New / Learning / Known piles, shuffle, and keyboard shortcuts (space, 1, 2, arrows)
-- **Quiz builder**: pick 1 to 200 questions, the sections, and whether to draw from all, untried or wrong ones. Questions are drawn at random and the options are shuffled
+- **Quiz builder**: pick how many questions (10, 20, 50, 70 or all), the sections, and whether to draw from all, untried or wrong ones. Questions are drawn at random and the options are shuffled
 - **Two modes**: Practice (answer and explanation straight away) or Exam (question map, flags, results at the end)
 - **Timer on or off** for any mode: a countdown per question (15 to 90 seconds) or a total time (exam pace of 36 seconds a question, or 5 to 90 minutes)
 - **Resume**: an unfinished quiz or exam, including the time left, survives closing the tab
