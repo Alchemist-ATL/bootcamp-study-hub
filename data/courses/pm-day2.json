@@ -4729,1102 +4729,2202 @@
   {
    "q": "What is meant by **Project**?",
    "a": "A temporary, organized effort to create a specific and unique result (product, service or change).",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Process- and governance-heavy; good for regulated environments; no prior experience needed.",
+    "Beyond your authority, beyond your tolerance, stuck after two attempts, material risk emerging.",
+    "Scope, Time, Cost. You cannot fix all three. Quality sits in the middle."
+   ]
   },
   {
    "q": "What is meant by **Operations**?",
    "a": "Ongoing, repetitive activities that keep the business running and deliver its products or services.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly.",
+    "Project Management Office. Sets standards, keeps the portfolio view, challenges numbers, collects reports.",
+    "Work Breakdown Structure. Decompose the work until you can estimate. Not in the WBS = not in the project."
+   ]
   },
   {
    "q": "What is meant by **Triple constraint**?",
    "a": "Scope, Time, Cost. You cannot fix all three. Quality sits in the middle.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Elicits and documents requirements, models processes, supports UAT.",
+    "High power, low interest: Risk & Compliance, Internal Audit, CFO.",
+    "On track; will deliver to scope, time and cost with no help needed."
+   ]
   },
   {
    "q": "What is meant by **Red**?",
    "a": "Off track; cannot recover without a decision from sponsor or steering committee.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Scope, Time, Cost. You cannot fix all three. Quality sits in the middle.",
+    "One accountable executive who owns the business case and the benefits.",
+    "Small, within tolerance: PM. Budget, date or benefit: sponsor or steering committee."
+   ]
   },
   {
    "q": "Projects are usually funded from:",
    "a": "A capital or change budget",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "The operating budget",
+    "Customer deposits",
+    "The PMO's salary budget"
+   ]
   },
   {
    "q": "Success in operations is measured against:",
    "a": "Service levels and efficiency",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Scope, time, cost and benefit",
+    "Number of change requests",
+    "The critical path"
+   ]
   },
   {
    "q": "Is 'Restocking ATMs across the Lagos network' a project or an operation?",
    "a": "Operation",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Project",
+    "Both",
+    "Depends"
+   ]
   },
   {
    "q": "Is 'Implementing a new anti-money-laundering screening tool' a project or an operation?",
    "a": "Project",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Operation",
+    "Both",
+    "Neither"
+   ]
   },
   {
    "q": "How should 'Responding to a new central bank circular' be classified?",
    "a": "Depends: assess as operation, implement as project",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Always a project",
+    "Always an operation",
+    "Neither a project nor an operation"
+   ]
   },
   {
    "q": "Why does it matter whether work is labelled a project or an operation?",
    "a": "The label changes the governance you apply",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "It changes the bank's licence",
+    "It decides who gets promoted",
+    "It has no practical effect"
+   ]
   },
   {
    "q": "Technology and change spend is often what percentage of a bank's operating cost?",
    "a": "8 to 12%",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "1 to 2%",
+    "25 to 30%",
+    "50%"
+   ]
   },
   {
    "q": "How many large IT projects overrun cost by more than 100%?",
    "a": "1 in 6",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "1 in 2",
+    "1 in 20",
+    "1 in 100"
+   ]
   },
   {
    "q": "Organisations with mature PM practice have roughly what delivery success rate compared with others?",
    "a": "About double (2x)",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "About the same",
+    "Half",
+    "Ten times"
+   ]
   },
   {
    "q": "The three sides of the triple constraint are:",
    "a": "Scope, time and cost",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Quality, risk and resources",
+    "People, process and technology",
+    "Budget, sponsor and PMO"
+   ]
   },
   {
    "q": "In the triple constraint, what sits in the middle and is usually sacrificed first?",
    "a": "Quality",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Scope",
+    "Time",
+    "Cost"
+   ]
   },
   {
    "q": "For a regulatory deadline project, which constraint is fixed?",
    "a": "Time",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Cost",
+    "Scope",
+    "Quality"
+   ]
   },
   {
    "q": "For a fixed-price vendor build, which constraint is fixed?",
    "a": "Cost",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Time",
+    "Scope",
+    "Risk"
+   ]
   },
   {
    "q": "Modern practice adds which two items as the fourth and fifth constraints?",
    "a": "Risk and resources",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Quality and scope",
+    "Sponsor and PMO",
+    "Benefits and lessons"
+   ]
   },
   {
    "q": "Projects are staffed by:",
    "a": "A team pulled together temporarily",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "A permanent team in a fixed structure",
+    "Only external vendors",
+    "The board of directors"
+   ]
   },
   {
    "q": "Which of these produces 'the same output again and again'?",
    "a": "Operations",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "A project",
+    "A programme",
+    "A business case"
+   ]
   },
   {
    "q": "'Daily reconciliation of NIBSS instant payment settlement' is:",
    "a": "An operation",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "A project",
+    "Both",
+    "Depends"
+   ]
   },
   {
    "q": "Why do regulators make project management important in banks?",
    "a": "Central bank deadlines are not negotiable",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Regulators run the projects",
+    "Regulators pay for projects",
+    "Regulators choose the PM"
+   ]
   },
   {
    "q": "Is “The annual internal audit” a project, an operation, both, or does it depend?",
    "a": "Both",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Operation",
+    "Project",
+    "Depends"
+   ]
   },
   {
    "q": "Is “Responding to a new central bank circular” a project, an operation, both, or does it depend?",
    "a": "Depends",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Both",
+    "Project",
+    "Operation"
+   ]
   },
   {
    "q": "How should a project team treat a new central bank circular?",
    "a": "Assess as operation, implement as project",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Always a project",
+    "Always an operation",
+    "Ignore until the deadline"
+   ]
   },
   {
    "q": "Continuous improvement of the account opening journey is described as:",
    "a": "A stream of small projects inside an operation",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "One single large project",
+    "Pure routine operations",
+    "A regulatory return"
+   ]
   },
   {
    "q": "Technology and change spend is often what share of a bank's operating cost?",
    "a": "8–12%",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "1–2%",
+    "25–30%",
+    "50%"
+   ]
   },
   {
    "q": "Organisations with mature PM practice have about what delivery success rate?",
    "a": "≈ 2× the others",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "The same as others",
+    "Half of the others",
+    "10× the others"
+   ]
   },
   {
    "q": "Which reason for project discipline in banks says a missed compliance date can mean sanctions or licence conditions?",
    "a": "Regulators are watching",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Change is constant",
+    "The money is real",
+    "Customers notice"
+   ]
   },
   {
    "q": "Which reason for project discipline in banks is about failed transactions and complaints trending within hours?",
    "a": "Customers notice",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Regulators are watching",
+    "The money is real",
+    "Change is constant"
+   ]
   },
   {
    "q": "For a regulatory deadline, which constraint is fixed?",
    "a": "Time, so scope must flex",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Cost, so time must flex",
+    "Scope, so time must flex",
+    "Quality, so cost must flex"
+   ]
   },
   {
    "q": "Modern practice adds which fourth and fifth constraints?",
    "a": "Risk appetite and resource availability",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Brand and marketing",
+    "Audit and tax",
+    "Training and travel"
+   ]
   },
   {
    "q": "Where should you say out loud which constraint is fixed?",
    "a": "In the charter",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "In the lessons learned",
+    "Only to the vendor",
+    "In the closing report"
+   ]
   },
   {
    "q": "What is meant by **Five process groups**?",
    "a": "Initiating, Planning, Executing, Monitoring & Controlling, Closing.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Green on the outside, red on the inside. False green reporting.",
+    "On track; will deliver to scope, time and cost with no help needed.",
+    "Low power, low interest: other departments, future users"
+   ]
   },
   {
    "q": "What is meant by **Hybrid**?",
    "a": "Plan-driven governance at programme level, iterative delivery inside workstreams. Fits most real bank programmes.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Ongoing, repetitive activities that keep the business running and deliver its products or services.",
+    "The business voice. Prioritises, signs off requirements, owns the process after go-live.",
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn."
+   ]
   },
   {
    "q": "What is meant by **Project governance**?",
    "a": "Framework of rules, roles, responsibilities, processes and decision structures used to direct, control and oversee a project.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Ongoing, repetitive activities that keep the business running and deliver its products or services.",
+    "Stakeholders (InfoSec, Compliance) who can stop a launch on the last day. Put them in 'manage closely' from the start.",
+    "PMI entry certification for people with little or no experience. Right first cert for a trainee."
+   ]
   },
   {
    "q": "What is meant by **Steering Committee**?",
    "a": "Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "A temporary, organized effort to create a specific and unique result (product, service or change).",
+    "Ongoing, repetitive activities that keep the business running and deliver its products or services.",
+    "Process- and governance-heavy; good for regulated environments; no prior experience needed."
+   ]
   },
   {
    "q": "What is meant by **Business Analyst**?",
    "a": "Elicits and documents requirements, models processes, supports UAT.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "One accountable executive who owns the business case and the benefits.",
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing.",
+    "Log of risks. Useful only if reviewed weekly and risks get closed."
+   ]
   },
   {
    "q": "What is meant by **Product / Process Owner**?",
    "a": "The business voice. Prioritises, signs off requirements, owns the process after go-live.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "PMI global standard; needs documented project experience. Target in 2 to 3 years.",
+    "Plan-driven governance at programme level, iterative delivery inside workstreams. Fits most real bank programmes.",
+    "Audience, frequency, channel, content. 'The plan nobody writes and everybody needs.'"
+   ]
   },
   {
    "q": "What is meant by **PMO**?",
    "a": "Project Management Office. Sets standards, keeps the portfolio view, challenges numbers, collects reports.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Plans, coordinates, reports, manages risk and change. Accountable for delivery; rarely has line authority.",
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn.",
+    "PMI entry certification for people with little or no experience. Right first cert for a trainee."
+   ]
   },
   {
    "q": "What is meant by **Business case**?",
    "a": "Document answering 'should we do this at all?' Six parts: problem, options, costs, benefits, risks/assumptions, recommendation.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Project Management Office. Sets standards, keeps the portfolio view, challenges numbers, collects reports.",
+    "Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly.",
+    "PMI entry certification for people with little or no experience. Right first cert for a trainee."
+   ]
   },
   {
    "q": "What is meant by **Monitor**?",
    "a": "Low power, low interest: other departments, future users",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Elicits and documents requirements, models processes, supports UAT.",
+    "Green on the outside, red on the inside. False green reporting.",
+    "Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly."
+   ]
   },
   {
    "q": "What is meant by **UAT**?",
    "a": "User Acceptance Testing: users test the solution before go-live.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Project Management Office. Sets standards, keeps the portfolio view, challenges numbers, collects reports.",
+    "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule.",
+    "The business voice. Prioritises, signs off requirements, owns the process after go-live."
+   ]
   },
   {
    "q": "The exit deliverable of the Initiating process group is:",
    "a": "Approved charter",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Baselined plan",
+    "Deliverables built",
+    "Sign-off and lessons"
+   ]
   },
   {
    "q": "The exit deliverable of Planning is:",
    "a": "Baselined plan",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Approved charter",
+    "Status and change log",
+    "Deliverables built"
+   ]
   },
   {
    "q": "Which process group answers 'Are we on track?'",
    "a": "Monitoring & Controlling",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Initiating",
+    "Closing",
+    "Executing"
+   ]
   },
   {
    "q": "The Closing process group ends with:",
    "a": "Sign-off and lessons",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Approved charter",
+    "Baselined plan",
+    "Status report"
+   ]
   },
   {
    "q": "Planning that becomes more detailed as you learn more is called:",
    "a": "Progressive elaboration",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Scope creep",
+    "Analogous planning",
+    "Re-baselining"
+   ]
   },
   {
    "q": "Which delivery approach has sequential phases, scope fixed up front and formal change control?",
    "a": "Waterfall / Predictive",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Agile / Adaptive",
+    "Hybrid",
+    "Kanban"
+   ]
   },
   {
    "q": "Agile delivers working output roughly every:",
    "a": "2 to 4 weeks",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Day",
+    "6 months",
+    "Year"
+   ]
   },
   {
    "q": "The main danger of Waterfall is:",
    "a": "Late discovery of a wrong assumption is very expensive",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "No budget control",
+    "Too much user involvement",
+    "No documentation"
+   ]
   },
   {
    "q": "The main danger of Agile without discipline is:",
    "a": "It becomes an excuse for no plan and no budget control",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "It produces too much documentation",
+    "Scope is fixed too early",
+    "Rework becomes very expensive"
+   ]
   },
   {
    "q": "Delivery approach should be chosen by:",
    "a": "Risk, not fashion",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Fashion and trends",
+    "Whatever the vendor prefers",
+    "The cheapest tool"
+   ]
   },
   {
    "q": "In Hybrid, you must be explicit about:",
    "a": "Which decisions are locked and which stay open",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Which team members are agile",
+    "The colour of the status report",
+    "Who is the PMO head"
+   ]
   },
   {
    "q": "Who approves funding, resolves escalations and decides at stage gates?",
    "a": "Steering Committee",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Business Analyst",
+    "Technical Lead",
+    "Branch staff"
+   ]
   },
   {
    "q": "How often does the steering committee typically meet?",
    "a": "Monthly",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Daily",
+    "Weekly",
+    "Yearly"
+   ]
   },
   {
    "q": "Which role is accountable for delivery but rarely has line authority over the team?",
    "a": "Project Manager",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Sponsor",
+    "Steering Committee",
+    "Product Owner"
+   ]
   },
   {
    "q": "Who elicits and documents requirements and supports UAT?",
    "a": "Business Analyst",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Sponsor",
+    "PMO",
+    "Steering Committee"
+   ]
   },
   {
    "q": "Who is described as 'the business voice' that owns the process after go-live?",
    "a": "Product / Process Owner",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Technical Lead",
+    "PMO",
+    "Vendor"
+   ]
   },
   {
    "q": "Which body sets PM standards, keeps the portfolio view and collects reports?",
    "a": "PMO",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Steering Committee",
+    "Sponsor",
+    "Technical team"
+   ]
   },
   {
    "q": "Which process group asks 'Is this worth doing?'",
    "a": "Initiating",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Planning",
+    "Executing",
+    "Closing"
+   ]
   },
   {
    "q": "Which process group's deliverable is 'Deliverables built'?",
    "a": "Executing",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Planning",
+    "Initiating",
+    "Closing"
+   ]
   },
   {
    "q": "Which mistake is often made with Monitoring & Controlling?",
    "a": "Treating it as a reporting chore",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Doing it too often",
+    "Starting it too early",
+    "Giving it to the vendor"
+   ]
   },
   {
    "q": "Which approach uses short iterations and evolving requirements?",
    "a": "Agile / Adaptive",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Waterfall / Predictive",
+    "Hybrid only",
+    "PRINCE2"
+   ]
   },
   {
    "q": "The fastest way for a trainee to be noticed is to:",
    "a": "Make the PM's life easier with clean actions, minutes and early warnings",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Speak first in every meeting",
+    "Avoid reporting problems",
+    "Work only on their own tasks"
+   ]
   },
   {
    "q": "What is the exit deliverable of **Executing**?",
    "a": "Deliverables built",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Status + change log",
+    "Approved charter",
+    "Baselined plan"
+   ]
   },
   {
    "q": "What is the exit deliverable of **Monitoring & Controlling**?",
    "a": "Status + change log",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Deliverables built",
+    "Sign-off + lessons",
+    "Baselined plan"
+   ]
   },
   {
    "q": "What is the exit deliverable of **Closing**?",
    "a": "Sign-off + lessons",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Baselined plan",
+    "Approved charter",
+    "Status + change log"
+   ]
   },
   {
    "q": "Which question does **Initiating** answer?",
    "a": "Is this worth doing?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Hand over and learn",
+    "How will we do it?",
+    "Are we on track?"
+   ]
   },
   {
    "q": "Which question does **Planning** answer?",
    "a": "How will we do it?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Is this worth doing?",
+    "Are we on track?",
+    "Hand over and learn"
+   ]
   },
   {
    "q": "Which question does **Executing** answer?",
    "a": "Do the work",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "How will we do it?",
+    "Hand over and learn",
+    "Are we on track?"
+   ]
   },
   {
    "q": "Which question does **Monitoring & Controlling** answer?",
    "a": "Are we on track?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "How will we do it?",
+    "Hand over and learn",
+    "Is this worth doing?"
+   ]
   },
   {
    "q": "Which question does **Closing** answer?",
    "a": "Hand over and learn",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Do the work",
+    "Are we on track?",
+    "How will we do it?"
+   ]
   },
   {
    "q": "Waterfall is also called:",
    "a": "Predictive",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Adaptive",
+    "Iterative",
+    "Hybrid"
+   ]
   },
   {
    "q": "Agile is also called:",
    "a": "Adaptive",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Predictive",
+    "Sequential",
+    "Plan-driven"
+   ]
   },
   {
    "q": "How often does Agile produce working output?",
    "a": "Every 2–4 weeks",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Once, at the end",
+    "Every 6 months",
+    "Every day"
+   ]
   },
   {
    "q": "What is Agile's “watch out”?",
    "a": "Without discipline it becomes an excuse for no plan and no budget control",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Late discovery is expensive",
+    "Too much documentation",
+    "Scope fixed up front"
+   ]
   },
   {
    "q": "What is Hybrid's “watch out”?",
    "a": "Be explicit about which decisions are locked and which stay open",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Late discovery is expensive",
+    "No user involvement",
+    "Heavy documentation"
+   ]
   },
   {
    "q": "In Hybrid, what does the steering committee get and what does the build team get?",
    "a": "Stage gates and a budget; sprints",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Sprints; stage gates",
+    "Nothing; everything",
+    "Daily stand-ups; monthly reports"
+   ]
   },
   {
    "q": "What is meant by **Sponsor**?",
    "a": "One accountable executive who owns the business case and the benefits.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Low power, high interest: branch staff, contact centre, pilot customers.",
+    "Scope, Time, Cost. You cannot fix all three. Quality sits in the middle.",
+    "Stakeholders (InfoSec, Compliance) who can stop a launch on the last day. Put them in 'manage closely' from the start."
+   ]
   },
   {
    "q": "What is meant by **Business case costs**?",
    "a": "One-off build cost plus run cost for three years",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "High power, high interest: Sponsor, Steering Committee, Head of Ops.",
+    "Red, Amber, Green status reporting",
+    "Backlogs, sprints, defect tracking"
+   ]
   },
   {
    "q": "What is meant by **Project charter**?",
    "a": "Formal document that officially authorizes the project and gives the PM authority to use organizational resources.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Ongoing, repetitive activities that keep the business running and deliver its products or services.",
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn.",
+    "Document answering 'should we do this at all?' Six parts: problem, options, costs, benefits, risks/assumptions, recommendation."
+   ]
   },
   {
    "q": "What is meant by **SMART**?",
    "a": "Specific, Measurable, Achievable, Relevant, Time-bound",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Cost Performance Index = EV / AC. Below 1.0 = over budget",
+    "One accountable executive who owns the business case and the benefits.",
+    "Low power, high interest: branch staff, contact centre, pilot customers."
+   ]
   },
   {
    "q": "What is meant by **Power/interest grid**?",
    "a": "Stakeholder map with four boxes: Manage closely, Keep satisfied, Keep informed, Monitor.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Low power, high interest: branch staff, contact centre, pilot customers.",
+    "Stakeholders (InfoSec, Compliance) who can stop a launch on the last day. Put them in 'manage closely' from the start.",
+    "Formal document that officially authorizes the project and gives the PM authority to use organizational resources."
+   ]
   },
   {
    "q": "What is meant by **Manage closely**?",
    "a": "High power, high interest: Sponsor, Steering Committee, Head of Ops.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Log of risks. Useful only if reviewed weekly and risks get closed.",
+    "Elicits and documents requirements, models processes, supports UAT.",
+    "After an approved change, update plan, budget and schedule formally."
+   ]
   },
   {
    "q": "What is meant by **Keep satisfied**?",
    "a": "High power, low interest: Risk & Compliance, Internal Audit, CFO.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "One accountable executive who owns the business case and the benefits.",
+    "Responsible, Accountable, Consulted, Informed. One A per row.",
+    "Low power, high interest: branch staff, contact centre, pilot customers."
+   ]
   },
   {
    "q": "What is meant by **Keep informed**?",
    "a": "Low power, high interest: branch staff, contact centre, pilot customers.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "High power, low interest: Risk & Compliance, Internal Audit, CFO.",
+    "On track; will deliver to scope, time and cost with no help needed.",
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing."
+   ]
   },
   {
    "q": "What is meant by **Quiet veto**?",
    "a": "Stakeholders (InfoSec, Compliance) who can stop a launch on the last day. Put them in 'manage closely' from the start.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn.",
+    "Low power, high interest: branch staff, contact centre, pilot customers.",
+    "Framework of rules, roles, responsibilities, processes and decision structures used to direct, control and oversee a project."
+   ]
   },
   {
    "q": "'38% of account openings abandoned at the document upload step' is an example of:",
    "a": "Stating the problem in numbers",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "A risk response",
+    "A RACI entry",
+    "A lesson learned"
+   ]
   },
   {
    "q": "NPV stands for:",
    "a": "Net Present Value",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "New Project Value",
+    "Net Planned Variance",
+    "Negative Payback Value"
+   ]
   },
   {
    "q": "The project charter:",
    "a": "Formally authorizes the project and gives the PM authority to use resources",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Lists every task in detail",
+    "Is written after the project closes",
+    "Replaces the business case"
+   ]
   },
   {
    "q": "How long should a project charter be?",
    "a": "One page",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Ten pages",
+    "As long as needed",
+    "Fifty pages"
+   ]
   },
   {
    "q": "How many milestones should a charter contain?",
    "a": "Five to eight",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "One",
+    "Twenty to thirty",
+    "As many as possible"
+   ]
   },
   {
    "q": "Which charter line 'saves you later'?",
    "a": "Scope out",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Budget",
+    "Project name",
+    "Team"
+   ]
   },
   {
    "q": "How many high-level risks should the charter list?",
    "a": "The three that could kill it",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Every risk you can think of",
+    "None",
+    "One hundred"
+   ]
   },
   {
    "q": "The business need section of a charter should be:",
    "a": "Two sentences, linked to the business case",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Two pages",
+    "A list of tasks",
+    "Left blank"
+   ]
   },
   {
    "q": "In the power/interest grid, the Sponsor and Steering Committee are in which quadrant?",
    "a": "Manage closely",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Keep satisfied",
+    "Keep informed",
+    "Monitor"
+   ]
   },
   {
    "q": "Risk & Compliance, Internal Audit and the CFO are usually in which quadrant?",
    "a": "Keep satisfied",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Manage closely",
+    "Keep informed",
+    "Monitor"
+   ]
   },
   {
    "q": "Branch staff, the contact centre and pilot customers are in which quadrant?",
    "a": "Keep informed",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Monitor",
+    "Keep satisfied",
+    "Manage closely"
+   ]
   },
   {
    "q": "Low power, low interest stakeholders should be:",
    "a": "Monitored",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Managed closely",
+    "Kept satisfied",
+    "Ignored completely"
+   ]
   },
   {
    "q": "Which stakeholders are the 'quiet veto' that can stop a launch on the last day?",
    "a": "Information Security and Compliance",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Pilot customers",
+    "Other departments",
+    "The marketing team"
+   ]
   },
   {
    "q": "How often should you re-map stakeholders?",
    "a": "At each stage gate",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Never",
+    "Only at closure",
+    "Every ten years"
+   ]
   },
   {
    "q": "'Revenue up, cost down, loss avoided' are examples of:",
    "a": "Financial benefits",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Non-financial benefits",
+    "Risks",
+    "Constraints"
+   ]
   },
   {
    "q": "Which charter section answers 'how we will know, measurably, that it worked'?",
    "a": "Success criteria",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Scope in",
+    "Budget",
+    "Milestones"
+   ]
   },
   {
    "q": "'What you are taking on trust; what boxes you in' describes:",
    "a": "Assumptions and constraints",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Scope out",
+    "Business need",
+    "Deliverables"
+   ]
   },
   {
    "q": "How should branch staff be updated?",
    "a": "Poster and WhatsApp broadcast",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "10-minute call",
+    "One-page steering report",
+    "Formal review pack only"
+   ]
   },
   {
    "q": "What question does the business case answer?",
    "a": "Should we do this at all?",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "How will we do it?",
+    "Are we on track?",
+    "Who is to blame?"
+   ]
   },
   {
    "q": "Costs in the business case cover the run cost for how many years?",
    "a": "Three",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "One",
+    "Five",
+    "Ten"
+   ]
   },
   {
    "q": "Which assumptions should you name?",
    "a": "The ones you are least confident about",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Only the safe ones",
+    "None",
+    "The vendor's assumptions only"
+   ]
   },
   {
    "q": "On a bank project's power/interest grid, where does **Other departments** sit?",
    "a": "Monitor",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Keep satisfied",
+    "Keep informed",
+    "Manage closely"
+   ]
   },
   {
    "q": "What is meant by **WBS**?",
    "a": "Work Breakdown Structure. Decompose the work until you can estimate. Not in the WBS = not in the project.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "A temporary, organized effort to create a specific and unique result (product, service or change).",
+    "Probability x Impact (each 1 to 5). Maximum 25",
+    "Plans, coordinates, reports, manages risk and change. Accountable for delivery; rarely has line authority."
+   ]
   },
   {
    "q": "What is meant by **Finish-to-start**?",
    "a": "Default dependency: the next task cannot start until the previous one finishes.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "The longest chain of dependent tasks. Any slip on it slips the whole project.",
+    "PMI global standard; needs documented project experience. Target in 2 to 3 years.",
+    "Typically 10 to 15% of the estimate"
+   ]
   },
   {
    "q": "What is meant by **Critical path**?",
    "a": "The longest chain of dependent tasks. Any slip on it slips the whole project.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "One accountable executive who owns the business case and the benefits.",
+    "Scope, Time, Cost. You cannot fix all three. Quality sits in the middle.",
+    "After an approved change, update plan, budget and schedule formally."
+   ]
   },
   {
    "q": "What is meant by **Three-point (PERT)**?",
    "a": "(Optimistic + 4 x Most likely + Pessimistic) / 6",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Default dependency: the next task cannot start until the previous one finishes.",
+    "Probability x Impact (each 1 to 5). Maximum 25",
+    "At risk; a specific issue and a specific recovery plan"
+   ]
   },
   {
    "q": "What is meant by **Contingency**?",
    "a": "Typically 10 to 15% of the estimate",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "The longest chain of dependent tasks. Any slip on it slips the whole project.",
+    "Red, Amber, Green status reporting",
+    "One-off build cost plus run cost for three years"
+   ]
   },
   {
    "q": "What is meant by **RACI**?",
    "a": "Responsible, Accountable, Consulted, Informed. One A per row.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Elicits and documents requirements, models processes, supports UAT.",
+    "Log of risks. Useful only if reviewed weekly and risks get closed.",
+    "Everyone did the best they could with what they knew at the time."
+   ]
   },
   {
    "q": "What is meant by **Risk score**?",
    "a": "Probability x Impact (each 1 to 5). Maximum 25",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Backlogs, sprints, defect tracking",
+    "Change Advisory Board: approves changes to production",
+    "At risk; a specific issue and a specific recovery plan"
+   ]
   },
   {
    "q": "What is meant by **Risk register**?",
    "a": "Log of risks. Useful only if reviewed weekly and risks get closed.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "High power, high interest: Sponsor, Steering Committee, Head of Ops.",
+    "Responsible, Accountable, Consulted, Informed. One A per row.",
+    "Green on the outside, red on the inside. False green reporting."
+   ]
   },
   {
    "q": "What is meant by **Communication plan**?",
    "a": "Audience, frequency, channel, content. 'The plan nobody writes and everybody needs.'",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Typically 10 to 15% of the estimate",
+    "Work Breakdown Structure. Decompose the work until you can estimate. Not in the WBS = not in the project.",
+    "Stakeholder map with four boxes: Manage closely, Keep satisfied, Keep informed, Monitor."
+   ]
   },
   {
    "q": "The rule for building a WBS is to decompose until you can:",
    "a": "Estimate",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Go live",
+    "Hire staff",
+    "Close the project"
+   ]
   },
   {
    "q": "The default task dependency is:",
    "a": "Finish-to-start",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Start-to-finish",
+    "Start-to-start",
+    "Finish-to-finish"
+   ]
   },
   {
    "q": "The critical path is:",
    "a": "The longest chain of dependent tasks",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "The shortest chain of tasks",
+    "The list of risks",
+    "The most expensive task"
+   ]
   },
   {
    "q": "Slack on non-critical tasks is called:",
    "a": "Float",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Padding",
+    "Buffer",
+    "Baseline"
+   ]
   },
   {
    "q": "Where should contingency be held?",
    "a": "Openly at project level",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Hidden inside every task",
+    "With the vendor only",
+    "Nowhere"
+   ]
   },
   {
    "q": "Which estimating technique is fast, cheap and low accuracy?",
    "a": "Analogous",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Bottom-up",
+    "Parametric",
+    "Three-point"
+   ]
   },
   {
    "q": "'N180,000 per branch x 25 branches' is an example of which technique?",
    "a": "Parametric",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Analogous",
+    "Bottom-up",
+    "Three-point"
+   ]
   },
   {
    "q": "Signage costs N180,000 per branch for 25 branches. What is the parametric estimate?",
    "a": "N4,500,000",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "N450,000",
+    "N45,000,000",
+    "N7,200,000"
+   ]
   },
   {
    "q": "Which estimating technique is slowest, most accurate, and the only defensible basis for a baseline?",
    "a": "Bottom-up",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Analogous",
+    "Parametric",
+    "Guessing"
+   ]
   },
   {
    "q": "Early estimates can be off by:",
    "a": "Plus or minus 50%",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Plus or minus 1%",
+    "Plus or minus 5%",
+    "They are always exact"
+   ]
   },
   {
    "q": "Typical contingency is what percentage of the estimate?",
    "a": "10 to 15%",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "1 to 2%",
+    "40 to 50%",
+    "100%"
+   ]
   },
   {
    "q": "Which cost is often forgotten when estimating a project?",
    "a": "Internal staff time",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Vendor invoice",
+    "Hardware",
+    "Software licence for year one"
+   ]
   },
   {
    "q": "How many 'A's should each row of a RACI have?",
    "a": "Exactly one",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "None",
+    "Two",
+    "As many as needed"
+   ]
   },
   {
    "q": "In RACI, 'Consulted' means:",
    "a": "Two-way input before the decision",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Told after the decision",
+    "Does the work",
+    "Owns the outcome"
+   ]
   },
   {
    "q": "In RACI, 'Informed' means:",
    "a": "Told after the decision",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Two-way input before the decision",
+    "Owns the outcome",
+    "Does the work"
+   ]
   },
   {
    "q": "What happens when a RACI row has two 'A's?",
    "a": "A standoff",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Faster decisions",
+    "Nothing changes",
+    "The PMO decides"
+   ]
   },
   {
    "q": "Risk score is calculated as:",
    "a": "Probability x Impact",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Probability + Impact",
+    "Cost x Time",
+    "Impact / Probability"
+   ]
   },
   {
    "q": "'Drop the feature that needs the untested integration' is which risk response?",
    "a": "Avoid",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Transfer",
+    "Mitigate",
+    "Accept"
+   ]
   },
   {
    "q": "Vendor penalty clauses, insurance and fixed-price contracts are examples of:",
    "a": "Transfer",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Avoid",
+    "Mitigate",
+    "Accept"
+   ]
   },
   {
    "q": "'Run the security review in month two instead of month five' is:",
    "a": "Mitigate",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Avoid",
+    "Transfer",
+    "Accept"
+   ]
   },
   {
    "q": "How often should a risk register be reviewed?",
    "a": "Weekly",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Yearly",
+    "Only at closure",
+    "Never"
+   ]
   },
   {
    "q": "Branch and operations staff receive updates:",
    "a": "Fortnightly",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Daily",
+    "Yearly",
+    "Never"
+   ]
   },
   {
    "q": "Which task commonly has float in a schedule, until it finds something?",
    "a": "Security review",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Front-end build",
+    "Pilot",
+    "Launch"
+   ]
   },
   {
    "q": "Padding hidden inside every task usually:",
    "a": "Gets consumed silently",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Saves the project",
+    "Is returned to Finance",
+    "Shortens the critical path"
+   ]
   },
   {
    "q": "Three-point estimating forces people to:",
    "a": "State their uncertainty",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Hide their uncertainty",
+    "Skip the WBS",
+    "Avoid ranges"
+   ]
   },
   {
    "q": "What happens to a RACI matrix full of Cs?",
    "a": "It grinds to a halt",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "It speeds up",
+    "It becomes Agile",
+    "Nothing"
+   ]
   },
   {
    "q": "The Steering Committee communication is:",
    "a": "Monthly one-page report and 20-minute meeting",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Daily stand-up",
+    "Fortnightly poster",
+    "Town hall"
+   ]
   },
   {
    "q": "Rule of thumb for communication:",
    "a": "You will over-communicate long before anyone complains",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Say as little as possible",
+    "Only email the sponsor",
+    "Communicate once at go-live"
+   ]
   },
   {
    "q": "Early estimates can be off by how much?",
    "a": "±50%",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "±1%",
+    "±5%",
+    "±500%"
+   ]
   },
   {
    "q": "Contingency is typically what share of the estimate?",
    "a": "10–15%",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "1–2%",
+    "40–50%",
+    "100%"
+   ]
   },
   {
    "q": "The RACI rule is:",
    "a": "One A per row, always",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Two A's per row",
+    "No A's needed",
+    "Everyone is an R"
+   ]
   },
   {
    "q": "What are the two axes of a risk grid?",
    "a": "Probability and impact",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Cost and time",
+    "Power and interest",
+    "Urgency and importance"
+   ]
   },
   {
    "q": "What content goes to the sponsor weekly?",
    "a": "Risks, blockers, anything about to go red",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Decisions, escalations, budget",
+    "Why this matters",
+    "Regulatory implications"
+   ]
   },
   {
    "q": "What content goes to the Steering Committee?",
    "a": "Decisions, escalations, budget",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Progress and impediments",
+    "What is changing for them",
+    "Why this matters"
+   ]
   },
   {
    "q": "What is meant by **Project Manager**?",
    "a": "Plans, coordinates, reports, manages risk and change. Accountable for delivery; rarely has line authority.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "After an approved change, update plan, budget and schedule formally.",
+    "Beyond your authority, beyond your tolerance, stuck after two attempts, material risk emerging.",
+    "Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly."
+   ]
   },
   {
    "q": "What is meant by **Scope creep**?",
    "a": "Uncontrolled growth in scope. Caused by unmanaged change, not by change itself.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "The business voice. Prioritises, signs off requirements, owns the process after go-live.",
+    "Audience, frequency, channel, content. 'The plan nobody writes and everybody needs.'",
+    "At risk; a specific issue and a specific recovery plan"
+   ]
   },
   {
    "q": "What is meant by **Manage by walking around**?",
    "a": "The corridor tells you what is actually happening, not the status report.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Off track; cannot recover without a decision from sponsor or steering committee.",
+    "The longest chain of dependent tasks. Any slip on it slips the whole project.",
+    "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule."
+   ]
   },
   {
    "q": "What is meant by **RAG status**?",
    "a": "Red, Amber, Green status reporting",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Green on the outside, red on the inside. False green reporting.",
+    "Uncontrolled growth in scope. Caused by unmanaged change, not by change itself.",
+    "Backlogs, sprints, defect tracking"
+   ]
   },
   {
    "q": "What is meant by **Green**?",
    "a": "On track; will deliver to scope, time and cost with no help needed.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "One accountable executive who owns the business case and the benefits.",
+    "Small, within tolerance: PM. Budget, date or benefit: sponsor or steering committee.",
+    "High power, low interest: Risk & Compliance, Internal Audit, CFO."
+   ]
   },
   {
    "q": "What is meant by **Amber**?",
    "a": "At risk; a specific issue and a specific recovery plan",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "6 to 12 months after go-live, against a baseline",
+    "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule.",
+    "Probability x Impact (each 1 to 5). Maximum 25"
+   ]
   },
   {
    "q": "What is meant by **Watermelon project**?",
    "a": "Green on the outside, red on the inside. False green reporting.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Small, within tolerance: PM. Budget, date or benefit: sponsor or steering committee.",
+    "Responsible, Accountable, Consulted, Informed. One A per row.",
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing."
+   ]
   },
   {
    "q": "What is meant by **SPI**?",
    "a": "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing.",
+    "Beyond your authority, beyond your tolerance, stuck after two attempts, material risk emerging.",
+    "Plans, coordinates, reports, manages risk and change. Accountable for delivery; rarely has line authority."
+   ]
   },
   {
    "q": "What is meant by **CPI**?",
    "a": "Cost Performance Index = EV / AC. Below 1.0 = over budget",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Uncontrolled growth in scope. Caused by unmanaged change, not by change itself.",
+    "High power, low interest: Risk & Compliance, Internal Audit, CFO.",
+    "Change Advisory Board: approves changes to production"
+   ]
   },
   {
    "q": "What is meant by **Who decides a change**?",
    "a": "Small, within tolerance: PM. Budget, date or benefit: sponsor or steering committee.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "After an approved change, update plan, budget and schedule formally.",
+    "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule.",
+    "The business voice. Prioritises, signs off requirements, owns the process after go-live."
+   ]
   },
   {
    "q": "What is meant by **Re-baseline**?",
    "a": "After an approved change, update plan, budget and schedule formally.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "One accountable executive who owns the business case and the benefits.",
+    "Everyone did the best they could with what they knew at the time.",
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing."
+   ]
   },
   {
    "q": "What is meant by **Four escalation triggers**?",
    "a": "Beyond your authority, beyond your tolerance, stuck after two attempts, material risk emerging.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Process- and governance-heavy; good for regulated environments; no prior experience needed.",
+    "Plans, coordinates, reports, manages risk and change. Accountable for delivery; rarely has line authority.",
+    "Cost Performance Index = EV / AC. Below 1.0 = over budget"
+   ]
   },
   {
    "q": "Meeting minutes should go out within:",
    "a": "24 hours",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "One week",
+    "One month",
+    "Whenever convenient"
+   ]
   },
   {
    "q": "'Manage by walking around' matters because:",
    "a": "The corridor tells you what is actually happening",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "It replaces status reports",
+    "It saves money",
+    "The PMO requires it"
+   ]
   },
   {
    "q": "Amber status means:",
    "a": "At risk, with a specific issue and a specific recovery plan",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "On track with no help needed",
+    "Off track, needs a sponsor decision",
+    "The project is closed"
+   ]
   },
   {
    "q": "Red status means:",
    "a": "Off track; cannot recover without a decision from the sponsor or steering committee",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "At risk with a recovery plan",
+    "On track",
+    "Waiting for vendor"
+   ]
   },
   {
    "q": "SPI is calculated as:",
    "a": "EV / PV",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "EV / AC",
+    "PV / AC",
+    "AC / EV"
+   ]
   },
   {
    "q": "CPI is calculated as:",
    "a": "EV / AC",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "EV / PV",
+    "PV / EV",
+    "AC / PV"
+   ]
   },
   {
    "q": "Budget N100m, PV = N50m, EV = N40m, AC = N55m. What is the SPI?",
    "a": "0.80",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "0.73",
+    "1.25",
+    "1.37"
+   ]
   },
   {
    "q": "Scope creep is caused by:",
    "a": "Unmanaged change",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Any change at all",
+    "Good planning",
+    "The sponsor"
+   ]
   },
   {
    "q": "What is the correct order of the change control process?",
    "a": "Request raised, impact assessed, decision made, baseline updated, everyone informed",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Decision made, request raised, everyone informed, impact assessed, baseline updated",
+    "Baseline updated, request raised, decision made, impact assessed, everyone informed",
+    "Impact assessed, baseline updated, request raised, decision made, everyone informed"
+   ]
   },
   {
    "q": "Who can raise a change request?",
    "a": "Anyone",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Only the sponsor",
+    "Only the PM",
+    "Only the vendor"
+   ]
   },
   {
    "q": "'The vendor missed the API deadline by three weeks' is an example of:",
    "a": "An issue",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A risk",
+    "A dependency",
+    "An assumption"
+   ]
   },
   {
    "q": "'We need the core upgrade team's test environment in March' is an example of:",
    "a": "A dependency",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A risk",
+    "An issue",
+    "A lesson"
+   ]
   },
   {
    "q": "The right way to escalate is:",
    "a": "With a recommendation, not just a problem",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "As late as possible",
+    "Only by email to everyone",
+    "Anonymously"
+   ]
   },
   {
    "q": "Most of a PM's value comes from:",
    "a": "Unblocking other people",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Writing code",
+    "Approving budgets",
+    "Avoiding meetings"
+   ]
   },
   {
    "q": "'Absorb political pressure rather than passing it down' describes:",
    "a": "Protect the team",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Tell the truth early",
+    "Run useful meetings",
+    "Remove blockers"
+   ]
   },
   {
    "q": "Why do watermelon projects happen?",
    "a": "Reporting green is rewarded and amber is punished",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "The PM is new",
+    "There are too many risks",
+    "Agile is used"
+   ]
   },
   {
    "q": "Earned Value (EV) means:",
    "a": "The value of work actually done",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "The money spent",
+    "The budget at the start",
+    "The planned work"
+   ]
   },
   {
    "q": "Escalating because a decision needs a budget or policy exception is the trigger:",
    "a": "Beyond your authority",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Beyond your tolerance",
+    "Stuck after two attempts",
+    "Material risk emerging"
+   ]
   },
   {
    "q": "What beats a hallway agreement every time?",
    "a": "A written request",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A phone call",
+    "A nod in a meeting",
+    "An emoji"
+   ]
   },
   {
    "q": "The rule for impact assessment is:",
    "a": "No impact assessment, no decision",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Decide first, assess later",
+    "Assessment is optional",
+    "Only assess large changes"
+   ]
   },
   {
    "q": "“The vendor may not deliver the API on time.” describes which item?",
    "a": "Risk",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Benefit",
+    "Dependency",
+    "Issue"
+   ]
   },
   {
    "q": "“The vendor missed the API deadline by three weeks.” describes which item?",
    "a": "Issue",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Lesson learned",
+    "Dependency",
+    "Risk"
+   ]
   },
   {
    "q": "“We need the core upgrade team's test environment in March.” describes which item?",
    "a": "Dependency",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Benefit",
+    "Lesson learned",
+    "Issue"
+   ]
   },
   {
    "q": "What is meant by **Six closing steps**?",
    "a": "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Change Advisory Board: approves changes to production",
+    "Go-live is not success; benefit is success. Benefits are owned by the business, not the PM.",
+    "PMI global standard; needs documented project experience. Target in 2 to 3 years."
+   ]
   },
   {
    "q": "What is meant by **Benefits realisation**?",
    "a": "Go-live is not success; benefit is success. Benefits are owned by the business, not the PM.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Process- and governance-heavy; good for regulated environments; no prior experience needed.",
+    "Single source of truth for documents; cure for version confusion.",
+    "PMI global standard; needs documented project experience. Target in 2 to 3 years."
+   ]
   },
   {
    "q": "What is meant by **Post-implementation review**?",
    "a": "Held about 3 months after go-live",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "6 to 12 months after go-live, against a baseline",
+    "(Optimistic + 4 x Most likely + Pessimistic) / 6",
+    "At risk; a specific issue and a specific recovery plan"
+   ]
   },
   {
    "q": "What is meant by **Benefits measured**?",
    "a": "6 to 12 months after go-live, against a baseline",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "PMI entry certification for people with little or no experience. Right first cert for a trainee.",
+    "Typically 10 to 15% of the estimate",
+    "One-off build cost plus run cost for three years"
+   ]
   },
   {
    "q": "What is meant by **Prime directive**?",
    "a": "Everyone did the best they could with what they knew at the time.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing.",
+    "High power, high interest: Sponsor, Steering Committee, Head of Ops.",
+    "User Acceptance Testing: users test the solution before go-live."
+   ]
   },
   {
    "q": "What is meant by **Most-used tool in banking**?",
    "a": "Excel / Google Sheets",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "PMI global standard; needs documented project experience. Target in 2 to 3 years.",
+    "6 to 12 months after go-live, against a baseline",
+    "Held about 3 months after go-live"
+   ]
   },
   {
    "q": "What is meant by **Jira / Azure DevOps**?",
    "a": "Backlogs, sprints, defect tracking",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "At risk; a specific issue and a specific recovery plan",
+    "Specific, Measurable, Achievable, Relevant, Time-bound",
+    "Your most important tool"
+   ]
   },
   {
    "q": "What is meant by **SharePoint / Confluence**?",
    "a": "Single source of truth for documents; cure for version confusion.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Go-live is not success; benefit is success. Benefits are owned by the business, not the PM.",
+    "Everyone did the best they could with what they knew at the time.",
+    "After an approved change, update plan, budget and schedule formally."
+   ]
   },
   {
    "q": "What is meant by **PowerPoint & a one-pager**?",
    "a": "Your most important tool",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Typically 10 to 15% of the estimate",
+    "Single source of truth for documents; cure for version confusion.",
+    "6 to 12 months after go-live, against a baseline"
+   ]
   },
   {
    "q": "What is meant by **CAB**?",
    "a": "Change Advisory Board: approves changes to production",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "PMI entry certification for people with little or no experience. Right first cert for a trainee.",
+    "Your most important tool",
+    "High power, low interest: Risk & Compliance, Internal Audit, CFO."
+   ]
   },
   {
    "q": "What is meant by **CAPM**?",
    "a": "PMI entry certification for people with little or no experience. Right first cert for a trainee.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Held about 3 months after go-live",
+    "Beyond your authority, beyond your tolerance, stuck after two attempts, material risk emerging.",
+    "Process- and governance-heavy; good for regulated environments; no prior experience needed."
+   ]
   },
   {
    "q": "What is meant by **PMP**?",
    "a": "PMI global standard; needs documented project experience. Target in 2 to 3 years.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "The corridor tells you what is actually happening, not the status report.",
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn.",
+    "The longest chain of dependent tasks. Any slip on it slips the whole project."
+   ]
   },
   {
    "q": "What is meant by **PRINCE2 Foundation**?",
    "a": "Process- and governance-heavy; good for regulated environments; no prior experience needed.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "PMI entry certification for people with little or no experience. Right first cert for a trainee.",
+    "PMI global standard; needs documented project experience. Target in 2 to 3 years.",
+    "Your most important tool"
+   ]
   },
   {
    "q": "Handing over to operations includes:",
    "a": "Support model, runbooks, service levels and a trained operations team",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Releasing retention payments",
+    "Writing the business case",
+    "Building the WBS"
+   ]
   },
   {
    "q": "The post-implementation review takes place about:",
    "a": "3 months after go-live",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "On go-live day",
+    "5 years after go-live",
+    "Before the business case"
+   ]
   },
   {
    "q": "Which tool suits dependency-heavy, critical-path schedules for large programmes?",
    "a": "Microsoft Project / Primavera",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Trello",
+    "PowerPoint",
+    "WhatsApp"
+   ]
   },
   {
    "q": "Which project tool is called 'your most important tool'?",
    "a": "PowerPoint and a one-pager",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Jira",
+    "Excel",
+    "Primavera"
+   ]
   },
   {
    "q": "Which certification is the right FIRST certification for a trainee?",
    "a": "CAPM",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "PMP",
+    "PhD",
+    "MBA"
+   ]
   },
   {
    "q": "Closing the finances includes:",
    "a": "Returning remaining budget and confirming capitalisation with Finance",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Hiring new staff",
+    "Opening a new project",
+    "Reporting green"
+   ]
   },
   {
    "q": "NPS, complaint volume and app rating are:",
    "a": "Customer & risk benefits",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Financial benefits",
+    "Operational benefits",
+    "Project costs"
+   ]
   },
   {
    "q": "Straight-through processing rate and error rate are:",
    "a": "Operational benefits",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Financial benefits",
+    "Customer benefits",
+    "Risks"
+   ]
   },
   {
    "q": "Who should be invited to a lessons-learned session?",
    "a": "The whole team, including people who left",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Only the sponsor",
+    "Only the PM",
+    "Only the vendor"
+   ]
   },
   {
    "q": "Where should lessons-learned output be sent?",
    "a": "The PMO",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "The regulator",
+    "The press",
+    "Nowhere"
+   ]
   },
   {
    "q": "Which tool is 'fast to adopt, weak on dependencies and cost'?",
    "a": "Trello / Asana / Monday",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Primavera",
+    "Excel",
+    "SharePoint"
+   ]
   },
   {
    "q": "Jira / Azure DevOps are standard for:",
    "a": "Backlogs, sprints and defect tracking",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Budget actuals",
+    "Town halls",
+    "Charters"
+   ]
   },
   {
    "q": "Security assessments and penetration tests are described as:",
    "a": "Gates, not tasks",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Optional extras",
+    "Tasks for after go-live",
+    "Vendor responsibilities only"
+   ]
   },
   {
    "q": "Before production deployment in a bank you need:",
    "a": "Change Advisory Board approval",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Only the vendor's word",
+    "A tweet",
+    "Nothing"
+   ]
   },
   {
    "q": "The business continuity question is:",
    "a": "What happens to customers if this fails at 09:00 on a Monday?",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Who gets promoted?",
+    "What colour is the app?",
+    "When is lunch?"
+   ]
   },
   {
    "q": "Which certification needs documented project experience?",
    "a": "PMP",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "CAPM",
+    "PRINCE2 Foundation",
+    "None of them"
+   ]
   },
   {
    "q": "Lessons learned should be held within how long of closure?",
    "a": "Two weeks",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Two years",
+    "Two days before start",
+    "Six months"
+   ]
   },
   {
    "q": "Where should lessons-learned output go?",
    "a": "The PMO, so the next project inherits it",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "The bin",
+    "Only the sponsor",
+    "The vendor"
+   ]
   },
   {
    "q": "Assume an auditor will read your project file when?",
    "a": "Two years from now",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Never",
+    "Tomorrow only",
+    "Fifty years from now"
+   ]
   }
  ]
 }

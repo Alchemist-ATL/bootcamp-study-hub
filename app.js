@@ -362,32 +362,39 @@
     }).join('');
   }
 
-  /* ---------------- Quick Q&A: direct question and answer pairs ---------------- */
+  /* ---------------- Quick Q&A: direct questions with options ---------------- */
   function quickqa(c, el) {
     var items = c.qa || [], P = (S.prefs[c.id] = S.prefs[c.id] || {});
-    var sec = P.qaSec || 'all', hide = P.qaHide !== false, open = {};
+    var sec = P.qaSec || 'all', picked = {}, opts = {};
+    function optsFor(i) { return opts[i] || (opts[i] = shuffle([items[i].a].concat(items[i].w || []))); }
     function draw() {
-      var list = items.filter(function (x) { return sec === 'all' || x.section === sec; });
-      $('#qaList').innerHTML = list.length ? list.map(function (x, i) {
-        var shown = !hide || open[i];
-        return '<div class="qa-item' + (shown ? ' open' : '') + '" data-qi="' + i + '"><div class="qa-q"><span class="qa-n">' + (i + 1) + '</span><span>' + rich(x.q) + '</span></div>' +
-          '<div class="qa-a">' + (shown ? rich(x.a) : '<span class="qa-reveal">Show answer</span>') + '</div></div>';
+      var ids = []; items.forEach(function (x, i) { if (sec === 'all' || x.section === sec) ids.push(i); });
+      var done = ids.filter(function (i) { return picked[i] != null; }), right = done.filter(function (i) { return optsFor(i)[picked[i]] === items[i].a; });
+      $('#qaList').innerHTML = ids.length ? ids.map(function (i, n) {
+        var x = items[i], o = optsFor(i), p = picked[i];
+        return '<div class="qa-item" data-qi="' + i + '"><div class="qa-q"><span class="qa-n">' + (n + 1) + '</span><span>' + rich(x.q) + '</span></div><div class="qa-opts">' +
+          o.map(function (t, k) {
+            var cls = p == null ? '' : (t === x.a ? ' right' : (k === p ? ' wrong' : ''));
+            return '<button class="opt' + cls + '" data-qo="' + k + '"' + (p != null ? ' disabled' : '') + '><span class="l">' + 'ABCD'.charAt(k) + '</span><span>' + rich(t) + '</span></button>';
+          }).join('') + '</div></div>';
       }).join('') : '<p class="muted">No questions in this section.</p>';
-      $('#qaCount').textContent = list.length + (list.length === 1 ? ' question' : ' questions');
-      $('#qaSel').value = sec;
-      $('#qaHide').classList.toggle('on', hide);
+      $('#qaCount').textContent = ids.length + (ids.length === 1 ? ' question' : ' questions');
+      $('#qaScore').textContent = done.length ? right.length + ' of ' + done.length + ' right' : 'Tap an option to answer';
     }
-    el.innerHTML = '<div class="intro-card"><div><span class="eyebrow">Quick Q&amp;A</span><p>Short, direct questions on the basic facts. Read the question, say the answer in your head, then tap to check.</p></div>' + mascot('happy', 'sm') + '</div>' +
+    el.innerHTML = '<div class="intro-card"><div><span class="eyebrow">Quick Q&amp;A</span><p>Short, direct questions on the basic facts. Tap an option: green is right, and red shows your wrong pick with the right answer in green.</p></div>' + mascot('happy', 'sm') + '</div>' +
       '<div class="section-head"><h2 class="h2">Questions and answers</h2><span class="small muted" style="font-weight:700" id="qaCount"></span></div>' +
       '<div class="qa-tools"><select id="qaSel" class="qa-sel" aria-label="Section"><option value="all">All sections</option>' + Object.keys(c.sections).sort().map(function (k) { return '<option value="' + k + '">' + k + '. ' + esc(c.sections[k]) + '</option>'; }).join('') + '</select>' +
-      '<button class="chip" id="qaHide">Hide answers until tapped</button></div><div class="qa-list" id="qaList"></div>';
+      '<span class="small" style="font-weight:800" id="qaScore"></span><button class="chip" id="qaReset">Start again</button></div><div class="qa-list" id="qaList"></div>';
+    $('#qaSel').value = sec;
     app.onclick = function (e) {
       var t = e.target, b;
-      if (t.closest('#qaSel')) return;
-      if (t.closest('#qaHide')) { hide = !hide; P.qaHide = hide; open = {}; save(); draw(); }
-      else if ((b = t.closest('.qa-item')) && hide) { var i = +b.getAttribute('data-qi'); open[i] = !open[i]; draw(); }
+      if (t.closest('#qaReset')) { picked = {}; opts = {}; draw(); return; }
+      if ((b = t.closest('[data-qo]')) && !b.disabled) {
+        var i = +b.closest('.qa-item').getAttribute('data-qi'); picked[i] = +b.getAttribute('data-qo');
+        var y = window.scrollY; draw(); window.scrollTo(0, y);
+      }
     };
-    $('#qaSel').onchange = function (e) { sec = P.qaSec = e.target.value; open = {}; save(); draw(); };
+    $('#qaSel').onchange = function (e) { sec = P.qaSec = e.target.value; save(); draw(); };
     draw();
   }
 

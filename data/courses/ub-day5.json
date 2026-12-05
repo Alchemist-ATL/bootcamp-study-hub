@@ -3103,742 +3103,1482 @@
   {
    "q": "What is meant by **Delegated monitoring**?",
    "a": "Savers cannot monitor every borrower; a bank does it once on their behalf (Diamond, 1984).",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Tier 1, 2 and 3 accounts with progressive limits and verification; BVN and NIN are central.",
+    "Shared payment infrastructure owned by the CBN and banks; runs NIP, BVN and NQR, and direct debit.",
+    "Nigerian Financial Intelligence Unit: receives suspicious transaction reports."
+   ]
   },
   {
    "q": "What is meant by **Maturity transformation**?",
    "a": "Short-term deposits fund long-term loans, which creates liquidity and fragility (Diamond and Dybvig, 1983).",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Markets and workshops such as Alaba, Aba and Onitsha traders: working capital, POS, invoice finance.",
+    "Chief Information Security Officer, with an independent reporting line under the framework.",
+    "Risk-Based Cybersecurity Framework for DMBs and PSBs, issued 31 May 2024, effective 1 July 2024; replaced the 2018 version."
+   ]
   },
   {
    "q": "What is meant by **Safety nets and capital**?",
    "a": "Deposit insurance, a lender of last resort and capital rules reduce the risk of runs (Basel III; NDIC Act 2023).",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Risk-Based Cybersecurity Framework for DMBs and PSBs, issued 31 May 2024, effective 1 July 2024; replaced the 2018 version.",
+    "Short-term deposits fund long-term loans, which creates liquidity and fragility (Diamond and Dybvig, 1983).",
+    "Shared payment infrastructure owned by the CBN and banks; runs NIP, BVN and NQR, and direct debit."
+   ]
   },
   {
    "q": "Banks are critical to economic growth, financial inclusion and:",
    "a": "Monetary policy transmission",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Football",
+    "Weather forecasting",
+    "Tourism only"
+   ]
   },
   {
    "q": "In the money flow, who are the savers?",
    "a": "Households, firms",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "SMEs, government",
+    "CBN, NDIC",
+    "Fintechs"
+   ]
   },
   {
    "q": "In the money flow, who are the borrowers?",
    "a": "SMEs, government",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Households only",
+    "NDIC",
+    "NIBSS"
+   ]
   },
   {
    "q": "What does the bank pay savers?",
    "a": "Deposit interest",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Loan interest",
+    "Dividends only",
+    "Nothing"
+   ]
   },
   {
    "q": "What do borrowers return?",
    "a": "Repayment plus interest",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Deposits",
+    "Fees only",
+    "Nothing"
+   ]
   },
   {
    "q": "The money flow is supervised by ___ and insured by ___.",
    "a": "CBN; NDIC",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "NDIC; CBN",
+    "SEC; NFIU",
+    "NIBSS; AMCON"
+   ]
   },
   {
    "q": "Which theory says a bank monitors borrowers once on savers' behalf?",
    "a": "Delegated monitoring",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Maturity transformation",
+    "Moral hazard",
+    "Basel III"
+   ]
   },
   {
    "q": "Who wrote about delegated monitoring in 1984?",
    "a": "Diamond",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Diamond and Dybvig",
+    "Mishkin",
+    "Soludo"
+   ]
   },
   {
    "q": "Which paper (1983) explains bank runs and maturity transformation?",
    "a": "Diamond and Dybvig",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Diamond (1984)",
+    "Sanusi (2010)",
+    "Basel (2011)"
+   ]
   },
   {
    "q": "What is meant by **MPC**?",
    "a": "Monetary Policy Committee of the CBN; sets the MPR and meets about five times a year.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Protect customer funds, maintain data integrity, and keep channels available.",
+    "Nigerian Financial Intelligence Unit: receives suspicious transaction reports.",
+    "Business owns risk; risk and compliance oversee; internal audit assures independently."
+   ]
   },
   {
    "q": "What is meant by **MPR**?",
    "a": "Monetary Policy Rate, the CBN benchmark rate: 23 percent after September 2026 (cut from 26.5 percent).",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Deposit insurance, a lender of last resort and capital rules reduce the risk of runs (Basel III; NDIC Act 2023).",
+    "Shared payment infrastructure owned by the CBN and banks; runs NIP, BVN and NQR, and direct debit.",
+    "Commercial international ₦500bn, national ₦200bn, regional ₦50bn; merchant ₦50bn; non-interest ₦20bn (as reported)."
+   ]
   },
   {
    "q": "What is meant by **NDIC coverage rule**?",
    "a": "Coverage applies to total eligible deposits in one bank, not to each account.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Monetary Policy Committee of the CBN; sets the MPR and meets about five times a year.",
+    "Income on loans minus cost of deposits, as a share of earning assets.",
+    "National Identification Number; with BVN, central to identity under tiered KYC."
+   ]
   },
   {
    "q": "What is meant by **NIBSS**?",
    "a": "Shared payment infrastructure owned by the CBN and banks; runs NIP, BVN and NQR, and direct debit.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Nigeria Uniform Bank Account Number: identifies accounts",
+    "Savers cannot monitor every borrower; a bank does it once on their behalf (Diamond, 1984).",
+    "Oil and gas, manufacturers, telecoms, governments: large loans, treasury, trade finance. Low volume, high value, concentration risk."
+   ]
   },
   {
    "q": "What is meant by **NIP**?",
    "a": "NIBSS Instant Payment: moves money between accounts in real time, since 2011.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Business owns risk; risk and compliance oversee; internal audit assures independently.",
+    "Customer due diligence, and enhanced due diligence for higher-risk customers.",
+    "Monetary Policy Committee of the CBN; sets the MPR and meets about five times a year."
+   ]
   },
   {
    "q": "What is meant by **BVN**?",
    "a": "Bank Verification Number: biometric identity, launched 2014; NDIC uses it to find depositors in payouts.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Announced 28 March 2024 with 24 months to comply, ending 31 March 2026.",
+    "Markets and workshops such as Alaba, Aba and Onitsha traders: working capital, POS, invoice finance.",
+    "Commercial international ₦500bn, national ₦200bn, regional ₦50bn; merchant ₦50bn; non-interest ₦20bn (as reported)."
+   ]
   },
   {
    "q": "What is meant by **NIN**?",
    "a": "National Identification Number; with BVN, central to identity under tiered KYC.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Business owns risk; risk and compliance oversee; internal audit assures independently.",
+    "Bank Verification Number: biometric identity, launched 2014; NDIC uses it to find depositors in payouts.",
+    "Coverage applies to total eligible deposits in one bank, not to each account."
+   ]
   },
   {
    "q": "What is meant by **NUBAN**?",
    "a": "Nigeria Uniform Bank Account Number: identifies accounts",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Tier 1, 2 and 3 accounts with progressive limits and verification; BVN and NIN are central.",
+    "NIBSS Instant Payment: moves money between accounts in real time, since 2011.",
+    "National Identification Number; with BVN, central to identity under tiered KYC."
+   ]
   },
   {
    "q": "What is meant by **NFIU**?",
    "a": "Nigerian Financial Intelligence Unit: receives suspicious transaction reports.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "National Identification Number; with BVN, central to identity under tiered KYC.",
+    "NIBSS Instant Payment: moves money between accounts in real time, since 2011.",
+    "Announced 28 March 2024 with 24 months to comply, ending 31 March 2026."
+   ]
   },
   {
    "q": "What is meant by **KYC**?",
    "a": "Know your customer: identify and verify the customer",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Nigeria Uniform Bank Account Number: identifies accounts",
+    "Tier 1, 2 and 3 accounts with progressive limits and verification; BVN and NIN are central.",
+    "Credit, liquidity, market, operational and reputational"
+   ]
   },
   {
    "q": "What is meant by **Tiered KYC**?",
    "a": "Tier 1, 2 and 3 accounts with progressive limits and verification; BVN and NIN are central.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Oil and gas, manufacturers, telecoms, governments: large loans, treasury, trade finance. Low volume, high value, concentration risk.",
+    "Bank Verification Number: biometric identity, launched 2014; NDIC uses it to find depositors in payouts.",
+    "Commercial international ₦500bn, national ₦200bn, regional ₦50bn; merchant ₦50bn; non-interest ₦20bn (as reported)."
+   ]
   },
   {
    "q": "What is meant by **Recapitalisation 2024–2026**?",
    "a": "Announced 28 March 2024 with 24 months to comply, ending 31 March 2026.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Risk-Based Cybersecurity Framework for DMBs and PSBs, issued 31 May 2024, effective 1 July 2024; replaced the 2018 version.",
+    "Customer due diligence, and enhanced due diligence for higher-risk customers.",
+    "Earned on loans and advances, plus FGN treasury bills and bonds."
+   ]
   },
   {
    "q": "What is meant by **Capital thresholds**?",
    "a": "Commercial international ₦500bn, national ₦200bn, regional ₦50bn; merchant ₦50bn; non-interest ₦20bn (as reported).",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "A joint CBN and NDIC examination found 8 of 24 banks in grave condition; management replaced on 14 August 2009; ₦620bn injected.",
+    "Know your customer: identify and verify the customer",
+    "Deposit insurance, a lender of last resort and capital rules reduce the risk of runs (Basel III; NDIC Act 2023)."
+   ]
   },
   {
    "q": "What is meant by **Corporate and public sector**?",
    "a": "Oil and gas, manufacturers, telecoms, governments: large loans, treasury, trade finance. Low volume, high value, concentration risk.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Commercial international ₦500bn, national ₦200bn, regional ₦50bn; merchant ₦50bn; non-interest ₦20bn (as reported).",
+    "Risk-Based Cybersecurity Framework for DMBs and PSBs, issued 31 May 2024, effective 1 July 2024; replaced the 2018 version.",
+    "Know your customer: identify and verify the customer"
+   ]
   },
   {
    "q": "What is meant by **CBN Cybersecurity Framework (2024)**?",
    "a": "Risk-Based Cybersecurity Framework for DMBs and PSBs, issued 31 May 2024, effective 1 July 2024; replaced the 2018 version.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Deposit insurance, a lender of last resort and capital rules reduce the risk of runs (Basel III; NDIC Act 2023).",
+    "Short-term deposits fund long-term loans, which creates liquidity and fragility (Diamond and Dybvig, 1983).",
+    "Monetary Policy Committee of the CBN; sets the MPR and meets about five times a year."
+   ]
   },
   {
    "q": "What happened in **1892**?",
    "a": "African Banking Corporation opens in Lagos (first bank in Lagos)",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "BVN launched",
+    "The CBN begins operations",
+    "Recapitalisation programme closes on 31 March 2026"
+   ]
   },
   {
    "q": "What happened in **1894**?",
    "a": "Bank of British West Africa begins; it became First Bank, the oldest of today's banks",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "AMCON created after the 2009 distress",
+    "African Banking Corporation opens in Lagos (first bank in Lagos)",
+    "The CBN begins operations"
+   ]
   },
   {
    "q": "What happened in **1933**?",
    "a": "National Bank of Nigeria, the first indigenous bank",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
+    "The CBN begins operations",
+    "Bank of British West Africa begins; it became First Bank, the oldest of today's banks"
+   ]
   },
   {
    "q": "What happened in **1959**?",
    "a": "The CBN begins operations",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Structural adjustment and liberalisation bring many new banks",
+    "AMCON created after the 2009 distress",
+    "The naira replaces the pound"
+   ]
   },
   {
    "q": "What happened in **1973**?",
    "a": "The naira replaces the pound",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "AMCON created after the 2009 distress",
+    "Structural adjustment and liberalisation bring many new banks",
+    "BVN launched"
+   ]
   },
   {
    "q": "What happened in **1986**?",
    "a": "Structural adjustment and liberalisation bring many new banks",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The CBN begins operations",
+    "BVN launched",
+    "The naira replaces the pound"
+   ]
   },
   {
    "q": "What happened in **2005**?",
    "a": "Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Recapitalisation programme closes on 31 March 2026",
+    "AMCON created after the 2009 distress",
+    "BVN launched"
+   ]
   },
   {
    "q": "What happened in **2010**?",
    "a": "AMCON created after the 2009 distress",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "African Banking Corporation opens in Lagos (first bank in Lagos)",
+    "Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
+    "The CBN begins operations"
+   ]
   },
   {
    "q": "What happened in **2014**?",
    "a": "BVN launched",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The CBN begins operations",
+    "National Bank of Nigeria, the first indigenous bank",
+    "African Banking Corporation opens in Lagos (first bank in Lagos)"
+   ]
   },
   {
    "q": "What happened in **2026**?",
    "a": "Recapitalisation programme closes on 31 March 2026",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Bank of British West Africa begins; it became First Bank, the oldest of today's banks",
+    "Consolidation: minimum capital to ₦25bn; about 89 banks become 25",
+    "The naira replaces the pound"
+   ]
   },
   {
    "q": "How often does the MPC meet?",
    "a": "About five times a year",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Every week",
+    "Once in ten years",
+    "Every day"
+   ]
   },
   {
    "q": "What was the MPR after the September 2026 meeting?",
    "a": "23 percent",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "26.5 percent",
+    "33.16 percent",
+    "45 percent"
+   ]
   },
   {
    "q": "The MPR was cut to 23 percent from:",
    "a": "26.5 percent",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "33 percent",
+    "10 percent",
+    "45 percent"
+   ]
   },
   {
    "q": "NDIC coverage for microfinance, primary mortgage and payment service banks is:",
    "a": "₦2m",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "₦5m",
+    "₦500,000",
+    "₦25bn"
+   ]
   },
   {
    "q": "NDIC coverage for deposit money banks is:",
    "a": "₦5m per depositor per bank",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "₦2m per account",
+    "₦500,000",
+    "Unlimited"
+   ]
   },
   {
    "q": "Before 2024, NDIC coverage for DMBs was:",
    "a": "₦500,000",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "₦5m",
+    "₦2m",
+    "₦50m"
+   ]
   },
   {
    "q": "Who owns NIBSS?",
    "a": "The CBN and banks",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "NDIC alone",
+    "The SEC",
+    "Fintechs"
+   ]
   },
   {
    "q": "What does NDIC use to locate depositors during payouts?",
    "a": "BVN",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "NUBAN only",
+    "Email",
+    "Branch visits"
+   ]
   },
   {
    "q": "How many months did banks get to recapitalise?",
    "a": "24",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "6",
+    "12",
+    "60"
+   ]
   },
   {
    "q": "By March 2026, about how many of 35 banks had met their threshold?",
    "a": "About 30",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "About 5",
+    "All 35",
+    "About 89"
+   ]
   },
   {
    "q": "Which are non-interest banks in Nigeria?",
    "a": "Jaiz, TAJBank, Lotus",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "BOI, BOA, NEXIM",
+    "Access, Zenith, GTBank",
+    "MoMo PSB"
+   ]
   },
   {
    "q": "BOI, BOA and NEXIM are examples of:",
    "a": "Development finance institutions",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Non-interest banks",
+    "Payment service banks",
+    "Microfinance banks"
+   ]
   },
   {
    "q": "MoMo PSB is an example of a:",
    "a": "Payment service bank",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Merchant bank",
+    "Development finance institution",
+    "Non-interest bank"
+   ]
   },
   {
    "q": "In the banking ecosystem, what sits at the centre?",
    "a": "Customers and the economy",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The CBN",
+    "NIBSS",
+    "Fintechs"
+   ]
   },
   {
    "q": "What role does government play in the ecosystem?",
    "a": "Fiscal agent and large depositor (and borrower)",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Capital markets regulator",
+    "Deposit insurer",
+    "Payment switch"
+   ]
   },
   {
    "q": "What is the minimum capital for a **Commercial bank, international licence**?",
    "a": "₦500bn",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "₦20bn",
+    "₦25bn",
+    "₦200bn"
+   ]
   },
   {
    "q": "What is the minimum capital for a **Commercial bank, national licence**?",
    "a": "₦200bn",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "₦500bn",
+    "₦20bn",
+    "₦2bn"
+   ]
   },
   {
    "q": "What is the minimum capital for a **Commercial bank, regional licence**?",
    "a": "₦50bn",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "₦500bn",
+    "₦200bn",
+    "₦25bn"
+   ]
   },
   {
    "q": "What is the minimum capital for a **Non-interest bank**?",
    "a": "₦20bn",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "₦500bn",
+    "₦200bn",
+    "₦2bn"
+   ]
   },
   {
    "q": "What is meant by **BOFIA 2020**?",
    "a": "Banks and Other Financial Institutions Act 2020: the statute on licensing, operation and resolution of banks. Heritage Bank's licence was revoked under its section 12.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Securities and Exchange Commission: capital markets regulator.",
+    "Commercial international ₦500bn, national ₦200bn, regional ₦50bn; merchant ₦50bn; non-interest ₦20bn (as reported).",
+    "Nigeria Deposit Insurance Corporation: insures deposits (up to ₦5m per depositor per bank; ₦2m for MFBs, PMBs, PSBs) and resolves failed banks."
+   ]
   },
   {
    "q": "What is meant by **CBN Act 2007**?",
    "a": "The law that establishes the Central Bank of Nigeria",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Cyber incidents must be reported to the CBN within 24 hours.",
+    "Know your customer: identify and verify the customer",
+    "Customer due diligence, and enhanced due diligence for higher-risk customers."
+   ]
   },
   {
    "q": "What is meant by **NDIC Act 2023**?",
    "a": "Governs deposit insurance and liquidation",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Earn: retail, SME, corporate, treasury, branch network",
+    "Customer due diligence, and enhanced due diligence for higher-risk customers.",
+    "Banks and Other Financial Institutions Act 2020: the statute on licensing, operation and resolution of banks. Heritage Bank's licence was revoked under its section 12."
+   ]
   },
   {
    "q": "What is meant by **NDIC**?",
    "a": "Nigeria Deposit Insurance Corporation: insures deposits (up to ₦5m per depositor per bank; ₦2m for MFBs, PMBs, PSBs) and resolves failed banks.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Securities and Exchange Commission: capital markets regulator.",
+    "Licence revoked 3 June 2024 under BOFIA 2020; NDIC became liquidator; about 99.9 percent of depositors were below ₦5m and insured.",
+    "The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully, as with the large public cost of the 2009 rescue."
+   ]
   },
   {
    "q": "What is meant by **SEC**?",
    "a": "Securities and Exchange Commission: capital markets regulator.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "The law that establishes the Central Bank of Nigeria",
+    "Banks and Other Financial Institutions Act 2020: the statute on licensing, operation and resolution of banks. Heritage Bank's licence was revoked under its section 12.",
+    "Anti-money laundering and combating the financing of terrorism."
+   ]
   },
   {
    "q": "What is meant by **CDD and EDD**?",
    "a": "Customer due diligence, and enhanced due diligence for higher-risk customers.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Governs deposit insurance and liquidation",
+    "CBN Baseline Standards for Automated AML solutions, issued 10 March 2026; roadmaps due 10 June 2026; banks comply by 10 September 2027.",
+    "Anti-money laundering and combating the financing of terrorism."
+   ]
   },
   {
    "q": "What is meant by **AML/CFT**?",
    "a": "Anti-money laundering and combating the financing of terrorism.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Nigeria Uniform Bank Account Number: identifies accounts",
+    "Securities and Exchange Commission: capital markets regulator.",
+    "Earned on loans and advances, plus FGN treasury bills and bonds."
+   ]
   },
   {
    "q": "What is meant by **Money laundering stages**?",
    "a": "Placement, layering, integration",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Anti-money laundering and combating the financing of terrorism.",
+    "Banks and Other Financial Institutions Act 2020: the statute on licensing, operation and resolution of banks. Heritage Bank's licence was revoked under its section 12.",
+    "33.16 percent in June 2026"
+   ]
   },
   {
    "q": "What is meant by **Automated AML standard (2026)**?",
    "a": "CBN Baseline Standards for Automated AML solutions, issued 10 March 2026; roadmaps due 10 June 2026; banks comply by 10 September 2027.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Payment to depositors above the insured limit from the sale of a failed bank's assets; Heritage's second was ₦24.3bn (January 2026).",
+    "Licence revoked 3 June 2024 under BOFIA 2020; NDIC became liquidator; about 99.9 percent of depositors were below ₦5m and insured.",
+    "Short-term deposits fund long-term loans, which creates liquidity and fragility (Diamond and Dybvig, 1983)."
+   ]
   },
   {
    "q": "What does non-compliance bring?",
    "a": "Fines, restrictions, reputational harm and personal liability for officers",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Tax refunds",
+    "Nothing",
+    "Faster growth"
+   ]
   },
   {
    "q": "Under which section of BOFIA was Heritage Bank's licence revoked?",
    "a": "Section 12",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Section 1",
+    "Section 45",
+    "Section 99"
+   ]
   },
   {
    "q": "KYC means:",
    "a": "Identify and verify the customer",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Keep your cash",
+    "Know your colleague",
+    "Key yield calculation"
+   ]
   },
   {
    "q": "EDD is used for:",
    "a": "Higher-risk customers",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "All students",
+    "Only staff",
+    "No one"
+   ]
   },
   {
    "q": "Which two identifiers are central to tiered KYC?",
    "a": "BVN and NIN",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "NUBAN and PIN",
+    "ISO and PCI",
+    "MPR and CRR"
+   ]
   },
   {
    "q": "By when must deposit money banks comply with automated AML?",
    "a": "10 September 2027",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "10 June 2026",
+    "10 March 2028",
+    "31 December 2026"
+   ]
   },
   {
    "q": "Which body receives suspicious transaction reports?",
    "a": "NFIU",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "NDIC",
+    "SEC",
+    "NIBSS"
+   ]
   },
   {
    "q": "What four decisions can a bank make about a customer showing AML red flags?",
    "a": "Onboard, monitor, escalate or file a report",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Lend, borrow, save, spend",
+    "Approve, decline, restructure, sell",
+    "Ignore, delete, hide, close"
+   ]
   },
   {
    "q": "What is meant by **Moral hazard**?",
    "a": "The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully, as with the large public cost of the 2009 rescue.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Banks and Other Financial Institutions Act 2020: the statute on licensing, operation and resolution of banks. Heritage Bank's licence was revoked under its section 12.",
+    "Oil and gas, manufacturers, telecoms, governments: large loans, treasury, trade finance. Low volume, high value, concentration risk.",
+    "A joint CBN and NDIC examination found 8 of 24 banks in grave condition; management replaced on 14 August 2009; ₦620bn injected."
+   ]
   },
   {
    "q": "What is meant by **AMCON**?",
    "a": "Asset Management Corporation of Nigeria, set up in 2010 to buy non-performing loans and recapitalise banks.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Markets and workshops such as Alaba, Aba and Onitsha traders: working capital, POS, invoice finance.",
+    "Deposit insurance, a lender of last resort and capital rules reduce the risk of runs (Basel III; NDIC Act 2023).",
+    "Bank Verification Number: biometric identity, launched 2014; NDIC uses it to find depositors in payouts."
+   ]
   },
   {
    "q": "What is meant by **2005 consolidation**?",
    "a": "Minimum capital raised from ₦2bn to ₦25bn by end of 2005; about 89 banks became 25.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "NIBSS Instant Payment: moves money between accounts in real time, since 2011.",
+    "Monetary Policy Committee of the CBN; sets the MPR and meets about five times a year.",
+    "Savers cannot monitor every borrower; a bank does it once on their behalf (Diamond, 1984)."
+   ]
   },
   {
    "q": "What is meant by **2009 distress**?",
    "a": "A joint CBN and NDIC examination found 8 of 24 banks in grave condition; management replaced on 14 August 2009; ₦620bn injected.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Asset Management Corporation of Nigeria, set up in 2010 to buy non-performing loans and recapitalise banks.",
+    "Licence revoked 3 June 2024 under BOFIA 2020; NDIC became liquidator; about 99.9 percent of depositors were below ₦5m and insured.",
+    "Created in 2011 when the CBN revoked three licences (Afribank, Bank PHB, Spring Bank)."
+   ]
   },
   {
    "q": "What is meant by **Bridge banks**?",
    "a": "Created in 2011 when the CBN revoked three licences (Afribank, Bank PHB, Spring Bank).",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Minimum capital raised from ₦2bn to ₦25bn by end of 2005; about 89 banks became 25.",
+    "Licence revoked 3 June 2024 under BOFIA 2020; NDIC became liquidator; about 99.9 percent of depositors were below ₦5m and insured.",
+    "A joint CBN and NDIC examination found 8 of 24 banks in grave condition; management replaced on 14 August 2009; ₦620bn injected."
+   ]
   },
   {
    "q": "What is meant by **Heritage Bank (2024)**?",
    "a": "Licence revoked 3 June 2024 under BOFIA 2020; NDIC became liquidator; about 99.9 percent of depositors were below ₦5m and insured.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Created in 2011 when the CBN revoked three licences (Afribank, Bank PHB, Spring Bank).",
+    "Nigeria Deposit Insurance Corporation: insures deposits (up to ₦5m per depositor per bank; ₦2m for MFBs, PMBs, PSBs) and resolves failed banks.",
+    "CBN Baseline Standards for Automated AML solutions, issued 10 March 2026; roadmaps due 10 June 2026; banks comply by 10 September 2027."
+   ]
   },
   {
    "q": "What is meant by **Liquidation dividend**?",
    "a": "Payment to depositors above the insured limit from the sale of a failed bank's assets; Heritage's second was ₦24.3bn (January 2026).",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Takes deposits (safe keeping), lends and invests (loans, overdrafts, T-bills, bonds), moves money (transfers, cards, POS, cheques, collections).",
+    "Licence revoked 3 June 2024 under BOFIA 2020; NDIC became liquidator; about 99.9 percent of depositors were below ₦5m and insured.",
+    "Minimum capital raised from ₦2bn to ₦25bn by end of 2005; about 89 banks became 25."
+   ]
   },
   {
    "q": "In the 2005 consolidation, minimum capital rose from ₦2bn to:",
    "a": "₦25bn",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "₦5bn",
+    "₦50bn",
+    "₦200bn"
+   ]
   },
   {
    "q": "About how many banks became 25 in 2005?",
    "a": "89",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "35",
+    "24",
+    "120"
+   ]
   },
   {
    "q": "Why did the CBN consolidate banks in 2005?",
    "a": "Many banks were small and weak, with limited ability to finance the economy",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Banks were too big",
+    "To close all branches",
+    "To launch BVN"
+   ]
   },
   {
    "q": "Who addressed the Bankers' Committee on consolidation in 2004?",
    "a": "Soludo",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Sanusi",
+    "Diamond",
+    "Mishkin"
+   ]
   },
   {
    "q": "How many of 24 banks were found in grave condition in 2009?",
    "a": "Eight",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Two",
+    "Twenty-four",
+    "Twelve"
+   ]
   },
   {
    "q": "On what date was management replaced in 2009?",
    "a": "14 August 2009",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "3 June 2024",
+    "31 December 2005",
+    "1 July 2010"
+   ]
   },
   {
    "q": "How much was injected in 2009?",
    "a": "₦620bn",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "₦25bn",
+    "₦106bn",
+    "₦24.3bn"
+   ]
   },
   {
    "q": "What did AMCON do?",
    "a": "Bought non-performing loans and recapitalised banks",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Insured deposits",
+    "Ran NIP",
+    "Issued BVNs"
+   ]
   },
   {
    "q": "Which three licences were revoked in 2011?",
    "a": "Afribank, Bank PHB, Spring Bank",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Access, Zenith, GTBank",
+    "Jaiz, TAJBank, Lotus",
+    "Heritage, Wema, Sterling"
+   ]
   },
   {
    "q": "Who gave the 2010 lecture on what went wrong in Nigerian banking?",
    "a": "Sanusi",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Soludo",
+    "Diamond",
+    "Dybvig"
+   ]
   },
   {
    "q": "Who became Heritage Bank's liquidator?",
    "a": "NDIC",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "CBN",
+    "AMCON",
+    "SEC"
+   ]
   },
   {
    "q": "What share of Heritage depositors had balances below ₦5m?",
    "a": "About 99.9 percent",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "About 50 percent",
+    "About 10 percent",
+    "100 percent"
+   ]
   },
   {
    "q": "About how many depositors did Heritage Bank have?",
    "a": "2.3 million",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "23,000",
+    "230 million",
+    "89"
+   ]
   },
   {
    "q": "How much did NDIC report paying Heritage depositors?",
    "a": "Over ₦106bn",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "₦620bn",
+    "₦24.3bn",
+    "₦5m"
+   ]
   },
   {
    "q": "What was Heritage's second liquidation dividend (January 2026)?",
    "a": "₦24.3bn",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "₦106bn",
+    "₦620bn",
+    "₦2m"
+   ]
   },
   {
    "q": "What is meant by **Three functions of a bank**?",
    "a": "Takes deposits (safe keeping), lends and invests (loans, overdrafts, T-bills, bonds), moves money (transfers, cards, POS, cheques, collections).",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Licence revoked 3 June 2024 under BOFIA 2020; NDIC became liquidator; about 99.9 percent of depositors were below ₦5m and insured.",
+    "Oil and gas, manufacturers, telecoms, governments: large loans, treasury, trade finance. Low volume, high value, concentration risk.",
+    "Earned on loans and advances, plus FGN treasury bills and bonds."
+   ]
   },
   {
    "q": "What is meant by **Net interest income**?",
    "a": "The margin between interest earned on loans and interest paid on deposits.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "The system of record: accounts, balances, transactions and customer records; the single source of truth for what a customer owns and owes.",
+    "Earn: retail, SME, corporate, treasury, branch network",
+    "Protect: risk, compliance, internal audit, legal"
+   ]
   },
   {
    "q": "What is meant by **Retail segment**?",
    "a": "Salary earners, students, traders: savings, cards, salary advance, mobile banking. High volume, low value.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Monetary Policy Rate, the CBN benchmark rate: 23 percent after September 2026 (cut from 26.5 percent).",
+    "Fees and commissions, FX trading, cards, advisory, bancassurance.",
+    "Earn: retail, SME, corporate, treasury, branch network"
+   ]
   },
   {
    "q": "What is meant by **SME segment**?",
    "a": "Markets and workshops such as Alaba, Aba and Onitsha traders: working capital, POS, invoice finance.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Salary earners, students, traders: savings, cards, salary advance, mobile banking. High volume, low value.",
+    "Shared payment infrastructure owned by the CBN and banks; runs NIP, BVN and NQR, and direct debit.",
+    "Short-term deposits fund long-term loans, which creates liquidity and fragility (Diamond and Dybvig, 1983)."
+   ]
   },
   {
    "q": "What is meant by **Interest income**?",
    "a": "Earned on loans and advances, plus FGN treasury bills and bonds.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Enable: operations, finance, HR, technology, facilities",
+    "Cyber incidents must be reported to the CBN within 24 hours.",
+    "The margin between interest earned on loans and interest paid on deposits."
+   ]
   },
   {
    "q": "What is meant by **Non-interest income**?",
    "a": "Fees and commissions, FX trading, cards, advisory, bancassurance.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A charge when loans go bad; reduces profit",
+    "Credit, liquidity, market, operational and reputational",
+    "Protect: risk, compliance, internal audit, legal"
+   ]
   },
   {
    "q": "What is meant by **Impairment**?",
    "a": "A charge when loans go bad; reduces profit",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "The law that establishes the Central Bank of Nigeria",
+    "Takes deposits (safe keeping), lends and invests (loans, overdrafts, T-bills, bonds), moves money (transfers, cards, POS, cheques, collections).",
+    "33.16 percent in June 2026"
+   ]
   },
   {
    "q": "What is meant by **Three lines of defence**?",
    "a": "Business owns risk; risk and compliance oversee; internal audit assures independently.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Savers cannot monitor every borrower; a bank does it once on their behalf (Diamond, 1984).",
+    "Protect customer funds, maintain data integrity, and keep channels available.",
+    "The system of record: accounts, balances, transactions and customer records; the single source of truth for what a customer owns and owes."
+   ]
   },
   {
    "q": "What is meant by **Business units**?",
    "a": "Earn: retail, SME, corporate, treasury, branch network",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Credit, liquidity, market, operational and reputational",
+    "Earned on loans and advances, plus FGN treasury bills and bonds.",
+    "A charge when loans go bad; reduces profit"
+   ]
   },
   {
    "q": "What is meant by **Control functions**?",
    "a": "Protect: risk, compliance, internal audit, legal",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Earned on loans and advances, plus FGN treasury bills and bonds.",
+    "Business owns risk; risk and compliance oversee; internal audit assures independently.",
+    "Nigeria Uniform Bank Account Number: identifies accounts"
+   ]
   },
   {
    "q": "What is meant by **Support functions**?",
    "a": "Enable: operations, finance, HR, technology, facilities",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Markets and workshops such as Alaba, Aba and Onitsha traders: working capital, POS, invoice finance.",
+    "Character, Capacity, Capital, Collateral and Conditions",
+    "Takes deposits (safe keeping), lends and invests (loans, overdrafts, T-bills, bonds), moves money (transfers, cards, POS, cheques, collections)."
+   ]
   },
   {
    "q": "What is meant by **Core banking system**?",
    "a": "The system of record: accounts, balances, transactions and customer records; the single source of truth for what a customer owns and owes.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Licence revoked 3 June 2024 under BOFIA 2020; NDIC became liquidator; about 99.9 percent of depositors were below ₦5m and insured.",
+    "Earn: retail, SME, corporate, treasury, branch network",
+    "Payment to depositors above the insured limit from the sale of a failed bank's assets; Heritage's second was ₦24.3bn (January 2026)."
+   ]
   },
   {
    "q": "What is meant by **RTGS**?",
    "a": "Real-time gross settlement, used for high-value payments",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Securities and Exchange Commission: capital markets regulator.",
+    "The margin between interest earned on loans and interest paid on deposits.",
+    "Character, Capacity, Capital, Collateral and Conditions"
+   ]
   },
   {
    "q": "Retail banking is described as:",
    "a": "High volume and low value",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Low volume and high value",
+    "No volume",
+    "Only for governments"
+   ]
   },
   {
    "q": "Corporate banking carries which particular risk?",
    "a": "Concentration risk",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "No risk",
+    "Only cyber risk",
+    "Inflation only"
+   ]
   },
   {
    "q": "Which two regulatory costs appear in a Nigerian bank's costs?",
    "a": "AMCON levy and NDIC premium",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "VAT and stamp duty",
+    "SWIFT and PCI fees",
+    "BVN and NIN fees"
+   ]
   },
   {
    "q": "In the three lines of defence, who assures independently?",
    "a": "Internal audit",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "The business",
+    "Risk and compliance",
+    "Customers"
+   ]
   },
   {
    "q": "In the three lines of defence, who owns risk?",
    "a": "The business",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Internal audit",
+    "The CBN",
+    "NDIC"
+   ]
   },
   {
    "q": "Business units ___, control functions ___, support functions ___.",
    "a": "Earn; protect; enable",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Protect; earn; enable",
+    "Enable; earn; protect",
+    "Audit; lend; insure"
+   ]
   },
   {
    "q": "Which are examples of core banking systems?",
    "a": "Finacle, Flexcube, Temenos",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Jira, Trello, Asana",
+    "Verve, Visa, Mastercard",
+    "NIP, BVN, NQR"
+   ]
   },
   {
    "q": "Why does core downtime matter?",
    "a": "Customer anger, regulatory scrutiny and lost revenue",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "It saves electricity",
+    "It has no effect",
+    "It improves security"
+   ]
   },
   {
    "q": "Since when has NIP moved money in real time?",
    "a": "2011",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "2005",
+    "2014",
+    "2024"
+   ]
   },
   {
    "q": "Which rail is used for high-value payments?",
    "a": "RTGS",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "USSD",
+    "POS",
+    "Mobile money"
+   ]
   },
   {
    "q": "Which are examples of USSD banking codes?",
    "a": "*737# and *894#",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "*123# and *456#",
+    "*999#",
+    "*000#"
+   ]
   },
   {
    "q": "Interswitch is an example of a:",
    "a": "Card switch",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Regulator",
+    "Core banking system",
+    "Deposit insurer"
+   ]
   },
   {
    "q": "NUBAN identifies:",
    "a": "Accounts",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "People's fingerprints",
+    "Interest rates",
+    "Regulators"
+   ]
   },
   {
    "q": "What is meant by **Net interest margin (NIM)**?",
    "a": "Income on loans minus cost of deposits, as a share of earning assets.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Customer due diligence, and enhanced due diligence for higher-risk customers.",
+    "The margin between interest earned on loans and interest paid on deposits.",
+    "Securities and Exchange Commission: capital markets regulator."
+   ]
   },
   {
    "q": "What is meant by **Average maximum lending rate**?",
    "a": "33.16 percent in June 2026",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Protect customer funds, maintain data integrity, and keep channels available.",
+    "Credit, liquidity, market, operational and reputational",
+    "Placement, layering, integration"
+   ]
   },
   {
    "q": "What is meant by **Five risks banks carry**?",
    "a": "Credit, liquidity, market, operational and reputational",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Anti-money laundering and combating the financing of terrorism.",
+    "Earned on loans and advances, plus FGN treasury bills and bonds.",
+    "Real-time gross settlement, used for high-value payments"
+   ]
   },
   {
    "q": "What is meant by **Cyber incident reporting**?",
    "a": "Cyber incidents must be reported to the CBN within 24 hours.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Character, Capacity, Capital, Collateral and Conditions",
+    "Anti-money laundering and combating the financing of terrorism.",
+    "Real-time gross settlement, used for high-value payments"
+   ]
   },
   {
    "q": "What is meant by **CISO**?",
    "a": "Chief Information Security Officer, with an independent reporting line under the framework.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Character, Capacity, Capital, Collateral and Conditions",
+    "Income on loans minus cost of deposits, as a share of earning assets.",
+    "Protect customer funds, maintain data integrity, and keep channels available."
+   ]
   },
   {
    "q": "What is meant by **5 Cs of credit**?",
    "a": "Character, Capacity, Capital, Collateral and Conditions",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Credit, liquidity, market, operational and reputational",
+    "Know your customer: identify and verify the customer",
+    "Anti-money laundering and combating the financing of terrorism."
+   ]
   },
   {
    "q": "What is meant by **Golden rule of banking IT**?",
    "a": "Protect customer funds, maintain data integrity, and keep channels available.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Coverage applies to total eligible deposits in one bank, not to each account.",
+    "National Identification Number; with BVN, central to identity under tiered KYC.",
+    "Chief Information Security Officer, with an independent reporting line under the framework."
+   ]
   },
   {
    "q": "Which risk is this: “Borrowers default”?",
    "a": "Credit risk",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Liquidity risk",
+    "Reputational risk",
+    "Operational risk"
+   ]
   },
   {
    "q": "Which risk is this: “Cannot meet withdrawals”?",
    "a": "Liquidity risk",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Credit risk",
+    "Reputational risk",
+    "Operational risk"
+   ]
   },
   {
    "q": "Which risk is this: “Rates and FX”?",
    "a": "Market risk",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Liquidity risk",
+    "Operational risk",
+    "Credit risk"
+   ]
   },
   {
    "q": "Which risk is this: “People, process, systems, fraud”?",
    "a": "Operational risk",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Liquidity risk",
+    "Reputational risk",
+    "Credit risk"
+   ]
   },
   {
    "q": "Which risk is this: “A rumour can cause a run”?",
    "a": "Reputational risk",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Market risk",
+    "Operational risk",
+    "Liquidity risk"
+   ]
   },
   {
    "q": "Which of the 5 Cs covers “BVN, track record, references”?",
    "a": "Character",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Capital",
+    "Conditions",
+    "Collateral"
+   ]
   },
   {
    "q": "Which of the 5 Cs covers “Cash flow”?",
    "a": "Capacity",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Capital",
+    "Conditions",
+    "Collateral"
+   ]
   },
   {
    "q": "Which of the 5 Cs covers “Owner's contribution”?",
    "a": "Capital",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Collateral",
+    "Capacity",
+    "Conditions"
+   ]
   },
   {
    "q": "Which of the 5 Cs covers “Lease, stock, guarantor”?",
    "a": "Collateral",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Capital",
+    "Character",
+    "Conditions"
+   ]
   },
   {
    "q": "Which of the 5 Cs covers “Market, FX exposure, rates”?",
    "a": "Conditions",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Capital",
+    "Collateral",
+    "Character"
+   ]
   },
   {
    "q": "What was the average maximum lending rate in June 2026?",
    "a": "33.16 percent",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "23 percent",
+    "8 percent",
+    "45 percent"
+   ]
   },
   {
    "q": "Which three things does banking do for the national economy?",
    "a": "Financial intermediation, payments and trade, inclusion and growth",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Football, music, film",
+    "Only lending to government",
+    "Only FX"
+   ]
   },
   {
    "q": "What is a bank's real asset?",
    "a": "Trust",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Its building",
+    "Its logo",
+    "Its ATMs"
+   ]
   },
   {
    "q": "Which version did the 2024 framework replace?",
    "a": "The 2018 version",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "The 2005 version",
+    "The 2014 version",
+    "None"
+   ]
   },
   {
    "q": "The cybersecurity framework applies to:",
    "a": "Deposit money banks and payment service banks",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Only fintechs",
+    "Only microfinance banks",
+    "Only NIBSS"
+   ]
   },
   {
    "q": "Under the framework, the CISO must have:",
    "a": "An independent reporting line",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "No reporting line",
+    "A vendor manager",
+    "A branch to run"
+   ]
   },
   {
    "q": "Third parties must meet standards such as:",
    "a": "PCI DSS and ISO 27001",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "COBOL and SWIFT",
+    "NIP and BVN",
+    "MPR and CRR"
+   ]
   },
   {
    "q": "Before anyone builds a payments feature, what must be written?",
    "a": "Test scenarios and success measures",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Marketing copy",
+    "The press release",
+    "The invoice"
+   ]
   },
   {
    "q": "Every decision, including IT decisions, has which effects?",
    "a": "Business, risk and regulatory",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "None",
+    "Only cost",
+    "Only technical"
+   ]
   },
   {
    "q": "In banking IT, every naira movement must be:",
    "a": "Traceable",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Hidden",
+    "Rounded",
+    "Ignored"
+   ]
   }
  ]
 }

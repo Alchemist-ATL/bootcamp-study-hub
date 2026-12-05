@@ -3725,1187 +3725,2372 @@
   {
    "q": "What is meant by **Personal effectiveness**?",
    "a": "The ability to achieve the results that matter, consistently, using your time, energy, relationships and skills well.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Important, not urgent: Schedule. Where growth happens (planning, learning, relationships, prevention).",
+    "Final output: vision, goals, priorities, habits, relationships, resilience. Reviewed monthly.",
+    "Known to others but not to me"
+   ]
   },
   {
    "q": "What is meant by **Efficiency**?",
    "a": "Doing things right (doing tasks well and quickly)",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "After [existing habit], I will [new habit] in [place]",
+    "Doing the right things (choosing outcomes that matter)",
+    "Renewed by connecting work to your values and vision"
+   ]
   },
   {
    "q": "What is meant by **Effectiveness**?",
    "a": "Doing the right things (choosing outcomes that matter)",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Renewed by sleep, movement, water, regular meals, breaks",
+    "After [existing habit], I will [new habit] in [place]",
+    "The ability to achieve the results that matter, consistently, using your time, energy, relationships and skills well."
+   ]
   },
   {
    "q": "What is meant by **Strengths**?",
    "a": "Things you do well and enjoy",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "The trigger that starts the habit",
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown.",
+    "Demands attention now"
+   ]
   },
   {
    "q": "What is meant by **Values**?",
    "a": "What matters most to you. Choose your top five",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Known to me and known to others",
+    "Doing things right (doing tasks well and quickly)",
+    "Has a number or evidence. How will I know it is done?"
+   ]
   },
   {
    "q": "What is meant by **Johari Window**?",
    "a": "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Known to me but not to others",
+    "Focused, distraction-free work (60 to 120 minutes) on demanding tasks.",
+    "Challenging but realistic. Do I have the resources and skills?"
+   ]
   },
   {
    "q": "What is meant by **Open area**?",
    "a": "Known to me and known to others",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "A picture of the future you want, written in the present tense, linked to your values. 5 to 8 sentences, 3 years ahead.",
+    "Known to me but not to others",
+    "Has a deadline. By when?"
+   ]
   },
   {
    "q": "What is meant by **Blind spot**?",
    "a": "Known to others but not to me",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Demands attention now",
+    "The ability to achieve the results that matter, consistently, using your time, energy, relationships and skills well.",
+    "Cue, Routine, Reward"
+   ]
   },
   {
    "q": "What is meant by **Hidden area**?",
    "a": "Known to me but not to others",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Known to me and known to others",
+    "Urgent and important: Do now",
+    "The ability to achieve the results that matter, consistently, using your time, energy, relationships and skills well."
+   ]
   },
   {
    "q": "What is meant by **Personal vision**?",
    "a": "A picture of the future you want, written in the present tense, linked to your values. 5 to 8 sentences, 3 years ahead.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Known to others but not to me",
+    "Doing things right (doing tasks well and quickly)",
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown."
+   ]
   },
   {
    "q": "'Efficiency is doing things right. Effectiveness is...'",
    "a": "...doing the right things",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "...doing things fast",
+    "...doing more things",
+    "...doing things alone"
+   ]
   },
   {
    "q": "Which describes an EFFECTIVE person rather than an efficient one?",
    "a": "Measures outcomes achieved",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Measures hours worked",
+    "Busy all day",
+    "Reacts to requests"
+   ]
   },
   {
    "q": "Which describes an EFFICIENT person?",
    "a": "Does tasks quickly",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Chooses the tasks that matter",
+    "Plans and sets direction",
+    "Produces valuable results"
+   ]
   },
   {
    "q": "Each week you should ask:",
    "a": "What results did I create?",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "How many hours did I work?",
+    "How many emails did I send?",
+    "How busy was I?"
+   ]
   },
   {
    "q": "Values are:",
    "a": "What matters most to you",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Your salary level",
+    "Your job description",
+    "Your manager's goals"
+   ]
   },
   {
    "q": "How many top values should you choose?",
    "a": "Five",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "One",
+    "Ten",
+    "Twenty"
+   ]
   },
   {
    "q": "Work feels energising when it:",
    "a": "Uses your strengths",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Conflicts with your values",
+    "Is done late at night",
+    "Is given at short notice"
+   ]
   },
   {
    "q": "To get feedback on your strengths, how many colleagues should you ask?",
    "a": "Three",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "One",
+    "Ten",
+    "Everyone in the company"
+   ]
   },
   {
    "q": "The Johari Window is a model of:",
    "a": "Self-awareness and feedback",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Time management",
+    "Project risk",
+    "Stress signals"
+   ]
   },
   {
    "q": "In the Johari Window, the area known to you AND to others is:",
    "a": "Open",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Hidden",
+    "Blind spot",
+    "Unknown"
+   ]
   },
   {
    "q": "In the Johari Window, a blind spot is:",
    "a": "Known to others but not to you",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Known to you but not to others",
+    "Known to everyone",
+    "Unknown to everyone"
+   ]
   },
   {
    "q": "The Johari area unknown to both you and others is:",
    "a": "Unknown",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Open",
+    "Hidden",
+    "Blind spot"
+   ]
   },
   {
    "q": "What makes the Open area larger?",
    "a": "Feedback and openness",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Working alone",
+    "Avoiding criticism",
+    "Keeping secrets"
+   ]
   },
   {
    "q": "How long should a personal vision be?",
    "a": "5 to 8 sentences",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "One word",
+    "Two pages",
+    "50 sentences"
+   ]
   },
   {
    "q": "Why will a vision borrowed from others' expectations fail?",
    "a": "It will not motivate you",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "It is too short",
+    "It is illegal",
+    "It is too personal"
+   ]
   },
   {
    "q": "'Reacts to requests' describes someone who is:",
    "a": "Efficient but not necessarily effective",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Effective",
+    "Assertive",
+    "Resilient"
+   ]
   },
   {
    "q": "'Plans and sets direction' describes someone who is:",
    "a": "Effective",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Efficient only",
+    "Passive",
+    "Busy"
+   ]
   },
   {
    "q": "Work feels draining when it:",
    "a": "Conflicts with your values",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Uses your strengths",
+    "Has a deadline",
+    "Is planned"
+   ]
   },
   {
    "q": "Which question helps identify your working style?",
    "a": "Do you prefer detail or big picture?",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "What is your salary?",
+    "Who is your sponsor?",
+    "What is your SPI?"
+   ]
   },
   {
    "q": "Which advice goes with knowing yourself?",
    "a": "Ask for feedback to uncover blind spots",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Batch email",
+    "Use SBI",
+    "Eat the frog"
+   ]
   },
   {
    "q": "Personal effectiveness means achieving the results that matter, consistently, using your:",
    "a": "Time, energy, relationships and skills",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Salary, title and office",
+    "Phone, laptop and car",
+    "Luck and connections"
+   ]
   },
   {
    "q": "The Personal Effectiveness Plan contains commitments for:",
    "a": "30, 60 and 90 days",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "1, 2 and 3 years",
+    "7, 14 and 21 days",
+    "Every hour"
+   ]
   },
   {
    "q": "“Does tasks quickly” describes someone who is:",
    "a": "Efficient",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Resilient",
+    "Effective",
+    "Assertive"
+   ]
   },
   {
    "q": "Strengths are things you:",
    "a": "Do well and enjoy",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Are told to do",
+    "Avoid",
+    "Find boring"
+   ]
   },
   {
    "q": "Which question helps you find your strengths?",
    "a": "What do colleagues ask you for help with?",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "What do you dislike?",
+    "Who earns most?",
+    "What is urgent?"
+   ]
   },
   {
    "q": "In the Johari Window, “Known to me: no · known to others: yes” is which area?",
    "a": "Blind spot",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Open",
+    "Hidden",
+    "Unknown"
+   ]
   },
   {
    "q": "In the Johari Window, “Known to me: yes · known to others: no” is which area?",
    "a": "Hidden",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Blind spot",
+    "Unknown",
+    "Open"
+   ]
   },
   {
    "q": "How many sentences should your vision be?",
    "a": "5 to 8",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "1",
+    "20 to 30",
+    "100"
+   ]
   },
   {
    "q": "How far ahead should you imagine for your vision?",
    "a": "Three years",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "One week",
+    "Thirty years",
+    "One day"
+   ]
   },
   {
    "q": "What is meant by **SMART**?",
    "a": "Specific, Measurable, Achievable, Relevant, Time-bound",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Urgent, not important: Delegate or limit",
+    "Challenging but realistic. Do I have the resources and skills?",
+    "Has a deadline. By when?"
+   ]
   },
   {
    "q": "What is meant by **Specific**?",
    "a": "Clear and precise. What exactly will I achieve?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Demands attention now",
+    "Linked to your vision and role. Why does this matter?",
+    "What matters most to you. Choose your top five"
+   ]
   },
   {
    "q": "What is meant by **Measurable**?",
    "a": "Has a number or evidence. How will I know it is done?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Has a deadline. By when?",
+    "After [existing habit], I will [new habit] in [place]",
+    "Linked to your vision and role. Why does this matter?"
+   ]
   },
   {
    "q": "What is meant by **Achievable**?",
    "a": "Challenging but realistic. Do I have the resources and skills?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Avoids saying what you need. Result: resentment, needs unmet.",
+    "Urgent, not important: Delegate or limit",
+    "Repeating back in your own words: 'So what you are saying is...'"
+   ]
   },
   {
    "q": "What is meant by **Relevant**?",
    "a": "Linked to your vision and role. Why does this matter?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Urgent, not important: Delegate or limit",
+    "Urgent and important: Do now",
+    "Renewed by connecting work to your values and vision"
+   ]
   },
   {
    "q": "What is meant by **Time-bound**?",
    "a": "Has a deadline. By when?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Important, not urgent: Schedule. Where growth happens (planning, learning, relationships, prevention).",
+    "Urgent, not important: Delegate or limit",
+    "Known to me and known to others"
+   ]
   },
   {
    "q": "What is meant by **Eisenhower matrix**?",
    "a": "Tool for sorting tasks by urgency and importance into four quadrants.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Pause, explain the trade-off, offer an alternative, be brief and kind.",
+    "Clear and precise. What exactly will I achieve?",
+    "Has a deadline. By when?"
+   ]
   },
   {
    "q": "What is meant by **Urgent**?",
    "a": "Demands attention now",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Correct answer: ",
+    "5 minutes, not 60",
+    "Challenging but realistic. Do I have the resources and skills?"
+   ]
   },
   {
    "q": "What is meant by **Important**?",
    "a": "Contributes to your goals",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Pause, explain the trade-off, offer an alternative, be brief and kind.",
+    "Demands attention now",
+    "Correct answer: "
+   ]
   },
   {
    "q": "What is meant by **Quadrant 1**?",
    "a": "Urgent and important: Do now",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Important, not urgent: Schedule. Where growth happens (planning, learning, relationships, prevention).",
+    "Does not remove it; small issues grow",
+    "Urgent, not important: Delegate or limit"
+   ]
   },
   {
    "q": "What is meant by **Quadrant 2**?",
    "a": "Important, not urgent: Schedule. Where growth happens (planning, learning, relationships, prevention).",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Has a deadline. By when?",
+    "A picture of the future you want, written in the present tense, linked to your values. 5 to 8 sentences, 3 years ahead.",
+    "Tool for sorting tasks by urgency and importance into four quadrants."
+   ]
   },
   {
    "q": "What is meant by **Quadrant 3**?",
    "a": "Urgent, not important: Delegate or limit",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Situation, Behaviour, Impact feedback model",
+    "Linked to your vision and role. Why does this matter?",
+    "Known to me and known to others"
+   ]
   },
   {
    "q": "What is meant by **Quadrant 4**?",
    "a": "Correct answer: ",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Urgent, not important: Delegate or limit",
+    "Urgent and important: Do now",
+    "Linked to your vision and role. Why does this matter?"
+   ]
   },
   {
    "q": "What is meant by **Saying no well**?",
    "a": "Pause, explain the trade-off, offer an alternative, be brief and kind.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Has a number or evidence. How will I know it is done?",
+    "Clear and precise. What exactly will I achieve?",
+    "Focused, distraction-free work (60 to 120 minutes) on demanding tasks."
+   ]
   },
   {
    "q": "The 'M' in SMART stands for:",
    "a": "Measurable",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Motivating",
+    "Manageable",
+    "Meaningful"
+   ]
   },
   {
    "q": "The 'A' in SMART stands for:",
    "a": "Achievable",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Accountable",
+    "Ambitious",
+    "Agreed"
+   ]
   },
   {
    "q": "The 'R' in SMART stands for:",
    "a": "Relevant",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Realistic",
+    "Reviewed",
+    "Rewarding"
+   ]
   },
   {
    "q": "The SMART question 'By when?' tests whether a goal is:",
    "a": "Time-bound",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Specific",
+    "Relevant",
+    "Achievable"
+   ]
   },
   {
    "q": "How many major goals should you have at one time?",
    "a": "About three",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "One hundred",
+    "Ten",
+    "None"
+   ]
   },
   {
    "q": "Goals should be written as:",
    "a": "'I will' statements",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "'I might' statements",
+    "Questions",
+    "Complaints"
+   ]
   },
   {
    "q": "Quadrant 1 tasks (urgent and important) should be:",
    "a": "Done now",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Scheduled",
+    "Delegated",
+    "Eliminated"
+   ]
   },
   {
    "q": "Quadrant 2 contains tasks that are:",
    "a": "Important but not urgent",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Urgent and important",
+    "Urgent but not important",
+    "Neither"
+   ]
   },
   {
    "q": "Where does growth happen in the Eisenhower matrix?",
    "a": "Quadrant 2",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Quadrant 1",
+    "Quadrant 3",
+    "Quadrant 4"
+   ]
   },
   {
    "q": "Urgent but unimportant tasks should be:",
    "a": "Delegated or limited",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Done first",
+    "Ignored completely",
+    "Scheduled for later"
+   ]
   },
   {
    "q": "Tasks that are neither urgent nor important should be:",
    "a": "Eliminated",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Done now",
+    "Scheduled",
+    "Delegated"
+   ]
   },
   {
    "q": "Why should you protect Quadrant 2 time first?",
    "a": "It is what stops crises",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "It is the most fun",
+    "It is urgent",
+    "Managers demand it"
+   ]
   },
   {
    "q": "'Every yes is...'",
    "a": "...a no to something else",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "...a promotion",
+    "...a mistake",
+    "...free"
+   ]
   },
   {
    "q": "Agreeing to everything to be liked leads to:",
    "a": "Missed deadlines that damage trust",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Faster promotion",
+    "Better work-life balance",
+    "Fewer emails"
+   ]
   },
   {
    "q": "The 'S' in SMART stands for:",
    "a": "Specific",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Simple",
+    "Strategic",
+    "Smart"
+   ]
   },
   {
    "q": "Under each milestone you should list:",
    "a": "The next physical action",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Ten goals",
+    "A new vision",
+    "Your salary"
+   ]
   },
   {
    "q": "How often should you review goal progress?",
    "a": "Weekly",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Yearly",
+    "Never",
+    "Every five years"
+   ]
   },
   {
    "q": "Most people spend too long on:",
    "a": "Urgent tasks",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Important tasks",
+    "Planning",
+    "Learning"
+   ]
   },
   {
    "q": "'Let me check my priorities and come back to you' is which step of saying no?",
    "a": "Pause",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Offer an alternative",
+    "Explain the trade-off",
+    "Apologise"
+   ]
   },
   {
    "q": "Offering 'a later date, a smaller version, or another person' is:",
    "a": "Offering an alternative",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Being passive",
+    "Pausing",
+    "Over-apologising"
+   ]
   },
   {
    "q": "Which advice goes with setting direction and goals?",
    "a": "Limit active goals to about three",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Use SBI",
+    "Breathe 4 in, 6 out",
+    "Do a time audit"
+   ]
   },
   {
    "q": "What does **Specific** mean in SMART?",
    "a": "Clear and precise",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Challenging but realistic",
+    "Has a number or evidence",
+    "Has a deadline"
+   ]
   },
   {
    "q": "What does **Measurable** mean in SMART?",
    "a": "Has a number or evidence",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Linked to your vision and role",
+    "Challenging but realistic",
+    "Has a deadline"
+   ]
   },
   {
    "q": "What does **Achievable** mean in SMART?",
    "a": "Challenging but realistic",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Clear and precise",
+    "Has a deadline",
+    "Linked to your vision and role"
+   ]
   },
   {
    "q": "What does **Relevant** mean in SMART?",
    "a": "Linked to your vision and role",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Has a number or evidence",
+    "Challenging but realistic",
+    "Has a deadline"
+   ]
   },
   {
    "q": "What does **Time-bound** mean in SMART?",
    "a": "Has a deadline",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Linked to your vision and role",
+    "Clear and precise",
+    "Has a number or evidence"
+   ]
   },
   {
    "q": "Which question goes with **Specific** in SMART?",
    "a": "What exactly will I achieve?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Do I have the resources and skills?",
+    "By when?",
+    "Why does this matter?"
+   ]
   },
   {
    "q": "Which question goes with **Measurable** in SMART?",
    "a": "How will I know it is done?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "By when?",
+    "Do I have the resources and skills?",
+    "What exactly will I achieve?"
+   ]
   },
   {
    "q": "Which question goes with **Achievable** in SMART?",
    "a": "Do I have the resources and skills?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "What exactly will I achieve?",
+    "Why does this matter?",
+    "How will I know it is done?"
+   ]
   },
   {
    "q": "Which question goes with **Relevant** in SMART?",
    "a": "Why does this matter?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "What exactly will I achieve?",
+    "How will I know it is done?",
+    "By when?"
+   ]
   },
   {
    "q": "Which question goes with **Time-bound** in SMART?",
    "a": "By when?",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "What exactly will I achieve?",
+    "Do I have the resources and skills?",
+    "How will I know it is done?"
+   ]
   },
   {
    "q": "Vague goals produce:",
    "a": "Vague results",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Fast results",
+    "No work",
+    "Clear results"
+   ]
   },
   {
    "q": "How many milestones should a 90-day goal be divided into?",
    "a": "3 to 5",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "1",
+    "10 to 20",
+    "50"
+   ]
   },
   {
    "q": "Urgent tasks demand attention now. Important tasks:",
    "a": "Contribute to your goals",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Can always wait",
+    "Are someone else's",
+    "Have no deadline"
+   ]
   },
   {
    "q": "Most people spend too long on which tasks?",
    "a": "Urgent ones",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Important ones",
+    "Quadrant 2",
+    "Learning"
+   ]
   },
   {
    "q": "“Every yes is a no to something else” is about:",
    "a": "Saying no well",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Time blocking",
+    "Habit loops",
+    "SBI"
+   ]
   },
   {
    "q": "What is meant by **Time audit**?",
    "a": "Record activities in 30-minute blocks for 3 to 5 days, tag, count, then stop/delegate/shorten/batch.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Assigning tasks to specific times in the calendar instead of an open-ended list.",
+    "Full attention, no interrupting, paraphrasing, open questions, noticing feelings.",
+    "25 minutes focus, 5 minutes break, longer break after four rounds. Best for starting tasks you avoid."
+   ]
   },
   {
    "q": "What is meant by **Time blocking**?",
    "a": "Assigning tasks to specific times in the calendar instead of an open-ended list.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Full attention, no interrupting, paraphrasing, open questions, noticing feelings.",
+    "25 minutes focus, 5 minutes break, longer break after four rounds. Best for starting tasks you avoid.",
+    "Wins at the other person's expense. Result: fear, damaged relationships."
+   ]
   },
   {
    "q": "What is meant by **Buffer time**?",
    "a": "About 20% of the week kept free for surprises",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Really rapid task switching. Lowers quality, increases time.",
+    "Assigning tasks to specific times in the calendar instead of an open-ended list.",
+    "Clear and precise. What exactly will I achieve?"
+   ]
   },
   {
    "q": "What is meant by **Pomodoro**?",
    "a": "25 minutes focus, 5 minutes break, longer break after four rounds. Best for starting tasks you avoid.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Record activities in 30-minute blocks for 3 to 5 days, tag, count, then stop/delegate/shorten/batch.",
+    "About 20% of the week kept free for surprises",
+    "Final output: vision, goals, priorities, habits, relationships, resilience. Reviewed monthly."
+   ]
   },
   {
    "q": "What is meant by **Deep work**?",
    "a": "Focused, distraction-free work (60 to 120 minutes) on demanding tasks.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Assigning tasks to specific times in the calendar instead of an open-ended list.",
+    "Renewed by focusing on one task, removing distractions, learning something new.",
+    "About 20% of the week kept free for surprises"
+   ]
   },
   {
    "q": "What is meant by **Two-minute rule**?",
    "a": "If it takes under two minutes, do it now",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Doing things right (doing tasks well and quickly)",
+    "Situation, Behaviour, Impact feedback model",
+    "Record activities in 30-minute blocks for 3 to 5 days, tag, count, then stop/delegate/shorten/batch."
+   ]
   },
   {
    "q": "What is meant by **Eat the frog**?",
    "a": "Do the hardest task first. Beats procrastination",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "After [existing habit], I will [new habit] in [place]",
+    "Choosing a more useful way to interpret an event",
+    "About 20% of the week kept free for surprises"
+   ]
   },
   {
    "q": "What is meant by **Multitasking**?",
    "a": "Really rapid task switching. Lowers quality, increases time.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Written at the end of the day to clear your head before sleep.",
+    "Record activities in 30-minute blocks for 3 to 5 days, tag, count, then stop/delegate/shorten/batch.",
+    "Do the hardest task first. Beats procrastination"
+   ]
   },
   {
    "q": "Most people ___ how much time they spend on important work.",
    "a": "Overestimate",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Underestimate",
+    "Exactly know",
+    "Never think about"
+   ]
   },
   {
    "q": "The goal of a time audit is:",
    "a": "Information, not blame",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Punishment",
+    "To impress your manager",
+    "To fill a form"
+   ]
   },
   {
    "q": "Time blocking means:",
    "a": "Assigning tasks to specific times in your calendar",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Blocking colleagues from calling",
+    "Working without breaks",
+    "Making a long to-do list"
+   ]
   },
   {
    "q": "How much buffer time should you add to your week?",
    "a": "About 20%",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "About 1%",
+    "About 50%",
+    "None"
+   ]
   },
   {
    "q": "The Pomodoro technique uses:",
    "a": "25 minutes of focus followed by a 5-minute break",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "One 8-hour block",
+    "Random breaks",
+    "Email every five minutes"
+   ]
   },
   {
    "q": "Deep work is a long uninterrupted block of about:",
    "a": "60 to 120 minutes",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "5 minutes",
+    "8 hours",
+    "2 minutes"
+   ]
   },
   {
    "q": "'Eat the frog' means:",
    "a": "Do the hardest task first",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Do the easiest task first",
+    "Take a long lunch",
+    "Delegate everything"
+   ]
   },
   {
    "q": "Multitasking is really:",
    "a": "Rapid task switching",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Doing two things perfectly at once",
+    "A key productivity skill",
+    "Deep work"
+   ]
   },
   {
    "q": "Why is multitasking harmful?",
    "a": "Switching between tasks lowers quality and speed",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "It makes work enjoyable",
+    "It is only harmful for managers",
+    "It is not harmful"
+   ]
   },
   {
    "q": "To manage email well you should:",
    "a": "Check it at set times, not continuously",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Keep it open all day",
+    "Reply within one minute",
+    "Never read it"
+   ]
   },
   {
    "q": "Good email practice includes:",
    "a": "Clear subject lines and one question per email",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Long emails with many questions",
+    "No subject line",
+    "Copying everyone"
+   ]
   },
   {
    "q": "Constantly responding to messages:",
    "a": "Trains others to expect instant replies",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Makes you more effective",
+    "Reduces interruptions",
+    "Is required by the course"
+   ]
   },
   {
    "q": "Meetings without a purpose and agenda should be:",
    "a": "Declined",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Extended",
+    "Attended twice",
+    "Recorded"
+   ]
   },
   {
    "q": "Which tag is used in a time audit?",
    "a": "Interruptions",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Holidays abroad",
+    "Salary",
+    "Vision"
+   ]
   },
   {
    "q": "The first step of weekly planning is:",
    "a": "Review goals and commitments for the week",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Add buffer time",
+    "Check email",
+    "Block breaks"
+   ]
   },
   {
    "q": "The second step of weekly planning is:",
    "a": "Block fixed meetings and deadlines",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Review goals",
+    "Add buffer",
+    "Eat the frog"
+   ]
   },
   {
    "q": "What should you agree with your team to reduce interruptions?",
    "a": "Quiet hours",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Longer meetings",
+    "Instant replies",
+    "More notifications"
+   ]
   },
   {
    "q": "Which advice goes with managing time and focus?",
    "a": "Batch email and messages",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Start tiny",
+    "Use SBI",
+    "Reframe setbacks"
+   ]
   },
   {
    "q": "Most people overestimate how much time they spend on:",
    "a": "Important work",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Email",
+    "Breaks",
+    "Meetings"
+   ]
   },
   {
    "q": "Time blocking makes what visible?",
    "a": "Trade-offs",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Salaries",
+    "Mistakes",
+    "Holidays"
+   ]
   },
   {
    "q": "Where should the top three priorities go?",
    "a": "In your best energy hours",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "After email",
+    "At the end of the day",
+    "Whenever time is left"
+   ]
   },
   {
    "q": "How should you check email?",
    "a": "At set times, not continuously",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Every minute",
+    "Never",
+    "Only on weekends"
+   ]
   },
   {
    "q": "What should you do with meetings that have no agenda?",
    "a": "Decline them",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Accept them all",
+    "Extend them",
+    "Record them"
+   ]
   },
   {
    "q": "How many questions should each email ask?",
    "a": "One",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Five",
+    "Ten",
+    "As many as possible"
+   ]
   },
   {
    "q": "What should you agree with your team?",
    "a": "Quiet hours, and how to reach you for emergencies",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Longer meetings",
+    "No breaks",
+    "More notifications"
+   ]
   },
   {
    "q": "To avoid people expecting instant replies, you should:",
    "a": "Set expectations early",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Reply faster",
+    "Turn off your phone forever",
+    "Ignore everyone"
+   ]
   },
   {
    "q": "What is meant by **Habit**?",
    "a": "A behaviour repeated until it becomes automatic",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Renewed by focusing on one task, removing distractions, learning something new.",
+    "5 minutes, not 60",
+    "Choosing a more useful way to interpret an event"
+   ]
   },
   {
    "q": "What is meant by **Habit loop**?",
    "a": "Cue, Routine, Reward",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "The behaviour itself",
+    "Things you do well and enjoy",
+    "Has a deadline. By when?"
+   ]
   },
   {
    "q": "What is meant by **Cue**?",
    "a": "The trigger that starts the habit",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Known to me but not to others",
+    "The behaviour itself",
+    "Renewed by sleep, movement, water, regular meals, breaks"
+   ]
   },
   {
    "q": "What is meant by **Routine**?",
    "a": "The behaviour itself",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Demands attention now",
+    "Has a deadline. By when?",
+    "5 minutes, not 60"
+   ]
   },
   {
    "q": "What is meant by **Habit formula**?",
    "a": "After [existing habit], I will [new habit] in [place]",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Renewed by appreciation, positive relationships, things you enjoy.",
+    "Renewed by focusing on one task, removing distractions, learning something new.",
+    "List worries, circle those you can influence, act on one"
+   ]
   },
   {
    "q": "What is meant by **Start tiny**?",
    "a": "5 minutes, not 60",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Renewed by focusing on one task, removing distractions, learning something new.",
+    "Has a deadline. By when?",
+    "Known to me and known to others"
+   ]
   },
   {
    "q": "What is meant by **Friction**?",
    "a": "Add friction to bad habits; remove friction from good ones",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Renewed by appreciation, positive relationships, things you enjoy.",
+    "Written at the end of the day to clear your head before sleep.",
+    "A behaviour repeated until it becomes automatic"
+   ]
   },
   {
    "q": "What is meant by **Willpower**?",
    "a": "Relying on it alone often fails. Change the environment first.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Really rapid task switching. Lowers quality, increases time.",
+    "A behaviour repeated until it becomes automatic",
+    "Renewed by appreciation, positive relationships, things you enjoy."
+   ]
   },
   {
    "q": "What is meant by **Physical energy**?",
    "a": "Renewed by sleep, movement, water, regular meals, breaks",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Has a number or evidence. How will I know it is done?",
+    "Relying on it alone often fails. Change the environment first.",
+    "Renewed by connecting work to your values and vision"
+   ]
   },
   {
    "q": "What is meant by **Mental energy**?",
    "a": "Renewed by focusing on one task, removing distractions, learning something new.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Assigning tasks to specific times in the calendar instead of an open-ended list.",
+    "Relying on it alone often fails. Change the environment first.",
+    "The trigger that starts the habit"
+   ]
   },
   {
    "q": "What is meant by **Emotional energy**?",
    "a": "Renewed by appreciation, positive relationships, things you enjoy.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Ability to recover from setbacks and keep going. It can be developed.",
+    "The trigger that starts the habit",
+    "Wins at the other person's expense. Result: fear, damaged relationships."
+   ]
   },
   {
    "q": "What is meant by **Purpose energy**?",
    "a": "Renewed by connecting work to your values and vision",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Do the hardest task first. Beats procrastination",
+    "Small regular learning beats one long session a month",
+    "Doing the right things (choosing outcomes that matter)"
+   ]
   },
   {
    "q": "'Opening your laptop at 08:30' is an example of a:",
    "a": "Cue",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Routine",
+    "Reward",
+    "Value"
+   ]
   },
   {
    "q": "'Sense of control and progress' is an example of a:",
    "a": "Reward",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Cue",
+    "Routine",
+    "Blind spot"
+   ]
   },
   {
    "q": "To build habits you rarely need more:",
    "a": "Motivation",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Cues",
+    "Rewards",
+    "Small routines"
+   ]
   },
   {
    "q": "'After I pour my coffee, I will review my priorities' is an example of:",
    "a": "Anchoring a new habit to an existing habit",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Breaking a bad habit",
+    "Deep work",
+    "Reframing"
+   ]
   },
   {
    "q": "The rule for tracking a habit is:",
    "a": "Do not miss twice in a row",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Never miss once",
+    "Miss on weekends only",
+    "Track once a year"
+   ]
   },
   {
    "q": "To break a bad habit, first:",
    "a": "Identify the cue and change the environment",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Punish yourself",
+    "Ignore it",
+    "Do it more"
+   ]
   },
   {
    "q": "Putting your phone in another room is an example of:",
    "a": "Removing or hiding the cue",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Adding a reward",
+    "Deep work",
+    "Time auditing"
+   ]
   },
   {
    "q": "To break bad habits you should ___ friction to the bad habit.",
    "a": "Add",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Remove",
+    "Ignore",
+    "Hide"
+   ]
   },
   {
    "q": "Instead of relying on willpower alone, you should:",
    "a": "Change the environment first",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Try harder every day",
+    "Wait for motivation",
+    "Punish yourself for slips"
+   ]
   },
   {
    "q": "Sleep, movement, water and regular meals renew which energy?",
    "a": "Physical",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Mental",
+    "Emotional",
+    "Purpose"
+   ]
   },
   {
    "q": "Connecting work to your values and vision renews which energy?",
    "a": "Purpose",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Physical",
+    "Mental",
+    "Emotional"
+   ]
   },
   {
    "q": "Appreciation and positive relationships renew which energy?",
    "a": "Emotional",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Physical",
+    "Purpose",
+    "Mental"
+   ]
   },
   {
    "q": "Energy management means:",
    "a": "Renewing physical, mental, emotional and purpose energy",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Working longer hours",
+    "Avoiding rest",
+    "Drinking more coffee"
+   ]
   },
   {
    "q": "'Prepare what you need the night before' helps by:",
    "a": "Making the habit easy",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Adding friction",
+    "Removing the reward",
+    "Increasing willpower"
+   ]
   },
   {
    "q": "To make a habit stick you should track it:",
    "a": "On a calendar, day by day",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Once a year",
+    "Never",
+    "Only when you miss"
+   ]
   },
   {
    "q": "Turning social apps off your home screen:",
    "a": "Removes or hides a cue",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Adds a reward",
+    "Builds a new habit",
+    "Is deep work"
+   ]
   },
   {
    "q": "Replacing a bad routine should give:",
    "a": "A similar reward",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "No reward",
+    "A punishment",
+    "More cues"
+   ]
   },
   {
    "q": "Which renews mental energy?",
    "a": "Focusing on one task",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Multitasking",
+    "Skipping meals",
+    "More notifications"
+   ]
   },
   {
    "q": "Which advice goes with building habits and energy?",
    "a": "Manage energy as carefully as time",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Listen to understand",
+    "Batch email",
+    "Write SMART goals"
+   ]
   },
   {
    "q": "In the habit loop, “The behaviour” is the:",
    "a": "Routine",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Cue",
+    "Reward",
+    "Goal"
+   ]
   },
   {
    "q": "How do you renew **Physical energy**?",
    "a": "Sleep, movement, water, regular meals, breaks",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Appreciation, positive relationships, time for things you enjoy",
+    "Focus on one task, remove distractions, learn something new",
+    "Connect work to your values and vision"
+   ]
   },
   {
    "q": "How do you renew **Mental energy**?",
    "a": "Focus on one task, remove distractions, learn something new",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Appreciation, positive relationships, time for things you enjoy",
+    "Sleep, movement, water, regular meals, breaks",
+    "Connect work to your values and vision"
+   ]
   },
   {
    "q": "How do you renew **Emotional energy**?",
    "a": "Appreciation, positive relationships, time for things you enjoy",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Connect work to your values and vision",
+    "Sleep, movement, water, regular meals, breaks",
+    "Focus on one task, remove distractions, learn something new"
+   ]
   },
   {
    "q": "How do you renew **Purpose energy**?",
    "a": "Connect work to your values and vision",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Sleep, movement, water, regular meals, breaks",
+    "Appreciation, positive relationships, time for things you enjoy",
+    "Focus on one task, remove distractions, learn something new"
+   ]
   },
   {
    "q": "What is meant by **Style**?",
    "a": "How you like to work: detail or big picture, alone or with others, planning or improvising.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Focused, distraction-free work (60 to 120 minutes) on demanding tasks.",
+    "Pause, explain the trade-off, offer an alternative, be brief and kind.",
+    "A question that cannot be answered yes/no: 'What happened next?'"
+   ]
   },
   {
    "q": "What is meant by **Active listening**?",
    "a": "Full attention, no interrupting, paraphrasing, open questions, noticing feelings.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "How you like to work: detail or big picture, alone or with others, planning or improvising.",
+    "Assigning tasks to specific times in the calendar instead of an open-ended list.",
+    "Repeating back in your own words: 'So what you are saying is...'"
+   ]
   },
   {
    "q": "What is meant by **Paraphrase**?",
    "a": "Repeating back in your own words: 'So what you are saying is...'",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Avoids saying what you need. Result: resentment, needs unmet.",
+    "Ability to recover from setbacks and keep going. It can be developed.",
+    "Does not remove it; small issues grow"
+   ]
   },
   {
    "q": "What is meant by **Open question**?",
    "a": "A question that cannot be answered yes/no: 'What happened next?'",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "How you like to work: detail or big picture, alone or with others, planning or improvising.",
+    "Ability to recover from setbacks and keep going. It can be developed.",
+    "Really rapid task switching. Lowers quality, increases time."
+   ]
   },
   {
    "q": "What is meant by **Passive**?",
    "a": "Avoids saying what you need. Result: resentment, needs unmet.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Written at the end of the day to clear your head before sleep.",
+    "Really rapid task switching. Lowers quality, increases time.",
+    "Full attention, no interrupting, paraphrasing, open questions, noticing feelings."
+   ]
   },
   {
    "q": "What is meant by **Aggressive**?",
    "a": "Wins at the other person's expense. Result: fear, damaged relationships.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Situation, Behaviour, Impact feedback model",
+    "Does not remove it; small issues grow",
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown."
+   ]
   },
   {
    "q": "What is meant by **SBI**?",
    "a": "Situation, Behaviour, Impact feedback model",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Renewed by connecting work to your values and vision",
+    "Has a number or evidence. How will I know it is done?",
+    "What matters most to you. Choose your top five"
+   ]
   },
   {
    "q": "What is meant by **Receiving feedback**?",
    "a": "Listen, thank, ask questions; decide later what to act on",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A question that cannot be answered yes/no: 'What happened next?'",
+    "Add friction to bad habits; remove friction from good ones",
+    "Small regular learning beats one long session a month"
+   ]
   },
   {
    "q": "What is meant by **Avoiding conflict**?",
    "a": "Does not remove it; small issues grow",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Urgent, not important: Delegate or limit",
+    "Known to others but not to me",
+    "Urgent and important: Do now"
+   ]
   },
   {
    "q": "Most people listen in order to:",
    "a": "Reply, not to understand",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Important but not urgent",
+    "It is what stops crises",
+    "What matters most to you"
+   ]
   },
   {
    "q": "Active listening includes:",
    "a": "Paraphrasing and asking open questions",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Preparing your reply while the other talks",
+    "Interrupting to help",
+    "Giving advice at once"
+   ]
   },
   {
    "q": "'So what you are saying is...' is an example of:",
    "a": "Paraphrasing",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Interrupting",
+    "Aggressive communication",
+    "Eat the frog"
+   ]
   },
   {
    "q": "Active listening means noticing:",
    "a": "Feelings as well as facts",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Only facts",
+    "Only the speaker's mistakes",
+    "Only your phone"
+   ]
   },
   {
    "q": "Which communication style avoids saying what you need?",
    "a": "Passive",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Aggressive",
+    "Assertive",
+    "Active"
+   ]
   },
   {
    "q": "Which communication style wins at the other person's expense?",
    "a": "Aggressive",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Passive",
+    "Assertive",
+    "Reflective"
+   ]
   },
   {
    "q": "The assertive style leads to:",
    "a": "Trust and better outcomes",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Resentment",
+    "Fear",
+    "Silence"
+   ]
   },
   {
    "q": "'I can finish the analysis by Thursday. If you need it Tuesday, we need to remove another task.' This is:",
    "a": "Assertive",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Passive",
+    "Aggressive",
+    "Avoidant"
+   ]
   },
   {
    "q": "SBI stands for:",
    "a": "Situation, Behaviour, Impact",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Skill, Belief, Intent",
+    "Speak, Block, Insist",
+    "Start, Build, Improve"
+   ]
   },
   {
    "q": "In SBI, '...and the client stopped sharing ideas' is the:",
    "a": "Impact",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Situation",
+    "Behaviour",
+    "Intent"
+   ]
   },
   {
    "q": "In SBI, '...you interrupted the client twice...' is the:",
    "a": "Behaviour",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Situation",
+    "Impact",
+    "Belief"
+   ]
   },
   {
    "q": "Feedback should be about:",
    "a": "Behaviour, not personality",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Personality, not behaviour",
+    "Rumours",
+    "Old mistakes from years ago"
+   ]
   },
   {
    "q": "Where should feedback be given?",
    "a": "In private",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "In front of the whole team",
+    "On social media",
+    "By anonymous note"
+   ]
   },
   {
    "q": "Feedback is described as:",
    "a": "Information, not judgment",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Judgment, not information",
+    "Criticism to avoid",
+    "Only for poor performers"
+   ]
   },
   {
    "q": "Conflict should end with:",
    "a": "Agreed actions and a follow-up date",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A winner and a loser",
+    "Silence",
+    "A complaint to HR"
+   ]
   },
   {
    "q": "Active listening starts with:",
    "a": "Giving full attention",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Preparing your answer",
+    "Checking your phone",
+    "Giving advice"
+   ]
   },
   {
    "q": "The passive style leads to:",
    "a": "Resentment and unmet needs",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Trust",
+    "Fear in others",
+    "Better outcomes"
+   ]
   },
   {
    "q": "The aggressive style leads to:",
    "a": "Fear and damaged relationships",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Trust",
+    "Resentment only in yourself",
+    "Better outcomes"
+   ]
   },
   {
    "q": "In SBI, 'In yesterday's client meeting...' is the:",
    "a": "Situation",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Behaviour",
+    "Impact",
+    "Belief"
+   ]
   },
   {
    "q": "Which advice goes with communicating and handling conflict?",
    "a": "Address conflict early and focus on interests",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Start tiny",
+    "Batch email",
+    "Learn 20 minutes a day"
+   ]
   },
   {
    "q": "Feedback should be given:",
    "a": "Soon, in private, about behaviour",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Late, in public, about personality",
+    "Never",
+    "Only in writing"
+   ]
   },
   {
    "q": "In conflict, separate the person from:",
    "a": "The problem",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "The team",
+    "The meeting",
+    "The company"
+   ]
   },
   {
    "q": "What is meant by **Reward**?",
    "a": "The benefit you feel",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "The behaviour itself",
+    "Things you do well and enjoy",
+    "Correct answer: "
+   ]
   },
   {
    "q": "What is meant by **Worry list**?",
    "a": "Written at the end of the day to clear your head before sleep.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Relying on it alone often fails. Change the environment first.",
+    "30: weekly planning + first milestone. 60: second habit + feedback conversation. 90: review with manager/mentor + next plan.",
+    "Repeating back in your own words: 'So what you are saying is...'"
+   ]
   },
   {
    "q": "What is meant by **Control what you can**?",
    "a": "List worries, circle those you can influence, act on one",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Linked to your vision and role. Why does this matter?",
+    "The benefit you feel",
+    "Small regular learning beats one long session a month"
+   ]
   },
   {
    "q": "What is meant by **Resilience**?",
    "a": "Ability to recover from setbacks and keep going. It can be developed.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "A question that cannot be answered yes/no: 'What happened next?'",
+    "Focused, distraction-free work (60 to 120 minutes) on demanding tasks.",
+    "Tool for sorting tasks by urgency and importance into four quadrants."
+   ]
   },
   {
    "q": "What is meant by **Reframing**?",
    "a": "Choosing a more useful way to interpret an event",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "After [existing habit], I will [new habit] in [place]",
+    "Small regular learning beats one long session a month",
+    "Has a number or evidence. How will I know it is done?"
+   ]
   },
   {
    "q": "What is meant by **70-20-10**?",
    "a": "Learning: 70% from doing, 20% from others, 10% from courses.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Challenging but realistic. Do I have the resources and skills?",
+    "The benefit you feel",
+    "Doing the right things (choosing outcomes that matter)"
+   ]
   },
   {
    "q": "What is meant by **20 minutes a day**?",
    "a": "Small regular learning beats one long session a month",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Learning: 70% from doing, 20% from others, 10% from courses.",
+    "Specific, Measurable, Achievable, Relevant, Time-bound",
+    "Doing the right things (choosing outcomes that matter)"
+   ]
   },
   {
    "q": "What is meant by **Personal Effectiveness Plan**?",
    "a": "Final output: vision, goals, priorities, habits, relationships, resilience. Reviewed monthly.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Written at the end of the day to clear your head before sleep.",
+    "Important, not urgent: Schedule. Where growth happens (planning, learning, relationships, prevention).",
+    "Renewed by focusing on one task, removing distractions, learning something new."
+   ]
   },
   {
    "q": "What is meant by **30-60-90 commitments**?",
    "a": "30: weekly planning + first milestone. 60: second habit + feedback conversation. 90: review with manager/mentor + next plan.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Wins at the other person's expense. Result: fear, damaged relationships.",
+    "A picture of the future you want, written in the present tense, linked to your values. 5 to 8 sentences, 3 years ahead.",
+    "25 minutes focus, 5 minutes break, longer break after four rounds. Best for starting tasks you avoid."
+   ]
   },
   {
    "q": "Some pressure:",
    "a": "Improves performance",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Always harms you",
+    "Is never felt",
+    "Must be avoided completely"
+   ]
   },
   {
    "q": "Racing thoughts and difficulty concentrating are stress signals in which area?",
    "a": "Thoughts",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Body",
+    "Feelings",
+    "Behaviour"
+   ]
   },
   {
    "q": "The slow breathing technique is:",
    "a": "In for 4 counts, out for 6, for two minutes",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "In for 10, out for 1",
+    "Hold your breath for a minute",
+    "Breathe fast for five minutes"
+   ]
   },
   {
    "q": "Resilience is:",
    "a": "The ability to recover from difficulty and keep going",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Never feeling stress",
+    "Avoiding all problems",
+    "Working without rest"
+   ]
   },
   {
    "q": "Can resilience be developed?",
    "a": "Yes",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "No, you are born with it",
+    "Only by managers",
+    "Only after retirement"
+   ]
   },
   {
    "q": "Reframing means:",
    "a": "Choosing a more useful interpretation of an event",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Pretending nothing happened",
+    "Avoiding the problem",
+    "Changing jobs"
+   ]
   },
   {
    "q": "The reframe of 'This is a disaster' is:",
    "a": "This is difficult. What is the next small step?",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "This is fine, ignore it",
+    "Someone else caused this",
+    "I should quit"
+   ]
   },
   {
    "q": "The reframe of 'I must be perfect' is:",
    "a": "I will do my best and improve with feedback",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "I will never try",
+    "Perfection is the only option",
+    "I will blame others"
+   ]
   },
   {
    "q": "'You cannot always control events, but you can...'",
    "a": "...choose your response",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "...avoid all stress",
+    "...control everyone",
+    "...ignore setbacks"
+   ]
   },
   {
    "q": "For continuous learning, what is better?",
    "a": "20 minutes a day",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "One long session once a month",
+    "Waiting for training",
+    "Reading only"
+   ]
   },
   {
    "q": "In the 70-20-10 idea, most learning (70%) comes from:",
    "a": "Doing",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Courses",
+    "Others",
+    "Books only"
+   ]
   },
   {
    "q": "In 70-20-10, the 10% comes from:",
    "a": "Courses",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Doing",
+    "Others",
+    "Sleeping"
+   ]
   },
   {
    "q": "How often should you review your Personal Effectiveness Plan?",
    "a": "Monthly",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Never",
+    "Every five years",
+    "Only when sick"
+   ]
   },
   {
    "q": "The 30-day commitment in the plan is:",
    "a": "Weekly planning habit in place and first goal milestone completed",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Goals reviewed with manager",
+    "Second habit established",
+    "Next 90-day plan written"
+   ]
   },
   {
    "q": "The 90-day commitment in the plan is:",
    "a": "Goals reviewed with manager or mentor and next 90-day plan written",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Weekly planning habit in place",
+    "First milestone completed",
+    "One feedback conversation held"
+   ]
   },
   {
    "q": "Which section of the plan contains 'one habit to build and one to reduce'?",
    "a": "Habits",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Vision",
+    "Relationships",
+    "Resilience"
+   ]
   },
   {
    "q": "Too much stress for too long harms:",
    "a": "Health, judgement and relationships",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Only your salary",
+    "Nothing",
+    "Only your computer"
+   ]
   },
   {
    "q": "Irritability and anxiety are signals in which area?",
    "a": "Feelings",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Body",
+    "Behaviour",
+    "Thoughts"
+   ]
   },
   {
    "q": "'Break big tasks into small steps' is the technique:",
    "a": "Plan",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Move",
+    "Connect",
+    "Breathe"
+   ]
   },
   {
    "q": "'Talk to a friend or colleague' is the technique:",
    "a": "Connect",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Plan",
+    "Move",
+    "Breathe"
+   ]
   },
   {
    "q": "The reframe of 'I failed, I am useless' is:",
    "a": "This did not work. What can I learn and change?",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "I should give up",
+    "It was someone else's fault",
+    "Nothing happened"
+   ]
   },
   {
    "q": "In 70-20-10, the 20% comes from:",
    "a": "Others",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Doing",
+    "Courses",
+    "Sleep"
+   ]
   },
   {
    "q": "For continuous learning, you should find a mentor and:",
    "a": "Be a mentor",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Avoid feedback",
+    "Stop practising",
+    "Only read"
+   ]
   },
   {
    "q": "The 60-day commitment in the plan is:",
    "a": "Second habit established and one feedback conversation held",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Weekly planning habit in place",
+    "Next 90-day plan written",
+    "Vision written"
+   ]
   },
   {
    "q": "Which plan section holds your Quadrant 2 activities and weekly time blocks?",
    "a": "Priorities",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Vision",
+    "Habits",
+    "Resilience"
+   ]
   },
   {
    "q": "**Headaches** is a stress signal in which area?",
    "a": "Body",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Behaviour",
+    "Thoughts",
+    "Feelings"
+   ]
   },
   {
    "q": "Knowing your early warning signs lets you:",
    "a": "Act sooner",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Ignore stress",
+    "Work longer",
+    "Blame others"
+   ]
   },
   {
    "q": "The slow breathing technique is in for 4 counts and out for:",
    "a": "6",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "2",
+    "4",
+    "10"
+   ]
   },
   {
    "q": "What does a 'worry list' at the end of the day help with?",
    "a": "Clearing your head before you sleep",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Planning holidays",
+    "Writing emails",
+    "Budgeting"
+   ]
   },
   {
    "q": "How often should you apply, reflect and review learning?",
    "a": "Each month",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Each decade",
+    "Never",
+    "Each hour"
+   ]
   },
   {
    "q": "What goes in the **Vision** section of the plan?",
    "a": "Paste your three-year vision statement",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "One conversation, feedback or assertive request to complete",
+    "Quadrant 2 activities and weekly time blocks",
+    "Three SMART goals for the next 90 days"
+   ]
   },
   {
    "q": "What goes in the **Goals** section of the plan?",
    "a": "Three SMART goals for the next 90 days",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "One conversation, feedback or assertive request to complete",
+    "One habit to build and one to reduce, with cue and reward",
+    "Quadrant 2 activities and weekly time blocks"
+   ]
   },
   {
    "q": "What goes in the **Priorities** section of the plan?",
    "a": "Quadrant 2 activities and weekly time blocks",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "One conversation, feedback or assertive request to complete",
+    "Three SMART goals for the next 90 days",
+    "One habit to build and one to reduce, with cue and reward"
+   ]
   },
   {
    "q": "What goes in the **Habits** section of the plan?",
    "a": "One habit to build and one to reduce, with cue and reward",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Paste your three-year vision statement",
+    "Three SMART goals for the next 90 days",
+    "One conversation, feedback or assertive request to complete"
+   ]
   },
   {
    "q": "What goes in the **Relationships** section of the plan?",
    "a": "One conversation, feedback or assertive request to complete",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "One habit to build and one to reduce, with cue and reward",
+    "Three SMART goals for the next 90 days",
+    "Paste your three-year vision statement"
+   ]
   },
   {
    "q": "In the 30-60-90 commitments, “Weekly planning habit in place” is due by:",
    "a": "30 days",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "7 days",
+    "1 year",
+    "90 days"
+   ]
   },
   {
    "q": "In the 30-60-90 commitments, “Second habit established” is due by:",
    "a": "60 days",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "1 year",
+    "30 days",
+    "90 days"
+   ]
   },
   {
    "q": "In the 30-60-90 commitments, “Goals reviewed with manager or mentor” is due by:",
    "a": "90 days",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "60 days",
+    "1 year",
+    "30 days"
+   ]
   }
  ]
 }

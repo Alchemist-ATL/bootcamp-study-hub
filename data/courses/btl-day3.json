@@ -3081,907 +3081,1812 @@
   {
    "q": "What is meant by **Fintech**?",
    "a": "Technology firms offering innovative financial products and services. Think of it like nimble start-ups opening new shops on the bank's street.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Every leg of a transaction is logged for reconciliation (STAN).",
+    "Terminals for cash withdrawal and card payment at the point of sale. Think of it like cash machines and shop tills at the edge of the network.",
+    "Upgrading or replacing legacy cores to become faster and more flexible. Think of it like renovating a house room by room while living in it."
+   ]
   },
   {
    "q": "What is meant by **Modular**?",
    "a": "Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Plans and systems to restore operations after a major outage. Think of it like a spare generator when the power fails.",
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
+    "Technology that automates compliance and regulatory reporting. Think of it like a tax return that fills itself in."
+   ]
   },
   {
    "q": "What is meant by **Open banking**?",
    "a": "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
+    "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it."
+   ]
   },
   {
    "q": "What is meant by **STAN**?",
    "a": "Every leg of a transaction is logged for reconciliation (STAN).",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "The feature that distinguishes modern cores from older batch systems.",
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
+    "Records measurable events or states, such as one row per transaction."
+   ]
   },
   {
    "q": "Before computers, bank operations were defined by:",
    "a": "Paper ledgers and handwritten records",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Mainframe batch runs",
+    "Mobile apps",
+    "Cloud servers"
+   ]
   },
   {
    "q": "Which decades saw batch-processing mainframes transform bank processing?",
    "a": "The 1960s and 1970s",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "The 1920s and 1930s",
+    "The 1990s",
+    "The 2010s"
+   ]
   },
   {
    "q": "With early batch mainframes, deposits and balances often updated:",
    "a": "Only after overnight runs",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Instantly on every channel",
+    "Once a month",
+    "Only at the branch counter"
+   ]
   },
   {
    "q": "Which 1980s technology made cash available 24/7 and extended banking beyond branches?",
    "a": "ATMs",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "USSD",
+    "Mainframes",
+    "Open banking APIs"
+   ]
   },
   {
    "q": "ATMs laid foundations for global access because they introduced:",
    "a": "Real-time validation and network integration",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Overnight batch posting",
+    "Paper vouchers",
+    "Manual reconciliation"
+   ]
   },
   {
    "q": "The current frontier of bank technology is:",
    "a": "APIs and cloud modernisation",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Paper ledgers",
+    "Batch mainframes",
+    "Cheque clearing"
+   ]
   },
   {
    "q": "Open banking and modular architecture let banks:",
    "a": "Connect with fintechs and offer banking-as-a-service",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Stop using the core",
+    "Avoid regulators",
+    "Remove all branches overnight"
+   ]
   },
   {
    "q": "Customers now expect banking to match the speed and personalisation of companies like:",
    "a": "Amazon, Netflix and Uber",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "The post office",
+    "Paper-based registries",
+    "Cheque clearing houses"
+   ]
   },
   {
    "q": "Which firms are examples of Fintech and Big Tech competition for banks?",
    "a": "Stripe, Apple and Google",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "NIBSS, Interswitch and eTranzact",
+    "ISACA, NIST and ISO",
+    "Oracle, SAP and IBM"
+   ]
   },
   {
    "q": "Which three regulatory frameworks push banks to modernise their technology?",
    "a": "PSD2, GDPR and Basel",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "NDPA, PCI DSS and ITIL",
+    "COBIT, NIST and ISO 27001",
+    "SWIFT, ISO 8583 and STAN"
+   ]
   },
   {
    "q": "PSD2 stands for:",
    "a": "Payment Services Directive 2",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Personal Security Data 2",
+    "Payment Switch Design 2",
+    "Public Sector Data 2"
+   ]
   },
   {
    "q": "GDPR stands for:",
    "a": "General Data Protection Regulation",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Global Digital Payments Rule",
+    "General Deposit Protection Register",
+    "Governance, Data, Privacy and Risk"
+   ]
   },
   {
    "q": "Regulation pushes banks to modernise because it demands:",
    "a": "Automated reporting, compliance in workflows and security at scale",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "More paper forms",
+    "Fewer digital channels",
+    "Slower reporting cycles"
+   ]
   },
   {
    "q": "Why does cost pressure make technology 'non-negotiable'?",
    "a": "Low rates and rising compliance costs squeeze margins, so manual processes are too expensive",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Technology is always free",
+    "Regulators ban manual work",
+    "Customers pay for all IT"
+   ]
   },
   {
    "q": "In which decades did batch-processing mainframes enable large-scale transaction handling?",
    "a": "1960s and 1970s",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "1880s",
+    "1980s and 1990s",
+    "2010s"
+   ]
   },
   {
    "q": "In which decade did ATMs make cash available 24/7?",
    "a": "1980s",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "1950s",
+    "2000s",
+    "2020s"
+   ]
   },
   {
    "q": "With early mainframes, when did deposits and balances often update?",
    "a": "Overnight runs",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Instantly",
+    "Once a month",
+    "Never"
+   ]
   },
   {
    "q": "What is the current frontier of bank technology?",
    "a": "APIs and cloud modernization",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "Paper ledgers",
+    "Mainframes",
+    "ATMs"
+   ]
   },
   {
    "q": "What is meant by **Core Banking System**?",
    "a": "The central platform that processes accounts, deposits, loans and transactions. Think of it like the engine room of a ship.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Upgrading or replacing legacy cores to become faster and more flexible. Think of it like renovating a house room by room while living in it.",
+    "Legacy systems: one tightly coupled block of code",
+    "The traffic controller: authentication, integration and orchestration."
+   ]
   },
   {
    "q": "What is meant by **Core Modernisation**?",
    "a": "Upgrading or replacing legacy cores to become faster and more flexible. Think of it like renovating a house room by room while living in it.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The central platform that processes accounts, deposits, loans and transactions. Think of it like the engine room of a ship.",
+    "The format of the authorisation request the ATM sends",
+    "Plans and systems to restore operations after a major outage. Think of it like a spare generator when the power fails."
+   ]
   },
   {
    "q": "What is meant by **Batch processing**?",
    "a": "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
+    "The traffic controller: authentication, integration and orchestration."
+   ]
   },
   {
    "q": "What is meant by **Real-time posting**?",
    "a": "The feature that distinguishes modern cores from older batch systems.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Prevents unauthorised access to the technology stack",
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "The format of the authorisation request the ATM sends"
+   ]
   },
   {
    "q": "What is meant by **Monolithic**?",
    "a": "Legacy systems: one tightly coupled block of code",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Analysis and reporting: what the data warehouse is built for.",
+    "The format of the authorisation request the ATM sends",
+    "The traffic controller: authentication, integration and orchestration."
+   ]
   },
   {
    "q": "What is meant by **COBOL**?",
    "a": "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Upgrading or replacing legacy cores to become faster and more flexible. Think of it like renovating a house room by room while living in it.",
+    "Know Your Customer. Core audit trails and controls help banks meet KYC requirements.",
+    "Wrapping legacy cores with APIs and gradually adding new components."
+   ]
   },
   {
    "q": "What is meant by **Technical debt**?",
    "a": "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The traffic controller: authentication, integration and orchestration.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "Records measurable events or states, such as one row per transaction."
+   ]
   },
   {
    "q": "What is meant by **Strangler approach**?",
    "a": "Wrapping legacy cores with APIs and gradually adding new components.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "The feature that distinguishes modern cores from older batch systems."
+   ]
   },
   {
    "q": "What is meant by **Event-driven architecture**?",
    "a": "One of the three things modern integration relies on, with APIs and middleware.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The central platform that processes accounts, deposits, loans and transactions. Think of it like the engine room of a ship.",
+    "Know Your Customer. Core audit trails and controls help banks meet KYC requirements.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront."
+   ]
   },
   {
    "q": "What is meant by **Single source of truth**?",
    "a": "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "Upgrading or replacing legacy cores to become faster and more flexible. Think of it like renovating a house room by room while living in it."
+   ]
   },
   {
    "q": "What is meant by **General ledger**?",
    "a": "The core integrates with it as part of managing ledgers and posting.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The feature that distinguishes modern cores from older batch systems.",
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront."
+   ]
   },
   {
    "q": "What is meant by **End-of-Day (EOD)**?",
    "a": "Core processing that posts interest and charges, rolls the business date and balances the GL.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "The traffic controller: authentication, integration and orchestration."
+   ]
   },
   {
    "q": "What is meant by **Presentation layer**?",
    "a": "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "The central platform that processes accounts, deposits, loans and transactions. Think of it like the engine room of a ship."
+   ]
   },
   {
    "q": "What is meant by **Middleware layer**?",
    "a": "The traffic controller: authentication, integration and orchestration.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Legacy systems: one tightly coupled block of code",
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "Rules engines applying business logic, such as how payments are routed."
+   ]
   },
   {
    "q": "What is meant by **Backend layer**?",
    "a": "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Operating Expenditure. Modern cores shift to flexible OPEX models.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.",
+    "Wrapping legacy cores with APIs and gradually adding new components."
+   ]
   },
   {
    "q": "What is meant by **Orchestration**?",
    "a": "Rules engines applying business logic, such as how payments are routed.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Copying only rows changed since the last load, using a timestamp.",
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve."
+   ]
   },
   {
    "q": "What is meant by **Firewall**?",
    "a": "Prevents unauthorised access to the technology stack",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Rules engines applying business logic, such as how payments are routed.",
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "What the switch reads to identify the issuer"
+   ]
   },
   {
    "q": "What is meant by **ISO8583**?",
    "a": "The format of the authorisation request the ATM sends",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Prevents unauthorised access to the technology stack",
+    "Legacy systems: one tightly coupled block of code",
+    "Wrapping legacy cores with APIs and gradually adding new components."
+   ]
   },
   {
    "q": "What is meant by **OPEX**?",
    "a": "Operating Expenditure. Modern cores shift to flexible OPEX models.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The core integrates with it as part of managing ledgers and posting.",
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "The feature that distinguishes modern cores from older batch systems."
+   ]
   },
   {
    "q": "What is meant by **AML**?",
    "a": "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "Rules engines applying business logic, such as how payments are routed.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it."
+   ]
   },
   {
    "q": "What is meant by **KYC**?",
    "a": "Know Your Customer. Core audit trails and controls help banks meet KYC requirements.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "Rules engines applying business logic, such as how payments are routed.",
+    "Legacy systems: one tightly coupled block of code"
+   ]
   },
   {
    "q": "What is meant by **ERP**?",
    "a": "Enterprise Resource Planning. ERP platforms sit in the backend layer.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "Records measurable events or states, such as one row per transaction.",
+    "Wrapping legacy cores with APIs and gradually adding new components."
+   ]
   },
   {
    "q": "The core banking system is described as:",
    "a": "The engine room of the bank",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The shop window of the bank",
+    "The bank's marketing team",
+    "The regulator's office"
+   ]
   },
   {
    "q": "What is the main function of a core banking system?",
    "a": "To process and record deposits, loans and transactions",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "To guarantee higher interest rates",
+    "To design financial products",
+    "To handle marketing and advertising"
+   ]
   },
   {
    "q": "Which feature distinguishes modern core systems from older batch systems?",
    "a": "Real-time transaction posting",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Overnight updates",
+    "Manual accounting balances",
+    "Paper-based reconciliation"
+   ]
   },
   {
    "q": "What is the main purpose of core integration?",
    "a": "To ensure different systems work together seamlessly",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "To reduce the number of employees",
+    "To replace legacy systems entirely",
+    "To build new marketing channels"
+   ]
   },
   {
    "q": "Which component is the single source of truth in a core banking system?",
    "a": "The centralised account ledger",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Transaction receipts",
+    "Customer relationship management",
+    "Marketing reports"
+   ]
   },
   {
    "q": "Which design principle is central to modern banking architecture?",
    "a": "Cloud-native modular design with APIs",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Batch file transfers",
+    "Proprietary closed loops",
+    "Monolithic mainframes"
+   ]
   },
   {
    "q": "Which three jobs does the core banking system do?",
    "a": "Holds balances, posts every transaction, runs interest, fees and end-of-day",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Designs ads, runs CRM, prints cards",
+    "Routes to other banks, sets fees, returns approvals",
+    "Stores history, cleans data, feeds reports"
+   ]
   },
   {
    "q": "How does the core handle product complexity such as loan and card pricing?",
    "a": "It applies pricing, fees and interest rules automatically",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Staff calculate each fee by hand",
+    "The CRM sets all prices",
+    "The switch decides interest"
+   ]
   },
   {
    "q": "Why do regulators rely on the core's accuracy?",
    "a": "Audit trails and controls in the core support AML, KYC and reporting",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The core writes the law",
+    "The core replaces auditors",
+    "The regulator owns the core"
+   ]
   },
   {
    "q": "AML stands for:",
    "a": "Anti-Money Laundering",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Automated Market Lending",
+    "Account Management Ledger",
+    "Audit and Monitoring Log"
+   ]
   },
   {
    "q": "KYC stands for:",
    "a": "Know Your Customer",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Keep Your Cash",
+    "Key Yield Calculation",
+    "Know Your Card"
+   ]
   },
   {
    "q": "Legacy mainframe cores are often written in which language?",
    "a": "COBOL",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Python",
+    "JavaScript",
+    "Swift"
+   ]
   },
   {
    "q": "Legacy cores were designed for:",
    "a": "Stability, not agility",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Agility, not stability",
+    "Marketing, not processing",
+    "Mobile apps first"
+   ]
   },
   {
    "q": "Roughly what share of IT budgets do legacy cores consume just to maintain?",
    "a": "About 70%",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "About 10%",
+    "About 30%",
+    "About 95%"
+   ]
   },
   {
    "q": "Modern cores let banks launch new products in:",
    "a": "Weeks rather than years",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Decades",
+    "Exactly one year",
+    "Only after a full core replacement"
+   ]
   },
   {
    "q": "Modern cores shift spending towards:",
    "a": "Flexible operating expenditure (OPEX)",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Large one-off capital purchases only",
+    "Paper processes",
+    "Fixed mainframe licences"
+   ]
   },
   {
    "q": "Core integration connects which systems so the bank works as one?",
    "a": "Core banking, payments, lending and CRM",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Only the ATMs",
+    "Only the website",
+    "Only HR and payroll"
+   ]
   },
   {
    "q": "Modern integration relies on:",
    "a": "APIs, middleware and event-driven architecture",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Couriers and paper forms",
+    "Overnight tape backups",
+    "Phone calls between departments"
+   ]
   },
   {
    "q": "What are the three layers of core banking architecture?",
    "a": "Presentation, middleware and backend",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Hardware, software and paper",
+    "Branch, head office and regulator",
+    "Front, side and back offices"
+   ]
   },
   {
    "q": "Mobile apps, ATMs, web portals and wearables belong to which layer?",
    "a": "Presentation",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Middleware",
+    "Backend",
+    "Data warehouse"
+   ]
   },
   {
    "q": "Core ledgers, payment engines, risk systems and ERP platforms sit in the:",
    "a": "Backend layer",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Presentation layer",
+    "Middleware layer",
+    "Customer layer"
+   ]
   },
   {
    "q": "ERP stands for:",
    "a": "Enterprise Resource Planning",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Electronic Routing Protocol",
+    "Enterprise Risk Policy",
+    "External Reporting Platform"
+   ]
   },
   {
    "q": "In banking architecture, the firewall's job is:",
    "a": "Preventing unauthorised access to the stack",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Speeding up the app",
+    "Storing history",
+    "Sending alerts to customers"
+   ]
   },
   {
    "q": "In banking architecture, mobile security means:",
    "a": "Protecting the mobile app from malware",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Locking the branch doors",
+    "Encrypting paper files",
+    "Backing up the core"
+   ]
   },
   {
    "q": "Which concept is “like the engine room of a ship”?",
    "a": "Core Banking System",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Cybersecurity",
+    "Legacy Systems",
+    "Fraud Management"
+   ]
   },
   {
    "q": "The core ensures every channel works off:",
    "a": "A single, accurate source of truth",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Its own separate ledger",
+    "Paper records",
+    "The CRM only"
+   ]
   },
   {
    "q": "For every transaction, the core validates it, applies debits and credits, checks for errors or fraud, and:",
    "a": "Posts results across accounts in real time",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Prints a receipt only",
+    "Waits a month",
+    "Emails the regulator"
+   ]
   },
   {
    "q": "Which requirements do core compliance controls help banks meet?",
    "a": "AML, KYC and reporting",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Marketing targets",
+    "HR payroll",
+    "Branch design"
+   ]
   },
   {
    "q": "What share of IT budgets do legacy cores consume just to maintain?",
    "a": "70%",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "7%",
+    "30%",
+    "100%"
+   ]
   },
   {
    "q": "Legacy systems are monolithic. Modern cores are:",
    "a": "Modular",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Paper-based",
+    "Batch-only",
+    "Single-block"
+   ]
   },
   {
    "q": "Modern cores shift costs to which model?",
    "a": "Flexible OPEX",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Fixed CAPEX only",
+    "Free",
+    "Barter"
+   ]
   },
   {
    "q": "Core integration connects bank systems so they function as:",
    "a": "One coherent whole",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Separate islands",
+    "A backup site",
+    "A data warehouse"
+   ]
   },
   {
    "q": "What does the “strangler approach” to modernisation involve?",
    "a": "Wrapping legacy cores with APIs and gradually adding new",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Shutting down old systems overnight",
+    "Outsourcing all IT",
+    "Replacing the core in one go"
+   ]
   },
   {
    "q": "What is meant by **Digital Channels**?",
    "a": "Mobile, web and USSD touchpoints customers use to bank. Think of it like the shop windows and doors of the bank.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "What the switch reads to identify the issuer",
+    "The card's bank, which approves or declines the transaction.",
+    "Behind Verve cards and Quickteller"
+   ]
   },
   {
    "q": "What is meant by **Payment Switch**?",
    "a": "Routes card and transfer transactions between banks and networks. Think of it like a sorting centre that routes letters to the right town.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Behind Verve cards and Quickteller",
+    "Terminals for cash withdrawal and card payment at the point of sale. Think of it like cash machines and shop tills at the edge of the network.",
+    "Mobile, web and USSD touchpoints customers use to bank. Think of it like the shop windows and doors of the bank."
+   ]
   },
   {
    "q": "What is meant by **ATM and POS**?",
    "a": "Terminals for cash withdrawal and card payment at the point of sale. Think of it like cash machines and shop tills at the edge of the network.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Behind Verve cards and Quickteller",
+    "Small independent services that together form a flexible application. Think of it like a food court of small stalls instead of one huge kitchen.",
+    "The central platform that processes accounts, deposits, loans and transactions. Think of it like the engine room of a ship."
+   ]
   },
   {
    "q": "What is meant by **USSD**?",
    "a": "One of the digital channels: mobile, web, USSD and agents",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "The core integrates with it as part of managing ledgers and posting.",
+    "Operating Expenditure. Modern cores shift to flexible OPEX models.",
+    "Behind Verve cards and Quickteller"
+   ]
   },
   {
    "q": "What is meant by **NIBSS**?",
    "a": "Instant payment and central switching infrastructure",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Behind Verve cards and Quickteller",
+    "The format of the authorisation request the ATM sends",
+    "Describes context: customer, account, product, branch, date."
+   ]
   },
   {
    "q": "What is meant by **Interswitch**?",
    "a": "Behind Verve cards and Quickteller",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Correct answer: ",
+    "Terminals for cash withdrawal and card payment at the point of sale. Think of it like cash machines and shop tills at the edge of the network.",
+    "Usually at the end of the day"
+   ]
   },
   {
    "q": "What is meant by **SWIFT**?",
    "a": "Messaging network for cross-border payments",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Instant payment and central switching infrastructure",
+    "The format of the authorisation request the ATM sends",
+    "The card's bank, which approves or declines the transaction."
+   ]
   },
   {
    "q": "What is meant by **BIN**?",
    "a": "What the switch reads to identify the issuer",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Terminals for cash withdrawal and card payment at the point of sale. Think of it like cash machines and shop tills at the edge of the network.",
+    "Routes card and transfer transactions between banks and networks. Think of it like a sorting centre that routes letters to the right town.",
+    "Behind Verve cards and Quickteller"
+   ]
   },
   {
    "q": "What is meant by **Issuer**?",
    "a": "The card's bank, which approves or declines the transaction.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Correct answer: ",
+    "Behind Verve cards and Quickteller",
+    "One of the digital channels: mobile, web, USSD and agents"
+   ]
   },
   {
    "q": "What is meant by **Response code 00**?",
    "a": "Correct answer: ",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "The card's bank, which approves or declines the transaction.",
+    "Terminals for cash withdrawal and card payment at the point of sale. Think of it like cash machines and shop tills at the edge of the network.",
+    "Prevents unauthorised access to the technology stack"
+   ]
   },
   {
    "q": "What is meant by **Clearing and settlement**?",
    "a": "Usually at the end of the day",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "The card's bank, which approves or declines the transaction.",
+    "Behind Verve cards and Quickteller",
+    "Messaging network for cross-border payments"
+   ]
   },
   {
    "q": "Which touchpoints are digital channels?",
    "a": "Mobile, web, USSD and agents",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Core ledger and GL",
+    "Data warehouse and ETL",
+    "SWIFT and ISO 8583"
+   ]
   },
   {
    "q": "Why must all digital channels feel consistent?",
    "a": "They share the same core, so customers expect the same balances and rules everywhere",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Regulators require identical colours",
+    "They are run by one person",
+    "They never touch the core"
+   ]
   },
   {
    "q": "Which four things does a payment switch do with payment messages?",
    "a": "Receives, routes, translates and settles",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Designs, prints, posts and files",
+    "Stores, cleans, loads and reports",
+    "Scores, blocks, learns and alerts"
+   ]
   },
   {
    "q": "Which Nigerian body runs instant payments and central switching?",
    "a": "NIBSS",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "NDPC",
+    "ISACA",
+    "PCI SSC"
+   ]
   },
   {
    "q": "Verve cards and Quickteller are associated with:",
    "a": "Interswitch",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "SWIFT",
+    "eTranzact",
+    "NIBSS"
+   ]
   },
   {
    "q": "SWIFT is a messaging network mainly used for:",
    "a": "Cross-border payments",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Local ATM cash",
+    "USSD menus",
+    "Data warehouse loading"
+   ]
   },
   {
    "q": "Which message standard does an ATM use to send an authorisation request?",
    "a": "ISO 8583",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "ISO 27001",
+    "PCI DSS",
+    "COBOL"
+   ]
   },
   {
    "q": "How does the switch identify the card's issuing bank?",
    "a": "It reads the BIN",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "It asks the customer",
+    "It checks the CRM",
+    "It reads the STAN"
+   ]
   },
   {
    "q": "In the switch's response codes, '00' means:",
    "a": "Approved",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Insufficient funds",
+    "Incorrect PIN",
+    "System down"
+   ]
   },
   {
    "q": "Response code 51 means:",
    "a": "Insufficient funds",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Approved",
+    "Incorrect PIN",
+    "Card expired"
+   ]
   },
   {
    "q": "Response code 55 means:",
    "a": "Incorrect PIN",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Approved",
+    "Insufficient funds",
+    "Do not honour"
+   ]
   },
   {
    "q": "What is the STAN used for?",
    "a": "Logging each leg for reconciliation",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Encrypting the PIN",
+    "Choosing the interest rate",
+    "Identifying the issuer"
+   ]
   },
   {
    "q": "ATM and POS terminals are described as:",
    "a": "Cash machines and shop tills at the edge of the network",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "The engine room",
+    "An archive room",
+    "Interpreters at a conference"
+   ]
   },
   {
    "q": "Which three points describe ATM and POS?",
    "a": "Reads card and PIN, connects to the switch, needs uptime and fraud checks",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Stores history, cleans data, feeds reports",
+    "Translates, queues, decouples",
+    "Prevents, detects, responds"
+   ]
   },
   {
    "q": "Which bank systems does the customer actually see?",
    "a": "Channels such as the app, ATM and POS; the core, middleware and switch are hidden",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "The core and switch only",
+    "Every system equally",
+    "None of them"
+   ]
   },
   {
    "q": "Which concept is “like the shop windows and doors of the bank”?",
    "a": "Digital Channels",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Legacy Systems",
+    "Core Modernisation",
+    "Payment Switch"
+   ]
   },
   {
    "q": "Which concept is “like a sorting centre that routes letters to the right town”?",
    "a": "Payment Switch",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Core Modernisation",
+    "Middleware",
+    "Fraud Management"
+   ]
   },
   {
    "q": "Which concept is “like cash machines and shop tills at the edge of the network”?",
    "a": "ATM and POS",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Middleware",
+    "Digital Channels",
+    "Legacy Systems"
+   ]
   },
   {
    "q": "What does the switch read to identify the issuer?",
    "a": "The BIN",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "The PIN",
+    "The STAN",
+    "The IP address"
+   ]
   },
   {
    "q": "What is used to log every leg for reconciliation?",
    "a": "STAN",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "BIN",
+    "PIN",
+    "KYC"
+   ]
   },
   {
    "q": "The payment switch is described as:",
    "a": "The traffic controller of electronic payment",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "The engine room",
+    "The archive room",
+    "The front door"
+   ]
   },
   {
    "q": "What is meant by **Data Warehouse**?",
    "a": "A central store of cleaned historical data used for reporting and analysis. Think of it like an archive room where records are organised for research.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Software that connects applications and moves data between them. Think of it like interpreters at a conference connecting different languages.",
+    "Records measurable events or states, such as one row per transaction.",
+    "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it."
+   ]
   },
   {
    "q": "What is meant by **CRM**?",
    "a": "Customer Relationship Management software that tracks every customer interaction. Think of it like a shopkeeper's notebook about each customer.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Routes card and transfer transactions between banks and networks. Think of it like a sorting centre that routes letters to the right town.",
+    "The central platform that processes accounts, deposits, loans and transactions. Think of it like the engine room of a ship.",
+    "Plans and systems to restore operations after a major outage. Think of it like a spare generator when the power fails."
+   ]
   },
   {
    "q": "What is meant by **Middleware**?",
    "a": "Software that connects applications and moves data between them. Think of it like interpreters at a conference connecting different languages.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Plans and systems to restore operations after a major outage. Think of it like a spare generator when the power fails.",
+    "Terminals for cash withdrawal and card payment at the point of sale. Think of it like cash machines and shop tills at the edge of the network.",
+    "The central platform that processes accounts, deposits, loans and transactions. Think of it like the engine room of a ship."
+   ]
   },
   {
    "q": "What is meant by **Cloud Computing**?",
    "a": "Renting computing, storage and services over the internet on demand. Think of it like renting a flat instead of buying: pay for what you use.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Terminals for cash withdrawal and card payment at the point of sale. Think of it like cash machines and shop tills at the edge of the network.",
+    "Software that connects applications and moves data between them. Think of it like interpreters at a conference connecting different languages.",
+    "Protecting systems, networks and data from attack and misuse. Think of it like locks, alarms and guards for a building."
+   ]
   },
   {
    "q": "What is meant by **OLAP**?",
    "a": "Analysis and reporting: what the data warehouse is built for.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Describes context: customer, account, product, branch, date.",
+    "Renting computing, storage and services over the internet on demand. Think of it like renting a flat instead of buying: pay for what you use.",
+    "Records measurable events or states, such as one row per transaction."
+   ]
   },
   {
    "q": "What is meant by **Full extract**?",
    "a": "Copying an entire table into the warehouse",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Software that connects applications and moves data between them. Think of it like interpreters at a conference connecting different languages.",
+    "Describes context: customer, account, product, branch, date.",
+    "The format of the authorisation request the ATM sends"
+   ]
   },
   {
    "q": "What is meant by **Incremental extract**?",
    "a": "Copying only rows changed since the last load, using a timestamp.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "Software that connects applications and moves data between them. Think of it like interpreters at a conference connecting different languages."
+   ]
   },
   {
    "q": "What is meant by **Change data capture**?",
    "a": "Reading the database log and streaming every insert, update and delete.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Renting computing, storage and services over the internet on demand. Think of it like renting a flat instead of buying: pay for what you use.",
+    "The feature that distinguishes modern cores from older batch systems.",
+    "A central store of cleaned historical data used for reporting and analysis. Think of it like an archive room where records are organised for research."
+   ]
   },
   {
    "q": "What is meant by **Staging area**?",
    "a": "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
+    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs."
+   ]
   },
   {
    "q": "What is meant by **Fact table**?",
    "a": "Records measurable events or states, such as one row per transaction.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Copying only rows changed since the last load, using a timestamp.",
+    "The core integrates with it as part of managing ledgers and posting.",
+    "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it."
+   ]
   },
   {
    "q": "What is meant by **Dimension table**?",
    "a": "Describes context: customer, account, product, branch, date.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Analysis and reporting: what the data warehouse is built for.",
+    "Reading the database log and streaming every insert, update and delete.",
+    "Copying only rows changed since the last load, using a timestamp."
+   ]
   },
   {
    "q": "What is meant by **Tight coupling**?",
    "a": "Middleware reduces it",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "Copying only rows changed since the last load, using a timestamp.",
+    "Usually at the end of the day"
+   ]
   },
   {
    "q": "What is meant by **Shared responsibility**?",
    "a": "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Plans and systems to restore operations after a major outage. Think of it like a spare generator when the power fails.",
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse."
+   ]
   },
   {
    "q": "Before the warehouse loads, the core must finish:",
    "a": "End-of-Day (EOD) processing",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "A marketing campaign",
+    "A disaster recovery drill",
+    "A security audit"
+   ]
   },
   {
    "q": "What happens during the core's End-of-Day?",
    "a": "Posting interest and charges, rolling the business date, balancing the GL",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Printing customer cards",
+    "Designing new products",
+    "Hiring staff"
+   ]
   },
   {
    "q": "Copying only rows changed since the last load, using a timestamp, is a:",
    "a": "Incremental extract",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Full extract",
+    "Change data capture",
+    "Fact table"
+   ]
   },
   {
    "q": "Reading the database log and streaming each insert, update and delete is:",
    "a": "Change data capture",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Full extract",
+    "Incremental extract",
+    "Deduplication"
+   ]
   },
   {
    "q": "Fact tables record:",
    "a": "Measurable events or states, such as transactions",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Descriptions such as customer and branch",
+    "Passwords",
+    "Marketing slogans"
+   ]
   },
   {
    "q": "Dimension tables describe:",
    "a": "Context such as customer, account, product, branch and date",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Only amounts",
+    "Only fees",
+    "Only errors"
+   ]
   },
   {
    "q": "CRM stands for:",
    "a": "Customer Relationship Management",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Core Risk Module",
+    "Central Reporting Mart",
+    "Card Routing Manager"
+   ]
   },
   {
    "q": "Middleware is like:",
    "a": "Interpreters at a conference connecting different languages",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Locks and alarms",
+    "A spare generator",
+    "An archive room"
+   ]
   },
   {
    "q": "Which three things does middleware do?",
    "a": "Translates messages, queues and routes them, reduces tight coupling",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Holds balances, posts, runs EOD",
+    "Reads card and PIN",
+    "Automates regulatory reports"
+   ]
   },
   {
    "q": "Cloud computing is like:",
    "a": "Renting a flat instead of buying: pay for what you use",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Building your own power station",
+    "An old bridge",
+    "A tax return that fills itself in"
+   ]
   },
   {
    "q": "Why do extra servers spin up on salary day?",
    "a": "Cloud scales up to handle the surge",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "The core crashes",
+    "Fraud is detected",
+    "The regulator asks"
+   ]
   },
   {
    "q": "Myth: 'Cloud is less secure.' What is the fact?",
    "a": "Well-governed cloud can exceed on-site security through shared responsibility",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Cloud is always hacked",
+    "Cloud has no security",
+    "Only on-site servers can be secured"
+   ]
   },
   {
    "q": "Which concept is “like an archive room where records are organised for research”?",
    "a": "Data Warehouse",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Cloud Computing",
+    "Core Modernisation",
+    "Payment Switch"
+   ]
   },
   {
    "q": "Which concept is “like a shopkeeper's notebook about each customer”?",
    "a": "CRM",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Payment Switch",
+    "Digital Channels",
+    "Fintech"
+   ]
   },
   {
    "q": "Which concept is “like interpreters at a conference connecting different languages”?",
    "a": "Middleware",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Cybersecurity",
+    "RegTech",
+    "Core Modernisation"
+   ]
   },
   {
    "q": "Which concept is “like renting a flat instead of buying: pay for what you use”?",
    "a": "Cloud Computing",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Middleware",
+    "Core Modernisation",
+    "Disaster Recovery"
+   ]
   },
   {
    "q": "Why must the warehouse wait for end-of-day?",
    "a": "The core must close the day: post interest and charges, roll the date, balance the GL",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "The lights are off",
+    "Regulators sleep",
+    "Customers stop banking"
+   ]
   },
   {
    "q": "Fact_Transaction has one row per:",
    "a": "Transaction",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Customer",
+    "Branch",
+    "Year"
+   ]
   },
   {
    "q": "Fact_Account_Balance_Daily has one row per:",
    "a": "Account per day",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Transaction",
+    "Branch per year",
+    "Customer per month"
+   ]
   },
   {
    "q": "Middleware sits:",
    "a": "Between systems and manages how they connect and exchange data",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Inside the ATM only",
+    "In the customer's phone only",
+    "In the data warehouse only"
+   ]
   },
   {
    "q": "What is meant by **Cybersecurity**?",
    "a": "Protecting systems, networks and data from attack and misuse. Think of it like locks, alarms and guards for a building.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it.",
+    "Renting computing, storage and services over the internet on demand. Think of it like renting a flat instead of buying: pay for what you use.",
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture."
+   ]
   },
   {
    "q": "What is meant by **RegTech**?",
    "a": "Technology that automates compliance and regulatory reporting. Think of it like a tax return that fills itself in.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
+    "Protecting systems, networks and data from attack and misuse. Think of it like locks, alarms and guards for a building."
+   ]
   },
   {
    "q": "What is meant by **Legacy Systems**?",
    "a": "Older platforms that still run critical processes but are hard to change. Think of it like an old, sturdy bridge that carries heavy traffic but is hard to widen.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Software that connects applications and moves data between them. Think of it like interpreters at a conference connecting different languages.",
+    "Small independent services that together form a flexible application. Think of it like a food court of small stalls instead of one huge kitchen.",
+    "Customer Relationship Management software that tracks every customer interaction. Think of it like a shopkeeper's notebook about each customer."
+   ]
   },
   {
    "q": "What is meant by **API**?",
    "a": "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Protecting systems, networks and data from attack and misuse. Think of it like locks, alarms and guards for a building.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "Technology that automates compliance and regulatory reporting. Think of it like a tax return that fills itself in."
+   ]
   },
   {
    "q": "Cybersecurity is like:",
    "a": "Locks, alarms and guards for a building",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A security camera",
+    "A spare generator",
+    "A food court"
+   ]
   },
   {
    "q": "The three cybersecurity verbs are:",
    "a": "Prevent, detect, respond",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Plan, do, check",
+    "Extract, transform, load",
+    "Identify, assess, treat"
+   ]
   },
   {
    "q": "What protects a mobile transfer from interception?",
    "a": "Encryption and monitoring",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "The CRM",
+    "The data warehouse",
+    "The POS"
+   ]
   },
   {
    "q": "Fraud management is like:",
    "a": "A security camera that spots suspicious behaviour",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Locks and guards",
+    "An archive room",
+    "Interpreters"
+   ]
   },
   {
    "q": "How does fraud management decide what to block?",
    "a": "Rules and models score each transaction",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "It blocks every transfer",
+    "It asks the customer's sister",
+    "It waits for month-end"
+   ]
   },
   {
    "q": "What can a fraud system do with a high-risk transaction?",
    "a": "Block it or add extra checks",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Approve it faster",
+    "Delete the account",
+    "Send it to the warehouse first"
+   ]
   },
   {
    "q": "RegTech is like:",
    "a": "A tax return that fills itself in",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A sorting centre",
+    "An old bridge",
+    "A spare generator"
+   ]
   },
   {
    "q": "What does RegTech do with large transactions?",
    "a": "Sends reports of large transactions to the regulator automatically",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Debits the customer's account",
+    "Routes to the other bank",
+    "Spins up cloud servers"
+   ]
   },
   {
    "q": "Legacy systems are like:",
    "a": "An old, sturdy bridge that carries heavy traffic but is hard to widen",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A food court",
+    "Renting a flat",
+    "A shopkeeper's notebook"
+   ]
   },
   {
    "q": "Myth: 'Legacy means useless.' The fact is:",
    "a": "Legacy cores are reliable, so banks wrap them with APIs before replacing them",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Legacy systems should be switched off today",
+    "Legacy systems cannot process transactions",
+    "Legacy systems are always in the cloud"
+   ]
   },
   {
    "q": "How do new apps work with a 20-year-old core banking system?",
    "a": "They wrap it with APIs",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "They replace it overnight",
+    "They ignore it",
+    "They print reports"
+   ]
   },
   {
    "q": "Which concept is “like locks, alarms and guards for a building”?",
    "a": "Cybersecurity",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Fintech",
+    "Core Modernisation",
+    "Microservices"
+   ]
   },
   {
    "q": "Which concept is “like a security camera that spots suspicious behaviour”?",
    "a": "Fraud Management",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Data Warehouse",
+    "Cloud Computing",
+    "Core Modernisation"
+   ]
   },
   {
    "q": "Which concept is “like a tax return that fills itself in”?",
    "a": "RegTech",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "CRM",
+    "Disaster Recovery",
+    "Core Modernisation"
+   ]
   },
   {
    "q": "Which concept is “like an old, sturdy bridge that carries heavy traffic but is hard to widen”?",
    "a": "Legacy Systems",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "CRM",
+    "Fintech",
+    "Middleware"
+   ]
   },
   {
    "q": "What is meant by **Microservices**?",
    "a": "Small independent services that together form a flexible application. Think of it like a food court of small stalls instead of one huge kitchen.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Renting computing, storage and services over the internet on demand. Think of it like renting a flat instead of buying: pay for what you use.",
+    "Customer Relationship Management software that tracks every customer interaction. Think of it like a shopkeeper's notebook about each customer.",
+    "Protecting systems, networks and data from attack and misuse. Think of it like locks, alarms and guards for a building."
+   ]
   },
   {
    "q": "What is meant by **Disaster Recovery**?",
    "a": "Plans and systems to restore operations after a major outage. Think of it like a spare generator when the power fails.",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.",
+    "Small independent services that together form a flexible application. Think of it like a food court of small stalls instead of one huge kitchen.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs."
+   ]
   },
   {
    "q": "Microservices are like:",
    "a": "A food court of small stalls instead of one huge kitchen",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "One huge kitchen",
+    "An old bridge",
+    "A spare generator"
+   ]
   },
   {
    "q": "Which is true of microservices?",
    "a": "Each service does one job and can be deployed and scaled independently",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Everything is one block of code",
+    "They need no monitoring",
+    "They replace the switch"
+   ]
   },
   {
    "q": "Disaster recovery is like:",
    "a": "A spare generator when the power fails",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "A food court",
+    "Renting a flat",
+    "A security camera"
+   ]
   },
   {
    "q": "Which three elements make up disaster recovery?",
    "a": "Backup site and data copies, recovery time and data loss targets, regular drills",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Rules, models and learning",
+    "Extract, stage and load",
+    "Channels, switch and core"
+   ]
   },
   {
    "q": "Fintechs are like:",
    "a": "Nimble start-ups opening new shops on the bank's street",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "The engine room",
+    "An archive room",
+    "Locks and alarms"
+   ]
   },
   {
    "q": "Fintechs typically:",
    "a": "Focus on one customer problem, use APIs and cloud, and partner or compete with banks",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Run COBOL mainframes",
+    "Avoid customers",
+    "Replace regulators"
+   ]
   },
   {
    "q": "How can a fintech wallet offer cheaper transfers?",
    "a": "By connecting to the same switch",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "By printing cash",
+    "By owning the core",
+    "By skipping KYC"
+   ]
   },
   {
    "q": "Core modernisation is like:",
    "a": "Renovating a house room by room while living in it",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Buying a new house overnight",
+    "An old bridge",
+    "A shopkeeper's notebook"
+   ]
   },
   {
    "q": "Which three principles guide core modernisation?",
    "a": "Replace piece by piece, run old and new together, migrate data carefully",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Replace everything at once, switch off the old, skip testing",
+    "Prevent, detect, respond",
+    "Identify, assess, treat"
+   ]
   },
   {
    "q": "As a transfer flows through a bank, what happens at the Core step?",
    "a": "Accounts are debited and credited",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "The request is routed securely",
+    "The other bank is reached",
+    "Data and alerts update"
+   ]
   },
   {
    "q": "As a transfer flows through a bank, at which step is the other bank reached?",
    "a": "Switch",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Channel",
+    "Middleware",
+    "Reports"
+   ]
   },
   {
    "q": "Myth: 'The app is the bank.' The fact is:",
    "a": "The app is only the front door; the core and many systems do the work",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "The app holds all balances",
+    "The app replaces the switch",
+    "The app is the regulator"
+   ]
   },
   {
    "q": "What links channels, risk and compliance in a bank?",
    "a": "Integration and data connect them",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Paper records connect them",
+    "Branches connect them",
+    "Nothing connects them"
+   ]
   },
   {
    "q": "Which concept is “like a food court of small stalls instead of one huge kitchen”?",
    "a": "Microservices",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Fintech",
+    "Legacy Systems",
+    "RegTech"
+   ]
   },
   {
    "q": "Which concept is “like a spare generator when the power fails”?",
    "a": "Disaster Recovery",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "ATM and POS",
+    "Fintech",
+    "Core Modernisation"
+   ]
   },
   {
    "q": "Which concept is “like nimble start-ups opening new shops on the bank's street”?",
    "a": "Fintech",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Core Banking System",
+    "Disaster Recovery",
+    "Payment Switch"
+   ]
   },
   {
    "q": "Which concept is “like renovating a house room by room while living in it”?",
    "a": "Core Modernisation",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "ATM and POS",
+    "Microservices",
+    "Cybersecurity"
+   ]
   },
   {
    "q": "Modernising legacy technology is key to:",
    "a": "Speed and resilience",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Closing branches",
+    "Firing staff",
+    "Avoiding customers"
+   ]
   }
  ]
 }

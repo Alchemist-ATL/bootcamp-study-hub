@@ -872,7 +872,8 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .qa-item{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--surface);cursor:pointer}
 .qa-q{display:flex;gap:10px;font-weight:700;line-height:1.45}
 .qa-n{flex:none;min-width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:12px;background:var(--course-soft)}
-.qa-a{margin:8px 0 0 36px;line-height:1.5}
-.qa-reveal{font-weight:700;color:var(--course-dark)}
+.qa-opts{display:grid;gap:8px;margin-top:12px}
+.qa-opts .opt{min-height:48px;padding:10px 14px;font-size:.95rem}
+.qa-item{cursor:default}
 .qa-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
 .qa-sel{max-width:100%;flex:1 1 260px;font:inherit;font-weight:700;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}

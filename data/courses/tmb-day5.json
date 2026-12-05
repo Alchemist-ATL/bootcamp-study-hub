@@ -2544,217 +2544,432 @@
   {
    "q": "How can a trader open a bank account without visiting a branch?",
    "a": "On her phone with a selfie and ID, using digital KYC",
-   "section": "A"
+   "section": "A",
+   "w": [
+    "At a branch with a form",
+    "By letter",
+    "Through her employer"
+   ]
   },
   {
    "q": "What is meant by **Digital Banking**?",
    "a": "Delivering banking services through online and mobile channels. Think of it like a branch that is open on every phone.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "The ability to prevent, withstand and recover from cyber attacks. Think of it like having locks, alarms and an evacuation plan.",
+    "Transfers that settle within seconds, around the clock. Think of it like handing cash to a friend, but over the network.",
+    "Financial services delivered through mobile phones, expanding inclusion. Think of it like a wallet that lives on a phone number."
+   ]
   },
   {
    "q": "What is meant by **Mobile Banking**?",
    "a": "Banking through a smartphone app, anytime and anywhere. Think of it like having a bank teller in your pocket.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Delivering banking services through online and mobile channels. Think of it like a branch that is open on every phone.",
+    "Financial services delivered through mobile phones, expanding inclusion. Think of it like a wallet that lives on a phone number.",
+    "A shared, tamper-resistant ledger of transactions. Think of it like a shared notebook everyone can read but no one can erase."
+   ]
   },
   {
    "q": "What is meant by **Instant Payments**?",
    "a": "Transfers that settle within seconds, around the clock. Think of it like handing cash to a friend, but over the network.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "An automated assistant that answers customer questions in chat. Think of it like a receptionist who never sleeps.",
+    "Running banking platforms on cloud infrastructure for agility and scale. Think of it like leasing space in a big, secure warehouse.",
+    "The ability to prevent, withstand and recover from cyber attacks. Think of it like having locks, alarms and an evacuation plan."
+   ]
   },
   {
    "q": "What is meant by **Mobile Money**?",
    "a": "Financial services delivered through mobile phones, expanding inclusion. Think of it like a wallet that lives on a phone number.",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Authentication using fingerprints, face or voice. Think of it like a lock that opens to you, not to a key.",
+    "Running banking platforms on cloud infrastructure for agility and scale. Think of it like leasing space in a big, secure warehouse.",
+    "Delivering banking services through online and mobile channels. Think of it like a branch that is open on every phone."
+   ]
   },
   {
    "q": "“A trader manages money from her phone without visiting a branch.” Which concept is at work?",
    "a": "Digital Banking",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "CBDC",
+    "Robotic Process Automation",
+    "Chatbot"
+   ]
   },
   {
    "q": "“She checks her balance and pays suppliers from the app between customers.” Which concept is at work?",
    "a": "Mobile Banking",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Cloud Banking",
+    "Digital KYC",
+    "Cyber Resilience"
+   ]
   },
   {
    "q": "“Buyers pay by transfer and the money arrives in seconds, day or night.” Which concept is at work?",
    "a": "Instant Payments",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Mobile Banking",
+    "Mobile Money",
+    "Cyber Resilience"
+   ]
   },
   {
    "q": "“Agents near the market let her deposit and withdraw cash in her community.” Which concept is at work?",
    "a": "Mobile Money",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Chatbot",
+    "Blockchain",
+    "Digital KYC"
+   ]
   },
   {
    "q": "Instant payments work:",
    "a": "24/7/365",
-   "section": "B"
+   "section": "B",
+   "w": [
+    "Weekdays only",
+    "Business hours",
+    "Once a day"
+   ]
   },
   {
    "q": "What is meant by **Artificial Intelligence**?",
    "a": "Systems that learn from data to predict, recommend or automate. Think of it like a trainee who learns from many examples.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Banking through a smartphone app, anytime and anywhere. Think of it like having a bank teller in your pocket.",
+    "The ability to prevent, withstand and recover from cyber attacks. Think of it like having locks, alarms and an evacuation plan.",
+    "An automated assistant that answers customer questions in chat. Think of it like a receptionist who never sleeps."
+   ]
   },
   {
    "q": "What is meant by **Chatbot**?",
    "a": "An automated assistant that answers customer questions in chat. Think of it like a receptionist who never sleeps.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Authentication using fingerprints, face or voice. Think of it like a lock that opens to you, not to a key.",
+    "A check that a real, present person is in front of the camera; needed for biometrics and digital KYC.",
+    "A shared, tamper-resistant ledger of transactions. Think of it like a shared notebook everyone can read but no one can erase."
+   ]
   },
   {
    "q": "What is meant by **Biometrics**?",
    "a": "Authentication using fingerprints, face or voice. Think of it like a lock that opens to you, not to a key.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Transfers that settle within seconds, around the clock. Think of it like handing cash to a friend, but over the network.",
+    "Verifying customer identity electronically during onboarding. Think of it like showing your ID through your phone camera.",
+    "A check that a real, present person is in front of the camera; needed for biometrics and digital KYC."
+   ]
   },
   {
    "q": "What is meant by **Blockchain**?",
    "a": "A shared, tamper-resistant ledger of transactions. Think of it like a shared notebook everyone can read but no one can erase.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Financial services delivered through mobile phones, expanding inclusion. Think of it like a wallet that lives on a phone number.",
+    "A check that a real, present person is in front of the camera; needed for biometrics and digital KYC.",
+    "An automated assistant that answers customer questions in chat. Think of it like a receptionist who never sleeps."
+   ]
   },
   {
    "q": "What is meant by **Liveness check**?",
    "a": "A check that a real, present person is in front of the camera; needed for biometrics and digital KYC.",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "An automated assistant that answers customer questions in chat. Think of it like a receptionist who never sleeps.",
+    "Giving people access to affordable financial services. Think of it like building a road to a village.",
+    "A shared, tamper-resistant ledger of transactions. Think of it like a shared notebook everyone can read but no one can erase."
+   ]
   },
   {
    "q": "“AI studies her sales pattern and suggests a loan limit she can afford.” Which concept is at work?",
    "a": "Artificial Intelligence",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Chatbot",
+    "Blockchain",
+    "Instant Payments"
+   ]
   },
   {
    "q": "“At 10pm she asks the chatbot how to raise her limit and gets an answer.” Which concept is at work?",
    "a": "Chatbot",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Artificial Intelligence",
+    "Neobank",
+    "Instant Payments"
+   ]
   },
   {
    "q": "“Fingerprint login keeps her account safe even if the phone is lost.” Which concept is at work?",
    "a": "Biometrics",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Blockchain",
+    "CBDC",
+    "Chatbot"
+   ]
   },
   {
    "q": "“Her cross-border supplier payments settle on a shared ledger, cutting costs.” Which concept is at work?",
    "a": "Blockchain",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Personalisation",
+    "Instant Payments",
+    "Mobile Banking"
+   ]
   },
   {
    "q": "Biometrics are described as harder to:",
    "a": "Steal",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Use",
+    "Remember",
+    "Install"
+   ]
   },
   {
    "q": "Blockchain is used in:",
    "a": "Settlement and trade",
-   "section": "C"
+   "section": "C",
+   "w": [
+    "Fingerprint login",
+    "Chat support",
+    "Branch design"
+   ]
   },
   {
    "q": "What is meant by **CBDC**?",
    "a": "A Central Bank Digital Currency, a digital form of national money. Think of it like a digital version of the banknote issued by the central bank.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "An automated assistant that answers customer questions in chat. Think of it like a receptionist who never sleeps.",
+    "Tailoring offers and experiences to each customer's data. Think of it like a tailor who knows your size.",
+    "Verifying customer identity electronically during onboarding. Think of it like showing your ID through your phone camera."
+   ]
   },
   {
    "q": "What is meant by **Robotic Process Automation**?",
    "a": "Software bots that perform repetitive rule-based tasks. Think of it like a robot arm on a factory line.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "A Central Bank Digital Currency, a digital form of national money. Think of it like a digital version of the banknote issued by the central bank.",
+    "A digital-only bank with no physical branches. Think of it like a restaurant that only does delivery.",
+    "Giving people access to affordable financial services. Think of it like building a road to a village."
+   ]
   },
   {
    "q": "What is meant by **Neobank**?",
    "a": "A digital-only bank with no physical branches. Think of it like a restaurant that only does delivery.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Software bots that perform repetitive rule-based tasks. Think of it like a robot arm on a factory line.",
+    "An automated assistant that answers customer questions in chat. Think of it like a receptionist who never sleeps.",
+    "Banking through a smartphone app, anytime and anywhere. Think of it like having a bank teller in your pocket."
+   ]
   },
   {
    "q": "What is meant by **Financial Inclusion**?",
    "a": "Giving people access to affordable financial services. Think of it like building a road to a village.",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "A check that a real, present person is in front of the camera; needed for biometrics and digital KYC.",
+    "Delivering banking services through online and mobile channels. Think of it like a branch that is open on every phone.",
+    "A shared, tamper-resistant ledger of transactions. Think of it like a shared notebook everyone can read but no one can erase."
+   ]
   },
   {
    "q": "“A digital naira could let her receive payments directly in a central bank wallet.” Which concept is at work?",
    "a": "CBDC",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Neobank",
+    "Chatbot",
+    "Digital KYC"
+   ]
   },
   {
    "q": "“A bot, not a clerk, matches her loan documents behind the scenes.” Which concept is at work?",
    "a": "Robotic Process Automation",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Personalisation",
+    "CBDC",
+    "Cyber Resilience"
+   ]
   },
   {
    "q": "“She chose a digital-only bank because it has no branch fees.” Which concept is at work?",
    "a": "Neobank",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Digital KYC",
+    "Biometrics",
+    "Mobile Banking"
+   ]
   },
   {
    "q": "“A trader was unbanked last year; now she saves, pays and borrows formally.” Which concept is at work?",
    "a": "Financial Inclusion",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Instant Payments",
+    "Personalisation",
+    "Neobank"
+   ]
   },
   {
    "q": "RPA bots mimic:",
    "a": "Clicks and keystrokes",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "Human faces",
+    "Voices",
+    "Banknotes"
+   ]
   },
   {
    "q": "Why might a customer choose a digital-only bank?",
    "a": "It has no branch fees",
-   "section": "D"
+   "section": "D",
+   "w": [
+    "It has more branches",
+    "It pays no interest",
+    "It is a CBDC"
+   ]
   },
   {
    "q": "What is meant by **Digital KYC**?",
    "a": "Verifying customer identity electronically during onboarding. Think of it like showing your ID through your phone camera.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Tailoring offers and experiences to each customer's data. Think of it like a tailor who knows your size.",
+    "Financial services delivered through mobile phones, expanding inclusion. Think of it like a wallet that lives on a phone number.",
+    "Banking through a smartphone app, anytime and anywhere. Think of it like having a bank teller in your pocket."
+   ]
   },
   {
    "q": "What is meant by **Personalisation**?",
    "a": "Tailoring offers and experiences to each customer's data. Think of it like a tailor who knows your size.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Giving people access to affordable financial services. Think of it like building a road to a village.",
+    "Software bots that perform repetitive rule-based tasks. Think of it like a robot arm on a factory line.",
+    "Banking through a smartphone app, anytime and anywhere. Think of it like having a bank teller in your pocket."
+   ]
   },
   {
    "q": "What is meant by **Cloud Banking**?",
    "a": "Running banking platforms on cloud infrastructure for agility and scale. Think of it like leasing space in a big, secure warehouse.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Banking through a smartphone app, anytime and anywhere. Think of it like having a bank teller in your pocket.",
+    "The ability to prevent, withstand and recover from cyber attacks. Think of it like having locks, alarms and an evacuation plan.",
+    "A Central Bank Digital Currency, a digital form of national money. Think of it like a digital version of the banknote issued by the central bank."
+   ]
   },
   {
    "q": "What is meant by **Cyber Resilience**?",
    "a": "The ability to prevent, withstand and recover from cyber attacks. Think of it like having locks, alarms and an evacuation plan.",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "A Central Bank Digital Currency, a digital form of national money. Think of it like a digital version of the banknote issued by the central bank.",
+    "Verifying customer identity electronically during onboarding. Think of it like showing your ID through your phone camera.",
+    "Systems that learn from data to predict, recommend or automate. Think of it like a trainee who learns from many examples."
+   ]
   },
   {
    "q": "“A selfie and national ID verified her identity in four minutes.” Which concept is at work?",
    "a": "Digital KYC",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Mobile Banking",
+    "Robotic Process Automation",
+    "Artificial Intelligence"
+   ]
   },
   {
    "q": "“The app offers her a business savings goal based on her income pattern.” Which concept is at work?",
    "a": "Personalisation",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Instant Payments",
+    "Cyber Resilience",
+    "Blockchain"
+   ]
   },
   {
    "q": "“The bank scales its platform in the cloud when thousands onboard at once.” Which concept is at work?",
    "a": "Cloud Banking",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Chatbot",
+    "Digital Banking",
+    "Neobank"
+   ]
   },
   {
    "q": "“Alerts, backups and tested response plans keep her money safe from attackers.” Which concept is at work?",
    "a": "Cyber Resilience",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Mobile Money",
+    "Digital KYC",
+    "Financial Inclusion"
+   ]
   },
   {
    "q": "Digital KYC verifies the ID and selfie against:",
    "a": "Databases",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Chatbots",
+    "Paper ledgers",
+    "Social media"
+   ]
   },
   {
    "q": "Cyber resilience means you must:",
    "a": "Test regularly",
-   "section": "E"
+   "section": "E",
+   "w": [
+    "Never test",
+    "Test once",
+    "Only test after attacks"
+   ]
   },
   {
    "q": "Customers expect digital service that is:",
    "a": "Instant, secure and personal",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Slow but cheap",
+    "Paper-based",
+    "Branch-only"
+   ]
   },
   {
    "q": "Which three technologies raise efficiency and insight in modern banking?",
    "a": "AI, automation and cloud",
-   "section": "F"
+   "section": "F",
+   "w": [
+    "Cheques, cash and fax",
+    "Blockchain, CBDC and USSD",
+    "Branches, queues and forms"
+   ]
   }
  ]
 }
