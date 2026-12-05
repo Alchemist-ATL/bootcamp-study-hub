@@ -1383,7 +1383,7 @@
   {
    "id": "tmb5-u005",
    "section": "B",
-   "q": "“Bisi manages money from her phone without visiting a branch.” Which concept is at work?",
+   "q": "“A trader manages money from her phone without visiting a branch.” Which concept is at work?",
    "answer": "Digital Banking",
    "wrong": [
     "CBDC",
@@ -2813,7 +2813,7 @@
   {
    "id": "tmb5-u115",
    "section": "D",
-   "q": "“Bisi was unbanked last year; now she saves, pays and borrows formally.” Which concept is at work?",
+   "q": "“A trader was unbanked last year; now she saves, pays and borrows formally.” Which concept is at work?",
    "answer": "Financial Inclusion",
    "wrong": [
     "Instant Payments",
@@ -3409,55 +3409,16 @@
    "level": 3
   },
   {
-   "id": "tmb5-u179",
-   "section": "A",
-   "q": "How long is each concept part?",
-   "answer": "30 minutes",
-   "wrong": [
-    "5 minutes",
-    "90 minutes",
-    "2 hours"
-   ],
-   "why": "Correct answer: 30 minutes.",
-   "level": 1
-  },
-  {
    "id": "tmb5-u183",
    "section": "A",
-   "q": "How does Bisi open her account?",
+   "q": "How can a trader open a bank account without visiting a branch?",
    "answer": "On her phone with a selfie and ID, using digital KYC",
    "wrong": [
     "At a branch with a form",
     "By letter",
     "Through her employer"
    ],
-   "why": "The Turning Point.",
-   "level": 2
-  },
-  {
-   "id": "tmb5-u185",
-   "section": "A",
-   "q": "Which two concepts power Bisi's turning point?",
-   "answer": "Digital KYC and instant payments",
-   "wrong": [
-    "Blockchain and CBDC",
-    "RPA and cloud",
-    "Chatbot and neobank"
-   ],
-   "why": "Correct answer: Digital KYC and instant payments.",
-   "level": 3
-  },
-  {
-   "id": "tmb5-u188",
-   "section": "A",
-   "q": "What happens at 11:25-11:40?",
-   "answer": "How it fits together and myth vs fact",
-   "wrong": [
-    "Hands-on lab",
-    "Quiz and wrap-up",
-    "Part 4"
-   ],
-   "why": "Correct answer: How it fits together and myth vs fact.",
+   "why": "Digital KYC captures the ID and a selfie, verifies them against databases and detects liveness, so the account opens on the phone.",
    "level": 2
   },
   {
@@ -3515,7 +3476,7 @@
   {
    "id": "tmb5-u197",
    "section": "C",
-   "q": "AI suggests a loan limit Bisi can afford. What must the bank keep in place?",
+   "q": "AI suggests a loan limit a customer can afford. What must the bank keep in place?",
    "answer": "Human oversight",
    "wrong": [
     "No checks",
@@ -3671,7 +3632,7 @@
   {
    "id": "tmb5-u210",
    "section": "D",
-   "q": "Why did Bisi choose a digital-only bank?",
+   "q": "Why might a customer choose a digital-only bank?",
    "answer": "It has no branch fees",
    "wrong": [
     "It has more branches",
@@ -3734,22 +3695,9 @@
    "level": 2
   },
   {
-   "id": "tmb5-u216",
-   "section": "E",
-   "q": "When does the bank scale its platform in the cloud in the story?",
-   "answer": "When thousands onboard at once",
-   "wrong": [
-    "At night only",
-    "Never",
-    "At month end"
-   ],
-   "why": "Correct answer: When thousands onboard at once.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u218",
    "section": "F",
-   "q": "In how it all fits together, which step comes first?",
+   "q": "When digital banking concepts work together for one customer, which step comes first?",
    "answer": "Onboard",
    "wrong": [
     "Understand",
@@ -3762,7 +3710,7 @@
   {
    "id": "tmb5-u219",
    "section": "F",
-   "q": "In how it all fits together, which step comes last?",
+   "q": "When digital banking concepts work together for one customer, which step comes last?",
    "answer": "Protect",
    "wrong": [
     "Understand",
@@ -3775,7 +3723,7 @@
   {
    "id": "tmb5-u220",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight after **Onboard**?",
+   "q": "When digital banking concepts work together for one customer, which step comes straight after **Onboard**?",
    "answer": "Transact",
    "wrong": [
     "Understand",
@@ -3788,7 +3736,7 @@
   {
    "id": "tmb5-u221",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight after **Transact**?",
+   "q": "When digital banking concepts work together for one customer, which step comes straight after **Transact**?",
    "answer": "Understand",
    "wrong": [
     "Protect",
@@ -3801,7 +3749,7 @@
   {
    "id": "tmb5-u222",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight after **Understand**?",
+   "q": "When digital banking concepts work together for one customer, which step comes straight after **Understand**?",
    "answer": "Offer",
    "wrong": [
     "Onboard",
@@ -3814,7 +3762,7 @@
   {
    "id": "tmb5-u223",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight after **Offer**?",
+   "q": "When digital banking concepts work together for one customer, which step comes straight after **Offer**?",
    "answer": "Protect",
    "wrong": [
     "Understand",
@@ -3827,7 +3775,7 @@
   {
    "id": "tmb5-u224",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight before **Transact**?",
+   "q": "When digital banking concepts work together for one customer, which step comes straight before **Transact**?",
    "answer": "Onboard",
    "wrong": [
     "Offer",
@@ -3840,7 +3788,7 @@
   {
    "id": "tmb5-u225",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight before **Understand**?",
+   "q": "When digital banking concepts work together for one customer, which step comes straight before **Understand**?",
    "answer": "Transact",
    "wrong": [
     "Offer",
@@ -3853,7 +3801,7 @@
   {
    "id": "tmb5-u226",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight before **Offer**?",
+   "q": "When digital banking concepts work together for one customer, which step comes straight before **Offer**?",
    "answer": "Understand",
    "wrong": [
     "Protect",
@@ -3866,7 +3814,7 @@
   {
    "id": "tmb5-u227",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight before **Protect**?",
+   "q": "When digital banking concepts work together for one customer, which step comes straight before **Protect**?",
    "answer": "Offer",
    "wrong": [
     "Transact",
@@ -3879,7 +3827,7 @@
   {
    "id": "tmb5-u228",
    "section": "F",
-   "q": "In the fits-together picture, what happens at **Onboard**?",
+   "q": "When digital banking concepts work together for one customer, what happens at **Onboard**?",
    "answer": "Digital KYC in minutes",
    "wrong": [
     "Biometrics and fraud checks",
@@ -3905,7 +3853,7 @@
   {
    "id": "tmb5-u230",
    "section": "F",
-   "q": "In the fits-together picture, what happens at **Transact**?",
+   "q": "When digital banking concepts work together for one customer, what happens at **Transact**?",
    "answer": "Instant payments and QR",
    "wrong": [
     "AI reads her patterns",
@@ -3931,33 +3879,33 @@
   {
    "id": "tmb5-u232",
    "section": "F",
-   "q": "In the fits-together picture, what happens at **Understand**?",
-   "answer": "AI reads her patterns",
+   "q": "When digital banking concepts work together for one customer, what happens at **Understand**?",
+   "answer": "AI reads the customer's patterns",
    "wrong": [
     "Personalised savings and loan",
     "Biometrics and fraud checks",
     "Instant payments and QR"
    ],
-   "why": "Understand: AI reads her patterns",
+   "why": "Understand: AI reads the customer's patterns.",
    "level": 1
   },
   {
    "id": "tmb5-u233",
    "section": "F",
-   "q": "Which step matches this: “AI reads her patterns”?",
+   "q": "Which step matches this: “AI reads the customer's patterns”?",
    "answer": "Understand",
    "wrong": [
     "Offer",
     "Protect",
     "Transact"
    ],
-   "why": "Understand: AI reads her patterns",
+   "why": "Understand: AI reads the customer's patterns.",
    "level": 2
   },
   {
    "id": "tmb5-u234",
    "section": "F",
-   "q": "In the fits-together picture, what happens at **Offer**?",
+   "q": "When digital banking concepts work together for one customer, what happens at **Offer**?",
    "answer": "Personalised savings and loan",
    "wrong": [
     "Digital KYC in minutes",
@@ -3983,7 +3931,7 @@
   {
    "id": "tmb5-u236",
    "section": "F",
-   "q": "In the fits-together picture, what happens at **Protect**?",
+   "q": "When digital banking concepts work together for one customer, what happens at **Protect**?",
    "answer": "Biometrics and fraud checks",
    "wrong": [
     "Digital KYC in minutes",
@@ -4012,9 +3960,9 @@
    "q": "“Digital banking replaces all human service” is a:",
    "answer": "Myth",
    "wrong": [
-    "Lab step",
-    "Quiz answer",
-    "Takeaway"
+    "Rule",
+    "Rumour",
+    "Opinion"
    ],
    "why": "Digital banking replaces all human service → Myth.",
    "level": 2
@@ -4025,8 +3973,8 @@
    "q": "“AI decisions need no oversight” is a:",
    "answer": "Myth",
    "wrong": [
-    "Lab step",
-    "Quiz answer",
+    "Rule",
+    "Rumour",
     "Fact"
    ],
    "why": "AI decisions need no oversight → Myth.",
@@ -4038,9 +3986,9 @@
    "q": "“Innovation comes before security” is a:",
    "answer": "Myth",
    "wrong": [
-    "Quiz answer",
-    "Lab step",
-    "Takeaway"
+    "Rumour",
+    "Rule",
+    "Opinion"
    ],
    "why": "Innovation comes before security → Myth.",
    "level": 2
@@ -4052,8 +4000,8 @@
    "answer": "Fact",
    "wrong": [
     "Myth",
-    "Lab step",
-    "Quiz answer"
+    "Rule",
+    "Rumour"
    ],
    "why": "Digital and human support work together, especially for complex needs. → Fact.",
    "level": 2
@@ -4064,9 +4012,9 @@
    "q": "“Banks govern models for fairness, accuracy and explainability.” is a:",
    "answer": "Fact",
    "wrong": [
-    "Takeaway",
-    "Quiz answer",
-    "Lab step"
+    "Opinion",
+    "Rumour",
+    "Rule"
    ],
    "why": "Banks govern models for fairness, accuracy and explainability. → Fact.",
    "level": 2
@@ -4077,9 +4025,9 @@
    "q": "“Trust is the foundation; security is designed in from the start.” is a:",
    "answer": "Fact",
    "wrong": [
-    "Takeaway",
-    "Lab step",
-    "Quiz answer"
+    "Opinion",
+    "Rule",
+    "Rumour"
    ],
    "why": "Trust is the foundation; security is designed in from the start. → Fact.",
    "level": 2
@@ -4280,22 +4228,9 @@
    "level": 3
   },
   {
-   "id": "tmb5-u287",
-   "section": "F",
-   "q": "How long do learners get to sketch the five screens?",
-   "answer": "8 minutes",
-   "wrong": [
-    "1 minute",
-    "40 minutes",
-    "2 hours"
-   ],
-   "why": "Correct answer: 8 minutes.",
-   "level": 2
-  },
-  {
    "id": "tmb5-u294",
    "section": "F",
-   "q": "Which is a key takeaway?",
+   "q": "Which statement about banking innovation is true?",
    "answer": "Security and trust remain the foundation of every innovation",
    "wrong": [
     "Innovation comes before security",
@@ -4334,7 +4269,7 @@
   {
    "id": "tmb5-u299",
    "section": "F",
-   "q": "In the fits-together picture, which step uses biometrics and fraud checks?",
+   "q": "When digital banking concepts work together for one customer, which step uses biometrics and fraud checks?",
    "answer": "Protect",
    "wrong": [
     "Onboard",
@@ -4347,7 +4282,7 @@
   {
    "id": "tmb5-u300",
    "section": "F",
-   "q": "Which step of the fits-together picture uses AI?",
+   "q": "When digital banking concepts work together for one customer, which step uses AI?",
    "answer": "Understand",
    "wrong": [
     "Transact",

@@ -2265,7 +2265,7 @@
   {
    "id": "pm2-003",
    "section": "A",
-   "q": "Which of these is NOT one of the listed characteristics of a project?",
+   "q": "Which of these is NOT a characteristic of a project?",
    "answer": "No planned end date",
    "wrong": [
     "Specific objective",
@@ -2356,7 +2356,7 @@
   {
    "id": "pm2-010",
    "section": "A",
-   "q": "How was 'Responding to a new central bank circular' classified?",
+   "q": "How should 'Responding to a new central bank circular' be classified?",
    "answer": "Depends: assess as operation, implement as project",
    "wrong": [
     "Always a project",
@@ -2954,7 +2954,7 @@
   {
    "id": "pm2-056",
    "section": "C",
-   "q": "Which is NOT listed as a common business case measure?",
+   "q": "Which is NOT a common business case measure?",
    "answer": "Schedule Performance Index",
    "wrong": [
     "Payback period",
@@ -3266,7 +3266,7 @@
   {
    "id": "pm2-081",
    "section": "D",
-   "q": "Using the parametric example, what is N180,000 x 25?",
+   "q": "Signage costs N180,000 per branch for 25 branches. What is the parametric estimate?",
    "answer": "N4,500,000",
    "wrong": [
     "N450,000",
@@ -3331,7 +3331,7 @@
   {
    "id": "pm2-087",
    "section": "D",
-   "q": "Which cost do trainees often forget?",
+   "q": "Which cost is often forgotten when estimating a project?",
    "answer": "Internal staff time",
    "wrong": [
     "Vendor invoice",
@@ -3500,7 +3500,7 @@
   {
    "id": "pm2-100",
    "section": "D",
-   "q": "According to the communication plan, the Sponsor is updated:",
+   "q": "In a project communication plan, how is the Sponsor updated?",
    "answer": "Weekly, by a 15-minute call or walk-in",
    "wrong": [
     "Monthly, by town hall",
@@ -4033,7 +4033,7 @@
   {
    "id": "pm2-141",
    "section": "F",
-   "q": "Which tool is described as 'your most important tool'?",
+   "q": "Which project tool is called 'your most important tool'?",
    "answer": "PowerPoint and a one-pager",
    "wrong": [
     "Jira",
@@ -4105,13 +4105,13 @@
     "Both",
     "Depends"
    ],
-   "why": "Activity 1 card answer: Operation.",
+   "why": "Correct answer: An operation.",
    "level": 2
   },
   {
    "id": "pm2-147",
    "section": "A",
-   "q": "'Continuous improvement of the account opening journey' was classified as:",
+   "q": "'Continuous improvement of the account opening journey' is best classified as:",
    "answer": "Both: a stream of small projects inside an operation",
    "wrong": [
     "A single large project",
@@ -4176,7 +4176,7 @@
   {
    "id": "pm2-152",
    "section": "B",
-   "q": "Which mistake do trainees often make with Monitoring & Controlling?",
+   "q": "Which mistake is often made with Monitoring & Controlling?",
    "answer": "Treating it as a reporting chore",
    "wrong": [
     "Doing it too often",
@@ -4317,19 +4317,6 @@
    "level": 2
   },
   {
-   "id": "pm2-163",
-   "section": "C",
-   "q": "When a project brief is silent, any figures you invent must be:",
-   "answer": "Marked as assumptions",
-   "wrong": [
-    "Hidden",
-    "Removed",
-    "Approved by the regulator"
-   ],
-   "why": "Activity 2 instructions.",
-   "level": 1
-  },
-  {
    "id": "pm2-164",
    "section": "C",
    "q": "In the stakeholder grid, the CFO is usually:",
@@ -4371,7 +4358,7 @@
   {
    "id": "pm2-168",
    "section": "D",
-   "q": "In the WBS example, 'BVN validation' sits under:",
+   "q": "In a mobile banking app WBS, 'BVN validation' sits under which branch?",
    "answer": "1.3 Integration",
    "wrong": [
     "1.1 Discovery & Design",
@@ -4384,7 +4371,7 @@
   {
    "id": "pm2-169",
    "section": "D",
-   "q": "In the schedule example, which task had float until it found something?",
+   "q": "Which task commonly has float in a schedule, until it finds something?",
    "answer": "Security review",
    "wrong": [
     "Front-end build",
@@ -4436,7 +4423,7 @@
   {
    "id": "pm2-173",
    "section": "D",
-   "q": "Which is a cost trainees forget?",
+   "q": "Which is another cost often forgotten when estimating a project?",
    "answer": "Training, change management and comms",
    "wrong": [
     "Hardware already bought",
@@ -4449,7 +4436,7 @@
   {
    "id": "pm2-174",
    "section": "D",
-   "q": "In the RACI example, who is Accountable for 'Approve go-live'?",
+   "q": "In a mobile banking app project RACI, who is Accountable for 'Approve go-live'?",
    "answer": "Sponsor",
    "wrong": [
     "Project Manager",
@@ -4462,7 +4449,7 @@
   {
    "id": "pm2-175",
    "section": "D",
-   "q": "In the RACI example, who is Responsible for the security assessment?",
+   "q": "In a mobile banking app project RACI, who is Responsible for the security assessment?",
    "answer": "Risk & Compliance",
    "wrong": [
     "Sponsor",
@@ -4475,7 +4462,7 @@
   {
    "id": "pm2-176",
    "section": "D",
-   "q": "In the RACI example, who is Accountable for post-launch support?",
+   "q": "In a mobile banking app project RACI, who is Accountable for post-launch support?",
    "answer": "Tech Lead",
    "wrong": [
     "Sponsor",
@@ -4761,7 +4748,7 @@
   {
    "id": "pm2-200",
    "section": "F",
-   "q": "Which takeaway says success is the benefit realised?",
+   "q": "Which project principle says success is the benefit realised?",
    "answer": "Outputs are not outcomes",
    "wrong": [
     "Plan the work",
@@ -4930,7 +4917,7 @@
   {
    "id": "pm2-h13",
    "section": "B",
-   "q": "Case: the sponsor of a proposed app rebuild is listed as 'the Executive Committee'. What is the problem?",
+   "q": "The sponsor of a proposed app rebuild is 'the Executive Committee'. What is the problem?",
    "answer": "Accountability must sit with one named person, not a committee",
    "wrong": [
     "Committees cannot approve budgets",
@@ -5216,7 +5203,7 @@
   {
    "id": "pm2-h38",
    "section": "E",
-   "q": "Case: a migration reported green for 11 months; 4.2% of balances do not reconcile and training has not started. What is this an example of?",
+   "q": "A migration has been reported green for 11 months, yet 4.2% of balances do not reconcile and training has not started. What is this an example of?",
    "answer": "A watermelon project",
    "wrong": [
     "A healthy project with minor issues",
@@ -5268,7 +5255,7 @@
   {
    "id": "pm2-h42",
    "section": "F",
-   "q": "Case: 512 agents went live early and under budget, but new accounts reached 63,000 of 180,000 and branch traffic is unchanged. What is the best verdict?",
+   "q": "512 agents went live early and under budget, but new accounts reached 63,000 of 180,000 and branch traffic is unchanged. What is the best verdict?",
    "answer": "Outputs were delivered but outcomes were not, so benefits failed",
    "wrong": [
     "A clear success because it was early and under budget",
@@ -5734,45 +5721,6 @@
    "level": 1
   },
   {
-   "id": "pm2-u034",
-   "section": "A",
-   "q": "Where do off-topic but good questions go during the class?",
-   "answer": "The Parking Lot flip chart",
-   "wrong": [
-    "The risk register",
-    "An email to the facilitator",
-    "The issue log"
-   ],
-   "why": "Correct answer: The Parking Lot flip chart.",
-   "level": 1
-  },
-  {
-   "id": "pm2-u035",
-   "section": "A",
-   "q": "How many case studies does the day use, and where are they drawn from?",
-   "answer": "Three, drawn from real banking programmes",
-   "wrong": [
-    "One, from a retail store",
-    "Five, all fictional startups",
-    "Two, from government agencies"
-   ],
-   "why": "Apps, core migration, agency banking.",
-   "level": 1
-  },
-  {
-   "id": "pm2-u037",
-   "section": "A",
-   "q": "Why does it help to list things you have already organised, such as a wedding or an event?",
-   "answer": "How often “I organised X” already means you have managed a project",
-   "wrong": [
-    "That plans never fail",
-    "That only managers run projects",
-    "That projects need software"
-   ],
-   "why": "Correct answer: How often “I organised X” already means you have managed a project.",
-   "level": 2
-  },
-  {
    "id": "pm2-u038",
    "section": "A",
    "q": "Technology and change spend is often what share of a bank's operating cost?",
@@ -5814,7 +5762,7 @@
   {
    "id": "pm2-u041",
    "section": "A",
-   "q": "Why does project discipline matter in banks? Which reason says a missed compliance date can mean sanctions or licence conditions?",
+   "q": "Which reason for project discipline in banks says a missed compliance date can mean sanctions or licence conditions?",
    "answer": "Regulators are watching",
    "wrong": [
     "Change is constant",
@@ -5827,7 +5775,7 @@
   {
    "id": "pm2-u042",
    "section": "A",
-   "q": "Why does project discipline matter in banks? Which reason is about failed transactions and complaints trending within hours?",
+   "q": "Which reason for project discipline in banks is about failed transactions and complaints trending within hours?",
    "answer": "Customers notice",
    "wrong": [
     "Regulators are watching",
@@ -7359,32 +7307,6 @@
    "level": 3
   },
   {
-   "id": "pm2-u163",
-   "section": "C",
-   "q": "What is Project X's estimated cost?",
-   "answer": "N1.4bn",
-   "wrong": [
-    "N100m",
-    "N2.1bn",
-    "N50m"
-   ],
-   "why": "Correct answer: N1.4bn.",
-   "level": 1
-  },
-  {
-   "id": "pm2-u164",
-   "section": "C",
-   "q": "How long does the Head of Digital want for the full rebuild?",
-   "answer": "Nine months",
-   "wrong": [
-    "Three months",
-    "Eighteen months",
-    "Five years"
-   ],
-   "why": "Correct answer: Nine months.",
-   "level": 2
-  },
-  {
    "id": "pm2-u165",
    "section": "C",
    "q": "Why is “the Executive Committee” a problem as a project sponsor?",
@@ -7972,7 +7894,7 @@
   {
    "id": "pm2-u214",
    "section": "D",
-   "q": "Which is on the “what trainees forget to cost” list?",
+   "q": "Which of these is a commonly forgotten project cost?",
    "answer": "Internal staff time",
    "wrong": [
     "Office rent for the bank",
@@ -10193,58 +10115,6 @@
    "level": 2
   },
   {
-   "id": "pm2-u396",
-   "section": "F",
-   "q": "How many agents were actually onboarded and live?",
-   "answer": "512",
-   "wrong": [
-    "500",
-    "63,000",
-    "41"
-   ],
-   "why": "Correct answer: 512.",
-   "level": 1
-  },
-  {
-   "id": "pm2-u398",
-   "section": "F",
-   "q": "How many new accounts were actually opened?",
-   "answer": "63,000",
-   "wrong": [
-    "180,000",
-    "512",
-    "2.1bn"
-   ],
-   "why": "Correct answer: 63,000.",
-   "level": 1
-  },
-  {
-   "id": "pm2-u400",
-   "section": "F",
-   "q": "What share of agents processed fewer than ten transactions?",
-   "answer": "41%",
-   "wrong": [
-    "28%",
-    "22%",
-    "4%"
-   ],
-   "why": "Correct answer: 41%.",
-   "level": 2
-  },
-  {
-   "id": "pm2-u401",
-   "section": "F",
-   "q": "What reduction in branch counter traffic was projected?",
-   "answer": "22%",
-   "wrong": [
-    "41%",
-    "28%",
-    "4%"
-   ],
-   "why": "Correct answer: 22%.",
-   "level": 2
-  },
-  {
    "id": "pm2-u403",
    "section": "F",
    "q": "An agent-banking project went live, but nobody can prove branch traffic changed. Why?",
@@ -10728,7 +10598,7 @@
   {
    "id": "pm2-u440",
    "section": "F",
-   "q": "Which takeaway ends with “… it needs governance that routine operations do not”?",
+   "q": "Which project principle goes with: “… it needs governance that routine operations do not”?",
    "answer": "A project is temporary and unique",
    "wrong": [
     "Outputs are not outcomes",
@@ -10741,7 +10611,7 @@
   {
    "id": "pm2-u441",
    "section": "F",
-   "q": "Which takeaway ends with “… accountability sits with one person, never with a committee”?",
+   "q": "Which project principle goes with: “… accountability sits with one person, never with a committee”?",
    "answer": "No named sponsor, no project",
    "wrong": [
     "A project is temporary and unique",
@@ -10754,7 +10624,7 @@
   {
    "id": "pm2-u442",
    "section": "F",
-   "q": "Which takeaway ends with “… update the plan honestly when reality disagrees with it”?",
+   "q": "Which project principle goes with: “… update the plan honestly when reality disagrees with it”?",
    "answer": "Plan the work, then work the plan",
    "wrong": [
     "Outputs are not outcomes",
@@ -10767,7 +10637,7 @@
   {
    "id": "pm2-u443",
    "section": "F",
-   "q": "Which takeaway ends with “… bad news late is a problem you now own alone”?",
+   "q": "Which project principle goes with: “… bad news late is a problem you now own alone”?",
    "answer": "Bad news early is a gift",
    "wrong": [
     "Outputs are not outcomes",
@@ -10780,7 +10650,7 @@
   {
    "id": "pm2-u444",
    "section": "F",
-   "q": "Which takeaway ends with “… success is the benefit realised, not the deliverable shipped”?",
+   "q": "Which project principle goes with: “… success is the benefit realised, not the deliverable shipped”?",
    "answer": "Outputs are not outcomes",
    "wrong": [
     "Plan the work, then work the plan",

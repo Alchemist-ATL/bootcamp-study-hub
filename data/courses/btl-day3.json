@@ -1320,7 +1320,7 @@
   {
    "id": "btl3-010",
    "section": "A",
-   "q": "Which firms are named as competition from Fintech and Big Tech?",
+   "q": "Which firms are examples of Fintech and Big Tech competition for banks?",
    "answer": "Stripe, Apple and Google",
    "wrong": [
     "NIBSS, Interswitch and eTranzact",
@@ -1346,7 +1346,7 @@
   {
    "id": "btl3-012",
    "section": "A",
-   "q": "Which three regulatory frameworks are named as reasons technology matters in banking?",
+   "q": "Which three regulatory frameworks push banks to modernise their technology?",
    "answer": "PSD2, GDPR and Basel",
    "wrong": [
     "NDPA, PCI DSS and ITIL",
@@ -1424,7 +1424,7 @@
   {
    "id": "btl3-019",
    "section": "A",
-   "q": "In the story's turning point, which order is correct?",
+   "q": "When a customer sends a transfer from the app, which order is correct?",
    "answer": "App authenticates, middleware routes, core debits, switch reaches the other bank",
    "wrong": [
     "Switch debits, app routes, core authenticates",
@@ -1437,27 +1437,14 @@
   {
    "id": "btl3-020",
    "section": "A",
-   "q": "In the story's outcome, what updates in seconds?",
-   "answer": "Fraud checks, ledgers and reports, and both women get an alert",
+   "q": "After a mobile transfer is sent, what updates in seconds?",
+   "answer": "Fraud checks, ledgers and reports, and both customers get an alert",
    "wrong": [
     "Only the app screen",
     "Only the printed statement next month",
     "Nothing until end of day"
    ],
    "why": "Correct answer: Fraud checks, ledgers and reports, and both women get an alert.",
-   "level": 2
-  },
-  {
-   "id": "btl3-024",
-   "section": "A",
-   "q": "What is a good way to remember and understand the 16 bank technology concepts?",
-   "answer": "Use the analogy to remember and the story to understand",
-   "wrong": [
-    "Memorise every definition word for word",
-    "Skip the activities",
-    "Learn only the acronyms"
-   ],
-   "why": "Correct answer: Use the analogy to remember and the story to understand.",
    "level": 2
   },
   {
@@ -1606,7 +1593,7 @@
   {
    "id": "btl3-036",
    "section": "B",
-   "q": "Which three jobs does the core do, according to 'How it works'?",
+   "q": "Which three jobs does the core banking system do?",
    "answer": "Holds balances, posts every transaction, runs interest, fees and end-of-day",
    "wrong": [
     "Designs ads, runs CRM, prints cards",
@@ -2217,7 +2204,7 @@
   {
    "id": "btl3-086",
    "section": "C",
-   "q": "Which three needs does the ATM and POS concept list?",
+   "q": "Which three points describe ATM and POS?",
    "answer": "Reads card and PIN, connects to the switch, needs uptime and fraud checks",
    "wrong": [
     "Stores history, cleans data, feeds reports",
@@ -2250,7 +2237,7 @@
     "The CRM",
     "The disaster recovery site"
    ],
-   "why": "In the story, the ATM is connected to the same switch.",
+   "why": "ATMs connect to the payment switch, which reaches the customer's bank.",
    "level": 3
   },
   {
@@ -2529,7 +2516,7 @@
   {
    "id": "btl3-112",
    "section": "D",
-   "q": "In the story, why do extra servers spin up on salary day?",
+   "q": "Why do extra servers spin up on salary day?",
    "answer": "Cloud scales up to handle the surge",
    "wrong": [
     "The core crashes",
@@ -2672,10 +2659,10 @@
   {
    "id": "btl3-127",
    "section": "E",
-   "q": "In the story, what does RegTech do?",
+   "q": "What does RegTech do with large transactions?",
    "answer": "Sends reports of large transactions to the regulator automatically",
    "wrong": [
-    "Debits Ife's account",
+    "Debits the customer's account",
     "Routes to the other bank",
     "Spins up cloud servers"
    ],
@@ -2724,7 +2711,7 @@
   {
    "id": "btl3-131",
    "section": "E",
-   "q": "In the story, how do new apps work with the 20-year-old core?",
+   "q": "How do new apps work with a 20-year-old core banking system?",
    "answer": "They wrap it with APIs",
    "wrong": [
     "They replace it overnight",
@@ -2854,7 +2841,7 @@
   {
    "id": "btl3-145",
    "section": "F",
-   "q": "In the story, how does a fintech wallet offer cheaper transfers?",
+   "q": "How can a fintech wallet offer cheaper transfers?",
    "answer": "By connecting to the same switch",
    "wrong": [
     "By printing cash",
@@ -2893,7 +2880,7 @@
   {
    "id": "btl3-148",
    "section": "F",
-   "q": "What are the five steps in 'How it all fits together'?",
+   "q": "When a transfer flows through a bank, what are the five steps in order?",
    "answer": "Channel, Middleware, Core, Switch, Reports",
    "wrong": [
     "Core, Channel, Reports, Switch, Middleware",
@@ -2906,7 +2893,7 @@
   {
    "id": "btl3-149",
    "section": "F",
-   "q": "In 'How it all fits together', what happens at the Core step?",
+   "q": "As a transfer flows through a bank, what happens at the Core step?",
    "answer": "Accounts are debited and credited",
    "wrong": [
     "The request is routed securely",
@@ -2919,7 +2906,7 @@
   {
    "id": "btl3-150",
    "section": "F",
-   "q": "At which step is 'the other bank reached'?",
+   "q": "As a transfer flows through a bank, at which step is the other bank reached?",
    "answer": "Switch",
    "wrong": [
     "Channel",
@@ -2943,22 +2930,9 @@
    "level": 2
   },
   {
-   "id": "btl3-152",
-   "section": "F",
-   "q": "Which is one of the three key takeaways?",
-   "answer": "Banks run on layered systems, with the core at the centre",
-   "wrong": [
-    "The app is the bank",
-    "Legacy means useless",
-    "Cloud is less secure"
-   ],
-   "why": "The other options are the myths.",
-   "level": 2
-  },
-  {
    "id": "btl3-153",
    "section": "F",
-   "q": "Which takeaway links channels, risk and compliance?",
+   "q": "What links channels, risk and compliance in a bank?",
    "answer": "Integration and data connect them",
    "wrong": [
     "Paper records connect them",
@@ -2966,19 +2940,6 @@
     "Nothing connects them"
    ],
    "why": "Correct answer: Integration and data connect them.",
-   "level": 2
-  },
-  {
-   "id": "btl3-154",
-   "section": "F",
-   "q": "Takeaway 3 says modernising legacy technology is key to:",
-   "answer": "Speed and resilience",
-   "wrong": [
-    "Lower security",
-    "More paperwork",
-    "Fewer customers"
-   ],
-   "why": "Correct answer: Speed and resilience.",
    "level": 2
   },
   {
@@ -3101,14 +3062,14 @@
   {
    "id": "btl3-g167",
    "section": "B",
-   "q": "“The core debits Ife's balance and credits the ledger, recording every entry.” Which concept is this?",
+   "q": "“The core debits the customer's balance and credits the ledger, recording every entry.” Which concept is this?",
    "answer": "Core Banking System",
    "wrong": [
     "Core Modernisation",
     "Fraud Management",
     "ATM and POS"
    ],
-   "why": "The story line for Core Banking System.",
+   "why": "Correct answer: Core Banking System.",
    "level": 2
   },
   {
@@ -3166,14 +3127,14 @@
   {
    "id": "btl3-g172",
    "section": "C",
-   "q": "“Ife starts the transfer in the mobile app and never visits a branch.” Which concept is this?",
+   "q": "“A customer starts a transfer in the mobile app and never visits a branch.” Which concept is this?",
    "answer": "Digital Channels",
    "wrong": [
     "CRM",
     "Cloud Computing",
     "Core Modernisation"
    ],
-   "why": "The story line for Digital Channels.",
+   "why": "Correct answer: Digital Channels.",
    "level": 2
   },
   {
@@ -3238,7 +3199,7 @@
     "Legacy Systems",
     "Data Warehouse"
    ],
-   "why": "The story line for Payment Switch.",
+   "why": "Correct answer: Payment Switch.",
    "level": 2
   },
   {
@@ -3303,7 +3264,7 @@
     "Disaster Recovery",
     "Data Warehouse"
    ],
-   "why": "The story line for ATM and POS.",
+   "why": "Correct answer: ATM and POS.",
    "level": 2
   },
   {
@@ -3368,7 +3329,7 @@
     "Digital Channels",
     "Core Banking System"
    ],
-   "why": "The story line for Data Warehouse.",
+   "why": "Correct answer: Data Warehouse.",
    "level": 2
   },
   {
@@ -3426,14 +3387,14 @@
   {
    "id": "btl3-g192",
    "section": "D",
-   "q": "“If Ife calls support, the agent sees her recent transfer and history.” Which concept is this?",
+   "q": "“When a customer calls support, the agent sees her recent transfer and history.” Which concept is this?",
    "answer": "CRM",
    "wrong": [
     "Disaster Recovery",
     "Middleware",
     "Core Banking System"
    ],
-   "why": "The story line for CRM.",
+   "why": "Correct answer: CRM.",
    "level": 2
   },
   {
@@ -3498,7 +3459,7 @@
     "CRM",
     "RegTech"
    ],
-   "why": "The story line for Middleware.",
+   "why": "Correct answer: Middleware.",
    "level": 2
   },
   {
@@ -3563,7 +3524,7 @@
     "CRM",
     "Digital Channels"
    ],
-   "why": "The story line for Cloud Computing.",
+   "why": "Correct answer: Cloud Computing.",
    "level": 2
   },
   {
@@ -3621,14 +3582,14 @@
   {
    "id": "btl3-g207",
    "section": "E",
-   "q": "“Encryption and monitoring protect Ife's transfer from interception.” Which concept is this?",
+   "q": "“Encryption and monitoring protect a customer's transfer from interception.” Which concept is this?",
    "answer": "Cybersecurity",
    "wrong": [
     "Fintech",
     "Payment Switch",
     "Cloud Computing"
    ],
-   "why": "The story line for Cybersecurity.",
+   "why": "Correct answer: Cybersecurity.",
    "level": 2
   },
   {
@@ -3693,7 +3654,7 @@
     "Cybersecurity",
     "Core Modernisation"
    ],
-   "why": "The story line for Fraud Management.",
+   "why": "Correct answer: Fraud Management.",
    "level": 2
   },
   {
@@ -3758,7 +3719,7 @@
     "Digital Channels",
     "Core Modernisation"
    ],
-   "why": "The story line for RegTech.",
+   "why": "Correct answer: RegTech.",
    "level": 2
   },
   {
@@ -3823,7 +3784,7 @@
     "Disaster Recovery",
     "CRM"
    ],
-   "why": "The story line for Legacy Systems.",
+   "why": "Correct answer: Legacy Systems.",
    "level": 2
   },
   {
@@ -3888,7 +3849,7 @@
     "Legacy Systems",
     "Core Banking System"
    ],
-   "why": "The story line for Microservices.",
+   "why": "Correct answer: Microservices.",
    "level": 2
   },
   {
@@ -3953,7 +3914,7 @@
     "Fraud Management",
     "Digital Channels"
    ],
-   "why": "The story line for Disaster Recovery.",
+   "why": "Correct answer: Disaster Recovery.",
    "level": 2
   },
   {
@@ -4018,7 +3979,7 @@
     "Core Banking System",
     "Digital Channels"
    ],
-   "why": "The story line for Fintech.",
+   "why": "Correct answer: Fintech.",
    "level": 2
   },
   {
@@ -4083,7 +4044,7 @@
     "RegTech",
     "Digital Channels"
    ],
-   "why": "The story line for Core Modernisation.",
+   "why": "Correct answer: Core Modernisation.",
    "level": 2
   },
   {
@@ -4118,7 +4079,7 @@
    "q": "Which best describes **Real-time posting**?",
    "answer": "The feature that distinguishes modern cores from older batch systems.",
    "wrong": [
-    "In the story, encryption and monitoring protect Ife's transfer from interception.",
+    "Protects transfers from interception, together with monitoring.",
     "Legacy systems: one tightly coupled block of code.",
     "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs."
    ],
@@ -4419,7 +4380,7 @@
    "wrong": [
     "Legacy systems: one tightly coupled block of code.",
     "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
-    "Payment Services Directive 2. Named with GDPR and Basel as frameworks that require banks to automate reporting."
+    "Payment Services Directive 2: with GDPR and Basel, a framework that requires banks to automate reporting."
    ],
    "why": "Issuer: The card's bank, which approves or declines the transaction.",
    "level": 1
@@ -4471,7 +4432,7 @@
    "wrong": [
     "Core processing that posts interest and charges, rolls the business date and balances the GL.",
     "Incorrect PIN.",
-    "Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale."
+    "With PSD2 and GDPR, it requires banks to automate reporting, integrate compliance into workflows and ensure security at scale."
    ],
    "why": "STAN: Every leg of a transaction is logged for reconciliation (STAN).",
    "level": 1
@@ -4509,8 +4470,8 @@
    "answer": "Copying an entire table into the warehouse.",
    "wrong": [
     "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it.",
-    "In the story, encryption and monitoring protect Ife's transfer from interception.",
-    "Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale."
+    "Protects transfers from interception, together with monitoring.",
+    "With PSD2 and GDPR, it requires banks to automate reporting, integrate compliance into workflows and ensure security at scale."
    ],
    "why": "Full extract: Copying an entire table into the warehouse.",
    "level": 1
@@ -4662,52 +4623,52 @@
    "id": "btl3-c048",
    "section": "E",
    "q": "Which best describes **Encryption**?",
-   "answer": "In the story, encryption and monitoring protect Ife's transfer from interception.",
+   "answer": "Protects transfers from interception, together with monitoring.",
    "wrong": [
     "Reading the database log and streaming every insert, update and delete.",
     "Every leg of a transaction is logged for reconciliation (STAN).",
     "The card's bank, which approves or declines the transaction."
    ],
-   "why": "Encryption: In the story, encryption and monitoring protect Ife's transfer from interception.",
+   "why": "Encryption: Protects transfers from interception, together with monitoring.",
    "level": 1
   },
   {
    "id": "btl3-c052",
    "section": "A",
    "q": "Which best describes **PSD2**?",
-   "answer": "Payment Services Directive 2. Named with GDPR and Basel as frameworks that require banks to automate reporting.",
+   "answer": "Payment Services Directive 2: with GDPR and Basel, a framework that requires banks to automate reporting.",
    "wrong": [
     "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
     "Middleware reduces it.",
     "Wrapping legacy cores with APIs and gradually adding new components."
    ],
-   "why": "PSD2: Payment Services Directive 2. Named with GDPR and Basel as frameworks that require banks to automate reporting.",
+   "why": "PSD2: Payment Services Directive 2: with GDPR and Basel, a framework that requires banks to automate reporting.",
    "level": 1
   },
   {
    "id": "btl3-c053",
    "section": "A",
    "q": "Which best describes **GDPR**?",
-   "answer": "General Data Protection Regulation. Named with PSD2 and Basel on the regulation slide.",
+   "answer": "General Data Protection Regulation: with PSD2 and Basel, a regulation that pushes banks to modernise.",
    "wrong": [
     "Every leg of a transaction is logged for reconciliation (STAN).",
     "Copying an entire table into the warehouse.",
     "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront."
    ],
-   "why": "Correct answer: General Data Protection Regulation. Named with PSD2 and Basel as a regulation that shapes bank technology.",
+   "why": "Correct answer: General Data Protection Regulation: with PSD2 and Basel, a regulation that pushes banks to modernise.",
    "level": 1
   },
   {
    "id": "btl3-c054",
    "section": "A",
    "q": "Which best describes **Basel**?",
-   "answer": "Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale.",
+   "answer": "With PSD2 and GDPR, it requires banks to automate reporting, integrate compliance into workflows and ensure security at scale.",
    "wrong": [
     "Copying only rows changed since the last load, using a timestamp.",
     "Instant payment and central switching infrastructure.",
     "The core integrates with it as part of managing ledgers and posting."
    ],
-   "why": "Basel: Named with PSD2 and GDPR: requires banks to automate reporting, integrate compliance into workflows and ensure security at scale.",
+   "why": "Basel: With PSD2 and GDPR, it requires banks to automate reporting, integrate compliance into workflows and ensure security at scale.",
    "level": 1
   },
   {
@@ -5127,71 +5088,6 @@
    "level": 3
   },
   {
-   "id": "btl3-u035",
-   "section": "A",
-   "q": "How long is each of the four concept parts?",
-   "answer": "30 minutes",
-   "wrong": [
-    "5 minutes",
-    "2 hours",
-    "90 minutes"
-   ],
-   "why": "Correct answer: 30 minutes.",
-   "level": 1
-  },
-  {
-   "id": "btl3-u036",
-   "section": "A",
-   "q": "Which part covers Cybersecurity, Fraud Management, RegTech and Legacy Systems?",
-   "answer": "Part 3",
-   "wrong": [
-    "Part 1",
-    "Part 2",
-    "Part 4"
-   ],
-   "why": "Correct answer: Part 3.",
-   "level": 2
-  },
-  {
-   "id": "btl3-u037",
-   "section": "A",
-   "q": "Which part covers Data Warehouse, CRM, Middleware and Cloud Computing?",
-   "answer": "Part 2",
-   "wrong": [
-    "Part 1",
-    "Part 3",
-    "Part 4"
-   ],
-   "why": "Correct answer: Part 2.",
-   "level": 2
-  },
-  {
-   "id": "btl3-u038",
-   "section": "A",
-   "q": "Which part covers Microservices, Disaster Recovery, Fintech and Core Modernisation?",
-   "answer": "Part 4",
-   "wrong": [
-    "Part 1",
-    "Part 2",
-    "Part 3"
-   ],
-   "why": "Correct answer: Part 4.",
-   "level": 2
-  },
-  {
-   "id": "btl3-u039",
-   "section": "A",
-   "q": "Which part covers Core Banking, Digital Channels, Payment Switch and ATM/POS?",
-   "answer": "Part 1",
-   "wrong": [
-    "Part 2",
-    "Part 3",
-    "Part 4"
-   ],
-   "why": "Correct answer: Part 1.",
-   "level": 2
-  },
-  {
    "id": "btl3-u043",
    "section": "A",
    "q": "A transfer looks like one tap, but how many systems wake up?",
@@ -5207,7 +5103,7 @@
   {
    "id": "btl3-u044",
    "section": "A",
-   "q": "In the story's turning point, what does middleware do?",
+   "q": "When a customer sends a transfer from the app, what does middleware do?",
    "answer": "Routes the call",
    "wrong": [
     "Debits the account",
@@ -5428,7 +5324,7 @@
   {
    "id": "btl3-u061",
    "section": "A",
-   "q": "Which firms are named as Big Tech/fintech competition?",
+   "q": "Which Big Tech and fintech firms compete with banks?",
    "answer": "Stripe, Apple and Google",
    "wrong": [
     "NIBSS and Interswitch",
@@ -6300,7 +6196,7 @@
    "id": "btl3-u128",
    "section": "C",
    "q": "Which best describes **eTranzact**?",
-   "answer": "A well-known switch example on slide 20",
+   "answer": "A well-known Nigerian payment switch, alongside NIBSS and Interswitch",
    "wrong": [
     "Messaging network for cross-border payments",
     "Instant payment and central switching infrastructure",
@@ -6767,7 +6663,7 @@
   {
    "id": "btl3-u166",
    "section": "F",
-   "q": "In how it all fits together, which step comes first?",
+   "q": "As a transfer flows through a bank, which step comes first?",
    "answer": "Channel",
    "wrong": [
     "Core",
@@ -6780,7 +6676,7 @@
   {
    "id": "btl3-u167",
    "section": "F",
-   "q": "In how it all fits together, which step comes last?",
+   "q": "As a transfer flows through a bank, which step comes last?",
    "answer": "Reports",
    "wrong": [
     "Channel",
@@ -6793,7 +6689,7 @@
   {
    "id": "btl3-u168",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight after **Channel**?",
+   "q": "As a transfer flows through a bank, which step comes straight after **Channel**?",
    "answer": "Middleware",
    "wrong": [
     "Core",
@@ -6806,7 +6702,7 @@
   {
    "id": "btl3-u169",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight after **Middleware**?",
+   "q": "As a transfer flows through a bank, which step comes straight after **Middleware**?",
    "answer": "Core",
    "wrong": [
     "Channel",
@@ -6819,7 +6715,7 @@
   {
    "id": "btl3-u170",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight after **Core**?",
+   "q": "As a transfer flows through a bank, which step comes straight after **Core**?",
    "answer": "Switch",
    "wrong": [
     "Middleware",
@@ -6832,7 +6728,7 @@
   {
    "id": "btl3-u171",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight after **Switch**?",
+   "q": "As a transfer flows through a bank, which step comes straight after **Switch**?",
    "answer": "Reports",
    "wrong": [
     "Core",
@@ -6845,7 +6741,7 @@
   {
    "id": "btl3-u172",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight before **Middleware**?",
+   "q": "As a transfer flows through a bank, which step comes straight before **Middleware**?",
    "answer": "Channel",
    "wrong": [
     "Core",
@@ -6858,7 +6754,7 @@
   {
    "id": "btl3-u173",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight before **Core**?",
+   "q": "As a transfer flows through a bank, which step comes straight before **Core**?",
    "answer": "Middleware",
    "wrong": [
     "Reports",
@@ -6871,7 +6767,7 @@
   {
    "id": "btl3-u174",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight before **Switch**?",
+   "q": "As a transfer flows through a bank, which step comes straight before **Switch**?",
    "answer": "Core",
    "wrong": [
     "Reports",
@@ -6884,7 +6780,7 @@
   {
    "id": "btl3-u175",
    "section": "F",
-   "q": "In how it all fits together, which step comes straight before **Reports**?",
+   "q": "As a transfer flows through a bank, which step comes straight before **Reports**?",
    "answer": "Switch",
    "wrong": [
     "Channel",
@@ -6900,9 +6796,9 @@
    "q": "“The app is the bank” is a:",
    "answer": "Myth",
    "wrong": [
-    "Quiz answer",
-    "Lab step",
-    "Key takeaway"
+    "Rumour",
+    "Rule",
+    "Opinion"
    ],
    "why": "The app is the bank → Myth.",
    "level": 2
@@ -6914,8 +6810,8 @@
    "answer": "Myth",
    "wrong": [
     "Fact",
-    "Quiz answer",
-    "Key takeaway"
+    "Rumour",
+    "Opinion"
    ],
    "why": "Legacy means useless → Myth.",
    "level": 2
@@ -6927,8 +6823,8 @@
    "answer": "Myth",
    "wrong": [
     "Fact",
-    "Key takeaway",
-    "Quiz answer"
+    "Opinion",
+    "Rumour"
    ],
    "why": "Cloud is less secure → Myth.",
    "level": 2
@@ -6940,8 +6836,8 @@
    "answer": "Fact",
    "wrong": [
     "Myth",
-    "Quiz answer",
-    "Lab step"
+    "Rumour",
+    "Rule"
    ],
    "why": "The app is only the front door; the core and many systems do the work → Fact.",
    "level": 2
@@ -6952,9 +6848,9 @@
    "q": "“Legacy cores are reliable, so banks wrap them with APIs before replacing them” is a:",
    "answer": "Fact",
    "wrong": [
-    "Lab step",
+    "Rule",
     "Myth",
-    "Quiz answer"
+    "Rumour"
    ],
    "why": "Legacy cores are reliable, so banks wrap them with APIs before replacing them → Fact.",
    "level": 2
@@ -6965,8 +6861,8 @@
    "q": "“Well-governed cloud can exceed on-site security through shared responsibility” is a:",
    "answer": "Fact",
    "wrong": [
-    "Quiz answer",
-    "Key takeaway",
+    "Rumour",
+    "Opinion",
     "Myth"
    ],
    "why": "Well-governed cloud can exceed on-site security through shared responsibility → Fact.",

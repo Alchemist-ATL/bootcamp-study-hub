@@ -510,7 +510,7 @@
   },
   {
    "term": "Moral hazard",
-   "meaning": "The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully; raised by the Bank Run game and the 2009 rescue."
+   "meaning": "The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully, as with the large public cost of the 2009 rescue."
   },
   {
    "term": "CBN",
@@ -1626,26 +1626,26 @@
    "id": "ub5-u019",
    "section": "D",
    "q": "Which best describes **Moral hazard**?",
-   "answer": "The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully; raised by the Bank Run game and the 2009 rescue.",
+   "answer": "The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully, as with the large public cost of the 2009 rescue.",
    "wrong": [
     "Risk-Based Cybersecurity Framework for DMBs and PSBs, issued 31 May 2024, effective 1 July 2024; replaced the 2018 version.",
     "Character, Capacity, Capital, Collateral and Conditions.",
     "Markets and workshops such as Alaba, Aba and Onitsha traders: working capital, POS, invoice finance."
    ],
-   "why": "Moral hazard: The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully; raised by the Bank Run game and the 2009 rescue.",
+   "why": "Moral hazard: The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully, as with the large public cost of the 2009 rescue.",
    "level": 1
   },
   {
    "id": "ub5-u020",
    "section": "D",
-   "q": "Which term matches this: “The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully; raised by the Bank Run game and the 2009 rescue.”",
+   "q": "Which term matches this: “The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully”?",
    "answer": "Moral hazard",
    "wrong": [
     "Automated AML standard (2026)",
     "MPC",
     "Net interest income"
    ],
-   "why": "Moral hazard: The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully; raised by the Bank Run game and the 2009 rescue.",
+   "why": "Moral hazard: The risk created when a safety net (such as deposit insurance or a rescue) weakens the incentive to behave carefully, as with the large public cost of the 2009 rescue.",
    "level": 2
   },
   {
@@ -2884,84 +2884,6 @@
    "level": 2
   },
   {
-   "id": "ub5-u116",
-   "section": "A",
-   "q": "What is the one thread that runs through the Understanding Banking day?",
-   "answer": "Trust",
-   "wrong": [
-    "Speed",
-    "Technology",
-    "Branches"
-   ],
-   "why": "Correct answer: Trust.",
-   "level": 1
-  },
-  {
-   "id": "ub5-u117",
-   "section": "A",
-   "q": "At what time does the day start?",
-   "answer": "08:30",
-   "wrong": [
-    "07:00",
-    "10:00",
-    "12:00"
-   ],
-   "why": "Correct answer: 08:30.",
-   "level": 1
-  },
-  {
-   "id": "ub5-u118",
-   "section": "A",
-   "q": "What starts at 11:30?",
-   "answer": "Rules and cases",
-   "wrong": [
-    "Foundations",
-    "The business",
-    "Close"
-   ],
-   "why": "Correct answer: Rules and cases.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u119",
-   "section": "A",
-   "q": "What starts at 15:30?",
-   "answer": "The business: how banks earn, inside a bank, core banking and payments",
-   "wrong": [
-    "Foundations",
-    "Rules and cases",
-    "Quiz"
-   ],
-   "why": "Correct answer: The business: how banks earn, inside a bank, core banking and payments.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u120",
-   "section": "A",
-   "q": "What happens at 17:00?",
-   "answer": "Close: quiz, takeaways, next steps",
-   "wrong": [
-    "Lunch",
-    "Foundations",
-    "Case studies"
-   ],
-   "why": "Correct answer: Close: quiz, takeaways, next steps.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u121",
-   "section": "A",
-   "q": "Where do technical questions go during this day?",
-   "answer": "The Tech Parking Lot flipchart",
-   "wrong": [
-    "The risk register",
-    "An email to IT",
-    "The NFIU"
-   ],
-   "why": "Correct answer: The Tech Parking Lot flipchart.",
-   "level": 2
-  },
-  {
    "id": "ub5-u123",
    "section": "A",
    "q": "Banks are critical to economic growth, financial inclusion and:",
@@ -3068,7 +2990,7 @@
   {
    "id": "ub5-u131",
    "section": "A",
-   "q": "In the banking ecosystem picture, where does IT sit?",
+   "q": "Where does IT sit in the banking ecosystem?",
    "answer": "Every arrow is a system",
    "wrong": [
     "Nowhere",
@@ -3159,7 +3081,7 @@
   {
    "id": "ub5-u138",
    "section": "A",
-   "q": "What does deposit insurance create, per the Bank Run debrief?",
+   "q": "What can deposit insurance create?",
    "answer": "Moral hazard",
    "wrong": [
     "Inflation",
@@ -4069,7 +3991,7 @@
   {
    "id": "ub5-u210",
    "section": "B",
-   "q": "Which are named as non-interest banks?",
+   "q": "Which are non-interest banks in Nigeria?",
    "answer": "Jaiz, TAJBank, Lotus",
    "wrong": [
     "BOI, BOA, NEXIM",
@@ -4108,7 +4030,7 @@
   {
    "id": "ub5-u213",
    "section": "B",
-   "q": "In the ecosystem picture, what sits at the centre?",
+   "q": "In the banking ecosystem, what sits at the centre?",
    "answer": "Customers and the economy",
    "wrong": [
     "The CBN",
@@ -4818,45 +4740,6 @@
     "Regulators cannot revoke licences"
    ],
    "why": "Correct answer: Supervisory forbearance has limits.",
-   "level": 3
-  },
-  {
-   "id": "ub5-u269",
-   "section": "D",
-   "q": "Case Clinic teams present a briefing to the Board lasting:",
-   "answer": "3 minutes",
-   "wrong": [
-    "30 minutes",
-    "1 hour",
-    "30 seconds"
-   ],
-   "why": "Correct answer: 3 minutes.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u270",
-   "section": "D",
-   "q": "In the Case Clinic Prescribe step, how many responses do teams name?",
-   "answer": "Three",
-   "wrong": [
-    "One",
-    "Five",
-    "Ten"
-   ],
-   "why": "Correct answer: Three.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u271",
-   "section": "D",
-   "q": "In the Case Clinic Defend step, what question must the briefing answer?",
-   "answer": "What must never happen again?",
-   "wrong": [
-    "Who is to blame?",
-    "How much did it cost?",
-    "Which bank is biggest?"
-   ],
-   "why": "Correct answer: What must never happen again?.",
    "level": 3
   },
   {
@@ -5668,7 +5551,7 @@
   {
    "id": "ub5-u337",
    "section": "E",
-   "q": "Which platforms are named as examples of core banking systems?",
+   "q": "Which are examples of core banking systems?",
    "answer": "Finacle, Flexcube, Temenos",
    "wrong": [
     "Jira, Trello, Asana",
@@ -5746,7 +5629,7 @@
   {
    "id": "ub5-u343",
    "section": "E",
-   "q": "Interswitch is named as an example of a:",
+   "q": "Interswitch is an example of a:",
    "answer": "Card switch",
    "wrong": [
     "Regulator",
@@ -6407,35 +6290,9 @@
    "level": 2
   },
   {
-   "id": "ub5-u394",
-   "section": "F",
-   "q": "In the 2 a.m. case, how much is sent without consent?",
-   "answer": "₦480,000",
-   "wrong": [
-    "₦50,000",
-    "₦20m",
-    "₦5,000"
-   ],
-   "why": "Correct answer: ₦480,000.",
-   "level": 1
-  },
-  {
-   "id": "ub5-u395",
-   "section": "F",
-   "q": "In the 2 a.m. case, how many similar complaints arrive within three hours?",
-   "answer": "14",
-   "wrong": [
-    "2",
-    "140",
-    "1"
-   ],
-   "why": "Correct answer: 14.",
-   "level": 1
-  },
-  {
    "id": "ub5-u396",
    "section": "F",
-   "q": "In the 2 a.m. case, by when must the CBN be told?",
+   "q": "A bank finds a cyber incident: money sent from customer accounts without consent. By when must the CBN be told?",
    "answer": "Within 24 hours",
    "wrong": [
     "Within a month",
@@ -6448,7 +6305,7 @@
   {
    "id": "ub5-u397",
    "section": "F",
-   "q": "In the 2 a.m. case, if laundering is suspected, what report goes to the NFIU?",
+   "q": "During a fraud incident, money laundering is suspected. What report goes to the NFIU?",
    "answer": "A suspicious transaction report",
    "wrong": [
     "A loan application",
@@ -6456,71 +6313,6 @@
     "A recap plan"
    ],
    "why": "Correct answer: A suspicious transaction report.",
-   "level": 3
-  },
-  {
-   "id": "ub5-u398",
-   "section": "F",
-   "q": "How much does Mama Nkechi Ventures ask for?",
-   "answer": "₦20m",
-   "wrong": [
-    "₦10m",
-    "₦15m",
-    "₦1.2m"
-   ],
-   "why": "Correct answer: ₦20m.",
-   "level": 1
-  },
-  {
-   "id": "ub5-u399",
-   "section": "F",
-   "q": "At what rate is the Mama Nkechi loan?",
-   "answer": "28 percent",
-   "wrong": [
-    "18 percent",
-    "33 percent",
-    "45 percent"
-   ],
-   "why": "Correct answer: 28 percent.",
-   "level": 1
-  },
-  {
-   "id": "ub5-u400",
-   "section": "F",
-   "q": "What are Mama Nkechi's monthly sales?",
-   "answer": "₦15m",
-   "wrong": [
-    "₦20m",
-    "₦1.5m",
-    "₦2.7m"
-   ],
-   "why": "Correct answer: ₦15m.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u401",
-   "section": "F",
-   "q": "What is Mama Nkechi's gross margin?",
-   "answer": "18 percent",
-   "wrong": [
-    "28 percent",
-    "45 percent",
-    "5 percent"
-   ],
-   "why": "Correct answer: 18 percent.",
-   "level": 2
-  },
-  {
-   "id": "ub5-u402",
-   "section": "F",
-   "q": "What is Mama Nkechi's monthly profit before repayment?",
-   "answer": "₦1.5m",
-   "wrong": [
-    "₦2.7m",
-    "₦2.13m",
-    "₦15m"
-   ],
-   "why": "Correct answer: ₦1.5m.",
    "level": 3
   },
   {
@@ -6539,27 +6331,27 @@
   {
    "id": "ub5-u404",
    "section": "F",
-   "q": "Which of the 5 Cs fails for the ₦20m request?",
+   "q": "A trader makes ₦1.5m profit a month and asks for ₦20m at 28% flat over 12 months, about ₦2.13m a month. Which of the 5 Cs fails?",
    "answer": "Capacity",
    "wrong": [
     "Character",
     "Collateral",
     "Conditions"
    ],
-   "why": "Correct answer: Capacity.",
+   "why": "Repayment of about ₦2.13m a month is more than the ₦1.5m monthly profit, so Capacity (cash flow) fails.",
    "level": 3
   },
   {
    "id": "ub5-u405",
    "section": "F",
-   "q": "A trader cannot repay a ₦10m loan on time. Which restructure is suggested?",
+   "q": "A trader makes ₦1.5m profit a month, so a ₦20m loan at about ₦2.13m a month cannot be repaid. Which restructure leaves a buffer?",
    "answer": "₦10m over 12 months at 28% flat, about ₦1.07m a month",
    "wrong": [
     "₦30m over 6 months",
     "No loan ever",
     "₦20m at 0%"
    ],
-   "why": "Correct answer: ₦10m over 12 months at 28% flat, about ₦1.07m a month.",
+   "why": "₦10m over 12 months at 28% flat is about ₦1.07m a month, which is below the ₦1.5m monthly profit and leaves a buffer.",
    "level": 3
   },
   {
@@ -6578,7 +6370,7 @@
   {
    "id": "ub5-u407",
    "section": "F",
-   "q": "In a requirements exercise, what must be written before anyone builds?",
+   "q": "Before anyone builds a payments feature, what must be written?",
    "answer": "Test scenarios and success measures",
    "wrong": [
     "Marketing copy",
@@ -6630,7 +6422,7 @@
   {
    "id": "ub5-u411",
    "section": "F",
-   "q": "In the IT bridge, every naira movement must be:",
+   "q": "In banking IT, every naira movement must be:",
    "answer": "Traceable",
    "wrong": [
     "Hidden",

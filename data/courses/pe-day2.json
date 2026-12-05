@@ -1719,7 +1719,7 @@
     "...doing more things",
     "...doing things alone"
    ],
-   "why": "Key line of Module 1.",
+   "why": "Correct answer: ...doing the right things.",
    "level": 1
   },
   {
@@ -1829,7 +1829,7 @@
   {
    "id": "pe2-018",
    "section": "A",
-   "q": "To get feedback on your strengths, the tip says to ask how many colleagues?",
+   "q": "To get feedback on your strengths, how many colleagues should you ask?",
    "answer": "Three",
    "wrong": [
     "One",
@@ -1875,7 +1875,7 @@
     "Known to everyone",
     "Unknown to everyone"
    ],
-   "why": "Knowledge check M1 Q2.",
+   "why": "Correct answer: Known to others but not to you.",
    "level": 1
   },
   {
@@ -1940,7 +1940,7 @@
     "Avoiding criticism",
     "Comparing yourself to others"
    ],
-   "why": "Knowledge check M1 Q3.",
+   "why": "Correct answer: Asking trusted colleagues for specific feedback.",
    "level": 2
   },
   {
@@ -2005,7 +2005,7 @@
     "Chosen by your manager",
     "A set of money targets only"
    ],
-   "why": "Knowledge check M1 Q4.",
+   "why": "Correct answer: A positive picture of your future linked to your values.",
    "level": 1
   },
   {
@@ -2083,7 +2083,7 @@
     "Work harder",
     "Improve communication"
    ],
-   "why": "Knowledge check M2 Q1.",
+   "why": "Correct answer: Reduce my team's report turnaround from 5 days to 3 days by 30 June.",
    "level": 1
   },
   {
@@ -2200,7 +2200,7 @@
     "Urgent but not important",
     "Neither"
    ],
-   "why": "Knowledge check M2 Q2.",
+   "why": "Correct answer: Important but not urgent.",
    "level": 1
   },
   {
@@ -2226,7 +2226,7 @@
     "Ignored completely",
     "Scheduled for later"
    ],
-   "why": "Knowledge check M2 Q3.",
+   "why": "Correct answer: Delegated or limited.",
    "level": 1
   },
   {
@@ -2291,7 +2291,7 @@
     "Stay silent",
     "Give a long apology"
    ],
-   "why": "Knowledge check M2 Q4.",
+   "why": "Correct answer: Explain the trade-off and offer an alternative.",
    "level": 1
   },
   {
@@ -2395,7 +2395,7 @@
     "Working without breaks",
     "Making a long to-do list"
    ],
-   "why": "Knowledge check M3 Q1.",
+   "why": "Correct answer: Assigning tasks to specific times in your calendar.",
    "level": 1
   },
   {
@@ -2447,33 +2447,7 @@
     "Whenever time is left",
     "After email"
    ],
-   "why": "Knowledge check M3 Q4.",
-   "level": 1
-  },
-  {
-   "id": "pe2-066",
-   "section": "C",
-   "q": "In the time-blocking example, the most important task is blocked from:",
-   "answer": "08:30 to 10:30",
-   "wrong": [
-    "12:00 to 13:00",
-    "16:00 to 17:00",
-    "20:00 to 22:00"
-   ],
-   "why": "Correct answer: 08:30 to 10:30.",
-   "level": 2
-  },
-  {
-   "id": "pe2-067",
-   "section": "C",
-   "q": "In the time-blocking example, email is handled at:",
-   "answer": "12:00 and 16:00",
-   "wrong": [
-    "Every five minutes",
-    "08:30 only",
-    "Never"
-   ],
-   "why": "Correct answer: 12:00 and 16:00.",
+   "why": "Correct answer: During your peak energy hours.",
    "level": 1
   },
   {
@@ -2590,7 +2564,7 @@
     "It is only harmful for managers",
     "It is not harmful"
    ],
-   "why": "Knowledge check M3 Q3.",
+   "why": "Correct answer: Switching between tasks lowers quality and speed.",
    "level": 1
   },
   {
@@ -2668,7 +2642,7 @@
     "Think, feel, do",
     "Start, middle, end"
    ],
-   "why": "Knowledge check M4 Q1.",
+   "why": "Correct answer: Cue, routine, reward.",
    "level": 1
   },
   {
@@ -2713,7 +2687,7 @@
   {
    "id": "pe2-086",
    "section": "D",
-   "q": "According to the key idea, to build habits you rarely need more:",
+   "q": "To build habits you rarely need more:",
    "answer": "Motivation",
    "wrong": [
     "Cues",
@@ -2785,7 +2759,7 @@
     "Wait for motivation",
     "Rely on willpower"
    ],
-   "why": "Knowledge check M4 Q2.",
+   "why": "Correct answer: Start very small and anchor it to an existing habit.",
    "level": 1
   },
   {
@@ -2798,7 +2772,7 @@
     "Ignore it",
     "Do it more"
    ],
-   "why": "Knowledge check M4 Q3.",
+   "why": "Correct answer: Identify the cue and change the environment.",
    "level": 1
   },
   {
@@ -2915,7 +2889,7 @@
     "Avoiding rest",
     "Drinking more coffee"
    ],
-   "why": "Knowledge check M4 Q4.",
+   "why": "Correct answer: Renewing physical, mental, emotional and purpose energy.",
    "level": 1
   },
   {
@@ -2941,7 +2915,7 @@
     "Interrupting to help",
     "Giving advice at once"
    ],
-   "why": "Knowledge check M5 Q1.",
+   "why": "Correct answer: Paraphrasing and asking open questions.",
    "level": 1
   },
   {
@@ -3045,7 +3019,7 @@
     "Blaming",
     "Sarcasm"
    ],
-   "why": "Knowledge check M5 Q2.",
+   "why": "Correct answer: Honest, clear and respectful.",
    "level": 1
   },
   {
@@ -3071,7 +3045,7 @@
     "Speak, Block, Insist",
     "Start, Build, Improve"
    ],
-   "why": "Knowledge check M5 Q3.",
+   "why": "Correct answer: Situation, Behaviour, Impact.",
    "level": 1
   },
   {
@@ -3162,7 +3136,7 @@
     "Positions only",
     "Avoiding the person"
    ],
-   "why": "Knowledge check M5 Q4.",
+   "why": "Correct answer: Interests and shared outcomes.",
    "level": 1
   },
   {
@@ -3202,19 +3176,6 @@
     "Improves trust"
    ],
    "why": "Correct answer: Does not remove it; small issues grow.",
-   "level": 1
-  },
-  {
-   "id": "pe2-124",
-   "section": "E",
-   "q": "A listening exercise uses groups of three. Which roles do they take?",
-   "answer": "Speaker, listener and observer",
-   "wrong": [
-    "Manager, worker, client",
-    "Judge, jury, witness",
-    "Leader, follower, coach"
-   ],
-   "why": "Rotate after 8 minutes.",
    "level": 1
   },
   {
@@ -3279,7 +3240,7 @@
     "Ignore the feeling",
     "Blame others"
    ],
-   "why": "Knowledge check M6 Q1.",
+   "why": "Correct answer: List worries and identify what you can control.",
    "level": 1
   },
   {
@@ -3344,7 +3305,7 @@
     "Avoiding the problem",
     "Changing jobs"
    ],
-   "why": "Knowledge check M6 Q2.",
+   "why": "Correct answer: Choosing a more useful interpretation of an event.",
    "level": 1
   },
   {
@@ -3435,7 +3396,7 @@
     "Waiting for training",
     "Reading only"
    ],
-   "why": "Knowledge check M6 Q3.",
+   "why": "Correct answer: Short regular practice applied at work.",
    "level": 2
   },
   {
@@ -3448,7 +3409,7 @@
     "Hide it",
     "Work harder"
    ],
-   "why": "Knowledge check M6 Q4.",
+   "why": "Correct answer: Seek support from a trusted person or a qualified professional.",
    "level": 1
   },
   {
@@ -3504,32 +3465,6 @@
    "level": 2
   },
   {
-   "id": "pe2-147",
-   "section": "A",
-   "q": "An 'Example' box in the material shows:",
-   "answer": "A short workplace illustration",
-   "wrong": [
-    "A common trap",
-    "The central point",
-    "A quiz"
-   ],
-   "why": "How to read this material.",
-   "level": 1
-  },
-  {
-   "id": "pe2-148",
-   "section": "A",
-   "q": "A 'Tip' box shows:",
-   "answer": "A practical habit you can try straight away",
-   "wrong": [
-    "A warning",
-    "The answer key",
-    "A long theory"
-   ],
-   "why": "How to read this material.",
-   "level": 1
-  },
-  {
    "id": "pe2-149",
    "section": "A",
    "q": "'Reacts to requests' describes someone who is:",
@@ -3571,7 +3506,7 @@
   {
    "id": "pe2-152",
    "section": "A",
-   "q": "Which is listed as an example of a value?",
+   "q": "Which is an example of a value?",
    "answer": "Integrity",
    "wrong": [
     "Speed typing",
@@ -3623,14 +3558,14 @@
   {
    "id": "pe2-156",
    "section": "A",
-   "q": "Which takeaway belongs to Module 1?",
+   "q": "Which advice goes with knowing yourself?",
    "answer": "Ask for feedback to uncover blind spots",
    "wrong": [
     "Batch email",
     "Use SBI",
     "Eat the frog"
    ],
-   "why": "Module 1 takeaways.",
+   "why": "Correct answer: Ask for feedback to uncover blind spots.",
    "level": 1
   },
   {
@@ -3753,14 +3688,14 @@
   {
    "id": "pe2-167",
    "section": "B",
-   "q": "Which takeaway belongs to Module 2?",
+   "q": "Which advice goes with setting direction and goals?",
    "answer": "Limit active goals to about three",
    "wrong": [
     "Use SBI",
     "Breathe 4 in, 6 out",
     "Do a time audit"
    ],
-   "why": "Module 2 takeaways.",
+   "why": "Correct answer: Limit active goals to about three.",
    "level": 1
   },
   {
@@ -3844,20 +3779,20 @@
   {
    "id": "pe2-175",
    "section": "C",
-   "q": "Which takeaway belongs to Module 3?",
+   "q": "Which advice goes with managing time and focus?",
    "answer": "Batch email and messages",
    "wrong": [
     "Start tiny",
     "Use SBI",
     "Reframe setbacks"
    ],
-   "why": "Module 3 takeaways.",
+   "why": "Correct answer: Batch email and messages.",
    "level": 1
   },
   {
    "id": "pe2-176",
    "section": "D",
-   "q": "'Write the day plan' in the habit example is the:",
+   "q": "Your habit is: open your laptop, then write the day plan. Which part of the habit loop is writing the day plan?",
    "answer": "Routine",
    "wrong": [
     "Cue",
@@ -3935,14 +3870,14 @@
   {
    "id": "pe2-182",
    "section": "D",
-   "q": "Which takeaway belongs to Module 4?",
+   "q": "Which advice goes with building habits and energy?",
    "answer": "Manage energy as carefully as time",
    "wrong": [
     "Listen to understand",
     "Batch email",
     "Write SMART goals"
    ],
-   "why": "Module 4 takeaways.",
+   "why": "Correct answer: Manage energy as carefully as time.",
    "level": 1
   },
   {
@@ -4026,7 +3961,7 @@
   {
    "id": "pe2-189",
    "section": "E",
-   "q": "In a listening exercise, the listener must NOT:",
+   "q": "When practising active listening, the listener must NOT:",
    "answer": "Give advice",
    "wrong": [
     "Paraphrase",
@@ -4039,14 +3974,14 @@
   {
    "id": "pe2-190",
    "section": "E",
-   "q": "Which takeaway belongs to Module 5?",
+   "q": "Which advice goes with communicating and handling conflict?",
    "answer": "Address conflict early and focus on interests",
    "wrong": [
     "Start tiny",
     "Batch email",
     "Learn 20 minutes a day"
    ],
-   "why": "Module 5 takeaways.",
+   "why": "Correct answer: Address conflict early and focus on interests.",
    "level": 1
   },
   {
@@ -4674,19 +4609,6 @@
    "level": 3
   },
   {
-   "id": "pe2-h39",
-   "section": "F",
-   "q": "The breathing technique taught is:",
-   "answer": "In for 4 counts, out for 6, for two minutes",
-   "wrong": [
-    "In for 6, out for 4, for ten minutes",
-    "Hold for 10 seconds",
-    "Fast breathing for one minute"
-   ],
-   "why": "Slow breathing: in 4, out 6, for two minutes.",
-   "level": 3
-  },
-  {
    "id": "pe2-h40",
    "section": "F",
    "q": "'This is a disaster' reframed positively becomes:",
@@ -4775,58 +4697,6 @@
     "Every hour"
    ],
    "why": "Correct answer: 30, 60 and 90 days.",
-   "level": 2
-  },
-  {
-   "id": "pe2-u023",
-   "section": "A",
-   "q": "Which box matches this: “The central point to remember”?",
-   "answer": "Key idea",
-   "wrong": [
-    "Example",
-    "Tip",
-    "Warning"
-   ],
-   "why": "Key idea: The central point to remember",
-   "level": 2
-  },
-  {
-   "id": "pe2-u024",
-   "section": "A",
-   "q": "Which box matches this: “A practical habit you can try straight away”?",
-   "answer": "Tip",
-   "wrong": [
-    "Key idea",
-    "Warning",
-    "Example"
-   ],
-   "why": "Tip: A practical habit you can try straight away",
-   "level": 2
-  },
-  {
-   "id": "pe2-u025",
-   "section": "A",
-   "q": "Which box matches this: “A common trap that reduces effectiveness”?",
-   "answer": "Warning",
-   "wrong": [
-    "Tip",
-    "Key idea",
-    "Example"
-   ],
-   "why": "Warning: A common trap that reduces effectiveness",
-   "level": 2
-  },
-  {
-   "id": "pe2-u026",
-   "section": "A",
-   "q": "Which box matches this: “A short workplace illustration”?",
-   "answer": "Example",
-   "wrong": [
-    "Tip",
-    "Key idea",
-    "Warning"
-   ],
-   "why": "Example: A short workplace illustration",
    "level": 2
   },
   {
@@ -6964,7 +6834,7 @@
   {
    "id": "pe2-u201",
    "section": "E",
-   "q": "In a listening exercise, the listener paraphrases and asks two open questions without:",
+   "q": "When practising active listening, the listener paraphrases and asks two open questions without:",
    "answer": "Giving advice",
    "wrong": [
     "Listening",
@@ -7731,7 +7601,7 @@
   {
    "id": "pe2-u263",
    "section": "F",
-   "q": "Which glossary term matches this: “Expressing needs and opinions clearly and respectfully”?",
+   "q": "Which term matches: “Expressing needs and opinions clearly and respectfully”?",
    "answer": "Assertiveness",
    "wrong": [
     "Eisenhower matrix",
@@ -7744,7 +7614,7 @@
   {
    "id": "pe2-u264",
    "section": "F",
-   "q": "Which glossary term matches this: “Focused work without distraction on cognitively demanding tasks”?",
+   "q": "Which term matches: “Focused work without distraction on cognitively demanding tasks”?",
    "answer": "Deep work",
    "wrong": [
     "Johari Window",
@@ -7757,7 +7627,7 @@
   {
    "id": "pe2-u265",
    "section": "F",
-   "q": "Which glossary term matches this: “Tool for sorting tasks by urgency and importance”?",
+   "q": "Which term matches: “Tool for sorting tasks by urgency and importance”?",
    "answer": "Eisenhower matrix",
    "wrong": [
     "Deep work",
@@ -7783,7 +7653,7 @@
   {
    "id": "pe2-u267",
    "section": "F",
-   "q": "Which glossary term matches this: “Cue, routine and reward”?",
+   "q": "Which term matches: “Cue, routine and reward”?",
    "answer": "Habit loop",
    "wrong": [
     "Eisenhower matrix",
@@ -7809,7 +7679,7 @@
   {
    "id": "pe2-u269",
    "section": "F",
-   "q": "Which glossary term matches this: “Model of self-awareness and feedback”?",
+   "q": "Which term matches: “Model of self-awareness and feedback”?",
    "answer": "Johari Window",
    "wrong": [
     "Resilience",
@@ -7835,7 +7705,7 @@
   {
    "id": "pe2-u271",
    "section": "F",
-   "q": "Which glossary term matches this: “Ability to recover from setbacks and keep going”?",
+   "q": "Which term matches: “Ability to recover from setbacks and keep going”?",
    "answer": "Resilience",
    "wrong": [
     "Johari Window",

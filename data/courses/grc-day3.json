@@ -751,7 +751,7 @@
   {
    "id": "grc3-009",
    "section": "A",
-   "q": "The one-sentence summary of Tech GRC is making sure technology is:",
+   "q": "Tech GRC means making sure technology is:",
    "answer": "Well-managed, well-protected and lawful",
    "wrong": [
     "Cheap, fast and new",
@@ -760,58 +760,6 @@
    ],
    "why": "Well-managed (Governance), well-protected (Risk), lawful (Compliance).",
    "level": 2
-  },
-  {
-   "id": "grc3-010",
-   "section": "A",
-   "q": "In the one-sentence summary, 'well-protected' maps to:",
-   "answer": "Risk",
-   "wrong": [
-    "Governance",
-    "Compliance",
-    "Marketing"
-   ],
-   "why": "Correct answer: Risk.",
-   "level": 2
-  },
-  {
-   "id": "grc3-011",
-   "section": "A",
-   "q": "In the one-sentence summary, 'lawful' maps to:",
-   "answer": "Compliance",
-   "wrong": [
-    "Governance",
-    "Risk",
-    "Operations"
-   ],
-   "why": "Correct answer: Compliance.",
-   "level": 2
-  },
-  {
-   "id": "grc3-012",
-   "section": "A",
-   "q": "In the one-sentence summary, 'well-managed' maps to:",
-   "answer": "Governance",
-   "wrong": [
-    "Risk",
-    "Compliance",
-    "Audit"
-   ],
-   "why": "Correct answer: Governance.",
-   "level": 2
-  },
-  {
-   "id": "grc3-013",
-   "section": "A",
-   "q": "Which statement best captures why GRC is called a control system?",
-   "answer": "It sets direction, manages threats and proves rules are followed, so powerful technology stays safe",
-   "wrong": [
-    "It switches computers on and off",
-    "It controls staff salaries",
-    "It replaces the IT department"
-   ],
-   "why": "Technology is powerful, but without control it causes harm.",
-   "level": 3
   },
   {
    "id": "grc3-014",
@@ -931,19 +879,6 @@
    "level": 2
   },
   {
-   "id": "grc3-024",
-   "section": "B",
-   "q": "A data backup policy is an example of governance because it:",
-   "answer": "Sets a rule everyone must follow",
-   "wrong": [
-    "Is a type of hacker",
-    "Is a fine",
-    "Is a career"
-   ],
-   "why": "Policies are governance: what are the rules?",
-   "level": 2
-  },
-  {
    "id": "grc3-025",
    "section": "B",
    "q": "Any staff member can grant themselves access to customer data. Which governance element is weakest?",
@@ -967,19 +902,6 @@
     "Risk treatment"
    ],
    "why": "Oversight: the board checks IT money is not wasted.",
-   "level": 3
-  },
-  {
-   "id": "grc3-035",
-   "section": "B",
-   "q": "Which is the best sign of good IT governance?",
-   "answer": "IT projects are approved against business goals and reviewed by senior leaders",
-   "wrong": [
-    "Every team buys its own tools",
-    "No written policies",
-    "IT spending is never reported"
-   ],
-   "why": "IT strategy and board oversight: aligning IT with business goals.",
    "level": 3
   },
   {
@@ -1115,7 +1037,7 @@
   {
    "id": "grc3-049",
    "section": "C",
-   "q": "Why is 'Monitor' a step and not an afterthought?",
+   "q": "Why does the risk process end with 'Monitor'?",
    "answer": "Because new risks can appear, so you keep checking",
    "wrong": [
     "Regulators like reports",
@@ -1123,19 +1045,6 @@
     "It replaces the other steps"
    ],
    "why": "Step 4: Monitor, keep checking if new risks appear.",
-   "level": 3
-  },
-  {
-   "id": "grc3-050",
-   "section": "C",
-   "q": "Which is the correct order for a new cloud project?",
-   "answer": "List the risks, rate likelihood and impact, choose treatments, keep reviewing",
-   "wrong": [
-    "Choose treatments, then list risks",
-    "Monitor first, identify last",
-    "Accept every risk"
-   ],
-   "why": "Identify, assess, treat, monitor.",
    "level": 3
   },
   {
@@ -1414,7 +1323,7 @@
   {
    "id": "grc3-102",
    "section": "E",
-   "q": "In the Lagos hospital example, governance is:",
+   "q": "A Lagos hospital protects patient records with GRC. What is its governance step?",
    "answer": "The board's policy that only doctors can access patient records",
    "wrong": [
     "Nurses sharing passwords",
@@ -1427,7 +1336,7 @@
   {
    "id": "grc3-103",
    "section": "E",
-   "q": "In the hospital example, the risk identified is:",
+   "q": "A Lagos hospital's IT team reviews access to patient records. Which risk do they identify?",
    "answer": "Nurses share passwords",
    "wrong": [
     "Doctors read records",
@@ -1440,7 +1349,7 @@
   {
    "id": "grc3-104",
    "section": "E",
-   "q": "How did the hospital's IT team rate the password-sharing risk?",
+   "q": "A hospital IT team finds that nurses share passwords. How do they rate this risk?",
    "answer": "High",
    "wrong": [
     "Low",
@@ -1453,7 +1362,7 @@
   {
    "id": "grc3-105",
    "section": "E",
-   "q": "In the hospital example, how do they prove NDPA compliance?",
+   "q": "A hospital must comply with the NDPA for patient records. How does it prove compliance?",
    "answer": "Install access control and audit logs",
    "wrong": [
     "Hold a party",
@@ -1516,19 +1425,6 @@
    "level": 2
   },
   {
-   "id": "grc3-110",
-   "section": "E",
-   "q": "Which framework would you choose to run an IT service desk and incident process well?",
-   "answer": "ITIL",
-   "wrong": [
-    "COBIT",
-    "NIST CSF",
-    "NDPA"
-   ],
-   "why": "ITIL = IT service management.",
-   "level": 2
-  },
-  {
    "id": "grc3-111",
    "section": "E",
    "q": "Which framework would you choose to show the board how IT supports business goals?",
@@ -1557,7 +1453,7 @@
   {
    "id": "grc3-123",
    "section": "E",
-   "q": "The Lagos hospital: which GRC part would have failed if the board never made the 'doctors only' rule?",
+   "q": "If a hospital board never made a 'doctors only' rule for patient records, which part of GRC failed?",
    "answer": "Governance",
    "wrong": [
     "Risk",
@@ -1674,7 +1570,7 @@
   {
    "id": "grc3-133",
    "section": "F",
-   "q": "Which is listed as a Tech GRC career?",
+   "q": "Which is a Tech GRC career?",
    "answer": "IT Auditor",
    "wrong": [
     "Graphic Designer",
@@ -2571,7 +2467,7 @@
   {
    "id": "grc3-s007",
    "section": "B",
-   "q": "Which best describes **Lagos hospital: Governance**?",
+   "q": "In a hospital protecting patient records, what does governance look like?",
    "answer": "The hospital board creates a policy: only doctors can access patient records.",
    "wrong": [
     "Collecting customer data without consent and leaking it. The company can be fined and lose trust.",
@@ -2584,7 +2480,7 @@
   {
    "id": "grc3-s008",
    "section": "C",
-   "q": "Which best describes **Lagos hospital: Risk**?",
+   "q": "In a hospital protecting patient records, what does the risk step look like?",
    "answer": "IT identifies a risk: nurses share passwords. They assess it as HIGH.",
    "wrong": [
     "You follow rules, but you may still be unsafe.",
@@ -2597,7 +2493,7 @@
   {
    "id": "grc3-s009",
    "section": "A",
-   "q": "Which best describes **Lagos hospital: Compliance**?",
+   "q": "In a hospital protecting patient records, what does compliance look like?",
    "answer": "They must comply with the NDPA, so they install access control and audit logs to prove compliance.",
    "wrong": [
     "Example: a vendor you use gets hacked.",
@@ -3026,7 +2922,7 @@
   {
    "id": "grc3-u023",
    "section": "B",
-   "q": "A password policy is an example of governance:",
+   "q": "A password policy is an example of which governance element?",
    "answer": "Policies",
    "wrong": [
     "Oversight",
@@ -3598,7 +3494,7 @@
   {
    "id": "grc3-u067",
    "section": "E",
-   "q": "In the Lagos hospital example, “Hospital board creates a policy: only doctors can access patient records” is which part?",
+   "q": "“Hospital board creates a policy: only doctors can access patient records” is which part of GRC?",
    "answer": "Governance",
    "wrong": [
     "Risk",
@@ -3611,7 +3507,7 @@
   {
    "id": "grc3-u068",
    "section": "E",
-   "q": "In the Lagos hospital example, “IT team finds nurses share passwords and rates it HIGH risk” is which part?",
+   "q": "“IT team finds nurses share passwords and rates it HIGH risk” is which part of GRC?",
    "answer": "Risk",
    "wrong": [
     "Compliance",
@@ -3624,7 +3520,7 @@
   {
    "id": "grc3-u069",
    "section": "E",
-   "q": "In the Lagos hospital example, “They install access control and audit logs to prove NDPA compliance” is which part?",
+   "q": "“They install access control and audit logs to prove NDPA compliance” is which part of GRC?",
    "answer": "Compliance",
    "wrong": [
     "Marketing",
@@ -3754,7 +3650,7 @@
   {
    "id": "grc3-u079",
    "section": "E",
-   "q": "In the hospital, what gives proof of compliance?",
+   "q": "A hospital must prove NDPA compliance for patient records. What gives the proof?",
    "answer": "Access control and audit logs",
    "wrong": [
     "A new logo",

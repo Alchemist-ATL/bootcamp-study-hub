@@ -13,7 +13,7 @@
       "file": "data/courses/pm-day2.json",
       "counts": {
         "flashcards": 107,
-        "questions": 658
+        "questions": 648
       },
       "slides": "data/slides/pm-day2.json"
     },
@@ -28,7 +28,7 @@
       "file": "data/courses/pe-day2.json",
       "counts": {
         "flashcards": 84,
-        "questions": 479
+        "questions": 469
       },
       "slides": "data/slides/pe-day2.json"
     },
@@ -43,7 +43,7 @@
       "file": "data/courses/btl-day3.json",
       "counts": {
         "flashcards": 63,
-        "questions": 446
+        "questions": 438
       },
       "slides": "data/slides/btl-day3.json"
     },
@@ -58,7 +58,7 @@
       "file": "data/courses/grc-day3.json",
       "counts": {
         "flashcards": 46,
-        "questions": 260
+        "questions": 252
       },
       "slides": "data/slides/grc-day3.json"
     },
@@ -73,7 +73,7 @@
       "file": "data/courses/slt-day4.json",
       "counts": {
         "flashcards": 140,
-        "questions": 703
+        "questions": 701
       },
       "slides": "data/slides/slt-day4.json"
     },
@@ -88,7 +88,7 @@
       "file": "data/courses/ub-day5.json",
       "counts": {
         "flashcards": 56,
-        "questions": 404
+        "questions": 388
       },
       "slides": "data/slides/ub-day5.json"
     },
@@ -103,7 +103,7 @@
       "file": "data/courses/tmb-day5.json",
       "counts": {
         "flashcards": 24,
-        "questions": 233
+        "questions": 228
       },
       "slides": "data/slides/tmb-day5.json"
     }

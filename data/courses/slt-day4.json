@@ -3227,7 +3227,7 @@
   {
    "id": "slt4-025",
    "section": "A",
-   "q": "Which is listed as a way software development emerges?",
+   "q": "Which is a way software development emerges?",
    "answer": "A gap in the market",
    "wrong": [
     "A server crash",
@@ -3305,7 +3305,7 @@
   {
    "id": "slt4-031",
    "section": "B",
-   "q": "Which three languages are listed for front-end development?",
+   "q": "Which three languages are used for front-end development?",
    "answer": "JavaScript, CSS and HTML",
    "wrong": [
     "C, Assembly and C++",
@@ -3318,7 +3318,7 @@
   {
    "id": "slt4-032",
    "section": "B",
-   "q": "Bootstrap, Semantic UI and Bulma are listed with:",
+   "q": "Bootstrap, Semantic UI and Bulma are frameworks for:",
    "answer": "HTML (front-end)",
    "wrong": [
     "Databases",
@@ -3513,7 +3513,7 @@
   {
    "id": "slt4-047",
    "section": "B",
-   "q": "Which languages are named for hybrid apps?",
+   "q": "Which languages are used for hybrid apps?",
    "answer": "JavaScript, Dart and C#",
    "wrong": [
     "Swift and Objective-C",
@@ -3526,7 +3526,7 @@
   {
    "id": "slt4-048",
    "section": "B",
-   "q": "Swift and Objective-C are listed for which platform?",
+   "q": "Swift and Objective-C are used for which platform?",
    "answer": "iOS",
    "wrong": [
     "Android",
@@ -3539,7 +3539,7 @@
   {
    "id": "slt4-049",
    "section": "B",
-   "q": "Which languages are listed for Android?",
+   "q": "Which languages are used for Android?",
    "answer": "Java and Kotlin",
    "wrong": [
     "Swift and Objective-C",
@@ -3669,7 +3669,7 @@
   {
    "id": "slt4-059",
    "section": "B",
-   "q": "Which roles are named in game development?",
+   "q": "Which roles work in game development?",
    "answer": "Artists, designers, programmers and producers",
    "wrong": [
     "Testers only",
@@ -3695,7 +3695,7 @@
   {
    "id": "slt4-061",
    "section": "B",
-   "q": "Which language list appears for embedded system development?",
+   "q": "Which languages are used for embedded system development?",
    "answer": "C, Assembly language, C++, Python and Java",
    "wrong": [
     "HTML and CSS",
@@ -3721,7 +3721,7 @@
   {
    "id": "slt4-063",
    "section": "B",
-   "q": "Which technologies are named for progressive web development?",
+   "q": "Which technologies power progressive web development?",
    "answer": "Service workers and web APIs",
    "wrong": [
     "Unity and Unreal",
@@ -3877,7 +3877,7 @@
   {
    "id": "slt4-075",
    "section": "B",
-   "q": "MongoDB, Cassandra, Redis and DynamoDB are named as:",
+   "q": "MongoDB, Cassandra, Redis and DynamoDB are:",
    "answer": "NoSQL databases",
    "wrong": [
     "Relational databases",
@@ -3890,7 +3890,7 @@
   {
    "id": "slt4-076",
    "section": "B",
-   "q": "Which example of an object-oriented database is given?",
+   "q": "Which is an example of an object-oriented database?",
    "answer": "ObjectivityDB",
    "wrong": [
     "MySQL",
@@ -4846,7 +4846,7 @@
     "System / E2E",
     "Integration"
    ],
-   "why": "Knowledge check answer 2.",
+   "why": "Correct answer: Unit.",
    "level": 2
   },
   {
@@ -4989,7 +4989,7 @@
     "After a small fix",
     "Once a year"
    ],
-   "why": "And knowledge check 5.",
+   "why": "Correct answer: After every new build.",
    "level": 1
   },
   {
@@ -5112,7 +5112,7 @@
   {
    "id": "slt4-171",
    "section": "E",
-   "q": "A field accepts 1 to 100. Which are the boundary tests in the knowledge-check answer?",
+   "q": "A field accepts 1 to 100. Which are the boundary tests?",
    "answer": "0, 1, 2, 99, 100, 101",
    "wrong": [
     "1 and 100 only",
@@ -5151,7 +5151,7 @@
   {
    "id": "slt4-174",
    "section": "E",
-   "q": "An order moving New, Paid, Shipped is the example for:",
+   "q": "An order moves New → Paid → Shipped. Which test technique models this?",
    "answer": "State transition",
    "wrong": [
     "Decision tables",
@@ -5162,22 +5162,9 @@
    "level": 2
   },
   {
-   "id": "slt4-175",
-   "section": "E",
-   "q": "In the test case anatomy example, what is the ID?",
-   "answer": "TC-LOGIN-005",
-   "wrong": [
-    "TC-42",
-    "TC1",
-    "BUG-001"
-   ],
-   "why": "Correct answer: TC-LOGIN-005.",
-   "level": 1
-  },
-  {
    "id": "slt4-176",
    "section": "E",
-   "q": "In the test case example, what is the expected result after 3 wrong passwords?",
+   "q": "A login test enters 3 wrong passwords. What is the expected result?",
    "answer": "'Account locked for 15 minutes'",
    "wrong": [
     "'Login successful'",
@@ -5268,7 +5255,7 @@
   {
    "id": "slt4-183",
    "section": "E",
-   "q": "Which tool is listed for performance testing?",
+   "q": "Which tool is used for performance testing?",
    "answer": "JMeter",
    "wrong": [
     "Postman",
@@ -5509,7 +5496,7 @@
     "A broken key feature",
     "A slow report nobody uses"
    ],
-   "why": "And knowledge check 4.",
+   "why": "Correct answer: A typo in the company name on the homepage.",
    "level": 3
   },
   {
@@ -5786,19 +5773,6 @@
    "level": 2
   },
   {
-   "id": "slt4-224",
-   "section": "F",
-   "q": "How are learners asked to work in the labs?",
-   "answer": "In pairs, ideally one developer and one tester",
-   "wrong": [
-    "Alone",
-    "In teams of ten",
-    "With the trainer only"
-   ],
-   "why": "Correct answer: In pairs, ideally one developer and one tester.",
-   "level": 2
-  },
-  {
    "id": "slt4-231",
    "section": "F",
    "q": "A login feature needs test cases. Which kinds should you write?",
@@ -5840,14 +5814,14 @@
   {
    "id": "slt4-234",
    "section": "F",
-   "q": "A discount function returns total × 0.90 for which totals?",
-   "answer": "total × 0.90",
+   "q": "A discount rule gives 5% off from 100 and 10% off from 500. Which totals are returned as total × 0.90?",
+   "answer": "Totals of 500 or more",
    "wrong": [
-    "total × 0.95",
-    "total",
-    "An error"
+    "Totals from 100 to 499.99",
+    "Totals below 100",
+    "Negative totals"
    ],
-   "why": "Correct answer: total × 0.90.",
+   "why": "From 500 upwards the 10% discount applies, so the function returns total × 0.90. From 100 to 499.99 it is total × 0.95, and below 100 the total is unchanged.",
    "level": 2
   },
   {
@@ -6048,7 +6022,7 @@
   {
    "id": "slt4-255",
    "section": "F",
-   "q": "Key takeaway: quality is:",
+   "q": "Quality is:",
    "answer": "Built into every phase, not inspected at the end",
    "wrong": [
     "Inspected only at the end",
@@ -6061,7 +6035,7 @@
   {
    "id": "slt4-256",
    "section": "F",
-   "q": "Which line completes the takeaway 'Test early, automate smartly, ...'?",
+   "q": "Which line completes 'Test early, automate smartly, ...'?",
    "answer": "Measure honestly",
    "wrong": [
     "Release quickly",
@@ -6081,7 +6055,7 @@
     "Back-end",
     "Game"
    ],
-   "why": "Answer key: Front-end. Visible, usable, fast UI.",
+   "why": "Front-end. Visible, usable, fast UI.",
    "level": 2
   },
   {
@@ -6094,7 +6068,7 @@
     "Front-end",
     "Progressive web app"
    ],
-   "why": "Answer key: API. The digital glue between systems.",
+   "why": "API. The digital glue between systems.",
    "level": 2
   },
   {
@@ -6107,7 +6081,7 @@
     "Embedded",
     "Front-end"
    ],
-   "why": "Answer key: Back-end. Server-side logic, database, security.",
+   "why": "Back-end. Server-side logic, database, security.",
    "level": 2
   },
   {
@@ -6120,7 +6094,7 @@
     "Embedded",
     "Front-end"
    ],
-   "why": "Answer key: Hybrid mobile. One app, lower cost, less OS-optimised.",
+   "why": "Hybrid mobile. One app, lower cost, less OS-optimised.",
    "level": 2
   },
   {
@@ -6133,7 +6107,7 @@
     "API",
     "Front-end"
    ],
-   "why": "Answer key: Game. Unity or Unreal, designers and programmers.",
+   "why": "Game. Unity or Unreal, designers and programmers.",
    "level": 2
   },
   {
@@ -6146,7 +6120,7 @@
     "Hybrid mobile",
     "Enterprise"
    ],
-   "why": "Answer key: Embedded. Computer inside a device, C or C++.",
+   "why": "Embedded. Computer inside a device, C or C++.",
    "level": 2
   },
   {
@@ -6159,7 +6133,7 @@
     "API",
     "Progressive web app"
    ],
-   "why": "Answer key: Enterprise. Built for business needs such as HR, CRM.",
+   "why": "Enterprise. Built for business needs such as HR, CRM.",
    "level": 2
   },
   {
@@ -6172,7 +6146,7 @@
     "Hybrid mobile",
     "Front-end"
    ],
-   "why": "Answer key: Progressive web app. Service workers and caching.",
+   "why": "Progressive web app. Service workers and caching.",
    "level": 2
   },
   {
@@ -6185,7 +6159,7 @@
     "Activity",
     "Deployment"
    ],
-   "why": "Answer key: Use case diagram (Behavioural).",
+   "why": "Use case diagram (Behavioural).",
    "level": 2
   },
   {
@@ -6211,7 +6185,7 @@
     "Use case",
     "Class"
    ],
-   "why": "Answer key: Activity diagram (Behavioural).",
+   "why": "Activity diagram (Behavioural).",
    "level": 2
   },
   {
@@ -6237,7 +6211,7 @@
     "Deployment",
     "Use case"
    ],
-   "why": "Answer key: Sequence diagram (Behavioural).",
+   "why": "Sequence diagram (Behavioural).",
    "level": 2
   },
   {
@@ -6263,7 +6237,7 @@
     "Use case",
     "Sequence"
    ],
-   "why": "Answer key: Class diagram (Structural).",
+   "why": "Class diagram (Structural).",
    "level": 2
   },
   {
@@ -6289,7 +6263,7 @@
     "Sequence",
     "Package"
    ],
-   "why": "Answer key: Deployment diagram (Structural).",
+   "why": "Deployment diagram (Structural).",
    "level": 2
   },
   {
@@ -6315,7 +6289,7 @@
     "Use case",
     "Sequence"
    ],
-   "why": "Answer key: Package diagram (Structural).",
+   "why": "Package diagram (Structural).",
    "level": 2
   },
   {
@@ -6555,7 +6529,7 @@
   {
    "id": "slt4-n078",
    "section": "C",
-   "q": "In the library model answer, how does 'Charge fine' relate to 'Return book'?",
+   "q": "In an online library use case diagram, how does 'Charge fine' relate to 'Return book'?",
    "answer": "It extends Return book",
    "wrong": [
     "It replaces Borrow book",
@@ -6568,7 +6542,7 @@
   {
    "id": "slt4-n079",
    "section": "C",
-   "q": "Which use cases appear in the library model answer?",
+   "q": "Which use cases belong in an online library use case diagram?",
    "answer": "Search book, Borrow book, Return book, Add book",
    "wrong": [
     "Login, Logout, Pay",
@@ -6633,7 +6607,7 @@
   {
    "id": "slt4-n085",
    "section": "C",
-   "q": "In the library scenario, what happens to late returns?",
+   "q": "In an online library system, what happens to late returns?",
    "answer": "They are charged a fine",
    "wrong": [
     "They are ignored",
@@ -7101,7 +7075,7 @@
   {
    "id": "slt4-n122",
    "section": "D",
-   "q": "A story is coded but not tested. Can it count as done?",
+   "q": "A user story is coded but not tested. Can it count as done?",
    "answer": "No: the Definition of Done includes tested",
    "wrong": [
     "Yes, coding is enough",
@@ -7218,7 +7192,7 @@
   {
    "id": "slt4-n131",
    "section": "E",
-   "q": "You need to load-test the API with thousands of users. Which tool from the toolbox fits?",
+   "q": "You need to load-test the API with thousands of users. Which tool fits?",
    "answer": "k6",
    "wrong": [
     "Jira",
@@ -9480,7 +9454,7 @@
   {
    "id": "slt4-g405",
    "section": "E",
-   "q": "Which tools are listed for the **Unit** layer?",
+   "q": "Which tools are used for the **Unit** test automation layer?",
    "answer": "JUnit, pytest, Jest, NUnit",
    "wrong": [
     "Postman, REST Assured",
@@ -9506,7 +9480,7 @@
   {
    "id": "slt4-g407",
    "section": "E",
-   "q": "Which tools are listed for the **API** layer?",
+   "q": "Which tools are used for the **API** test automation layer?",
    "answer": "Postman, REST Assured",
    "wrong": [
     "GitHub Actions, Jenkins, GitLab CI",
@@ -9532,7 +9506,7 @@
   {
    "id": "slt4-g409",
    "section": "E",
-   "q": "Which tools are listed for the **UI / E2E** layer?",
+   "q": "Which tools are used for the **UI / E2E** test automation layer?",
    "answer": "Selenium, Playwright, Cypress",
    "wrong": [
     "JUnit, pytest, Jest, NUnit",
@@ -9558,7 +9532,7 @@
   {
    "id": "slt4-g411",
    "section": "E",
-   "q": "Which tools are listed for the **Performance** layer?",
+   "q": "Which tools are used for the **Performance** test automation layer?",
    "answer": "JMeter, k6, Gatling",
    "wrong": [
     "Selenium, Playwright, Cypress",
@@ -9584,7 +9558,7 @@
   {
    "id": "slt4-g413",
    "section": "E",
-   "q": "Which tools are listed for the **CI/CD** layer?",
+   "q": "Which tools are used for the **CI/CD** test automation layer?",
    "answer": "GitHub Actions, Jenkins, GitLab CI",
    "wrong": [
     "Jira, TestRail",
@@ -9610,7 +9584,7 @@
   {
    "id": "slt4-g415",
    "section": "E",
-   "q": "Which tools are listed for the **Management** layer?",
+   "q": "Which tools are used for the **Management** test automation layer?",
    "answer": "Jira, TestRail",
    "wrong": [
     "GitHub Actions, Jenkins, GitLab CI",
@@ -10039,7 +10013,7 @@
   {
    "id": "slt4-g448",
    "section": "F",
-   "q": "Which glossary term matches: “Built right? Meets the spec”?",
+   "q": "Which term matches: “Built right? Meets the spec”?",
    "answer": "Verification",
    "wrong": [
     "Mock",
@@ -10052,7 +10026,7 @@
   {
    "id": "slt4-g449",
    "section": "F",
-   "q": "What does **Verification** mean in the glossary?",
+   "q": "What does **Verification** mean?",
    "answer": "Built right? Meets the spec",
    "wrong": [
     "A change breaks old behaviour",
@@ -10065,7 +10039,7 @@
   {
    "id": "slt4-g450",
    "section": "F",
-   "q": "Which glossary term matches: “Built the right thing?”?",
+   "q": "Which term matches: “Built the right thing?”?",
    "answer": "Validation",
    "wrong": [
     "Test oracle",
@@ -10078,7 +10052,7 @@
   {
    "id": "slt4-g451",
    "section": "F",
-   "q": "What does **Validation** mean in the glossary?",
+   "q": "What does **Validation** mean?",
    "answer": "Built the right thing?",
    "wrong": [
     "Passes and fails randomly",
@@ -10091,7 +10065,7 @@
   {
    "id": "slt4-g452",
    "section": "F",
-   "q": "Which glossary term matches: “A change breaks old behaviour”?",
+   "q": "Which term matches: “A change breaks old behaviour”?",
    "answer": "Regression",
    "wrong": [
     "Mock",
@@ -10104,7 +10078,7 @@
   {
    "id": "slt4-g453",
    "section": "F",
-   "q": "What does **Regression** mean in the glossary?",
+   "q": "What does **Regression** mean?",
    "answer": "A change breaks old behaviour",
    "wrong": [
     "Test double for a dependency",
@@ -10117,7 +10091,7 @@
   {
    "id": "slt4-g454",
    "section": "F",
-   "q": "Which glossary term matches: “Passes and fails randomly”?",
+   "q": "Which term matches: “Passes and fails randomly”?",
    "answer": "Flaky test",
    "wrong": [
     "Exit criteria",
@@ -10130,7 +10104,7 @@
   {
    "id": "slt4-g455",
    "section": "F",
-   "q": "What does **Flaky test** mean in the glossary?",
+   "q": "What does **Flaky test** mean?",
    "answer": "Passes and fails randomly",
    "wrong": [
     "Built the right thing?",
@@ -10143,7 +10117,7 @@
   {
    "id": "slt4-g456",
    "section": "F",
-   "q": "Which glossary term matches: “Share of code or needs tested”?",
+   "q": "Which term matches: “Share of code or needs tested”?",
    "answer": "Coverage",
    "wrong": [
     "Regression",
@@ -10156,7 +10130,7 @@
   {
    "id": "slt4-g457",
    "section": "F",
-   "q": "What does **Coverage** mean in the glossary?",
+   "q": "What does **Coverage** mean?",
    "answer": "Share of code or needs tested",
    "wrong": [
     "Source of expected result",
@@ -10169,7 +10143,7 @@
   {
    "id": "slt4-g458",
    "section": "F",
-   "q": "Which glossary term matches: “Source of expected result”?",
+   "q": "Which term matches: “Source of expected result”?",
    "answer": "Test oracle",
    "wrong": [
     "Verification",
@@ -10182,7 +10156,7 @@
   {
    "id": "slt4-g459",
    "section": "F",
-   "q": "What does **Test oracle** mean in the glossary?",
+   "q": "What does **Test oracle** mean?",
    "answer": "Source of expected result",
    "wrong": [
     "A change breaks old behaviour",
@@ -10195,7 +10169,7 @@
   {
    "id": "slt4-g460",
    "section": "F",
-   "q": "Which glossary term matches: “Test double for a dependency”?",
+   "q": "Which term matches: “Test double for a dependency”?",
    "answer": "Mock",
    "wrong": [
     "Exit criteria",
@@ -10208,7 +10182,7 @@
   {
    "id": "slt4-g461",
    "section": "F",
-   "q": "What does **Mock** mean in the glossary?",
+   "q": "What does **Mock** mean?",
    "answer": "Test double for a dependency",
    "wrong": [
     "Built right? Meets the spec",
@@ -10221,7 +10195,7 @@
   {
    "id": "slt4-g462",
    "section": "F",
-   "q": "Which glossary term matches: “Conditions to end a phase”?",
+   "q": "Which term matches: “Conditions to end a phase”?",
    "answer": "Exit criteria",
    "wrong": [
     "Mock",
@@ -10234,7 +10208,7 @@
   {
    "id": "slt4-g463",
    "section": "F",
-   "q": "What does **Exit criteria** mean in the glossary?",
+   "q": "What does **Exit criteria** mean?",
    "answer": "Conditions to end a phase",
    "wrong": [
     "Built right? Meets the spec",
