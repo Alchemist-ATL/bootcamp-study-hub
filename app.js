@@ -362,6 +362,35 @@
     }).join('');
   }
 
+  /* ---------------- Quick Q&A: direct question and answer pairs ---------------- */
+  function quickqa(c, el) {
+    var items = c.qa || [], P = (S.prefs[c.id] = S.prefs[c.id] || {});
+    var sec = P.qaSec || 'all', hide = P.qaHide !== false, open = {};
+    function draw() {
+      var list = items.filter(function (x) { return sec === 'all' || x.section === sec; });
+      $('#qaList').innerHTML = list.length ? list.map(function (x, i) {
+        var shown = !hide || open[i];
+        return '<div class="qa-item' + (shown ? ' open' : '') + '" data-qi="' + i + '"><div class="qa-q"><span class="qa-n">' + (i + 1) + '</span><span>' + rich(x.q) + '</span></div>' +
+          '<div class="qa-a">' + (shown ? rich(x.a) : '<span class="qa-reveal">Show answer</span>') + '</div></div>';
+      }).join('') : '<p class="muted">No questions in this section.</p>';
+      $('#qaCount').textContent = list.length + (list.length === 1 ? ' question' : ' questions');
+      $('#qaSel').value = sec;
+      $('#qaHide').classList.toggle('on', hide);
+    }
+    el.innerHTML = '<div class="intro-card"><div><span class="eyebrow">Quick Q&amp;A</span><p>Short, direct questions on the basic facts. Read the question, say the answer in your head, then tap to check.</p></div>' + mascot('happy', 'sm') + '</div>' +
+      '<div class="section-head"><h2 class="h2">Questions and answers</h2><span class="small muted" style="font-weight:700" id="qaCount"></span></div>' +
+      '<div class="qa-tools"><select id="qaSel" class="qa-sel" aria-label="Section"><option value="all">All sections</option>' + Object.keys(c.sections).sort().map(function (k) { return '<option value="' + k + '">' + k + '. ' + esc(c.sections[k]) + '</option>'; }).join('') + '</select>' +
+      '<button class="chip" id="qaHide">Hide answers until tapped</button></div><div class="qa-list" id="qaList"></div>';
+    app.onclick = function (e) {
+      var t = e.target, b;
+      if (t.closest('#qaSel')) return;
+      if (t.closest('#qaHide')) { hide = !hide; P.qaHide = hide; open = {}; save(); draw(); }
+      else if ((b = t.closest('.qa-item')) && hide) { var i = +b.getAttribute('data-qi'); open[i] = !open[i]; draw(); }
+    };
+    $('#qaSel').onchange = function (e) { sec = P.qaSec = e.target.value; open = {}; save(); draw(); };
+    draw();
+  }
+
   /* ---------------- Match game ---------------- */
   function match(c, el) {
     var P = (S.prefs[c.id] = S.prefs[c.id] || {});
@@ -545,7 +574,7 @@
   }
 
   /* ---------------- Course ---------------- */
-  var TABS = [['overview', 'Overview'], ['keypoints', 'Key points'], ['notes', 'Summary'], ['visual', 'Infographics'], ['slides', 'Lecture slides'], ['glossary', 'Glossary'], ['flashcards', 'Flashcards'], ['match', 'Match game'], ['quiz', 'Quiz'], ['mistakes', 'Mistakes'], ['examples', 'Worked examples'], ['cheatsheet', 'Cheat sheet']];
+  var TABS = [['overview', 'Overview'], ['keypoints', 'Key points'], ['notes', 'Summary'], ['visual', 'Infographics'], ['slides', 'Lecture slides'], ['glossary', 'Glossary'], ['flashcards', 'Flashcards'], ['match', 'Match game'], ['qa', 'Quick Q&A'], ['quiz', 'Quiz'], ['mistakes', 'Mistakes'], ['examples', 'Worked examples'], ['cheatsheet', 'Cheat sheet']];
   function course(c, tab, q) {
     GL = c._gl || (c._gl = buildGloss(c)); GU = {};
     document.documentElement.setAttribute('style', tint(c.color));
@@ -558,7 +587,7 @@
       }).join('') + '</nav><div id="tab"></div>');
     var a = $('.tabs a.active'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
     var el = $('#tab');
-    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, visual: infographics, slides: slides, glossary: glossary, match: match }[tab] || overview)(c, el, q, s);
+    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, visual: infographics, slides: slides, glossary: glossary, match: match, qa: quickqa }[tab] || overview)(c, el, q, s);
   }
 
   /* ---------------- Infographics ---------------- */

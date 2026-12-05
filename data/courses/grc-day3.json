@@ -2261,5 +2261,582 @@
    ],
    "slide": 9
   }
+ ],
+ "qa": [
+  {
+   "q": "What is meant by **Tech GRC**?",
+   "a": "Technology Governance, Risk and Compliance: how an organisation makes sure its technology is used correctly, safely and legally. The control system.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Governance**?",
+   "a": "Leadership, decisions and accountability for technology. Asks: who decides?",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Risk**?",
+   "a": "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Compliance**?",
+   "a": "Following laws, regulations and internal policies. Asks: are we following the rules?",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Failed compliance**?",
+   "a": "Collecting customer data without consent and leaking it. The company can be fined and lose trust.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Choosing a framework**?",
+   "a": "Companies do not need to use all. They pick one that fits their size.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Saves money**?",
+   "a": "Cheaper to prevent a breach than to pay fines and lose customers.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Helps decision making**?",
+   "a": "Leaders know where to invest IT money",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Tech GRC careers**?",
+   "a": "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **GRC challenges**?",
+   "a": "Seen as just paperwork, lack of skilled professionals, high cost of tools, staff resistance, technology changes faster than laws.",
+   "section": "A"
+  },
+  {
+   "q": "Tech GRC stands for:",
+   "a": "Technology Governance, Risk and Compliance",
+   "section": "A"
+  },
+  {
+   "q": "Tech GRC makes sure technology is used:",
+   "a": "Correctly, safely and legally",
+   "section": "A"
+  },
+  {
+   "q": "Tech GRC is:",
+   "a": "The control system for technology",
+   "section": "A"
+  },
+  {
+   "q": "Without control, technology can cause:",
+   "a": "Data leaks, fraud, system failure or legal trouble",
+   "section": "A"
+  },
+  {
+   "q": "What are the three parts of GRC?",
+   "a": "Governance, Risk, Compliance",
+   "section": "A"
+  },
+  {
+   "q": "Which question does Governance answer?",
+   "a": "Who decides?",
+   "section": "A"
+  },
+  {
+   "q": "Which question does Risk answer?",
+   "a": "What can go wrong?",
+   "section": "A"
+  },
+  {
+   "q": "Which question does Compliance answer?",
+   "a": "Are we following the rules?",
+   "section": "A"
+  },
+  {
+   "q": "Tech GRC means making sure technology is:",
+   "a": "Well-managed, well-protected and lawful",
+   "section": "A"
+  },
+  {
+   "q": "How many parts of GRC work together?",
+   "a": "3",
+   "section": "A"
+  },
+  {
+   "q": "Tech GRC means technology that is well-managed, well-protected and:",
+   "a": "Lawful",
+   "section": "A"
+  },
+  {
+   "q": "In Tech GRC, “well-protected” refers to which element?",
+   "a": "Risk",
+   "section": "A"
+  },
+  {
+   "q": "In Tech GRC, “well-managed” refers to which element?",
+   "a": "Governance",
+   "section": "A"
+  },
+  {
+   "q": "In Tech GRC, “lawful” refers to which element?",
+   "a": "Compliance",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **IT strategy**?",
+   "a": "Does the company buy new software because it is needed, or just because it is trendy?",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Roles (governance)**?",
+   "a": "Who can approve access to customer data? The IT Manager, the CEO, or anyone?",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Policies (governance)**?",
+   "a": "Password policy, acceptable use policy, data backup policy",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Oversight**?",
+   "a": "The Board of Directors checking that IT money is not wasted.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Without governance**?",
+   "a": "Everyone does what they want with technology",
+   "section": "B"
+  },
+  {
+   "q": "Governance is about:",
+   "a": "Leadership, decisions and accountability for technology",
+   "section": "B"
+  },
+  {
+   "q": "Which three questions does governance answer?",
+   "a": "Who is in charge of IT? What are the rules? How do we know IT helps the business?",
+   "section": "B"
+  },
+  {
+   "q": "'Who can approve access to customer data?' is a governance question about:",
+   "a": "Roles",
+   "section": "B"
+  },
+  {
+   "q": "Password policy, acceptable use policy and data backup policy are examples of:",
+   "a": "Policies",
+   "section": "B"
+  },
+  {
+   "q": "The Board of Directors checking that IT money is not wasted is an example of:",
+   "a": "Oversight",
+   "section": "B"
+  },
+  {
+   "q": "“Does the company buy new software because it is needed, or just because it is trendy?” is an example of which governance element?",
+   "a": "IT Strategy",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Cybersecurity risk**?",
+   "a": "Example: a hacker steals customer data",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Operational risk**?",
+   "a": "Example: a server crashes and the business stops",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Data risk**?",
+   "a": "Example: staff lose a laptop with private data",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Third-party risk**?",
+   "a": "Example: a vendor you use gets hacked",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Compliance risk**?",
+   "a": "Example: you are fined for breaking data law",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Identify (risk)**?",
+   "a": "List all risks",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Assess (risk)**?",
+   "a": "How likely? How serious? High, Medium or Low",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Treat (risk)**?",
+   "a": "Avoid it, reduce it, transfer it (insurance), or accept it",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Monitor (risk)**?",
+   "a": "Keep checking if new risks appear",
+   "section": "C"
+  },
+  {
+   "q": "Which three questions does risk answer?",
+   "a": "What can go wrong? How bad will it be? What will we do to prevent it?",
+   "section": "C"
+  },
+  {
+   "q": "What are the four steps of the risk process?",
+   "a": "Identify, Assess, Treat, Monitor",
+   "section": "C"
+  },
+  {
+   "q": "In the risk process, 'Assess' asks:",
+   "a": "How likely and how serious? High, Medium or Low",
+   "section": "C"
+  },
+  {
+   "q": "Which are the four ways to treat a risk?",
+   "a": "Avoid, reduce, transfer, accept",
+   "section": "C"
+  },
+  {
+   "q": "Buying insurance is an example of which treatment?",
+   "a": "Transfer",
+   "section": "C"
+  },
+  {
+   "q": "Training staff and installing email filters against phishing is which treatment?",
+   "a": "Reduce",
+   "section": "C"
+  },
+  {
+   "q": "In the risk process, 'Monitor' means:",
+   "a": "Keep checking whether new risks appear",
+   "section": "C"
+  },
+  {
+   "q": "Which risk type does this example show: “A hacker steals customer data”?",
+   "a": "Cybersecurity risk",
+   "section": "C"
+  },
+  {
+   "q": "Which risk type does this example show: “A server crashes and the business stops”?",
+   "a": "Operational risk",
+   "section": "C"
+  },
+  {
+   "q": "Which risk type does this example show: “Staff lose a laptop with private data”?",
+   "a": "Data risk",
+   "section": "C"
+  },
+  {
+   "q": "Which risk type does this example show: “A vendor you use gets hacked”?",
+   "a": "Third-party risk",
+   "section": "C"
+  },
+  {
+   "q": "Which risk type does this example show: “You are fined for breaking data law”?",
+   "a": "Compliance risk",
+   "section": "C"
+  },
+  {
+   "q": "Which example matches **Cybersecurity risk**?",
+   "a": "Hacker steals customer data",
+   "section": "C"
+  },
+  {
+   "q": "Which example matches **Operational risk**?",
+   "a": "Server crashes, business stops",
+   "section": "C"
+  },
+  {
+   "q": "Which example matches **Data risk**?",
+   "a": "Staff loses a laptop with private data",
+   "section": "C"
+  },
+  {
+   "q": "What happens in the **Assess** step?",
+   "a": "How likely? How serious? High, Medium, Low",
+   "section": "C"
+  },
+  {
+   "q": "What happens in the **Treat** step?",
+   "a": "Avoid it, reduce it, transfer it, or accept it",
+   "section": "C"
+  },
+  {
+   "q": "How many risk treatments are there?",
+   "a": "4",
+   "section": "C"
+  },
+  {
+   "q": "Which scale is used in the Assess step of risk management?",
+   "a": "High, Medium, Low",
+   "section": "C"
+  },
+  {
+   "q": "Which question belongs to the Assess step?",
+   "a": "How likely? How serious?",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **NDPA 2023**?",
+   "a": "Nigeria Data Protection Act: you must protect personal data and get consent before collecting it.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **NDPC**?",
+   "a": "Nigeria Data Protection Commission: the regulator that can fine you.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **CBN guidelines**?",
+   "a": "Banks must have cybersecurity frameworks",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **ISO 27001**?",
+   "a": "International standard for information security",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **PCI DSS**?",
+   "a": "Standard for companies that handle card payments",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Prevents data breaches**?",
+   "a": "Stops hackers and insider leaks",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **DPO**?",
+   "a": "Data Protection Officer. Now required by the NDPA for many organisations.",
+   "section": "D"
+  },
+  {
+   "q": "Compliance is about following:",
+   "a": "Laws, regulations and internal policies",
+   "section": "D"
+  },
+  {
+   "q": "Which two questions does compliance answer?",
+   "a": "Are we obeying the law? Are we following industry standards?",
+   "section": "D"
+  },
+  {
+   "q": "NDPA stands for:",
+   "a": "Nigeria Data Protection Act",
+   "section": "D"
+  },
+  {
+   "q": "Under the NDPA you must protect personal data and:",
+   "a": "Get consent before collecting it",
+   "section": "D"
+  },
+  {
+   "q": "NDPC stands for:",
+   "a": "Nigeria Data Protection Commission",
+   "section": "D"
+  },
+  {
+   "q": "Which body can fine organisations for breaking Nigerian data protection law?",
+   "a": "NDPC",
+   "section": "D"
+  },
+  {
+   "q": "What do CBN guidelines require of banks?",
+   "a": "Cybersecurity frameworks",
+   "section": "D"
+  },
+  {
+   "q": "ISO 27001 is the international standard for:",
+   "a": "Information security management",
+   "section": "D"
+  },
+  {
+   "q": "PCI DSS applies to companies that:",
+   "a": "Handle card payments",
+   "section": "D"
+  },
+  {
+   "q": "DPO stands for:",
+   "a": "Data Protection Officer",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **COBIT**?",
+   "a": "For IT governance, from ISACA. Used to align IT with business goals.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **NIST Cybersecurity Framework**?",
+   "a": "For identifying and managing cyber risks, from the USA",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **ITIL**?",
+   "a": "For IT service management",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **GRC (all three)**?",
+   "a": "You decide well, protect yourself and obey the law",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Only governance**?",
+   "a": "You have good plans, but no one checks risks",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Only risk**?",
+   "a": "You know the dangers, but no one makes decisions",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Only compliance**?",
+   "a": "You follow rules, but you may still be unsafe",
+   "section": "E"
+  },
+  {
+   "q": "With all three (GRC) you:",
+   "a": "Decide well, protect yourself and obey the law",
+   "section": "E"
+  },
+  {
+   "q": "Which framework is from ISACA and aligns IT with business goals?",
+   "a": "COBIT",
+   "section": "E"
+  },
+  {
+   "q": "ITIL is a framework for:",
+   "a": "IT service management",
+   "section": "E"
+  },
+  {
+   "q": "The NIST Cybersecurity Framework comes from:",
+   "a": "The USA",
+   "section": "E"
+  },
+  {
+   "q": "Which framework would you choose mainly to identify and manage cyber risks?",
+   "a": "NIST Cybersecurity Framework",
+   "section": "E"
+  },
+  {
+   "q": "Do companies need to use every GRC framework?",
+   "a": "No, they pick one that fits their size",
+   "section": "E"
+  },
+  {
+   "q": "What is **COBIT** used for?",
+   "a": "IT governance, from ISACA, used to align IT with business goals",
+   "section": "E"
+  },
+  {
+   "q": "Which framework is used for: Information security management?",
+   "a": "ISO 27001",
+   "section": "E"
+  },
+  {
+   "q": "What is **NIST Cybersecurity Framework** used for?",
+   "a": "Identifying and managing cyber risks, from the USA",
+   "section": "E"
+  },
+  {
+   "q": "Which framework is used for: IT service management?",
+   "a": "ITIL",
+   "section": "E"
+  },
+  {
+   "q": "“Good plans, but no one checks risks”. Which situation is this?",
+   "a": "Only Governance",
+   "section": "E"
+  },
+  {
+   "q": "“You know the dangers, but no one makes decisions”. Which situation is this?",
+   "a": "Only Risk",
+   "section": "E"
+  },
+  {
+   "q": "“You follow rules, but you may still be unsafe”. Which situation is this?",
+   "a": "Only Compliance",
+   "section": "E"
+  },
+  {
+   "q": "“You decide well, protect yourself, and obey the law”. Which situation is this?",
+   "a": "All 3 (GRC)",
+   "section": "E"
+  },
+  {
+   "q": "Which organisation produces COBIT?",
+   "a": "ISACA",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Builds trust**?",
+   "a": "Customers trust companies that protect their data",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Keeps you legal**?",
+   "a": "Avoids fines from the NDPC, CBN, etc",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Supports digital forensics**?",
+   "a": "When an incident happens, GRC ensures logs and evidence are available for investigation.",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Staff resistance**?",
+   "a": "People don't like following strict rules",
+   "section": "F"
+  },
+  {
+   "q": "Why does GRC save money?",
+   "a": "Preventing a breach is cheaper than paying fines and losing customers",
+   "section": "F"
+  },
+  {
+   "q": "'Keeps you legal' means GRC helps avoid fines from:",
+   "a": "NDPC, CBN and others",
+   "section": "F"
+  },
+  {
+   "q": "How does GRC support digital forensics?",
+   "a": "It ensures logs and evidence are available for investigation",
+   "section": "F"
+  },
+  {
+   "q": "Which role is now required by the NDPA for many organisations?",
+   "a": "Data Protection Officer (DPO)",
+   "section": "F"
+  },
+  {
+   "q": "Tech GRC in Nigeria is described as:",
+   "a": "A fast-growing field",
+   "section": "F"
+  },
+  {
+   "q": "Technology changes:",
+   "a": "Faster than laws",
+   "section": "F"
+  },
+  {
+   "q": "Which challenge says many Nigerian companies misunderstand GRC?",
+   "a": "They see it as just paperwork, not protection",
+   "section": "F"
+  },
+  {
+   "q": "Which challenge is about the pace of change?",
+   "a": "Technology changes faster than laws",
+   "section": "F"
+  }
  ]
 }

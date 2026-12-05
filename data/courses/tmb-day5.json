@@ -2539,5 +2539,222 @@
    "answer": "Good.",
    "why": "Slide 44 notes."
   }
+ ],
+ "qa": [
+  {
+   "q": "How can a trader open a bank account without visiting a branch?",
+   "a": "On her phone with a selfie and ID, using digital KYC",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Digital Banking**?",
+   "a": "Delivering banking services through online and mobile channels. Think of it like a branch that is open on every phone.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Mobile Banking**?",
+   "a": "Banking through a smartphone app, anytime and anywhere. Think of it like having a bank teller in your pocket.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Instant Payments**?",
+   "a": "Transfers that settle within seconds, around the clock. Think of it like handing cash to a friend, but over the network.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Mobile Money**?",
+   "a": "Financial services delivered through mobile phones, expanding inclusion. Think of it like a wallet that lives on a phone number.",
+   "section": "B"
+  },
+  {
+   "q": "“A trader manages money from her phone without visiting a branch.” Which concept is at work?",
+   "a": "Digital Banking",
+   "section": "B"
+  },
+  {
+   "q": "“She checks her balance and pays suppliers from the app between customers.” Which concept is at work?",
+   "a": "Mobile Banking",
+   "section": "B"
+  },
+  {
+   "q": "“Buyers pay by transfer and the money arrives in seconds, day or night.” Which concept is at work?",
+   "a": "Instant Payments",
+   "section": "B"
+  },
+  {
+   "q": "“Agents near the market let her deposit and withdraw cash in her community.” Which concept is at work?",
+   "a": "Mobile Money",
+   "section": "B"
+  },
+  {
+   "q": "Instant payments work:",
+   "a": "24/7/365",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Artificial Intelligence**?",
+   "a": "Systems that learn from data to predict, recommend or automate. Think of it like a trainee who learns from many examples.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Chatbot**?",
+   "a": "An automated assistant that answers customer questions in chat. Think of it like a receptionist who never sleeps.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Biometrics**?",
+   "a": "Authentication using fingerprints, face or voice. Think of it like a lock that opens to you, not to a key.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Blockchain**?",
+   "a": "A shared, tamper-resistant ledger of transactions. Think of it like a shared notebook everyone can read but no one can erase.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Liveness check**?",
+   "a": "A check that a real, present person is in front of the camera; needed for biometrics and digital KYC.",
+   "section": "C"
+  },
+  {
+   "q": "“AI studies her sales pattern and suggests a loan limit she can afford.” Which concept is at work?",
+   "a": "Artificial Intelligence",
+   "section": "C"
+  },
+  {
+   "q": "“At 10pm she asks the chatbot how to raise her limit and gets an answer.” Which concept is at work?",
+   "a": "Chatbot",
+   "section": "C"
+  },
+  {
+   "q": "“Fingerprint login keeps her account safe even if the phone is lost.” Which concept is at work?",
+   "a": "Biometrics",
+   "section": "C"
+  },
+  {
+   "q": "“Her cross-border supplier payments settle on a shared ledger, cutting costs.” Which concept is at work?",
+   "a": "Blockchain",
+   "section": "C"
+  },
+  {
+   "q": "Biometrics are described as harder to:",
+   "a": "Steal",
+   "section": "C"
+  },
+  {
+   "q": "Blockchain is used in:",
+   "a": "Settlement and trade",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **CBDC**?",
+   "a": "A Central Bank Digital Currency, a digital form of national money. Think of it like a digital version of the banknote issued by the central bank.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Robotic Process Automation**?",
+   "a": "Software bots that perform repetitive rule-based tasks. Think of it like a robot arm on a factory line.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Neobank**?",
+   "a": "A digital-only bank with no physical branches. Think of it like a restaurant that only does delivery.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Financial Inclusion**?",
+   "a": "Giving people access to affordable financial services. Think of it like building a road to a village.",
+   "section": "D"
+  },
+  {
+   "q": "“A digital naira could let her receive payments directly in a central bank wallet.” Which concept is at work?",
+   "a": "CBDC",
+   "section": "D"
+  },
+  {
+   "q": "“A bot, not a clerk, matches her loan documents behind the scenes.” Which concept is at work?",
+   "a": "Robotic Process Automation",
+   "section": "D"
+  },
+  {
+   "q": "“She chose a digital-only bank because it has no branch fees.” Which concept is at work?",
+   "a": "Neobank",
+   "section": "D"
+  },
+  {
+   "q": "“A trader was unbanked last year; now she saves, pays and borrows formally.” Which concept is at work?",
+   "a": "Financial Inclusion",
+   "section": "D"
+  },
+  {
+   "q": "RPA bots mimic:",
+   "a": "Clicks and keystrokes",
+   "section": "D"
+  },
+  {
+   "q": "Why might a customer choose a digital-only bank?",
+   "a": "It has no branch fees",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Digital KYC**?",
+   "a": "Verifying customer identity electronically during onboarding. Think of it like showing your ID through your phone camera.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Personalisation**?",
+   "a": "Tailoring offers and experiences to each customer's data. Think of it like a tailor who knows your size.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Cloud Banking**?",
+   "a": "Running banking platforms on cloud infrastructure for agility and scale. Think of it like leasing space in a big, secure warehouse.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Cyber Resilience**?",
+   "a": "The ability to prevent, withstand and recover from cyber attacks. Think of it like having locks, alarms and an evacuation plan.",
+   "section": "E"
+  },
+  {
+   "q": "“A selfie and national ID verified her identity in four minutes.” Which concept is at work?",
+   "a": "Digital KYC",
+   "section": "E"
+  },
+  {
+   "q": "“The app offers her a business savings goal based on her income pattern.” Which concept is at work?",
+   "a": "Personalisation",
+   "section": "E"
+  },
+  {
+   "q": "“The bank scales its platform in the cloud when thousands onboard at once.” Which concept is at work?",
+   "a": "Cloud Banking",
+   "section": "E"
+  },
+  {
+   "q": "“Alerts, backups and tested response plans keep her money safe from attackers.” Which concept is at work?",
+   "a": "Cyber Resilience",
+   "section": "E"
+  },
+  {
+   "q": "Digital KYC verifies the ID and selfie against:",
+   "a": "Databases",
+   "section": "E"
+  },
+  {
+   "q": "Cyber resilience means you must:",
+   "a": "Test regularly",
+   "section": "E"
+  },
+  {
+   "q": "Customers expect digital service that is:",
+   "a": "Instant, secure and personal",
+   "section": "F"
+  },
+  {
+   "q": "Which three technologies raise efficiency and insight in modern banking?",
+   "a": "AI, automation and cloud",
+   "section": "F"
+  }
  ]
 }

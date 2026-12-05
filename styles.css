@@ -866,3 +866,13 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .statusfilter .chip .num { opacity: .7; margin-left: 4px; }
 .course-row.is-inactive { opacity: .78; }
 .pill-off { display: inline-block; align-self: flex-start; width: fit-content; margin-bottom: 6px; padding: 3px 10px; border-radius: 999px; background: var(--line); color: var(--ink); font-size: .78rem; font-weight: 800; }
+
+/* Quick Q&A */
+.qa-list{display:grid;gap:10px}
+.qa-item{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--surface);cursor:pointer}
+.qa-q{display:flex;gap:10px;font-weight:700;line-height:1.45}
+.qa-n{flex:none;min-width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:12px;background:var(--course-soft)}
+.qa-a{margin:8px 0 0 36px;line-height:1.5}
+.qa-reveal{font-weight:700;color:var(--course-dark)}
+.qa-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.qa-sel{max-width:100%;flex:1 1 260px;font:inherit;font-weight:700;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}

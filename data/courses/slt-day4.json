@@ -4986,5 +4986,1652 @@
    "answer": "API.",
    "why": "Slide 23. The trainer also accepts back-end with a good reason, since back-end systems often expose APIs."
   }
+ ],
+ "qa": [
+  {
+   "q": "What is meant by **SDLC**?",
+   "a": "Software Development Life Cycle: a structured framework. Models reorder or overlap the phases; the activities stay the same.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Software development**?",
+   "a": "Not just coding: understand the problem, propose a software solution, problem solving and automating the work.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Software engineering**?",
+   "a": "Designing, creating, testing and maintaining software with a systematic, disciplined approach.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Goal of software engineering**?",
+   "a": "Make development efficient and minimise cost and time to market.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Software project management**?",
+   "a": "Planning, coordinating and overseeing the development of software products: scope, time and cost.",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Testers join at requirements**?",
+   "a": "Testable requirements prevent defects",
+   "section": "A"
+  },
+  {
+   "q": "What share of Business or IT feel their projects are doomed at the initial phase?",
+   "a": "75%",
+   "section": "A"
+  },
+  {
+   "q": "New software applications fail what share of the time?",
+   "a": "49%",
+   "section": "A"
+  },
+  {
+   "q": "In what share of cases is a new software application successful?",
+   "a": "Only 4%",
+   "section": "A"
+  },
+  {
+   "q": "In what share of cases is a new software application 'challenged'?",
+   "a": "47%",
+   "section": "A"
+  },
+  {
+   "q": "What do all SDLC models have in common?",
+   "a": "They reorder or overlap the phases, but the activities stay the same",
+   "section": "A"
+  },
+  {
+   "q": "Which language is called 'the language of software projects'?",
+   "a": "UML",
+   "section": "A"
+  },
+  {
+   "q": "Which are Agile approaches?",
+   "a": "Scrum, Kanban, XP and Lean",
+   "section": "A"
+  },
+  {
+   "q": "Software development is not equal to:",
+   "a": "Coding",
+   "section": "A"
+  },
+  {
+   "q": "Who said 'Software development is a cooperative game played between human and computer'?",
+   "a": "Grady Booch",
+   "section": "A"
+  },
+  {
+   "q": "Which list matches the stages of software development?",
+   "a": "Requirements gathering, design, implement, testing, deployment, maintenance and support",
+   "section": "A"
+  },
+  {
+   "q": "The development stages come with which reminder?",
+   "a": "Change is constant",
+   "section": "A"
+  },
+  {
+   "q": "Software engineering is defined as the process of:",
+   "a": "Designing, creating, testing and maintaining software",
+   "section": "A"
+  },
+  {
+   "q": "Software engineering is described as a:",
+   "a": "Systematic and disciplined approach to the development, operation and maintenance of software",
+   "section": "A"
+  },
+  {
+   "q": "Which practices are part of software engineering?",
+   "a": "Software design, programming, version control, testing and project management",
+   "section": "A"
+  },
+  {
+   "q": "What are the three project constraints?",
+   "a": "Scope, time (schedule) and cost (budget)",
+   "section": "A"
+  },
+  {
+   "q": "Besides scope, time and cost, a project must meet:",
+   "a": "The requirements of the stakeholders and users",
+   "section": "A"
+  },
+  {
+   "q": "Brainstorming sessions, hackathons and customer feedback are ways that:",
+   "a": "Software development emerges",
+   "section": "A"
+  },
+  {
+   "q": "What is meant by **Front-end development**?",
+   "a": "Visible, accessible and usable: making things that are easy to use and good to look at.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **API development**?",
+   "a": "Building the digital glue that connects the modern web",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Back-end development**?",
+   "a": "Server-side logic that operates behind the scenes of web applications, APIs and other software systems.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Mobile application development**?",
+   "a": "Building for iOS or Android, using device capabilities, optimised for the OS.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Cloud computing development**?",
+   "a": "Building on rented computing power, storage and other capabilities over the internet.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Game development**?",
+   "a": "Designing, creating, programming and testing video games for computers, mobile devices or consoles.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Embedded system development**?",
+   "a": "Designing components and integrating them into a device to perform a specific function.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Progressive web development**?",
+   "a": "Solving problems of traditional apps such as slow internet, no connection and hard installation, using service workers and web APIs.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Open source software development**?",
+   "a": "Creating and sharing software openly so others can modify and distribute the source code.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Enterprise app development**?",
+   "a": "Creating applications designed for the specific needs of businesses, such as CRM and HR tools.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Database development**?",
+   "a": "Designing, creating and maintaining databases that store and manage a lot of data.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **SOAP**?",
+   "a": "Simple Object Access Protocol: uses XML, known for reliability and security.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **GraphQL**?",
+   "a": "Developed by Facebook so clients request exactly the data they need; known for efficiency and flexibility.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **gRPC**?",
+   "a": "Open-source remote procedure call framework",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **WebSockets**?",
+   "a": "Protocol for bidirectional messages between client and server.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Native app**?",
+   "a": "Built for iOS or Android, optimised for the OS",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Hybrid / cross-platform app**?",
+   "a": "Single app for iOS and Android: cost and time effective, but not optimised for the OS.",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Serverless**?",
+   "a": "Lambda functions, Azure Functions",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Relational databases**?",
+   "a": "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL).",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **NoSQL databases**?",
+   "a": "Non-relational, for unstructured and semi-structured data, big data and real-time web apps (MongoDB, Cassandra, Redis).",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Object-oriented databases**?",
+   "a": "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB).",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Graph databases**?",
+   "a": "For data with complex relationships, such as social networks or recommendation engines (Neo4j).",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Time-series databases**?",
+   "a": "For data that changes all the time, such as stock prices or sensor readings (InfluxDB).",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Document databases**?",
+   "a": "Manage unstructured data, mainly used with a CMS",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **Structural vs behavioural**?",
+   "a": "Structural = what exists. Behavioural = what happens",
+   "section": "B"
+  },
+  {
+   "q": "Who said 'The purpose of front-end development is to make things that are easy to use and good to look at'?",
+   "a": "Rebecca Murphey",
+   "section": "B"
+  },
+  {
+   "q": "Which are front-end frameworks?",
+   "a": "React, Angular and Vue",
+   "section": "B"
+  },
+  {
+   "q": "Efficient front-end requires:",
+   "a": "More work done with less time and fewer clicks",
+   "section": "B"
+  },
+  {
+   "q": "Which three languages are used for front-end development?",
+   "a": "JavaScript, CSS and HTML",
+   "section": "B"
+  },
+  {
+   "q": "Bootstrap, Semantic UI and Bulma are frameworks for:",
+   "a": "HTML (front-end)",
+   "section": "B"
+  },
+  {
+   "q": "APIs are described as:",
+   "a": "The digital glue that connects the modern web",
+   "section": "B"
+  },
+  {
+   "q": "Which are examples of APIs in use?",
+   "a": "Google Maps for Zomato and IRCTC for stock exchanges",
+   "section": "B"
+  },
+  {
+   "q": "Which API style uses XML and is known for reliability and security?",
+   "a": "SOAP",
+   "section": "B"
+  },
+  {
+   "q": "SOAP stands for:",
+   "a": "Simple Object Access Protocol",
+   "section": "B"
+  },
+  {
+   "q": "Which API technology was developed by Facebook?",
+   "a": "GraphQL",
+   "section": "B"
+  },
+  {
+   "q": "Which protocol carries bidirectional messages between client and server?",
+   "a": "WebSockets",
+   "section": "B"
+  },
+  {
+   "q": "Which API style works over HTTPS request methods?",
+   "a": "REST",
+   "section": "B"
+  },
+  {
+   "q": "Back-end development is about:",
+   "a": "Server-side logic that runs behind the scenes",
+   "section": "B"
+  },
+  {
+   "q": "Which three things make up the back-end?",
+   "a": "Application servers, database and APIs",
+   "section": "B"
+  },
+  {
+   "q": "Which are back-end frameworks?",
+   "a": "Express, Ruby on Rails, Django, Spring and .NET",
+   "section": "B"
+  },
+  {
+   "q": "Which are examples of databases?",
+   "a": "MySQL, PostgreSQL and MongoDB",
+   "section": "B"
+  },
+  {
+   "q": "Back-end work requires an understanding of:",
+   "a": "Server-side programming, security and database management, efficiency and scalability",
+   "section": "B"
+  },
+  {
+   "q": "Native mobile apps are built for:",
+   "a": "iOS or Android, optimised for the OS",
+   "section": "B"
+  },
+  {
+   "q": "Which languages are used for hybrid apps?",
+   "a": "JavaScript, Dart and C#",
+   "section": "B"
+  },
+  {
+   "q": "Swift and Objective-C are used for which platform?",
+   "a": "iOS",
+   "section": "B"
+  },
+  {
+   "q": "Which languages are used for Android?",
+   "a": "Java and Kotlin",
+   "section": "B"
+  },
+  {
+   "q": "Flutter is used for:",
+   "a": "Mobile application development",
+   "section": "B"
+  },
+  {
+   "q": "Who is quoted as saying 'The mobile phone has become the lifeline of 21st century living'?",
+   "a": "The CEO of Apple",
+   "section": "B"
+  },
+  {
+   "q": "Qt, JavaFX, .NET, PyQt and WPF are frameworks for:",
+   "a": "Desktop development",
+   "section": "B"
+  },
+  {
+   "q": "Cloud computing is essentially:",
+   "a": "Renting computing power, storage and other capabilities over the internet",
+   "section": "B"
+  },
+  {
+   "q": "Which are cloud technologies?",
+   "a": "AWS, Azure, GCP, Kubernetes and Docker",
+   "section": "B"
+  },
+  {
+   "q": "Lambda functions and Azure Functions are examples of:",
+   "a": "Serverless computing",
+   "section": "B"
+  },
+  {
+   "q": "Which C++ strength matters in game development?",
+   "a": "Speed and the ability to handle a large amount of data",
+   "section": "B"
+  },
+  {
+   "q": "Unity is described as:",
+   "a": "A cross-platform application used for game development",
+   "section": "B"
+  },
+  {
+   "q": "Unreal Engine uses which primary programming language?",
+   "a": "C++",
+   "section": "B"
+  },
+  {
+   "q": "Which roles work in game development?",
+   "a": "Artists, designers, programmers and producers",
+   "section": "B"
+  },
+  {
+   "q": "Which languages are used for embedded system development?",
+   "a": "C, Assembly language, C++, Python and Java",
+   "section": "B"
+  },
+  {
+   "q": "Which problem of traditional apps does progressive web development address by using cache?",
+   "a": "Slow internet speed",
+   "section": "B"
+  },
+  {
+   "q": "Which technologies power progressive web development?",
+   "a": "Service workers and web APIs",
+   "section": "B"
+  },
+  {
+   "q": "Which skills are needed for open-source development?",
+   "a": "Programming language, version control, debugging and testing, open-source tools and frameworks",
+   "section": "B"
+  },
+  {
+   "q": "Salesforce and Workday are examples of:",
+   "a": "Enterprise app development",
+   "section": "B"
+  },
+  {
+   "q": "Which are examples of enterprise applications?",
+   "a": "CRM, project management, inventory management, employee portal and HR tools",
+   "section": "B"
+  },
+  {
+   "q": "Before enterprise and database applications, businesses relied on:",
+   "a": "Paper and pen",
+   "section": "B"
+  },
+  {
+   "q": "Which are the most widely used databases?",
+   "a": "Relational databases",
+   "section": "B"
+  },
+  {
+   "q": "Which database type suits stock prices or sensor readings?",
+   "a": "Time-series",
+   "section": "B"
+  },
+  {
+   "q": "Which database type suits social networks or recommendation engines?",
+   "a": "Graph",
+   "section": "B"
+  },
+  {
+   "q": "Neo4j, OrientDB and ArangoDB are examples of:",
+   "a": "Graph databases",
+   "section": "B"
+  },
+  {
+   "q": "InfluxDB, TimescaleDB and OpenTSDB are:",
+   "a": "Time-series databases",
+   "section": "B"
+  },
+  {
+   "q": "MongoDB, Cassandra, Redis and DynamoDB are:",
+   "a": "NoSQL databases",
+   "section": "B"
+  },
+  {
+   "q": "Document databases are mainly used with:",
+   "a": "A CMS",
+   "section": "B"
+  },
+  {
+   "q": "What are PWAs?",
+   "a": "Websites that behave like native mobile or desktop apps",
+   "section": "B"
+  },
+  {
+   "q": "PWAs are built with which ordinary web technologies?",
+   "a": "HTML, CSS and JavaScript",
+   "section": "B"
+  },
+  {
+   "q": "Which three abilities do PWAs have?",
+   "a": "They can be installed, work offline and send notifications",
+   "section": "B"
+  },
+  {
+   "q": "Which technologies do PWAs use?",
+   "a": "Service workers, web apps and HTTPS",
+   "section": "B"
+  },
+  {
+   "q": "What is meant by **UML**?",
+   "a": "Unified Modeling Language: creates visual representations of a software system. Started from the OMG.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Model (UML)**?",
+   "a": "Built before the actual work starts, to better understand existing or future systems.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Structural diagrams**?",
+   "a": "Represent the static aspects of the system",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Behavioural diagrams**?",
+   "a": "Show how the system works in motion",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Composite structure diagram**?",
+   "a": "Describes the internal parts of the system",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Deployment diagram**?",
+   "a": "Explains the deployment",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Package diagram**?",
+   "a": "Organises dependencies between packages or modules",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Use case diagram**?",
+   "a": "Describes the behaviour of a system from the user's perspective.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Interaction diagram**?",
+   "a": "Captures the interactive behaviour of a system, e.g. sequence and timing diagrams.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Software architecture**?",
+   "a": "The blueprint and skeleton of a system: the highest-level framework.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Version control system**?",
+   "a": "Manages and tracks changes made to code files (Git, SVN, Mercurial, CVS, Perforce).",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Trunk-based development**?",
+   "a": "All development happens on the main branch, using feature flags.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Feature branching**?",
+   "a": "Each feature or task is developed in a different branch and merged with a pull request.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Gitflow**?",
+   "a": "Two long-lived branches, main and develop, plus feature, hotfix and release branches.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Main branch (Gitflow)**?",
+   "a": "Stable, production-ready code",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Develop branch (Gitflow)**?",
+   "a": "Where all development takes place",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Hotfix branch**?",
+   "a": "Quickly addresses critical issues in production code",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Release branch**?",
+   "a": "Prepares for a new release",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Application environments**?",
+   "a": "Development → QA → Stage/UAT (UAT sign-off) → production",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Application versioning**?",
+   "a": "Manages and tracks changes and gives a reference for support and troubleshooting.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Major version**?",
+   "a": "Significant changes that may introduce backward-incompatible features.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Minor version**?",
+   "a": "New features or functionality while keeping backward compatibility.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Patch version**?",
+   "a": "Small updates, bug fixes or patches for issues found in the application.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Prerelease**?",
+   "a": "A version not yet considered stable or ready for production use.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Product Owner**?",
+   "a": "Correct answer: ",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Class diagram**?",
+   "a": "Abstract model of classes and their relationships",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Object diagram**?",
+   "a": "Concrete instances of classes at a particular moment",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Component diagram**?",
+   "a": "Static implementation view; helps us understand the main components of the system.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Interface (UML)**?",
+   "a": "A set of operations or services that a component or system provides to its clients.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Port (UML)**?",
+   "a": "The point of interaction between a component and its environment.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Uses of object diagrams**?",
+   "a": "Visualisation, communication, testing, design and documentation.",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Class diagram (blueprint)**?",
+   "a": "Blueprint of the code",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Object diagram (snapshot)**?",
+   "a": "Snapshot of the details of the system",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Component diagram (view)**?",
+   "a": "Visualises the implementation view of the system",
+   "section": "C"
+  },
+  {
+   "q": "UML stands for:",
+   "a": "Unified Modeling Language",
+   "section": "C"
+  },
+  {
+   "q": "UML started from which group?",
+   "a": "OMG, the Object Management Group",
+   "section": "C"
+  },
+  {
+   "q": "Structural UML diagrams represent:",
+   "a": "The static aspects of the system",
+   "section": "C"
+  },
+  {
+   "q": "Behavioural UML diagrams show:",
+   "a": "How the system works in motion",
+   "section": "C"
+  },
+  {
+   "q": "Sequence, communication and timing diagrams are kinds of:",
+   "a": "Interaction diagram",
+   "section": "C"
+  },
+  {
+   "q": "Which are UML tools?",
+   "a": "StarUML, draw.io, PlantUML, Lucidchart and Visual Paradigm",
+   "section": "C"
+  },
+  {
+   "q": "Software architecture is described as:",
+   "a": "The blueprint for a system, the highest-level framework and skeleton of the software",
+   "section": "C"
+  },
+  {
+   "q": "Which are qualities of good software architecture?",
+   "a": "Modularity, scalability, flexibility, separation of concerns, performance and testability",
+   "section": "C"
+  },
+  {
+   "q": "Which architecture quality links the system to the organisation?",
+   "a": "Alignment with business goals",
+   "section": "C"
+  },
+  {
+   "q": "Which problem does version control solve?",
+   "a": "Who is doing what, and how to identify it",
+   "section": "C"
+  },
+  {
+   "q": "CVS stands for:",
+   "a": "Concurrent Versions System",
+   "section": "C"
+  },
+  {
+   "q": "In trunk-based development, all development happens on:",
+   "a": "The main branch, using feature flags",
+   "section": "C"
+  },
+  {
+   "q": "Trunk-based development is described as suitable for:",
+   "a": "Small projects",
+   "section": "C"
+  },
+  {
+   "q": "In feature branching, branches are merged using:",
+   "a": "A pull request",
+   "section": "C"
+  },
+  {
+   "q": "Gitflow's two long-lived branches are:",
+   "a": "Main and develop",
+   "section": "C"
+  },
+  {
+   "q": "In Gitflow, where does all development take place?",
+   "a": "The develop branch",
+   "section": "C"
+  },
+  {
+   "q": "Which Gitflow branch quickly addresses critical issues in production code?",
+   "a": "Hotfix branch",
+   "section": "C"
+  },
+  {
+   "q": "Which Gitflow branch prepares for a new release?",
+   "a": "Release branch",
+   "section": "C"
+  },
+  {
+   "q": "Which environment comes just before production?",
+   "a": "Stage/UAT",
+   "section": "C"
+  },
+  {
+   "q": "What must happen at the Stage/UAT environment before production?",
+   "a": "UAT sign-off",
+   "section": "C"
+  },
+  {
+   "q": "What is the first environment in a deployment flow?",
+   "a": "Development",
+   "section": "C"
+  },
+  {
+   "q": "Application versioning helps with:",
+   "a": "Managing and tracking changes and giving a reference for support and troubleshooting",
+   "section": "C"
+  },
+  {
+   "q": "Which version part changes for a backward-incompatible change?",
+   "a": "Major",
+   "section": "C"
+  },
+  {
+   "q": "Which version part changes when you add a feature but keep backward compatibility?",
+   "a": "Minor",
+   "section": "C"
+  },
+  {
+   "q": "Which version part changes for a small bug fix?",
+   "a": "Patch",
+   "section": "C"
+  },
+  {
+   "q": "Over time, software maintenance often costs:",
+   "a": "More than initial development",
+   "section": "C"
+  },
+  {
+   "q": "Which UML diagram answers “What can a customer do with the ATM?”?",
+   "a": "Use case",
+   "section": "C"
+  },
+  {
+   "q": "Which UML diagram answers “Messages between browser, server and database during login, in order”?",
+   "a": "Sequence",
+   "section": "C"
+  },
+  {
+   "q": "Which UML diagram answers “The classes in the code and how they relate”?",
+   "a": "Class",
+   "section": "C"
+  },
+  {
+   "q": "Which UML diagram answers “Which servers and devices the app runs on”?",
+   "a": "Deployment",
+   "section": "C"
+  },
+  {
+   "q": "Which UML diagram answers “How modules depend on each other”?",
+   "a": "Package",
+   "section": "C"
+  },
+  {
+   "q": "In component and composite structure diagrams, an interface is:",
+   "a": "A set of operations or services a component provides to its clients",
+   "section": "C"
+  },
+  {
+   "q": "Structural UML diagrams show:",
+   "a": "What exists",
+   "section": "C"
+  },
+  {
+   "q": "In an online library system, who are the actors?",
+   "a": "Member and Librarian",
+   "section": "C"
+  },
+  {
+   "q": "In an online library use case diagram, how does 'Charge fine' relate to 'Return book'?",
+   "a": "It extends Return book",
+   "section": "C"
+  },
+  {
+   "q": "Which use cases belong in an online library use case diagram?",
+   "a": "Search book, Borrow book, Return book, Add book",
+   "section": "C"
+  },
+  {
+   "q": "In an online library system, what happens to late returns?",
+   "a": "They are charged a fine",
+   "section": "C"
+  },
+  {
+   "q": "What is meant by **Test planning**?",
+   "a": "Defining testing objectives, scope, strategy and plan, choosing techniques and allocating resources.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Test case development**?",
+   "a": "Creating test cases based on the requirements and design documents.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Test environment setup**?",
+   "a": "Configuring the hardware, software and network needed for testing.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Test execution**?",
+   "a": "Running the test cases and comparing results with expected results to find defects.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Defect management and retesting**?",
+   "a": "Reporting, assigning and tracking defects found during execution.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Test reporting**?",
+   "a": "Summarising testing activities: coverage, defects found and their resolution status.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Test closure**?",
+   "a": "Evaluating the testing process and deliverables against the defined objectives.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Testing goals**?",
+   "a": "Find defects early, build confidence in quality, prevent regressions, reduce business and safety risk, validate user needs.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Cost of late defects**?",
+   "a": "The later a defect is found, the more it costs",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Scrum Master**?",
+   "a": "Owns the process",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Scrum team**?",
+   "a": "Builds and tests",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Sprint**?",
+   "a": "A 1–4 week iteration: product backlog → sprint planning → sprint → review → retro.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Definition of Done**?",
+   "a": "A Scrum quality hook. It includes tested",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Waterfall**?",
+   "a": "How it works: Sequential phases, no overlap. Best for: Stable, well-known requirements. Watch out: Late feedback, costly change.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **V-Model**?",
+   "a": "How it works: Each build phase paired with a test phase. Best for: Regulated or safety-critical systems. Watch out: Rigid, little flexibility.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Agile / Scrum**?",
+   "a": "How it works: Short iterations, continuous feedback. Best for: Evolving requirements. Watch out: Needs engaged stakeholders.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **DevOps**?",
+   "a": "How it works: Dev and Ops share automated CI/CD. Best for: Frequent, low-risk releases. Watch out: Tooling and culture investment.",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Unit testing**?",
+   "a": "Functions and classes, tested by developers",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Integration testing**?",
+   "a": "Modules, APIs and databases tested together",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **System / E2E testing**?",
+   "a": "The whole product with real user flows",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Acceptance / UAT**?",
+   "a": "Business users confirm it meets their needs",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Test pyramid**?",
+   "a": "Many fast unit tests, fewer slow end-to-end tests",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Arrange–Act–Assert**?",
+   "a": "Unit test pattern: set up, run the code, check the result",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Functional testing**?",
+   "a": "Asks: does it do the right thing?",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Non-functional testing**?",
+   "a": "Asks: how well does it do it?",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Smoke test**?",
+   "a": "After every new build; broad and shallow (app starts, login works).",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Sanity test**?",
+   "a": "After a small fix; narrow and deep (fixed bug and nearby flow).",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Regression test**?",
+   "a": "Before a release; wide, existing features (re-run suite: nothing broke).",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Retest**?",
+   "a": "After a defect is fixed; the failed test only (re-run TC-42).",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Environment setup**?",
+   "a": "Build and smoke-test the test environment",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Regression**?",
+   "a": "A change breaks old behaviour",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **Coverage**?",
+   "a": "Share of code or needs tested",
+   "section": "D"
+  },
+  {
+   "q": "Test cases are created based on:",
+   "a": "The requirements and design documents",
+   "section": "D"
+  },
+  {
+   "q": "In test execution, results are compared with:",
+   "a": "The expected results, to find discrepancies or defects",
+   "section": "D"
+  },
+  {
+   "q": "Test reporting summarises:",
+   "a": "Test coverage, defects found and their resolution status",
+   "section": "D"
+  },
+  {
+   "q": "In Scrum, who sets priorities?",
+   "a": "The Product Owner",
+   "section": "D"
+  },
+  {
+   "q": "In Scrum, the Scrum Master looks after:",
+   "a": "The process",
+   "section": "D"
+  },
+  {
+   "q": "How long is a sprint?",
+   "a": "1 to 4 weeks",
+   "section": "D"
+  },
+  {
+   "q": "What is the Scrum flow?",
+   "a": "Product backlog, sprint planning, sprint, review, retro",
+   "section": "D"
+  },
+  {
+   "q": "Which are Scrum events?",
+   "a": "Daily stand-up, sprint review and retro, and backlog refinement",
+   "section": "D"
+  },
+  {
+   "q": "Which are the quality hooks in Scrum?",
+   "a": "Definition of Done, acceptance criteria and test automation in-sprint",
+   "section": "D"
+  },
+  {
+   "q": "The Definition of Done includes:",
+   "a": "Tested",
+   "section": "D"
+  },
+  {
+   "q": "Which lifecycle model runs sequential phases with no overlap?",
+   "a": "Waterfall",
+   "section": "D"
+  },
+  {
+   "q": "Which model pairs each build phase with a test phase?",
+   "a": "V-Model",
+   "section": "D"
+  },
+  {
+   "q": "What should you watch out for with Waterfall?",
+   "a": "Late feedback and costly change",
+   "section": "D"
+  },
+  {
+   "q": "Which model needs engaged stakeholders?",
+   "a": "Agile / Scrum",
+   "section": "D"
+  },
+  {
+   "q": "In DevOps, Dev and Ops share:",
+   "a": "Automated CI/CD",
+   "section": "D"
+  },
+  {
+   "q": "What is the watch-out for the V-Model?",
+   "a": "Rigid, little flexibility",
+   "section": "D"
+  },
+  {
+   "q": "Which test level is done by developers on functions and classes?",
+   "a": "Unit",
+   "section": "D"
+  },
+  {
+   "q": "Which level tests modules, APIs and databases together?",
+   "a": "Integration",
+   "section": "D"
+  },
+  {
+   "q": "Which level tests the whole product with real user flows?",
+   "a": "System / E2E",
+   "section": "D"
+  },
+  {
+   "q": "At which level do business users confirm the system meets their needs?",
+   "a": "Acceptance / UAT",
+   "section": "D"
+  },
+  {
+   "q": "The test pyramid says to have:",
+   "a": "Many fast unit tests and fewer slow end-to-end tests",
+   "section": "D"
+  },
+  {
+   "q": "What are the three parts of a unit test pattern?",
+   "a": "Arrange, Act, Assert",
+   "section": "D"
+  },
+  {
+   "q": "Good unit tests should run:",
+   "a": "On every commit",
+   "section": "D"
+  },
+  {
+   "q": "Unit tests are described as:",
+   "a": "The cheapest, fastest safety net",
+   "section": "D"
+  },
+  {
+   "q": "Functional testing asks:",
+   "a": "Does it do the right thing?",
+   "section": "D"
+  },
+  {
+   "q": "Non-functional testing asks:",
+   "a": "How well does it do it?",
+   "section": "D"
+  },
+  {
+   "q": "Compatibility and localization testing is:",
+   "a": "Non-functional",
+   "section": "D"
+  },
+  {
+   "q": "Which test is broad and shallow?",
+   "a": "Smoke",
+   "section": "D"
+  },
+  {
+   "q": "Which test is narrow and deep, after a small fix?",
+   "a": "Sanity",
+   "section": "D"
+  },
+  {
+   "q": "Which test re-runs wide existing features before a release?",
+   "a": "Regression",
+   "section": "D"
+  },
+  {
+   "q": "What happens in **Regression testing**?",
+   "a": "After changes or fixes, checking that nothing new broke and existing functionality still works",
+   "section": "D"
+  },
+  {
+   "q": "How does **Waterfall** work?",
+   "a": "Sequential phases, no overlap",
+   "section": "D"
+  },
+  {
+   "q": "How does **V-Model** work?",
+   "a": "Each build phase paired with a test phase",
+   "section": "D"
+  },
+  {
+   "q": "How does **Agile / Scrum** work?",
+   "a": "Short iterations, continuous feedback",
+   "section": "D"
+  },
+  {
+   "q": "Which lifecycle model works like this: “Dev and Ops share automated CI/CD”?",
+   "a": "DevOps",
+   "section": "D"
+  },
+  {
+   "q": "How does **DevOps** work?",
+   "a": "Dev and Ops share automated CI/CD",
+   "section": "D"
+  },
+  {
+   "q": "What should you watch out for with **Agile / Scrum**?",
+   "a": "Needs engaged stakeholders",
+   "section": "D"
+  },
+  {
+   "q": "What should you watch out for with **DevOps**?",
+   "a": "Tooling and culture investment",
+   "section": "D"
+  },
+  {
+   "q": "What is meant by **REST**?",
+   "a": "Works over HTTPS using request methods",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Equivalence partitioning**?",
+   "a": "Group inputs into classes that behave the same and test one value per class.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Boundary value analysis**?",
+   "a": "Test at and around edges, where defects cluster: min, max, just inside and outside.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Decision tables**?",
+   "a": "Map combinations of conditions to expected actions for complex business rules.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **State transition**?",
+   "a": "Model states and events (New, Paid, Shipped) and test valid and invalid moves.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Good test case traits**?",
+   "a": "Atomic, repeatable, traceable, clear expected result, independent.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Automation rule of thumb**?",
+   "a": "Automate what is repetitive, stable and high-risk; keep humans for judgment.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **STLC**?",
+   "a": "Software Testing Life Cycle: runs alongside the SDLC; each phase has entry and exit criteria.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Requirement analysis**?",
+   "a": "Identify testable requirements and risks",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Test planning (STLC)**?",
+   "a": "Scope, strategy, effort, tools and schedule",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Test case design**?",
+   "a": "Write cases and scripts and prepare test data",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Test execution (STLC)**?",
+   "a": "Run tests, log results and report defects",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Test closure (STLC)**?",
+   "a": "Summarise metrics and lessons learned, and sign off",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Defect life cycle**?",
+   "a": "New → Assigned → In Progress → Fixed → Retest → Closed. Reopened if retest fails.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Severity**?",
+   "a": "Technical impact: critical, major, minor, trivial",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Priority**?",
+   "a": "Business urgency: high (fix immediately), medium (next release), low (when capacity allows).",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Critical severity**?",
+   "a": "Crash or data loss",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Major severity**?",
+   "a": "A key feature is broken",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Minor severity**?",
+   "a": "A workaround exists",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Good bug report**?",
+   "a": "Reproducible, one bug per report, objective and neutral, backed by evidence.",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Performance testing**?",
+   "a": "Load, stress, spike, soak; measures response time, throughput and errors (JMeter, k6).",
+   "section": "E"
+  },
+  {
+   "q": "For an age field accepting 18 to 60, which are the boundary tests?",
+   "a": "17, 18, 60, 61",
+   "section": "E"
+  },
+  {
+   "q": "Where do defects cluster, according to boundary value analysis?",
+   "a": "At and around edges",
+   "section": "E"
+  },
+  {
+   "q": "Which technique suits complex business rules with combinations of conditions?",
+   "a": "Decision tables",
+   "section": "E"
+  },
+  {
+   "q": "The rule of thumb for automation is to automate what is:",
+   "a": "Repetitive, stable and high-risk",
+   "section": "E"
+  },
+  {
+   "q": "Which tool is used for performance testing?",
+   "a": "JMeter",
+   "section": "E"
+  },
+  {
+   "q": "Postman and REST Assured are used at which layer?",
+   "a": "API",
+   "section": "E"
+  },
+  {
+   "q": "Jira and TestRail are used for:",
+   "a": "Tracking tests and bugs",
+   "section": "E"
+  },
+  {
+   "q": "Selenium, Playwright and Cypress test:",
+   "a": "Real user journeys (UI / E2E)",
+   "section": "E"
+  },
+  {
+   "q": "GitHub Actions, Jenkins and GitLab CI are:",
+   "a": "CI/CD tools for automated pipelines",
+   "section": "E"
+  },
+  {
+   "q": "How should you choose test tools?",
+   "a": "By team skills and the layer being tested",
+   "section": "E"
+  },
+  {
+   "q": "STLC stands for:",
+   "a": "Software Testing Life Cycle",
+   "section": "E"
+  },
+  {
+   "q": "What is the first STLC phase?",
+   "a": "Requirement analysis",
+   "section": "E"
+  },
+  {
+   "q": "In which STLC phase do you build and smoke-test the test environment?",
+   "a": "Environment setup",
+   "section": "E"
+  },
+  {
+   "q": "Which STLC phase covers metrics, lessons learned and sign-off?",
+   "a": "Test closure",
+   "section": "E"
+  },
+  {
+   "q": "The STLC runs:",
+   "a": "Alongside the SDLC, with entry and exit criteria for each phase",
+   "section": "E"
+  },
+  {
+   "q": "What is the defect life cycle order?",
+   "a": "New, Assigned, In Progress, Fixed, Retest, Closed",
+   "section": "E"
+  },
+  {
+   "q": "What happens to a defect if the retest fails?",
+   "a": "It is reopened",
+   "section": "E"
+  },
+  {
+   "q": "Severity describes:",
+   "a": "Technical impact",
+   "section": "E"
+  },
+  {
+   "q": "Priority describes:",
+   "a": "Business urgency",
+   "section": "E"
+  },
+  {
+   "q": "Priority 'Medium' means fix:",
+   "a": "In the next release",
+   "section": "E"
+  },
+  {
+   "q": "What does **Trivial** severity mean?",
+   "a": "Cosmetic",
+   "section": "E"
+  },
+  {
+   "q": "Which tools are used for the **Unit** test automation layer?",
+   "a": "JUnit, pytest, Jest, NUnit",
+   "section": "E"
+  },
+  {
+   "q": "Which tools are used for the **API** test automation layer?",
+   "a": "Postman, REST Assured",
+   "section": "E"
+  },
+  {
+   "q": "Which tools are used for the **UI / E2E** test automation layer?",
+   "a": "Selenium, Playwright, Cypress",
+   "section": "E"
+  },
+  {
+   "q": "Which tools are used for the **Performance** test automation layer?",
+   "a": "JMeter, k6, Gatling",
+   "section": "E"
+  },
+  {
+   "q": "Which tools are used for the **CI/CD** test automation layer?",
+   "a": "GitHub Actions, Jenkins, GitLab CI",
+   "section": "E"
+  },
+  {
+   "q": "Which tools are used for the **Management** test automation layer?",
+   "a": "Jira, TestRail",
+   "section": "E"
+  },
+  {
+   "q": "What is the **Unit** layer used for?",
+   "a": "Logic in isolation",
+   "section": "E"
+  },
+  {
+   "q": "What is the **API** layer used for?",
+   "a": "Contracts and services",
+   "section": "E"
+  },
+  {
+   "q": "What is the **UI / E2E** layer used for?",
+   "a": "Real user journeys",
+   "section": "E"
+  },
+  {
+   "q": "What is the **Performance** layer used for?",
+   "a": "Load and stress",
+   "section": "E"
+  },
+  {
+   "q": "What is the **CI/CD** layer used for?",
+   "a": "Automated pipelines",
+   "section": "E"
+  },
+  {
+   "q": "What is meant by **Security testing**?",
+   "a": "OWASP Top 10 checks; injection, auth and access control; SAST, DAST, dependency scans.",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Shift left**?",
+   "a": "Moving testing earlier in the lifecycle: test from requirements, static analysis, developers own quality.",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Continuous testing**?",
+   "a": "Automated gates in the pipeline; fast suites on commit, full on merge; monitor production and feed back.",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Test coverage**?",
+   "a": "Share of requirements or code exercised by tests",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Defect density**?",
+   "a": "Defects per size unit, e.g. per 1,000 lines of code",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Defect escape rate**?",
+   "a": "Defects found in production versus total found",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Pass rate and flakiness**?",
+   "a": "Percent of tests passing; unstable tests erode trust",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Involve QA early**?",
+   "a": "Review requirements and acceptance criteria together",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Automate wisely**?",
+   "a": "Follow the pyramid; keep suites fast and reliable",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Risk-based testing**?",
+   "a": "Spend effort where failure hurts most",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Clear bug reports**?",
+   "a": "Steps, expected vs actual, environment and evidence",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Review and refactor**?",
+   "a": "Peer reviews, and tests as living documentation",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Learn from escapes**?",
+   "a": "Run blameless retros on production defects",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Verification**?",
+   "a": "Built right? Meets the spec",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Validation**?",
+   "a": "Built the right thing?",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Flaky test**?",
+   "a": "Passes and fails randomly",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Test oracle**?",
+   "a": "Source of expected result",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Mock**?",
+   "a": "Test double for a dependency",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **Exit criteria**?",
+   "a": "Conditions to end a phase",
+   "section": "F"
+  },
+  {
+   "q": "What is meant by **PWA**?",
+   "a": "Progressive web app: a website that behaves like a native app; built with HTML, CSS and JavaScript; installable, works offline, sends notifications.",
+   "section": "F"
+  },
+  {
+   "q": "Which are performance test types?",
+   "a": "Load, stress, spike and soak",
+   "section": "F"
+  },
+  {
+   "q": "Which measures are watched in performance testing?",
+   "a": "Response time, throughput and errors",
+   "section": "F"
+  },
+  {
+   "q": "Which checks appear under security testing?",
+   "a": "OWASP Top 10, injection, auth and access control, SAST, DAST and dependency scans",
+   "section": "F"
+  },
+  {
+   "q": "Non-functional defects are often:",
+   "a": "The most expensive, so plan them early",
+   "section": "F"
+  },
+  {
+   "q": "What is the CI/CD pipeline order?",
+   "a": "Commit, build, unit tests, security scan, deploy to staging, monitor",
+   "section": "F"
+  },
+  {
+   "q": "What does shift-left testing mean?",
+   "a": "Moving testing earlier in the lifecycle",
+   "section": "F"
+  },
+  {
+   "q": "Which is part of shift-left?",
+   "a": "Test early from requirements, static analysis and code review, developers own quality",
+   "section": "F"
+  },
+  {
+   "q": "In continuous testing, which suites run on commit and which on merge?",
+   "a": "Fast suites on commit, full suites on merge",
+   "section": "F"
+  },
+  {
+   "q": "The heart of continuous testing is:",
+   "a": "Fast feedback on every commit",
+   "section": "F"
+  },
+  {
+   "q": "Why do flaky tests matter?",
+   "a": "Unstable tests erode trust",
+   "section": "F"
+  },
+  {
+   "q": "What should a discount function do with a negative total?",
+   "a": "Raises ValueError('negative')",
+   "section": "F"
+  },
+  {
+   "q": "Which command runs pytest tests verbosely?",
+   "a": "pytest -v",
+   "section": "F"
+  },
+  {
+   "q": "Which pytest helper should you use for float comparisons?",
+   "a": "pytest.approx",
+   "section": "F"
+  },
+  {
+   "q": "Why break a test on purpose when setting up a CI pipeline?",
+   "a": "To see the pipeline fail (go red), then fix it to go green again",
+   "section": "F"
+  },
+  {
+   "q": "Verification checks that:",
+   "a": "It was built to spec (built right?)",
+   "section": "F"
+  },
+  {
+   "q": "Validation checks that:",
+   "a": "It meets user needs (built the right thing?)",
+   "section": "F"
+  },
+  {
+   "q": "Quality is:",
+   "a": "Built into every phase, not inspected at the end",
+   "section": "F"
+  },
+  {
+   "q": "Which line completes 'Test early, automate smartly, ...'?",
+   "a": "Measure honestly",
+   "section": "F"
+  }
  ]
 }
