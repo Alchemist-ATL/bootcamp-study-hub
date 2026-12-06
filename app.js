@@ -396,7 +396,7 @@
       box.innerHTML = '<div class="qa-card"><div class="qmeta">Question ' + (pos + 1) + ' of ' + ids.length + (c.sections[x.section] ? ' · ' + esc(c.sections[x.section]) : '') + '</div>' + meter(pct(pos + (p != null ? 1 : 0), ids.length), 'ink') +
         '<h2 class="qtext">' + rich(x.q) + '</h2><div class="opts">' + o.map(function (t, k) {
           var cls = p == null ? '' : ans ? (k === p ? ' sel' : '') : (t === x.a ? ' right' : (k === p ? ' wrong' : ''));
-          return '<button class="opt' + cls + '" data-qo="' + k + '"' + (p != null && !ans ? ' disabled' : '') + '><span class="l">' + 'ABCD'.charAt(k) + '</span><span>' + rich(t) + '</span></button>';
+          return '<button class="opt' + cls + '" data-qo="' + k + '"' + (p != null && !ans ? ' aria-disabled="true"' : '') + '><span class="l">' + 'ABCD'.charAt(k) + '</span><span>' + rich(t) + '</span></button>';
         }).join('') + '</div>' +
         (p != null && !ans ? '<div class="qa-fb ' + (ok ? 'ok' : 'no') + '">' + (ok ? IC.check + ' <b>Correct!</b>' : IC.x + ' <b>Right answer: ' + 'ABCD'.charAt(o.indexOf(x.a)) + '.</b> ' + rich(x.a)) + '<span class="qa-tap">Tap anywhere to continue</span></div>' : '') +
         '<div class="qfoot"><button class="btn" id="qaPrev"' + (pos ? '' : ' disabled') + '>← Back</button><button class="btn btn-ink" id="qaNext">' + (pos === ids.length - 1 ? 'Finish' : 'Continue') + ' ' + ARROW + '</button></div></div>';
@@ -417,8 +417,8 @@
       if (t.closest('#qaPrev')) return go(-1);
       if (t.closest('#qaNext')) return go(1);
       if ((b = t.closest('[data-qm]'))) { P[MK] = b.getAttribute('data-qm'); save(); return quickqa(c, el, q0, s0, kind); }
-      if ((b = t.closest('[data-qo]')) && !b.disabled) { return choose(+b.getAttribute('data-qo')); }
-      if (!ans && pos < ids.length && picked[ids[pos]] != null && t.closest('#qaBox')) return go(1);
+      if ((b = t.closest('[data-qo]')) && (ans || picked[ids[pos]] == null)) { return choose(+b.getAttribute('data-qo')); }
+      if (!ans && pos < ids.length && picked[ids[pos]] != null && !t.closest('.qa-tools,a,input,select')) return go(1);
     };
     function key(e) {
       if (!document.body.contains(el) || !$('#qaBox') || e.target.matches('input,textarea,select')) return;
@@ -426,7 +426,7 @@
       if (pos < ids.length && n >= 0 && (ans || picked[ids[pos]] == null)) choose(n);
       else if (e.key === 'Enter' || e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
     }
-    document.addEventListener('keydown', key); cleanup = function () { document.removeEventListener('keydown', key); };
+    document.addEventListener('keydown', key); document.addEventListener('click', tapOutside); cleanup = function () { document.removeEventListener('keydown', key); document.removeEventListener('click', tapOutside); };
     $('#qaSel').onchange = function (e) { sec = P[SK] = e.target.value; save(); start(); draw(); };
     start(); draw();
   }
@@ -478,6 +478,8 @@
 
   /* ---------------- Router ---------------- */
   var cleanup = null;
+  /* Clicks on blank space outside #app (page margins) count as a tap inside the quiz. */
+  function tapOutside(e) { if (!e.target.isConnected || app.contains(e.target) || e.target.closest('a,button,input,select,textarea,header,nav,.glpop,.dock')) return; if (app.onclick) app.onclick({ target: app }); }
   function route() {
     if (cleanup) { try { cleanup(); } catch (e) {} cleanup = null; }
     app.onclick = null; app.onchange = null; app.oninput = null;
@@ -910,7 +912,7 @@
       var body = '<div class="qmeta"><span class="lvl-badge l' + lvOf(q) + '">' + LV[lvOf(q)] + '</span> Question ' + (se.pos + 1) + ' of ' + total() + ' · ' + esc(c.sections[q.section] || '') + '</div>' +
         '<h2 class="qtext">' + gloss(rich(q.q), {}) + '</h2><div class="opts">' + it.opts.map(function (o, i) {
           var cls = shown ? (i === ci ? 'right' : i === it.picked ? 'wrong' : '') : (it.picked === i ? 'sel' : '');
-          return '<button class="opt ' + cls + '" data-o="' + i + '"' + (shown ? ' disabled' : '') + '><span class="l">' + 'ABCD'[i] + '</span><span>' + rich(o) + '</span></button>';
+          return '<button class="opt ' + cls + '" data-o="' + i + '"' + (shown ? ' aria-disabled="true"' : '') + '><span class="l">' + 'ABCD'[i] + '</span><span>' + rich(o) + '</span></button>';
         }).join('') + '</div>' +
         (shown ? fb(it.picked === ci, ci, q) : '') +
         '<div class="qfoot"' + (shown ? ' style="display:none"' : '') + '><button class="btn" id="prev"' + (se.pos ? '' : ' disabled') + '>← Back</button>' +
@@ -961,7 +963,7 @@
     }
     app.onclick = function (e) {
       var t = e.target, b;
-      if (!exam && !finished && cur().picked != null && !t.closest('#quit,#prev,.gl,a,input,select')) return isLast() ? finish(true) : move(1);
+      if (!exam && !finished && cur().picked != null && !t.closest('#quit,#prev,a,input,select')) return isLast() ? finish(true) : move(1);
       if ((b = t.closest('[data-o]'))) { pick(+b.getAttribute('data-o')); if (exam && !isLast()) { var at = se.pos; setTimeout(function () { if (!finished && se.pos === at) move(1); }, 260); } return; }
       if ((b = t.closest('[data-go]'))) { se.pos = +b.getAttribute('data-go'); resetQ(); persist(); return draw(); }
       if (t.closest('#next')) return move(1);
@@ -1001,7 +1003,8 @@
     if (timed) timer = setInterval(tick, 250);
     function onHide() { if (timed && !finished) { tick(); persist(); } }
     document.addEventListener('visibilitychange', onHide);
-    cleanup = function () { document.body.classList.remove('quiz-on'); onHide(); if (timer) clearInterval(timer); document.removeEventListener('keydown', key); document.removeEventListener('visibilitychange', onHide); };
+    document.addEventListener('click', tapOutside);
+    cleanup = function () { document.removeEventListener('click', tapOutside); document.body.classList.remove('quiz-on'); onHide(); if (timer) clearInterval(timer); document.removeEventListener('keydown', key); document.removeEventListener('visibilitychange', onHide); };
     draw();
   }
   function results(c, el, items, Q, sc, earned) {

@@ -388,8 +388,8 @@ input[type=range] { width: 100%; accent-color: var(--brand); height: 28px; }
 .qtext { font-family: var(--display); font-weight: 600; font-size: clamp(1.4rem, 3vw, 1.85rem); line-height: 1.25; margin: 0 0 22px; }
 .opts { display: grid; gap: 12px; }
 .opt { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; padding: 14px 16px; min-height: 62px; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--lift) var(--line); cursor: pointer; font-weight: 700; font-size: 1.02rem; transition: transform .08s, border-color .15s, background .15s; }
-.opt:hover:not([disabled]) { border-color: var(--line-2); background: var(--sunk); }
-.opt:active:not([disabled]) { transform: translateY(4px); box-shadow: none; }
+.opt:hover:not([disabled]):not([aria-disabled]) { border-color: var(--line-2); background: var(--sunk); }
+.opt:active:not([disabled]):not([aria-disabled]) { transform: translateY(4px); box-shadow: none; }
 .opt .l { width: 32px; height: 32px; border-radius: 10px; border: 2px solid var(--line-2); display: grid; place-items: center; font-weight: 800; font-size: .85rem; color: var(--muted); flex: none; }
 .opt.sel { border-color: var(--brand); background: var(--brand-soft); box-shadow: var(--lift) var(--brand); }
 .opt.sel .l { background: var(--brand); border-color: var(--brand); color: #fff; }
@@ -397,8 +397,8 @@ input[type=range] { width: 100%; accent-color: var(--brand); height: 28px; }
 .opt.right .l { background: var(--good); border-color: var(--good); color: #fff; }
 .opt.wrong { border-color: var(--bad); background: var(--bad-soft); box-shadow: var(--lift) var(--bad); animation: shake .4s; }
 .opt.wrong .l { background: var(--bad); border-color: var(--bad); color: #fff; }
-.opt[disabled] { cursor: default; }
-.opt[disabled]:not(.right):not(.wrong) { opacity: .55; }
+.opt[disabled], .opt[aria-disabled] { cursor: pointer; }
+.opt[disabled]:not(.right):not(.wrong), .opt[aria-disabled]:not(.right):not(.wrong):not(.sel) { opacity: .55; }
 @keyframes pop { 50% { transform: scale(1.03); } }
 @keyframes shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
 .why { margin-top: 18px; padding: 14px 16px; border-radius: var(--r-md); background: var(--surface); border: 2px solid var(--line); font-weight: 600; }
