@@ -401,15 +401,17 @@
         (p != null && !ans ? '<div class="qa-fb ' + (ok ? 'ok' : 'no') + '">' + (ok ? IC.check + ' <b>Correct!</b>' : IC.x + ' <b>Right answer: ' + 'ABCD'.charAt(o.indexOf(x.a)) + '.</b> ' + rich(x.a)) + '<span class="qa-tap">Tap anywhere to continue</span></div>' : '') +
         '<div class="qfoot"><button class="btn" id="qaPrev"' + (pos ? '' : ' disabled') + '>← Back</button><button class="btn btn-ink" id="qaNext">' + (pos === ids.length - 1 ? 'Finish' : 'Continue') + ' ' + ARROW + '</button></div></div>';
     }
-    el.innerHTML = '<div class="qwrap"><div class="qa-tools"><select id="qaSel" class="qa-sel" aria-label="Section"><option value="all">All sections</option>' + Object.keys(c.sections).sort().map(function (k) { return '<option value="' + k + '">' + k + '. ' + esc(c.sections[k]) + '</option>'; }).join('') + '</select>' +
+    el.innerHTML = '<div class="qwrap qa-wrap"><div class="qa-tools"><select id="qaSel" class="qa-sel" aria-label="Section"><option value="all">All sections</option>' + Object.keys(c.sections).sort().map(function (k) { return '<option value="' + k + '">' + k + '. ' + esc(c.sections[k]) + '</option>'; }).join('') + '</select>' +
       '<div class="seg" role="group" aria-label="Mode"><button class="' + (ans ? '' : 'on') + '" data-qm="practice">Practice</button><button class="' + (ans ? 'on' : '') + '" data-qm="answer">Answer mode</button></div><span class="small" style="font-weight:800" id="qaScore"></span><button class="chip" id="qaReset">Start again</button></div>' +
       '<p class="small muted" style="margin:0 0 12px;font-weight:700">' + (ans ? 'Answer mode: pick and it moves on. Your score and the right answers show at the end. ' : 'Practice: pick an answer to see if you got it, then tap anywhere to go on. ') + (two ? 'QA 2 · “Which of the following best describes…?” and “Which term matches this description…?”' : 'Quick Q&amp;A · short, direct questions on the basic facts') + '</p><div id="qaBox"></div></div>';
     $('#qaSel').value = sec;
     function choose(n) {
-      picked[ids[pos]] = n; draw();
+      picked[ids[pos]] = n; draw(); focusView();
       if (ans) { var at = pos; setTimeout(function () { if (pos === at && document.body.contains(el)) go(1); }, 260); }
     }
-    function go(d) { pos = Math.max(0, Math.min(ids.length, pos + d)); draw(); window.scrollTo(0, 0); }
+    /* While answering, keep the course header scrolled away: the view starts at the section picker. At the end, go back to the top. */
+    function focusView() { focusOn($('.qa-tools')); }
+    function go(d) { pos = Math.max(0, Math.min(ids.length, pos + d)); draw(); if (pos >= ids.length) window.scrollTo(0, 0); else focusView(); }
     app.onclick = function (e) {
       var t = e.target, b;
       if (t.closest('#qaSel')) return;
@@ -478,6 +480,8 @@
 
   /* ---------------- Router ---------------- */
   var cleanup = null;
+  /* Scroll so a quiz starts just under the top bar, keeping the course header out of view while answering. */
+  function focusOn(node) { var bar = $('.topbar'); if (node) window.scrollTo(0, Math.max(0, node.getBoundingClientRect().top + window.pageYOffset - (bar ? bar.offsetHeight : 0) - 8)); }
   /* Clicks on blank space outside #app (page margins) count as a tap inside the quiz. */
   function tapOutside(e) { if (!e.target.isConnected || app.contains(e.target) || e.target.closest('a,button,input,select,textarea,header,nav,.glpop,.dock')) return; if (app.onclick) app.onclick({ target: app }); }
   function route() {
@@ -947,7 +951,7 @@
       if (up === 1) toast('Levelling up: ' + LV[se.adaptive.lvl] + ' questions next');
       if (!exam && ok) { var gain = [0, 10, 15, 20][lvOf(Q[it.id])] + (combo >= 3 ? 5 : 0); earned += gain; addXP(gain, $('.opt.right')); if (combo === 5 || combo === 10) { confetti(60); toast(combo + ' in a row!'); } }
     }
-    function move(d) { var n = se.pos + d; if (se.adaptive && d > 0 && n >= se.items.length && se.items.length < total() && cur().picked != null) adaptNext(se, Q); if (n < 0 || n >= se.items.length) return; if (!exam && d > 0 && cur().picked == null) return; se.pos = n; resetQ(); persist(); draw(); window.scrollTo(0, 0); }
+    function move(d) { var n = se.pos + d; if (se.adaptive && d > 0 && n >= se.items.length && se.items.length < total() && cur().picked != null) adaptNext(se, Q); if (n < 0 || n >= se.items.length) return; if (!exam && d > 0 && cur().picked == null) return; se.pos = n; resetQ(); persist(); draw(); focusOn(el); }
     function finish(force) {
       if (finished) return;
       if (exam && !force) { var un = se.items.length - answered(); if (!confirm(un ? un + ' unanswered. Submit anyway?' : 'Submit your exam?')) return; }

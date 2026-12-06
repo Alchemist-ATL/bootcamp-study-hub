@@ -892,3 +892,4 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .qa-mw,.qa-mr{display:flex;gap:6px;align-items:flex-start;font-size:.92rem;margin-top:4px}
 .qa-mw{color:var(--bad)}.qa-mr{color:var(--good);font-weight:700}
 .qa-mw svg,.qa-mr svg{width:16px;height:16px;flex:none;margin-top:2px}
+.qwrap{min-height:calc(100vh - 70px)}
