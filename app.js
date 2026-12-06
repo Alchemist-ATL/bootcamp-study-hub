@@ -364,40 +364,71 @@
 
   /* ---------------- Quick Q&A: direct questions with options ---------------- */
   function qa2(c, el) { quickqa(c, el, null, null, 2); }
+  /* Quick Q&A and QA 2: one question at a time. Pick an option: a tick if right, the right answer if wrong.
+     Then a tap anywhere moves on. Back and Continue stay available. */
   function quickqa(c, el, q0, s0, kind) {
     var two = kind === 2, SK = two ? 'qa2Sec' : 'qaSec';
-    var items = two ? (c.qa2 || []).map(function (x) { return { q: x.q, a: x.o[x.a], o: x.o, section: x.section }; }) : (c.qa || []), P = (S.prefs[c.id] = S.prefs[c.id] || {});
-    var sec = P[SK] || 'all', picked = {}, opts = {};
-    function optsFor(i) { return opts[i] || (opts[i] = items[i].o ? items[i].o.slice() : shuffle([items[i].a].concat(items[i].w || []))); }
-    function draw() {
-      var ids = []; items.forEach(function (x, i) { if (sec === 'all' || x.section === sec) ids.push(i); });
-      var done = ids.filter(function (i) { return picked[i] != null; }), right = done.filter(function (i) { return optsFor(i)[picked[i]] === items[i].a; });
-      $('#qaList').innerHTML = ids.length ? ids.map(function (i, n) {
-        var x = items[i], o = optsFor(i), p = picked[i];
-        return '<div class="qa-item" data-qi="' + i + '"><div class="qa-q"><span class="qa-n">' + (n + 1) + '</span><span>' + rich(x.q) + '</span></div><div class="qa-opts">' +
-          o.map(function (t, k) {
-            var cls = p == null ? '' : (t === x.a ? ' right' : (k === p ? ' wrong' : ''));
-            return '<button class="opt' + cls + '" data-qo="' + k + '"' + (p != null ? ' disabled' : '') + '><span class="l">' + 'ABCD'.charAt(k) + '</span><span>' + rich(t) + '</span></button>';
-          }).join('') + '</div></div>';
-      }).join('') : '<p class="muted">No questions in this section.</p>';
-      $('#qaCount').textContent = ids.length + (ids.length === 1 ? ' question' : ' questions');
-      $('#qaScore').textContent = done.length ? right.length + ' of ' + done.length + ' right' : 'Tap an option to answer';
+    var all = two ? (c.qa2 || []).map(function (x) { return { q: x.q, a: x.o[x.a], o: x.o, section: x.section }; }) : (c.qa || []);
+    var P = (S.prefs[c.id] = S.prefs[c.id] || {});
+    var sec = P[SK] || 'all', MK = SK + 'Mode', ans = P[MK] === 'answer', ids, pos, picked, opts;
+    function start() {
+      ids = []; all.forEach(function (x, i) { if (sec === 'all' || x.section === sec) ids.push(i); });
+      pos = 0; picked = {}; opts = {};
     }
-    el.innerHTML = '<div class="intro-card"><div><span class="eyebrow">' + (two ? 'QA 2' : 'Quick Q&amp;A') + '</span><p>' + (two ? 'Class-quiz style: “Which of the following best describes…?” and “Which term matches this description…?”. Tap an option: green is right, red is your wrong pick.' : 'Short, direct questions on the basic facts. Tap an option: green is right, and red shows your wrong pick with the right answer in green.') + '</p></div>' + mascot('happy', 'sm') + '</div>' +
-      '<div class="section-head"><h2 class="h2">Questions and answers</h2><span class="small muted" style="font-weight:700" id="qaCount"></span></div>' +
-      '<div class="qa-tools"><select id="qaSel" class="qa-sel" aria-label="Section"><option value="all">All sections</option>' + Object.keys(c.sections).sort().map(function (k) { return '<option value="' + k + '">' + k + '. ' + esc(c.sections[k]) + '</option>'; }).join('') + '</select>' +
-      '<span class="small" style="font-weight:800" id="qaScore"></span><button class="chip" id="qaReset">Start again</button></div><div class="qa-list" id="qaList"></div>';
+    function optsFor(i) { return opts[i] || (opts[i] = all[i].o ? all[i].o.slice() : shuffle([all[i].a].concat(all[i].w || []))); }
+    function isRight(i) { return picked[i] != null && optsFor(i)[picked[i]] === all[i].a; }
+    function draw() {
+      var box = $('#qaBox');
+      var done = ids.filter(function (i) { return picked[i] != null; }).length, right = ids.filter(isRight).length;
+      $('#qaScore').textContent = done ? right + ' of ' + done + ' right' : ids.length + (ids.length === 1 ? ' question' : ' questions');
+      if (!ids.length) { box.innerHTML = '<p class="muted">No questions in this section.</p>'; return; }
+      if (pos >= ids.length) {
+        var miss = ids.filter(function (i) { return !isRight(i); });
+        box.innerHTML = '<div class="qa-card qa-end"><div class="eyebrow">Finished</div><div class="qa-big">' + right + ' / ' + ids.length + '</div><p>' + (right === ids.length ? 'Perfect score.' : pct(right, ids.length) >= 70 ? 'Good work. Go again to lock in the ones you missed.' : 'Go again: the right answers stick with practice.') + '</p>' +
+          '<button class="btn btn-ink" id="qaAgain">Start again</button></div>' +
+          (miss.length ? '<div class="qa-miss"><div class="eyebrow">' + (ans ? 'Answers to the ones you missed' : 'The ones you missed') + '</div>' + miss.map(function (i) {
+            var o = optsFor(i), p = picked[i];
+            return '<div class="qa-mi"><div class="qa-mq">' + rich(all[i].q) + '</div>' + (p != null ? '<div class="qa-mw">' + IC.x + ' ' + rich(o[p]) + '</div>' : '<div class="qa-mw">Not answered</div>') + '<div class="qa-mr">' + IC.check + ' ' + rich(all[i].a) + '</div></div>';
+          }).join('') + '</div>' : '');
+        return;
+      }
+      var i = ids[pos], x = all[i], o = optsFor(i), p = picked[i], ok = isRight(i);
+      box.innerHTML = '<div class="qa-card"><div class="qmeta">Question ' + (pos + 1) + ' of ' + ids.length + (c.sections[x.section] ? ' · ' + esc(c.sections[x.section]) : '') + '</div>' + meter(pct(pos + (p != null ? 1 : 0), ids.length), 'ink') +
+        '<h2 class="qtext">' + rich(x.q) + '</h2><div class="opts">' + o.map(function (t, k) {
+          var cls = p == null ? '' : ans ? (k === p ? ' sel' : '') : (t === x.a ? ' right' : (k === p ? ' wrong' : ''));
+          return '<button class="opt' + cls + '" data-qo="' + k + '"' + (p != null && !ans ? ' disabled' : '') + '><span class="l">' + 'ABCD'.charAt(k) + '</span><span>' + rich(t) + '</span></button>';
+        }).join('') + '</div>' +
+        (p != null && !ans ? '<div class="qa-fb ' + (ok ? 'ok' : 'no') + '">' + (ok ? IC.check + ' <b>Correct!</b>' : IC.x + ' <b>Right answer: ' + 'ABCD'.charAt(o.indexOf(x.a)) + '.</b> ' + rich(x.a)) + '<span class="qa-tap">Tap anywhere to continue</span></div>' : '') +
+        '<div class="qfoot"><button class="btn" id="qaPrev"' + (pos ? '' : ' disabled') + '>← Back</button><button class="btn btn-ink" id="qaNext">' + (pos === ids.length - 1 ? 'Finish' : 'Continue') + ' ' + ARROW + '</button></div></div>';
+    }
+    el.innerHTML = '<div class="qwrap"><div class="qa-tools"><select id="qaSel" class="qa-sel" aria-label="Section"><option value="all">All sections</option>' + Object.keys(c.sections).sort().map(function (k) { return '<option value="' + k + '">' + k + '. ' + esc(c.sections[k]) + '</option>'; }).join('') + '</select>' +
+      '<div class="seg" role="group" aria-label="Mode"><button class="' + (ans ? '' : 'on') + '" data-qm="practice">Practice</button><button class="' + (ans ? 'on' : '') + '" data-qm="answer">Answer mode</button></div><span class="small" style="font-weight:800" id="qaScore"></span><button class="chip" id="qaReset">Start again</button></div>' +
+      '<p class="small muted" style="margin:0 0 12px;font-weight:700">' + (ans ? 'Answer mode: pick and it moves on. Your score and the right answers show at the end. ' : 'Practice: pick an answer to see if you got it, then tap anywhere to go on. ') + (two ? 'QA 2 · “Which of the following best describes…?” and “Which term matches this description…?”' : 'Quick Q&amp;A · short, direct questions on the basic facts') + '</p><div id="qaBox"></div></div>';
     $('#qaSel').value = sec;
+    function choose(n) {
+      picked[ids[pos]] = n; draw();
+      if (ans) { var at = pos; setTimeout(function () { if (pos === at && document.body.contains(el)) go(1); }, 260); }
+    }
+    function go(d) { pos = Math.max(0, Math.min(ids.length, pos + d)); draw(); window.scrollTo(0, 0); }
     app.onclick = function (e) {
       var t = e.target, b;
-      if (t.closest('#qaReset')) { picked = {}; opts = {}; draw(); return; }
-      if ((b = t.closest('[data-qo]')) && !b.disabled) {
-        var i = +b.closest('.qa-item').getAttribute('data-qi'); picked[i] = +b.getAttribute('data-qo');
-        var y = window.scrollY; draw(); window.scrollTo(0, y);
-      }
+      if (t.closest('#qaSel')) return;
+      if (t.closest('#qaReset') || t.closest('#qaAgain')) { start(); return draw(); }
+      if (t.closest('#qaPrev')) return go(-1);
+      if (t.closest('#qaNext')) return go(1);
+      if ((b = t.closest('[data-qm]'))) { P[MK] = b.getAttribute('data-qm'); save(); return quickqa(c, el, q0, s0, kind); }
+      if ((b = t.closest('[data-qo]')) && !b.disabled) { return choose(+b.getAttribute('data-qo')); }
+      if (!ans && pos < ids.length && picked[ids[pos]] != null && t.closest('#qaBox')) return go(1);
     };
-    $('#qaSel').onchange = function (e) { sec = P[SK] = e.target.value; save(); draw(); };
-    draw();
+    function key(e) {
+      if (!document.body.contains(el) || !$('#qaBox') || e.target.matches('input,textarea,select')) return;
+      var k = e.key.toUpperCase(), n = 'ABCD'.indexOf(k); if (n < 0) n = '1234'.indexOf(k);
+      if (pos < ids.length && n >= 0 && (ans || picked[ids[pos]] == null)) choose(n);
+      else if (e.key === 'Enter' || e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1);
+    }
+    document.addEventListener('keydown', key); cleanup = function () { document.removeEventListener('keydown', key); };
+    $('#qaSel').onchange = function (e) { sec = P[SK] = e.target.value; save(); start(); draw(); };
+    start(); draw();
   }
 
   /* ---------------- Match game ---------------- */
@@ -895,7 +926,7 @@
       var last = isLast(), late = it0().picked === -1;
       return '<div class="fb ' + (ok ? 'ok' : 'no') + '" role="status"><div class="fb-inner"><span class="badge">' + (ok ? IC.check : IC.x) + '</span>' +
         '<div class="msg"><b>' + (ok ? PRAISE[se.pos % PRAISE.length] : (late ? 'Time\u2019s up! ' : '') + 'Correct answer: ' + 'ABCD'[ci]) + '</b><p>' + (ok ? '' : '<strong>' + rich(q.answer) + '.</strong> ') + gloss(rich(q.why), {}) + '</p></div>' +
-        '<button class="btn btn-lg ' + (ok ? 'btn-good' : 'btn-bad') + '" id="' + (last ? 'finish' : 'next') + '">' + (last ? 'See results' : 'Continue') + '</button></div></div>';
+        '<button class="btn btn-lg ' + (ok ? 'btn-good' : 'btn-bad') + '" id="' + (last ? 'finish' : 'next') + '">' + (last ? 'See results' : 'Continue') + '</button></div><p class="fb-tap">Tap anywhere to ' + (last ? 'see your results' : 'continue') + '</p></div>';
     }
     function pick(i) {
       var it = cur();
@@ -930,7 +961,8 @@
     }
     app.onclick = function (e) {
       var t = e.target, b;
-      if ((b = t.closest('[data-o]'))) return pick(+b.getAttribute('data-o'));
+      if (!exam && !finished && cur().picked != null && !t.closest('#quit,#prev,.gl,a,input,select')) return isLast() ? finish(true) : move(1);
+      if ((b = t.closest('[data-o]'))) { pick(+b.getAttribute('data-o')); if (exam && !isLast()) { var at = se.pos; setTimeout(function () { if (!finished && se.pos === at) move(1); }, 260); } return; }
       if ((b = t.closest('[data-go]'))) { se.pos = +b.getAttribute('data-go'); resetQ(); persist(); return draw(); }
       if (t.closest('#next')) return move(1);
       if (t.closest('#prev')) return move(-1);
