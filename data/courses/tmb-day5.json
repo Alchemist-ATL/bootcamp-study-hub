@@ -2971,5 +2971,425 @@
     "Branches, queues and forms"
    ]
   }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Robotic Process Automation”?",
+   "o": [
+    "Systems that learn from data to predict, recommend or automate.",
+    "Tailoring offers and experiences to each customer's data.",
+    "An automated assistant that answers customer questions in chat.",
+    "Software bots that perform repetitive rule-based tasks."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Authentication using fingerprints, face or voice.”",
+   "o": [
+    "Cyber Resilience",
+    "Biometrics",
+    "Financial Inclusion",
+    "Cloud Banking"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Mobile Banking”?",
+   "o": [
+    "Tailoring offers and experiences to each customer's data.",
+    "Software bots that perform repetitive rule-based tasks.",
+    "Banking through a smartphone app, anytime and anywhere.",
+    "Giving people access to affordable financial services."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A Central Bank Digital Currency, a digital form of national money.”",
+   "o": [
+    "Neobank",
+    "Cloud Banking",
+    "Financial Inclusion",
+    "CBDC"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “An automated assistant that answers customer questions in chat.”",
+   "o": [
+    "Cyber Resilience",
+    "Chatbot",
+    "Mobile Banking",
+    "Neobank"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Verifying customer identity electronically during onboarding.”",
+   "o": [
+    "Artificial Intelligence",
+    "Blockchain",
+    "Digital KYC",
+    "Robotic Process Automation"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Financial Inclusion”?",
+   "o": [
+    "Transfers that settle within seconds, around the clock.",
+    "Giving people access to affordable financial services.",
+    "A digital-only bank with no physical branches.",
+    "A Central Bank Digital Currency, a digital form of national money."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Cloud Banking”?",
+   "o": [
+    "Delivering banking services through online and mobile channels.",
+    "Running banking platforms on cloud infrastructure for agility and scale.",
+    "A digital-only bank with no physical branches.",
+    "Banking through a smartphone app, anytime and anywhere."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Financial services delivered through mobile phones, expanding inclusion.”",
+   "o": [
+    "Mobile Money",
+    "Blockchain",
+    "Cloud Banking",
+    "Artificial Intelligence"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Neobank”?",
+   "o": [
+    "Tailoring offers and experiences to each customer's data.",
+    "A digital-only bank with no physical branches.",
+    "An automated assistant that answers customer questions in chat.",
+    "Giving people access to affordable financial services."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Blockchain”?",
+   "o": [
+    "Banking through a smartphone app, anytime and anywhere.",
+    "A shared, tamper-resistant ledger of transactions.",
+    "Systems that learn from data to predict, recommend or automate.",
+    "Tailoring offers and experiences to each customer's data."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Biometrics”?",
+   "o": [
+    "Running banking platforms on cloud infrastructure for agility and scale.",
+    "Authentication using fingerprints, face or voice.",
+    "A shared, tamper-resistant ledger of transactions.",
+    "The ability to prevent, withstand and recover from cyber attacks."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Running banking platforms on cloud infrastructure for agility and scale.”",
+   "o": [
+    "Artificial Intelligence",
+    "Cloud Banking",
+    "CBDC",
+    "Cyber Resilience"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Giving people access to affordable financial services.”",
+   "o": [
+    "Neobank",
+    "Mobile Money",
+    "CBDC",
+    "Financial Inclusion"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Banking through a smartphone app, anytime and anywhere.”",
+   "o": [
+    "Biometrics",
+    "Instant Payments",
+    "Mobile Banking",
+    "Neobank"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A digital-only bank with no physical branches.”",
+   "o": [
+    "Neobank",
+    "Blockchain",
+    "Digital KYC",
+    "Cloud Banking"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Instant Payments”?",
+   "o": [
+    "An automated assistant that answers customer questions in chat.",
+    "Systems that learn from data to predict, recommend or automate.",
+    "Transfers that settle within seconds, around the clock.",
+    "Verifying customer identity electronically during onboarding."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Systems that learn from data to predict, recommend or automate.”",
+   "o": [
+    "Blockchain",
+    "CBDC",
+    "Artificial Intelligence",
+    "Neobank"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Transfers that settle within seconds, around the clock.”",
+   "o": [
+    "Digital Banking",
+    "Instant Payments",
+    "Chatbot",
+    "Mobile Banking"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A shared, tamper-resistant ledger of transactions.”",
+   "o": [
+    "Cyber Resilience",
+    "Mobile Banking",
+    "Neobank",
+    "Blockchain"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Tailoring offers and experiences to each customer's data.”",
+   "o": [
+    "Mobile Money",
+    "Personalisation",
+    "Digital KYC",
+    "Blockchain"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Personalisation”?",
+   "o": [
+    "A digital-only bank with no physical branches.",
+    "Tailoring offers and experiences to each customer's data.",
+    "Transfers that settle within seconds, around the clock.",
+    "Systems that learn from data to predict, recommend or automate."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Digital Banking”?",
+   "o": [
+    "A digital-only bank with no physical branches.",
+    "Transfers that settle within seconds, around the clock.",
+    "Delivering banking services through online and mobile channels.",
+    "Verifying customer identity electronically during onboarding."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Mobile Money”?",
+   "o": [
+    "Financial services delivered through mobile phones, expanding inclusion.",
+    "The ability to prevent, withstand and recover from cyber attacks.",
+    "Verifying customer identity electronically during onboarding.",
+    "An automated assistant that answers customer questions in chat."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Model governance”?",
+   "o": [
+    "A digital-only bank with no physical branches.",
+    "An automated assistant that answers customer questions in chat.",
+    "Banks govern AI models for fairness, accuracy and explainability.",
+    "Tailoring offers and experiences to each customer's data."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Banks govern AI models for fairness, accuracy and explainability.”",
+   "o": [
+    "Artificial Intelligence",
+    "Model governance",
+    "Chatbot",
+    "Cloud Banking"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Delivering banking services through online and mobile channels.”",
+   "o": [
+    "Digital Banking",
+    "Instant Payments",
+    "Mobile Banking",
+    "Mobile Money"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Artificial Intelligence”?",
+   "o": [
+    "A check that a real, present person is in front of the camera; needed for biometrics and digital KYC.",
+    "Systems that learn from data to predict, recommend or automate.",
+    "A shared, tamper-resistant ledger of transactions.",
+    "An automated assistant that answers customer questions in chat."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Liveness check”?",
+   "o": [
+    "A check that a real, present person is in front of the camera; needed for biometrics and digital KYC.",
+    "A shared, tamper-resistant ledger of transactions.",
+    "Authentication using fingerprints, face or voice.",
+    "Systems that learn from data to predict, recommend or automate."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Chatbot”?",
+   "o": [
+    "A shared, tamper-resistant ledger of transactions.",
+    "An automated assistant that answers customer questions in chat.",
+    "Authentication using fingerprints, face or voice.",
+    "Systems that learn from data to predict, recommend or automate."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A check that a real, present person is in front of the camera; needed for biometrics and digital KYC.”",
+   "o": [
+    "Biometrics",
+    "Liveness check",
+    "Artificial Intelligence",
+    "Blockchain"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “CBDC”?",
+   "o": [
+    "Software bots that perform repetitive rule-based tasks.",
+    "People with no bank account; financial inclusion gives them access.",
+    "A digital-only bank with no physical branches.",
+    "A Central Bank Digital Currency, a digital form of national money."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Software bots that perform repetitive rule-based tasks.”",
+   "o": [
+    "CBDC",
+    "Robotic Process Automation",
+    "Unbanked",
+    "Financial Inclusion"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “People with no bank account; financial inclusion gives them access.”",
+   "o": [
+    "Financial Inclusion",
+    "Robotic Process Automation",
+    "CBDC",
+    "Unbanked"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Unbanked”?",
+   "o": [
+    "People with no bank account; financial inclusion gives them access.",
+    "A digital-only bank with no physical branches.",
+    "Giving people access to affordable financial services.",
+    "A Central Bank Digital Currency, a digital form of national money."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Digital KYC”?",
+   "o": [
+    "Verifying customer identity electronically during onboarding.",
+    "The ability to prevent, withstand and recover from cyber attacks.",
+    "Running banking platforms on cloud infrastructure for agility and scale.",
+    "Tailoring offers and experiences to each customer's data."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “The ability to prevent, withstand and recover from cyber attacks.”",
+   "o": [
+    "Cyber Resilience",
+    "Personalisation",
+    "Cloud Banking",
+    "Digital KYC"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Cyber Resilience”?",
+   "o": [
+    "Running banking platforms on cloud infrastructure for agility and scale.",
+    "Tailoring offers and experiences to each customer's data.",
+    "Verifying customer identity electronically during onboarding.",
+    "The ability to prevent, withstand and recover from cyber attacks."
+   ],
+   "a": 3,
+   "section": "E"
+  }
  ]
 }

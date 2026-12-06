@@ -3413,5 +3413,1019 @@
     "Lack of skills"
    ]
   }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Tech GRC”?",
+   "o": [
+    "Technology Governance, Risk and Compliance: how an organisation makes sure its technology is used correctly, safely and legally. The control system.",
+    "Companies do not need to use all. They pick one that fits their size.",
+    "They must comply with the NDPA, so they install access control and audit logs to prove compliance.",
+    "Leadership, decisions and accountability for technology. Asks: who decides?"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Leadership, decisions and accountability for technology. Asks: who decides?”",
+   "o": [
+    "GRC challenges",
+    "Phishing (risk example)",
+    "Compliance",
+    "Governance"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Risk”?",
+   "o": [
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+    "Following laws, regulations and internal policies. Asks: are we following the rules?",
+    "A bank knows phishing is a high risk, so it trains staff and installs email filters to reduce it.",
+    "They must comply with the NDPA, so they install access control and audit logs to prove compliance."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Following laws, regulations and internal policies. Asks: are we following the rules?”",
+   "o": [
+    "GRC challenges",
+    "Compliance",
+    "Lagos hospital: Risk",
+    "Lagos hospital: Compliance"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Phishing (risk example)”?",
+   "o": [
+    "A bank knows phishing is a high risk, so it trains staff and installs email filters to reduce it.",
+    "They must comply with the NDPA, so they install access control and audit logs to prove compliance.",
+    "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.",
+    "Following laws, regulations and internal policies. Asks: are we following the rules?"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Choosing a framework”?",
+   "o": [
+    "The hospital board creates a policy: only doctors can access patient records.",
+    "Companies do not need to use all. They pick one that fits their size.",
+    "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.",
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The hospital board creates a policy: only doctors can access patient records.”",
+   "o": [
+    "Lagos hospital: Compliance",
+    "Lagos hospital: Governance",
+    "Lagos hospital: Risk",
+    "GRC challenges"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Lagos hospital: Risk”?",
+   "o": [
+    "Following laws, regulations and internal policies. Asks: are we following the rules?",
+    "IT identifies a risk: nurses share passwords. They assess it as HIGH.",
+    "Leaders know where to invest IT money.",
+    "The hospital board creates a policy: only doctors can access patient records."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “They must comply with the NDPA, so they install access control and audit logs to prove compliance.”",
+   "o": [
+    "Tech GRC",
+    "Tech GRC careers",
+    "Compliance",
+    "Lagos hospital: Compliance"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Leaders know where to invest IT money.”",
+   "o": [
+    "Helps decision making",
+    "Governance",
+    "Choosing a framework",
+    "Compliance"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Tech GRC careers”?",
+   "o": [
+    "Leadership, decisions and accountability for technology. Asks: who decides?",
+    "Leaders know where to invest IT money.",
+    "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.",
+    "A bank knows phishing is a high risk, so it trains staff and installs email filters to reduce it."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “GRC challenges”?",
+   "o": [
+    "Seen as just paperwork, lack of skilled professionals, high cost of tools, staff resistance, technology changes faster than laws.",
+    "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.",
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+    "Companies do not need to use all. They pick one that fits their size."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Technology Governance, Risk and Compliance: how an organisation makes sure its technology is used correctly, safely and legally. The control system.”",
+   "o": [
+    "GRC challenges",
+    "Helps decision making",
+    "Risk",
+    "Tech GRC"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Governance”?",
+   "o": [
+    "Identifying, assessing and reducing threats to technology. Asks: what can go wrong?",
+    "The hospital board creates a policy: only doctors can access patient records.",
+    "Leadership, decisions and accountability for technology. Asks: who decides?",
+    "Seen as just paperwork, lack of skilled professionals, high cost of tools, staff resistance, technology changes faster than laws."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Identifying, assessing and reducing threats to technology. Asks: what can go wrong?”",
+   "o": [
+    "Helps decision making",
+    "GRC challenges",
+    "Risk",
+    "Compliance"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Compliance”?",
+   "o": [
+    "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.",
+    "The hospital board creates a policy: only doctors can access patient records.",
+    "Following laws, regulations and internal policies. Asks: are we following the rules?",
+    "Leadership, decisions and accountability for technology. Asks: who decides?"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A bank knows phishing is a high risk, so it trains staff and installs email filters to reduce it.”",
+   "o": [
+    "Lagos hospital: Governance",
+    "Phishing (risk example)",
+    "Helps decision making",
+    "Tech GRC careers"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Companies do not need to use all. They pick one that fits their size.”",
+   "o": [
+    "Choosing a framework",
+    "Risk",
+    "Lagos hospital: Compliance",
+    "Tech GRC careers"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Lagos hospital: Governance”?",
+   "o": [
+    "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.",
+    "Leadership, decisions and accountability for technology. Asks: who decides?",
+    "A bank knows phishing is a high risk, so it trains staff and installs email filters to reduce it.",
+    "The hospital board creates a policy: only doctors can access patient records."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “IT identifies a risk: nurses share passwords. They assess it as HIGH.”",
+   "o": [
+    "Phishing (risk example)",
+    "Lagos hospital: Compliance",
+    "Lagos hospital: Risk",
+    "Tech GRC careers"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Lagos hospital: Compliance”?",
+   "o": [
+    "Technology Governance, Risk and Compliance: how an organisation makes sure its technology is used correctly, safely and legally. The control system.",
+    "They must comply with the NDPA, so they install access control and audit logs to prove compliance.",
+    "Companies do not need to use all. They pick one that fits their size.",
+    "Leadership, decisions and accountability for technology. Asks: who decides?"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Helps decision making”?",
+   "o": [
+    "Following laws, regulations and internal policies. Asks: are we following the rules?",
+    "The hospital board creates a policy: only doctors can access patient records.",
+    "GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.",
+    "Leaders know where to invest IT money."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “GRC Analyst, IT Auditor, Compliance Officer, Risk Manager, Information Security Officer, Data Protection Officer (DPO). A fast-growing field in Nigeria.”",
+   "o": [
+    "Tech GRC careers",
+    "Lagos hospital: Governance",
+    "Choosing a framework",
+    "Tech GRC"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Seen as just paperwork, lack of skilled professionals, high cost of tools, staff resistance, technology changes faster than laws.”",
+   "o": [
+    "Governance",
+    "GRC challenges",
+    "Lagos hospital: Compliance",
+    "Lagos hospital: Risk"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “IT strategy”?",
+   "o": [
+    "The Board of Directors checking that IT money is not wasted.",
+    "Everyone does what they want with technology.",
+    "Who can approve access to customer data? The IT Manager, the CEO, or anyone?",
+    "Does the company buy new software because it is needed, or just because it is trendy?"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Who can approve access to customer data? The IT Manager, the CEO, or anyone?”",
+   "o": [
+    "Oversight",
+    "IT strategy",
+    "Roles (governance)",
+    "Policies (governance)"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Policies (governance)”?",
+   "o": [
+    "The Board of Directors checking that IT money is not wasted.",
+    "Everyone does what they want with technology.",
+    "Who can approve access to customer data? The IT Manager, the CEO, or anyone?",
+    "Password policy, acceptable use policy, data backup policy."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The Board of Directors checking that IT money is not wasted.”",
+   "o": [
+    "Without governance",
+    "Policies (governance)",
+    "Oversight",
+    "Roles (governance)"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Without governance”?",
+   "o": [
+    "Everyone does what they want with technology.",
+    "Does the company buy new software because it is needed, or just because it is trendy?",
+    "Who can approve access to customer data? The IT Manager, the CEO, or anyone?",
+    "Password policy, acceptable use policy, data backup policy."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Does the company buy new software because it is needed, or just because it is trendy?”",
+   "o": [
+    "Without governance",
+    "IT strategy",
+    "Oversight",
+    "Roles (governance)"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Roles (governance)”?",
+   "o": [
+    "Everyone does what they want with technology.",
+    "Password policy, acceptable use policy, data backup policy.",
+    "The Board of Directors checking that IT money is not wasted.",
+    "Who can approve access to customer data? The IT Manager, the CEO, or anyone?"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Password policy, acceptable use policy, data backup policy.”",
+   "o": [
+    "Oversight",
+    "IT strategy",
+    "Without governance",
+    "Policies (governance)"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Oversight”?",
+   "o": [
+    "Everyone does what they want with technology.",
+    "The Board of Directors checking that IT money is not wasted.",
+    "Who can approve access to customer data? The IT Manager, the CEO, or anyone?",
+    "Does the company buy new software because it is needed, or just because it is trendy?"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Everyone does what they want with technology.”",
+   "o": [
+    "Roles (governance)",
+    "Oversight",
+    "IT strategy",
+    "Without governance"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Example: a hacker steals customer data.”",
+   "o": [
+    "Third-party risk",
+    "Cybersecurity risk",
+    "Identify (risk)",
+    "Data risk"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Operational risk”?",
+   "o": [
+    "Example: a hacker steals customer data.",
+    "Example: a server crashes and the business stops.",
+    "Example: a vendor you use gets hacked.",
+    "Avoid it, reduce it, transfer it (insurance), or accept it."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Example: staff lose a laptop with private data.”",
+   "o": [
+    "Treat (risk)",
+    "Cybersecurity risk",
+    "Assess (risk)",
+    "Data risk"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Third-party risk”?",
+   "o": [
+    "Example: a hacker steals customer data.",
+    "Example: a vendor you use gets hacked.",
+    "How likely? How serious? High, Medium or Low.",
+    "Example: a server crashes and the business stops."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Example: you are fined for breaking data law.”",
+   "o": [
+    "Identify (risk)",
+    "Compliance risk",
+    "Third-party risk",
+    "Assess (risk)"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Identify (risk)”?",
+   "o": [
+    "List all risks.",
+    "Avoid it, reduce it, transfer it (insurance), or accept it.",
+    "Example: you are fined for breaking data law.",
+    "How likely? How serious? High, Medium or Low."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “How likely? How serious? High, Medium or Low.”",
+   "o": [
+    "Cybersecurity risk",
+    "Treat (risk)",
+    "Assess (risk)",
+    "Operational risk"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Treat (risk)”?",
+   "o": [
+    "Avoid it, reduce it, transfer it (insurance), or accept it.",
+    "Example: a hacker steals customer data.",
+    "Example: a server crashes and the business stops.",
+    "Example: you are fined for breaking data law."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Keep checking if new risks appear.”",
+   "o": [
+    "Data risk",
+    "Identify (risk)",
+    "Treat (risk)",
+    "Monitor (risk)"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Cybersecurity risk”?",
+   "o": [
+    "Example: a hacker steals customer data.",
+    "Example: a vendor you use gets hacked.",
+    "Keep checking if new risks appear.",
+    "How likely? How serious? High, Medium or Low."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Example: a server crashes and the business stops.”",
+   "o": [
+    "Identify (risk)",
+    "Operational risk",
+    "Monitor (risk)",
+    "Third-party risk"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Data risk”?",
+   "o": [
+    "Example: staff lose a laptop with private data.",
+    "How likely? How serious? High, Medium or Low.",
+    "Example: a server crashes and the business stops.",
+    "Example: a hacker steals customer data."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Example: a vendor you use gets hacked.”",
+   "o": [
+    "Third-party risk",
+    "Identify (risk)",
+    "Cybersecurity risk",
+    "Data risk"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Compliance risk”?",
+   "o": [
+    "Example: staff lose a laptop with private data.",
+    "How likely? How serious? High, Medium or Low.",
+    "Example: a hacker steals customer data.",
+    "Example: you are fined for breaking data law."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “List all risks.”",
+   "o": [
+    "Cybersecurity risk",
+    "Identify (risk)",
+    "Operational risk",
+    "Compliance risk"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Assess (risk)”?",
+   "o": [
+    "Example: you are fined for breaking data law.",
+    "How likely? How serious? High, Medium or Low.",
+    "Keep checking if new risks appear.",
+    "Example: a hacker steals customer data."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Avoid it, reduce it, transfer it (insurance), or accept it.”",
+   "o": [
+    "Identify (risk)",
+    "Operational risk",
+    "Compliance risk",
+    "Treat (risk)"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Monitor (risk)”?",
+   "o": [
+    "Example: you are fined for breaking data law.",
+    "Example: staff lose a laptop with private data.",
+    "Avoid it, reduce it, transfer it (insurance), or accept it.",
+    "Keep checking if new risks appear."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Nigeria Data Protection Act: you must protect personal data and get consent before collecting it.”",
+   "o": [
+    "NDPA 2023",
+    "ISO 27001",
+    "PCI DSS",
+    "NDPC"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “NDPC”?",
+   "o": [
+    "Collecting customer data without consent and leaking it. The company can be fined and lose trust.",
+    "Standard for companies that handle card payments.",
+    "Banks must have cybersecurity frameworks.",
+    "Nigeria Data Protection Commission: the regulator that can fine you."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Banks must have cybersecurity frameworks.”",
+   "o": [
+    "PCI DSS",
+    "Failed compliance",
+    "ISO 27001",
+    "CBN guidelines"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “ISO 27001”?",
+   "o": [
+    "Standard for companies that handle card payments.",
+    "Collecting customer data without consent and leaking it. The company can be fined and lose trust.",
+    "Nigeria Data Protection Act: you must protect personal data and get consent before collecting it.",
+    "International standard for information security."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Standard for companies that handle card payments.”",
+   "o": [
+    "PCI DSS",
+    "CBN guidelines",
+    "NDPC",
+    "NDPA 2023"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Failed compliance”?",
+   "o": [
+    "International standard for information security.",
+    "Banks must have cybersecurity frameworks.",
+    "Standard for companies that handle card payments.",
+    "Collecting customer data without consent and leaking it. The company can be fined and lose trust."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “NDPA 2023”?",
+   "o": [
+    "Nigeria Data Protection Commission: the regulator that can fine you.",
+    "International standard for information security.",
+    "Banks must have cybersecurity frameworks.",
+    "Nigeria Data Protection Act: you must protect personal data and get consent before collecting it."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Nigeria Data Protection Commission: the regulator that can fine you.”",
+   "o": [
+    "NDPC",
+    "CBN guidelines",
+    "ISO 27001",
+    "Failed compliance"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “CBN guidelines”?",
+   "o": [
+    "Nigeria Data Protection Commission: the regulator that can fine you.",
+    "Standard for companies that handle card payments.",
+    "Banks must have cybersecurity frameworks.",
+    "International standard for information security."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “International standard for information security.”",
+   "o": [
+    "CBN guidelines",
+    "Failed compliance",
+    "PCI DSS",
+    "ISO 27001"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “PCI DSS”?",
+   "o": [
+    "Standard for companies that handle card payments.",
+    "Nigeria Data Protection Commission: the regulator that can fine you.",
+    "Banks must have cybersecurity frameworks.",
+    "Collecting customer data without consent and leaking it. The company can be fined and lose trust."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Collecting customer data without consent and leaking it. The company can be fined and lose trust.”",
+   "o": [
+    "ISO 27001",
+    "NDPC",
+    "Failed compliance",
+    "CBN guidelines"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “For IT governance, from ISACA. Used to align IT with business goals.”",
+   "o": [
+    "Only governance",
+    "ITIL",
+    "COBIT",
+    "Only compliance"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “NIST Cybersecurity Framework”?",
+   "o": [
+    "You have good plans, but no one checks risks.",
+    "You follow rules, but you may still be unsafe.",
+    "For IT governance, from ISACA. Used to align IT with business goals.",
+    "For identifying and managing cyber risks, from the USA."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “For IT service management.”",
+   "o": [
+    "ITIL",
+    "GRC (all three)",
+    "NIST Cybersecurity Framework",
+    "COBIT"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “You decide well, protect yourself and obey the law.”",
+   "o": [
+    "NIST Cybersecurity Framework",
+    "GRC (all three)",
+    "ITIL",
+    "Only compliance"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Only governance”?",
+   "o": [
+    "You follow rules, but you may still be unsafe.",
+    "You have good plans, but no one checks risks.",
+    "You know the dangers, but no one makes decisions.",
+    "For IT service management."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “You know the dangers, but no one makes decisions.”",
+   "o": [
+    "Only risk",
+    "Only compliance",
+    "ITIL",
+    "GRC (all three)"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Only compliance”?",
+   "o": [
+    "For identifying and managing cyber risks, from the USA.",
+    "For IT governance, from ISACA. Used to align IT with business goals.",
+    "You know the dangers, but no one makes decisions.",
+    "You follow rules, but you may still be unsafe."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “COBIT”?",
+   "o": [
+    "You decide well, protect yourself and obey the law.",
+    "You have good plans, but no one checks risks.",
+    "You know the dangers, but no one makes decisions.",
+    "For IT governance, from ISACA. Used to align IT with business goals."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “For identifying and managing cyber risks, from the USA.”",
+   "o": [
+    "NIST Cybersecurity Framework",
+    "GRC (all three)",
+    "Only governance",
+    "Only risk"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “ITIL”?",
+   "o": [
+    "For identifying and managing cyber risks, from the USA.",
+    "For IT service management.",
+    "You know the dangers, but no one makes decisions.",
+    "You follow rules, but you may still be unsafe."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “GRC (all three)”?",
+   "o": [
+    "You decide well, protect yourself and obey the law.",
+    "You know the dangers, but no one makes decisions.",
+    "For IT service management.",
+    "You follow rules, but you may still be unsafe."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “You have good plans, but no one checks risks.”",
+   "o": [
+    "ITIL",
+    "Only compliance",
+    "Only governance",
+    "NIST Cybersecurity Framework"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Only risk”?",
+   "o": [
+    "For identifying and managing cyber risks, from the USA.",
+    "You follow rules, but you may still be unsafe.",
+    "You have good plans, but no one checks risks.",
+    "You know the dangers, but no one makes decisions."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “You follow rules, but you may still be unsafe.”",
+   "o": [
+    "Only governance",
+    "Only compliance",
+    "COBIT",
+    "Only risk"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Prevents data breaches”?",
+   "o": [
+    "Data Protection Officer. Now required by the NDPA for many organisations.",
+    "Cheaper to prevent a breach than to pay fines and lose customers.",
+    "Stops hackers and insider leaks.",
+    "People don't like following strict rules."
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Cheaper to prevent a breach than to pay fines and lose customers.”",
+   "o": [
+    "Staff resistance",
+    "Saves money",
+    "Prevents data breaches",
+    "Supports digital forensics"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Builds trust”?",
+   "o": [
+    "Data Protection Officer. Now required by the NDPA for many organisations.",
+    "Avoids fines from the NDPC, CBN, etc.",
+    "Customers trust companies that protect their data.",
+    "Cheaper to prevent a breach than to pay fines and lose customers."
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Keeps you legal”?",
+   "o": [
+    "When an incident happens, GRC ensures logs and evidence are available for investigation.",
+    "Data Protection Officer. Now required by the NDPA for many organisations.",
+    "Cheaper to prevent a breach than to pay fines and lose customers.",
+    "Avoids fines from the NDPC, CBN, etc."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “When an incident happens, GRC ensures logs and evidence are available for investigation.”",
+   "o": [
+    "Staff resistance",
+    "Prevents data breaches",
+    "Supports digital forensics",
+    "DPO"
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Data Protection Officer. Now required by the NDPA for many organisations.”",
+   "o": [
+    "DPO",
+    "Saves money",
+    "Prevents data breaches",
+    "Builds trust"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “People don't like following strict rules.”",
+   "o": [
+    "Saves money",
+    "DPO",
+    "Prevents data breaches",
+    "Staff resistance"
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Stops hackers and insider leaks.”",
+   "o": [
+    "Supports digital forensics",
+    "Builds trust",
+    "Prevents data breaches",
+    "DPO"
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Saves money”?",
+   "o": [
+    "Data Protection Officer. Now required by the NDPA for many organisations.",
+    "Cheaper to prevent a breach than to pay fines and lose customers.",
+    "People don't like following strict rules.",
+    "Customers trust companies that protect their data."
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Customers trust companies that protect their data.”",
+   "o": [
+    "Staff resistance",
+    "Builds trust",
+    "DPO",
+    "Prevents data breaches"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Avoids fines from the NDPC, CBN, etc.”",
+   "o": [
+    "Keeps you legal",
+    "Prevents data breaches",
+    "Supports digital forensics",
+    "Saves money"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Supports digital forensics”?",
+   "o": [
+    "Avoids fines from the NDPC, CBN, etc.",
+    "Data Protection Officer. Now required by the NDPA for many organisations.",
+    "Customers trust companies that protect their data.",
+    "When an incident happens, GRC ensures logs and evidence are available for investigation."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “DPO”?",
+   "o": [
+    "Avoids fines from the NDPC, CBN, etc.",
+    "When an incident happens, GRC ensures logs and evidence are available for investigation.",
+    "Data Protection Officer. Now required by the NDPA for many organisations.",
+    "Cheaper to prevent a breach than to pay fines and lose customers."
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Staff resistance”?",
+   "o": [
+    "Customers trust companies that protect their data.",
+    "People don't like following strict rules.",
+    "Data Protection Officer. Now required by the NDPA for many organisations.",
+    "When an incident happens, GRC ensures logs and evidence are available for investigation."
+   ],
+   "a": 1,
+   "section": "F"
+  }
  ]
 }

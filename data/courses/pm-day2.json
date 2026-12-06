@@ -6926,5 +6926,1107 @@
     "Fifty years from now"
    ]
   }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Project”?",
+   "o": [
+    "Change the plan so the risk cannot occur.",
+    "Cost is fixed.",
+    "Two-way input before the decision.",
+    "A temporary, organized effort to create a specific and unique result (product, service or change)."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “7 characteristics of a project”?",
+   "o": [
+    "Reduce probability or impact (e.g. do security review earlier).",
+    "Specific objective, defined beginning and end, unique output, resources, scope, constraints, planning and coordination.",
+    "Risk might happen (risk register). Issue has happened (issue log).",
+    "One page. If it does not fit, you wrote a plan, not a charter."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Capital or change budget (operations use the operating budget).”",
+   "o": [
+    "Responsible (R)",
+    "Project funding",
+    "Parametric estimating",
+    "Informed (I)"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Project success measure”?",
+   "o": [
+    "Scope, time, cost and benefit (operations: service levels and efficiency).",
+    "Two-way input before the decision.",
+    "Rate per unit x number of units. Accurate when unit work is repeatable.",
+    "Owns the outcome. Only one per row."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Scope, Time, Cost. You cannot fix all three. Quality sits in the middle.”",
+   "o": [
+    "Triple constraint",
+    "Stakeholder found in month four",
+    "Early estimate accuracy",
+    "Quality (in the triangle)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Quality (in the triangle)”?",
+   "o": [
+    "One page. If it does not fit, you wrote a plan, not a charter.",
+    "Approved charter. Question: Is this worth doing?",
+    "Assume an auditor will read your project file two years from now.",
+    "Sits in the middle; it is what gets sacrificed first, usually silently."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Risk and resources.”",
+   "o": [
+    "Responsible (R)",
+    "4th and 5th constraints",
+    "Float (slack)",
+    "Mitigate (risk)"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Fixed constraint for a regulatory deadline”?",
+   "o": [
+    "Measure current-state metrics BEFORE you change anything.",
+    "Risk and resources.",
+    "Time is fixed, so scope must flex.",
+    "Out within 24 hours of the meeting."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Cost is fixed.”",
+   "o": [
+    "Fixed constraint for a fixed-price vendor build",
+    "Fixed constraint for a regulatory deadline",
+    "Consulted (C)",
+    "NPV / IRR / Payback"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Approved charter. Question: Is this worth doing?”",
+   "o": [
+    "Analogous estimating",
+    "MS Project / Primavera",
+    "Initiating exit deliverable",
+    "Quality (in the triangle)"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Planning exit deliverable”?",
+   "o": [
+    "Reduce probability or impact (e.g. do security review earlier).",
+    "Does the work.",
+    "Baselined plan. Question: How will we do it?",
+    "Assume an auditor will read your project file two years from now."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Deliverables built. Question: Do the work.”",
+   "o": [
+    "Transfer (risk)",
+    "Executing exit deliverable",
+    "MS Project / Primavera",
+    "Responsible (R)"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Monitoring & Controlling output”?",
+   "o": [
+    "The three that could kill the project.",
+    "Can be off by plus or minus 50%.",
+    "What went well, what did not, what surprised us, what would we do differently.",
+    "Status + change log. Question: Are we on track? Runs across ALL phases."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Sign-off + lessons. Question: Hand over and learn.”",
+   "o": [
+    "Charter length rule",
+    "Closing exit deliverable",
+    "Informed (I)",
+    "Audit trail rule"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Net Present Value / Internal Rate of Return / time to recover the investment. Common business case measures.”",
+   "o": [
+    "Minutes deadline",
+    "Analogous estimating",
+    "Baseline (benefits)",
+    "NPV / IRR / Payback"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “One page. If it does not fit, you wrote a plan, not a charter.”",
+   "o": [
+    "Charter length rule",
+    "Change control steps",
+    "NPV / IRR / Payback",
+    "Monitoring & Controlling output"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Five to eight dated checkpoints, no more.”",
+   "o": [
+    "Analogous estimating",
+    "Project",
+    "Charter milestones",
+    "Planning exit deliverable"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “High-level risks (charter)”?",
+   "o": [
+    "Request raised, impact assessed, decision made, baseline updated, everyone informed.",
+    "Cost is fixed.",
+    "Net Present Value / Internal Rate of Return / time to recover the investment. Common business case measures.",
+    "The three that could kill the project."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Stakeholder found in month four”?",
+   "o": [
+    "Does the work.",
+    "Becomes a change request. Map stakeholders in week one.",
+    "Approved charter. Question: Is this worth doing?",
+    "Out within 24 hours of the meeting."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Spare time on non-critical tasks.”",
+   "o": [
+    "Planning exit deliverable",
+    "Project funding",
+    "Float (slack)",
+    "Parametric estimating"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Buffer vs padding”?",
+   "o": [
+    "Specific objective, defined beginning and end, unique output, resources, scope, constraints, planning and coordination.",
+    "Spare time on non-critical tasks.",
+    "Time is fixed, so scope must flex.",
+    "Hold contingency openly at project level (buffer); hidden padding in tasks gets consumed silently."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Compare to a similar past project. Fast, cheap, low accuracy.”",
+   "o": [
+    "Analogous estimating",
+    "Baseline (benefits)",
+    "Accountable (A)",
+    "Buffer vs padding"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Parametric estimating”?",
+   "o": [
+    "Specific objective, defined beginning and end, unique output, resources, scope, constraints, planning and coordination.",
+    "Rate per unit x number of units. Accurate when unit work is repeatable.",
+    "Approved charter. Question: Is this worth doing?",
+    "Sign-off + lessons. Question: Hand over and learn."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Estimate every WBS work package and sum. Slowest, most accurate, only defensible baseline.”",
+   "o": [
+    "Accountable (A)",
+    "Project",
+    "Closing exit deliverable",
+    "Bottom-up estimating"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Can be off by plus or minus 50%.”",
+   "o": [
+    "Avoid (risk)",
+    "Accountable (A)",
+    "4th and 5th constraints",
+    "Early estimate accuracy"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Responsible (R)”?",
+   "o": [
+    "Baselined plan. Question: How will we do it?",
+    "Does the work.",
+    "Becomes a change request. Map stakeholders in week one.",
+    "Outputs = deliverables shipped. Outcomes = benefits realised. Success = outcomes."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Owns the outcome. Only one per row.”",
+   "o": [
+    "Parametric estimating",
+    "Buffer vs padding",
+    "NPV / IRR / Payback",
+    "Accountable (A)"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Consulted (C)”?",
+   "o": [
+    "Cost is fixed.",
+    "What went well, what did not, what surprised us, what would we do differently.",
+    "The three that could kill the project.",
+    "Two-way input before the decision."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Told after the decision.”",
+   "o": [
+    "Informed (I)",
+    "Responsible (R)",
+    "4th and 5th constraints",
+    "Quality (in the triangle)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Change the plan so the risk cannot occur.”",
+   "o": [
+    "Mitigate (risk)",
+    "MS Project / Primavera",
+    "Initiating exit deliverable",
+    "Avoid (risk)"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Transfer (risk)”?",
+   "o": [
+    "Out within 24 hours of the meeting.",
+    "Move the impact to someone else: penalty clauses, insurance, fixed-price contracts.",
+    "Cost is fixed.",
+    "Assume an auditor will read your project file two years from now."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Reduce probability or impact (e.g. do security review earlier).”",
+   "o": [
+    "Accountable (A)",
+    "PV / EV / AC",
+    "Mitigate (risk)",
+    "Charter milestones"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Minutes deadline”?",
+   "o": [
+    "Deliverables built. Question: Do the work.",
+    "Out within 24 hours of the meeting.",
+    "Two-way input before the decision.",
+    "Move the impact to someone else: penalty clauses, insurance, fixed-price contracts."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Planned Value / Earned Value / Actual Cost.”",
+   "o": [
+    "Lessons learned timing",
+    "Mitigate (risk)",
+    "Informed (I)",
+    "PV / EV / AC"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Change control steps”?",
+   "o": [
+    "Sign-off + lessons. Question: Hand over and learn.",
+    "Sits in the middle; it is what gets sacrificed first, usually silently.",
+    "Planned Value / Earned Value / Actual Cost.",
+    "Request raised, impact assessed, decision made, baseline updated, everyone informed."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Risk might happen (risk register). Issue has happened (issue log).”",
+   "o": [
+    "Baseline (benefits)",
+    "Fixed constraint for a fixed-price vendor build",
+    "Risk vs Issue",
+    "Minutes deadline"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “With a recommendation, never with just a problem. Escalation is a control, not failure.”",
+   "o": [
+    "Informed (I)",
+    "Charter milestones",
+    "Triple constraint",
+    "How to escalate"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Baseline (benefits)”?",
+   "o": [
+    "Assume an auditor will read your project file two years from now.",
+    "Measure current-state metrics BEFORE you change anything.",
+    "Deliverables built. Question: Do the work.",
+    "Specific objective, defined beginning and end, unique output, resources, scope, constraints, planning and coordination."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Within two weeks of closure.”",
+   "o": [
+    "High-level risks (charter)",
+    "Lessons learned timing",
+    "How to escalate",
+    "Project funding"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “What went well, what did not, what surprised us, what would we do differently.”",
+   "o": [
+    "Quality (in the triangle)",
+    "Lessons learned 4 questions",
+    "Responsible (R)",
+    "Charter length rule"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Outputs vs outcomes”?",
+   "o": [
+    "Outputs = deliverables shipped. Outcomes = benefits realised. Success = outcomes.",
+    "Baselined plan. Question: How will we do it?",
+    "Rate per unit x number of units. Accurate when unit work is repeatable.",
+    "Cost is fixed."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “MS Project / Primavera”?",
+   "o": [
+    "Dependency-heavy, critical-path schedules for large programmes.",
+    "Five to eight dated checkpoints, no more.",
+    "Spare time on non-critical tasks.",
+    "Reduce probability or impact (e.g. do security review earlier)."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Five process groups”?",
+   "o": [
+    "User Acceptance Testing: users test the solution before go-live.",
+    "Framework of rules, roles, responsibilities, processes and decision structures used to direct, control and oversee a project.",
+    "Elicits and documents requirements, models processes, supports UAT.",
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Progressive elaboration”?",
+   "o": [
+    "Planning never fully stops; the plan gets more detailed as you learn more.",
+    "One accountable executive who owns the business case and the benefits.",
+    "Project Management Office. Sets standards, keeps the portfolio view, challenges numbers, collects reports.",
+    "Document answering 'should we do this at all?' Six parts: problem, options, costs, benefits, risks/assumptions, recommendation."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Sequential phases, scope fixed up front, heavy documentation, formal change control. Best when requirements are known (e.g. core banking migration).”",
+   "o": [
+    "Sponsor",
+    "Business case",
+    "Waterfall / Predictive",
+    "Project governance"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Agile / Adaptive”?",
+   "o": [
+    "Plans, coordinates, reports, manages risk and change. Accountable for delivery; rarely has line authority.",
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing.",
+    "One accountable executive who owns the business case and the benefits.",
+    "Short iterations, working output every 2 to 4 weeks, requirements evolve. Best for mobile/internet banking features."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Plan-driven governance at programme level, iterative delivery inside workstreams. Fits most real bank programmes.”",
+   "o": [
+    "Business Analyst",
+    "Hybrid",
+    "Project Manager",
+    "Business case"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Project governance”?",
+   "o": [
+    "Plan-driven governance at programme level, iterative delivery inside workstreams. Fits most real bank programmes.",
+    "Framework of rules, roles, responsibilities, processes and decision structures used to direct, control and oversee a project.",
+    "Sequential phases, scope fixed up front, heavy documentation, formal change control. Best when requirements are known (e.g. core banking migration).",
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Sponsor”?",
+   "o": [
+    "Initiating, Planning, Executing, Monitoring & Controlling, Closing.",
+    "One accountable executive who owns the business case and the benefits.",
+    "Framework of rules, roles, responsibilities, processes and decision structures used to direct, control and oversee a project.",
+    "Project Management Office. Sets standards, keeps the portfolio view, challenges numbers, collects reports."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Plans, coordinates, reports, manages risk and change. Accountable for delivery; rarely has line authority.”",
+   "o": [
+    "Business Analyst",
+    "Project governance",
+    "Project Manager",
+    "Hybrid"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Business Analyst”?",
+   "o": [
+    "Plan-driven governance at programme level, iterative delivery inside workstreams. Fits most real bank programmes.",
+    "Short iterations, working output every 2 to 4 weeks, requirements evolve. Best for mobile/internet banking features.",
+    "User Acceptance Testing: users test the solution before go-live.",
+    "Elicits and documents requirements, models processes, supports UAT."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The business voice. Prioritises, signs off requirements, owns the process after go-live.”",
+   "o": [
+    "Business case",
+    "Project governance",
+    "Monitor",
+    "Product / Process Owner"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “PMO”?",
+   "o": [
+    "Project Management Office. Sets standards, keeps the portfolio view, challenges numbers, collects reports.",
+    "Framework of rules, roles, responsibilities, processes and decision structures used to direct, control and oversee a project.",
+    "Planning never fully stops; the plan gets more detailed as you learn more.",
+    "Elicits and documents requirements, models processes, supports UAT."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Document answering 'should we do this at all?' Six parts: problem, options, costs, benefits, risks/assumptions, recommendation.”",
+   "o": [
+    "PMO",
+    "Five process groups",
+    "Business case",
+    "Business Analyst"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Monitor”?",
+   "o": [
+    "Elicits and documents requirements, models processes, supports UAT.",
+    "Short iterations, working output every 2 to 4 weeks, requirements evolve. Best for mobile/internet banking features.",
+    "Document answering 'should we do this at all?' Six parts: problem, options, costs, benefits, risks/assumptions, recommendation.",
+    "Low power, low interest: other departments, future users."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “User Acceptance Testing: users test the solution before go-live.”",
+   "o": [
+    "Sponsor",
+    "PMO",
+    "UAT",
+    "Business Analyst"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “'Do nothing' option”?",
+   "o": [
+    "High power, high interest: Sponsor, Steering Committee, Head of Ops.",
+    "Stakeholders (InfoSec, Compliance) who can stop a launch on the last day. Put them in 'manage closely' from the start.",
+    "High power, low interest: Risk & Compliance, Internal Audit, CFO.",
+    "Must always be included in the options of a business case."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “The real alternatives to compare in a business case.”",
+   "o": [
+    "Build, buy, or partner",
+    "Project charter",
+    "Keep satisfied",
+    "Quiet veto"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Business case costs”?",
+   "o": [
+    "One-off build cost plus run cost for three years.",
+    "Low power, high interest: branch staff, contact centre, pilot customers.",
+    "High power, low interest: Risk & Compliance, Internal Audit, CFO.",
+    "Must always be included in the options of a business case."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Project charter”?",
+   "o": [
+    "One-off build cost plus run cost for three years.",
+    "Formal document that officially authorizes the project and gives the PM authority to use organizational resources.",
+    "Stakeholder map with four boxes: Manage closely, Keep satisfied, Keep informed, Monitor.",
+    "Must always be included in the options of a business case."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Scope out”?",
+   "o": [
+    "The real alternatives to compare in a business case.",
+    "Low power, high interest: branch staff, contact centre, pilot customers.",
+    "Charter line stating what the project will NOT deliver. 'This line saves you later.'",
+    "Formal document that officially authorizes the project and gives the PM authority to use organizational resources."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Specific, Measurable, Achievable, Relevant, Time-bound.”",
+   "o": [
+    "Power/interest grid",
+    "Keep satisfied",
+    "Project charter",
+    "SMART"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Power/interest grid”?",
+   "o": [
+    "Stakeholder map with four boxes: Manage closely, Keep satisfied, Keep informed, Monitor.",
+    "Specific, Measurable, Achievable, Relevant, Time-bound.",
+    "Charter line stating what the project will NOT deliver. 'This line saves you later.'",
+    "Must always be included in the options of a business case."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “High power, high interest: Sponsor, Steering Committee, Head of Ops.”",
+   "o": [
+    "Project charter",
+    "Business case costs",
+    "Manage closely",
+    "Power/interest grid"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Keep satisfied”?",
+   "o": [
+    "High power, low interest: Risk & Compliance, Internal Audit, CFO.",
+    "Low power, high interest: branch staff, contact centre, pilot customers.",
+    "The real alternatives to compare in a business case.",
+    "Stakeholder map with four boxes: Manage closely, Keep satisfied, Keep informed, Monitor."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Low power, high interest: branch staff, contact centre, pilot customers.”",
+   "o": [
+    "Keep informed",
+    "Quiet veto",
+    "SMART",
+    "Keep satisfied"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Stakeholders (InfoSec, Compliance) who can stop a launch on the last day. Put them in 'manage closely' from the start.”",
+   "o": [
+    "Quiet veto",
+    "Power/interest grid",
+    "Build, buy, or partner",
+    "Keep satisfied"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly.”",
+   "o": [
+    "Steering Committee",
+    "Risk score",
+    "Risk register",
+    "Communication plan"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Work Breakdown Structure. Decompose the work until you can estimate. Not in the WBS = not in the project.”",
+   "o": [
+    "Critical path",
+    "Contingency",
+    "Steering Committee",
+    "WBS"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Default dependency: the next task cannot start until the previous one finishes.”",
+   "o": [
+    "Risk register",
+    "WBS",
+    "Contingency",
+    "Finish-to-start"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Critical path”?",
+   "o": [
+    "Audience, frequency, channel, content. 'The plan nobody writes and everybody needs.'",
+    "Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly.",
+    "Responsible, Accountable, Consulted, Informed. One A per row.",
+    "The longest chain of dependent tasks. Any slip on it slips the whole project."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Three-point (PERT)”?",
+   "o": [
+    "(Optimistic + 4 x Most likely + Pessimistic) / 6.",
+    "Log of risks. Useful only if reviewed weekly and risks get closed.",
+    "Work Breakdown Structure. Decompose the work until you can estimate. Not in the WBS = not in the project.",
+    "Audience, frequency, channel, content. 'The plan nobody writes and everybody needs.'"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Contingency”?",
+   "o": [
+    "Typically 10 to 15% of the estimate.",
+    "Audience, frequency, channel, content. 'The plan nobody writes and everybody needs.'",
+    "Work Breakdown Structure. Decompose the work until you can estimate. Not in the WBS = not in the project.",
+    "Probability x Impact (each 1 to 5). Maximum 25."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Responsible, Accountable, Consulted, Informed. One A per row.”",
+   "o": [
+    "Risk score",
+    "Finish-to-start",
+    "RACI",
+    "Three-point (PERT)"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Risk score”?",
+   "o": [
+    "The longest chain of dependent tasks. Any slip on it slips the whole project.",
+    "Log of risks. Useful only if reviewed weekly and risks get closed.",
+    "Senior executives who approve funding, resolve escalations and decide at stage gates. Meets monthly.",
+    "Probability x Impact (each 1 to 5). Maximum 25."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Risk register”?",
+   "o": [
+    "Log of risks. Useful only if reviewed weekly and risks get closed.",
+    "Probability x Impact (each 1 to 5). Maximum 25.",
+    "Responsible, Accountable, Consulted, Informed. One A per row.",
+    "Audience, frequency, channel, content. 'The plan nobody writes and everybody needs.'"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Audience, frequency, channel, content. 'The plan nobody writes and everybody needs.'”",
+   "o": [
+    "Communication plan",
+    "WBS",
+    "Critical path",
+    "RACI"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Scope creep”?",
+   "o": [
+    "Uncontrolled growth in scope. Caused by unmanaged change, not by change itself.",
+    "Beyond your authority, beyond your tolerance, stuck after two attempts, material risk emerging.",
+    "At risk; a specific issue and a specific recovery plan.",
+    "Green on the outside, red on the inside. False green reporting."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “The corridor tells you what is actually happening, not the status report.”",
+   "o": [
+    "Manage by walking around",
+    "Green",
+    "Red",
+    "Re-baseline"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “RAG status”?",
+   "o": [
+    "Red, Amber, Green status reporting.",
+    "Uncontrolled growth in scope. Caused by unmanaged change, not by change itself.",
+    "Green on the outside, red on the inside. False green reporting.",
+    "The corridor tells you what is actually happening, not the status report."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “On track; will deliver to scope, time and cost with no help needed.”",
+   "o": [
+    "Manage by walking around",
+    "Re-baseline",
+    "Scope creep",
+    "Green"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Amber”?",
+   "o": [
+    "Off track; cannot recover without a decision from sponsor or steering committee.",
+    "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule.",
+    "Uncontrolled growth in scope. Caused by unmanaged change, not by change itself.",
+    "At risk; a specific issue and a specific recovery plan."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Off track; cannot recover without a decision from sponsor or steering committee.”",
+   "o": [
+    "Scope creep",
+    "Who decides a change",
+    "Red",
+    "Green"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Watermelon project”?",
+   "o": [
+    "Green on the outside, red on the inside. False green reporting.",
+    "Small, within tolerance: PM. Budget, date or benefit: sponsor or steering committee.",
+    "The corridor tells you what is actually happening, not the status report.",
+    "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “SPI”?",
+   "o": [
+    "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule.",
+    "Uncontrolled growth in scope. Caused by unmanaged change, not by change itself.",
+    "On track; will deliver to scope, time and cost with no help needed.",
+    "Small, within tolerance: PM. Budget, date or benefit: sponsor or steering committee."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Cost Performance Index = EV / AC. Below 1.0 = over budget.”",
+   "o": [
+    "Scope creep",
+    "Watermelon project",
+    "Green",
+    "CPI"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Small, within tolerance: PM. Budget, date or benefit: sponsor or steering committee.”",
+   "o": [
+    "CPI",
+    "Who decides a change",
+    "Amber",
+    "Watermelon project"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Re-baseline”?",
+   "o": [
+    "After an approved change, update plan, budget and schedule formally.",
+    "Uncontrolled growth in scope. Caused by unmanaged change, not by change itself.",
+    "Green on the outside, red on the inside. False green reporting.",
+    "At risk; a specific issue and a specific recovery plan."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Four escalation triggers”?",
+   "o": [
+    "Beyond your authority, beyond your tolerance, stuck after two attempts, material risk emerging.",
+    "At risk; a specific issue and a specific recovery plan.",
+    "Schedule Performance Index = EV / PV. Below 1.0 = behind schedule.",
+    "Cost Performance Index = EV / AC. Below 1.0 = over budget."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Ongoing, repetitive activities that keep the business running and deliver its products or services.”",
+   "o": [
+    "Operations",
+    "PowerPoint & a one-pager",
+    "CAPM",
+    "PRINCE2 Foundation"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Six closing steps”?",
+   "o": [
+    "PMI entry certification for people with little or no experience. Right first cert for a trainee.",
+    "Go-live is not success; benefit is success. Benefits are owned by the business, not the PM.",
+    "Single source of truth for documents; cure for version confusion.",
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Go-live is not success; benefit is success. Benefits are owned by the business, not the PM.”",
+   "o": [
+    "PRINCE2 Foundation",
+    "Benefits realisation",
+    "Operations",
+    "Most-used tool in banking"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Post-implementation review”?",
+   "o": [
+    "Held about 3 months after go-live.",
+    "PMI global standard; needs documented project experience. Target in 2 to 3 years.",
+    "Process- and governance-heavy; good for regulated environments; no prior experience needed.",
+    "Your most important tool."
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “6 to 12 months after go-live, against a baseline.”",
+   "o": [
+    "CAPM",
+    "Six closing steps",
+    "Jira / Azure DevOps",
+    "Benefits measured"
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Prime directive”?",
+   "o": [
+    "Go-live is not success; benefit is success. Benefits are owned by the business, not the PM.",
+    "Everyone did the best they could with what they knew at the time.",
+    "PMI entry certification for people with little or no experience. Right first cert for a trainee.",
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn."
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Excel / Google Sheets.”",
+   "o": [
+    "Most-used tool in banking",
+    "Prime directive",
+    "SharePoint / Confluence",
+    "PowerPoint & a one-pager"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Backlogs, sprints, defect tracking.”",
+   "o": [
+    "Six closing steps",
+    "Jira / Azure DevOps",
+    "Benefits realisation",
+    "Prime directive"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “SharePoint / Confluence”?",
+   "o": [
+    "Single source of truth for documents; cure for version confusion.",
+    "Your most important tool.",
+    "6 to 12 months after go-live, against a baseline.",
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn."
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Your most important tool.”",
+   "o": [
+    "Prime directive",
+    "PowerPoint & a one-pager",
+    "Jira / Azure DevOps",
+    "Operations"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “CAB”?",
+   "o": [
+    "Held about 3 months after go-live.",
+    "Confirm deliverables, hand over to operations, close contracts, release the team, close the finances, archive and learn.",
+    "6 to 12 months after go-live, against a baseline.",
+    "Change Advisory Board: approves changes to production."
+   ],
+   "a": 3,
+   "section": "F"
+  }
  ]
 }

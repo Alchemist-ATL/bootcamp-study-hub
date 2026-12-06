@@ -8278,5 +8278,1107 @@
     "Skip reviews"
    ]
   }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “SDLC”?",
+   "o": [
+    "Not just coding: understand the problem, propose a software solution, problem solving and automating the work.",
+    "Designing, creating, testing and maintaining software with a systematic, disciplined approach.",
+    "Software Development Life Cycle: a structured framework. Models reorder or overlap the phases; the activities stay the same.",
+    "Planning, coordinating and overseeing the development of software products: scope, time and cost."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Not just coding: understand the problem, propose a software solution, problem solving and automating the work.”",
+   "o": [
+    "Software engineering",
+    "Software development",
+    "Software project management",
+    "SDLC"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Software engineering”?",
+   "o": [
+    "Designing, creating, testing and maintaining software with a systematic, disciplined approach.",
+    "Make development efficient and minimise cost and time to market.",
+    "Planning, coordinating and overseeing the development of software products: scope, time and cost.",
+    "Testable requirements prevent defects."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Make development efficient and minimise cost and time to market.”",
+   "o": [
+    "Goal of software engineering",
+    "Testers join at requirements",
+    "Software project management",
+    "SDLC"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Software project management”?",
+   "o": [
+    "Make development efficient and minimise cost and time to market.",
+    "Planning, coordinating and overseeing the development of software products: scope, time and cost.",
+    "Software Development Life Cycle: a structured framework. Models reorder or overlap the phases; the activities stay the same.",
+    "Testable requirements prevent defects."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Testable requirements prevent defects.”",
+   "o": [
+    "Testers join at requirements",
+    "Goal of software engineering",
+    "SDLC",
+    "Software engineering"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Front-end development”?",
+   "o": [
+    "Built for iOS or Android, optimised for the OS.",
+    "Visible, accessible and usable: making things that are easy to use and good to look at.",
+    "Creating and sharing software openly so others can modify and distribute the source code.",
+    "Solving problems of traditional apps such as slow internet, no connection and hard installation, using service workers and web APIs."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Building the digital glue that connects the modern web.”",
+   "o": [
+    "Serverless",
+    "Open source software development",
+    "Object-oriented databases",
+    "API development"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Back-end development”?",
+   "o": [
+    "Single app for iOS and Android: cost and time effective, but not optimised for the OS.",
+    "Server-side logic that operates behind the scenes of web applications, APIs and other software systems.",
+    "Solving problems of traditional apps such as slow internet, no connection and hard installation, using service workers and web APIs.",
+    "Designing, creating and maintaining databases that store and manage a lot of data."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Building for iOS or Android, using device capabilities, optimised for the OS.”",
+   "o": [
+    "Native app",
+    "Enterprise app development",
+    "Database development",
+    "Mobile application development"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Cloud computing development”?",
+   "o": [
+    "For data that changes all the time, such as stock prices or sensor readings (InfluxDB).",
+    "Non-relational, for unstructured and semi-structured data, big data and real-time web apps (MongoDB, Cassandra, Redis).",
+    "Building on rented computing power, storage and other capabilities over the internet.",
+    "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB)."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Designing, creating, programming and testing video games for computers, mobile devices or consoles.”",
+   "o": [
+    "Open source software development",
+    "API development",
+    "Object-oriented databases",
+    "Game development"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Embedded system development”?",
+   "o": [
+    "Open-source remote procedure call framework.",
+    "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB).",
+    "Designing components and integrating them into a device to perform a specific function.",
+    "Server-side logic that operates behind the scenes of web applications, APIs and other software systems."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Solving problems of traditional apps such as slow internet, no connection and hard installation, using service workers and web APIs.”",
+   "o": [
+    "Progressive web development",
+    "Enterprise app development",
+    "Serverless",
+    "Front-end development"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Open source software development”?",
+   "o": [
+    "Building on rented computing power, storage and other capabilities over the internet.",
+    "Structural = what exists. Behavioural = what happens.",
+    "Works over HTTPS using request methods.",
+    "Creating and sharing software openly so others can modify and distribute the source code."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Creating applications designed for the specific needs of businesses, such as CRM and HR tools.”",
+   "o": [
+    "GraphQL",
+    "Enterprise app development",
+    "Cloud computing development",
+    "Database development"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Database development”?",
+   "o": [
+    "Designing, creating and maintaining databases that store and manage a lot of data.",
+    "Single app for iOS and Android: cost and time effective, but not optimised for the OS.",
+    "For data that changes all the time, such as stock prices or sensor readings (InfluxDB).",
+    "Built for iOS or Android, optimised for the OS."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Works over HTTPS using request methods.”",
+   "o": [
+    "Front-end development",
+    "Open source software development",
+    "API development",
+    "REST"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “SOAP”?",
+   "o": [
+    "Lambda functions, Azure Functions.",
+    "Simple Object Access Protocol: uses XML, known for reliability and security.",
+    "Solving problems of traditional apps such as slow internet, no connection and hard installation, using service workers and web APIs.",
+    "Designing components and integrating them into a device to perform a specific function."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Developed by Facebook so clients request exactly the data they need; known for efficiency and flexibility.”",
+   "o": [
+    "GraphQL",
+    "Front-end development",
+    "REST",
+    "SOAP"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “gRPC”?",
+   "o": [
+    "For data with complex relationships, such as social networks or recommendation engines (Neo4j).",
+    "Protocol for bidirectional messages between client and server.",
+    "Single app for iOS and Android: cost and time effective, but not optimised for the OS.",
+    "Open-source remote procedure call framework."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Protocol for bidirectional messages between client and server.”",
+   "o": [
+    "Back-end development",
+    "Game development",
+    "WebSockets",
+    "PWA"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Native app”?",
+   "o": [
+    "Built for iOS or Android, optimised for the OS.",
+    "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL).",
+    "Works over HTTPS using request methods.",
+    "Creating and sharing software openly so others can modify and distribute the source code."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Single app for iOS and Android: cost and time effective, but not optimised for the OS.”",
+   "o": [
+    "REST",
+    "Hybrid / cross-platform app",
+    "WebSockets",
+    "Back-end development"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Serverless”?",
+   "o": [
+    "Single app for iOS and Android: cost and time effective, but not optimised for the OS.",
+    "Lambda functions, Azure Functions.",
+    "The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL).",
+    "Built for iOS or Android, optimised for the OS."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The most widely used: data in tables linked by relationships on common fields (MySQL, Oracle, PostgreSQL).”",
+   "o": [
+    "Graph databases",
+    "Database development",
+    "Relational databases",
+    "NoSQL databases"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “NoSQL databases”?",
+   "o": [
+    "Non-relational, for unstructured and semi-structured data, big data and real-time web apps (MongoDB, Cassandra, Redis).",
+    "Building the digital glue that connects the modern web.",
+    "Designing, creating, programming and testing video games for computers, mobile devices or consoles.",
+    "For data that changes all the time, such as stock prices or sensor readings (InfluxDB)."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Store data in the form of objects, to work with object-oriented languages (ObjectivityDB).”",
+   "o": [
+    "SOAP",
+    "Serverless",
+    "Object-oriented databases",
+    "Database development"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Graph databases”?",
+   "o": [
+    "For data with complex relationships, such as social networks or recommendation engines (Neo4j).",
+    "Protocol for bidirectional messages between client and server.",
+    "Store data in the form of objects, to work with object-oriented languages (ObjectivityDB).",
+    "Developed by Facebook so clients request exactly the data they need; known for efficiency and flexibility."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “For data that changes all the time, such as stock prices or sensor readings (InfluxDB).”",
+   "o": [
+    "WebSockets",
+    "Hybrid / cross-platform app",
+    "Mobile application development",
+    "Time-series databases"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Document databases”?",
+   "o": [
+    "Server-side logic that operates behind the scenes of web applications, APIs and other software systems.",
+    "Manage unstructured data, mainly used with a CMS.",
+    "Works over HTTPS using request methods.",
+    "Building on rented computing power, storage and other capabilities over the internet."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Unified Modeling Language: creates visual representations of a software system. Started from the OMG.”",
+   "o": [
+    "Feature branching",
+    "UML",
+    "Release branch",
+    "Class diagram (blueprint)"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Model (UML)”?",
+   "o": [
+    "Significant changes that may introduce backward-incompatible features.",
+    "Built before the actual work starts, to better understand existing or future systems.",
+    "Stable, production-ready code.",
+    "The point of interaction between a component and its environment."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Represent the static aspects of the system.”",
+   "o": [
+    "Prerelease",
+    "Component diagram (view)",
+    "Structural diagrams",
+    "Deployment diagram"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Behavioural diagrams”?",
+   "o": [
+    "A version not yet considered stable or ready for production use.",
+    "All development happens on the main branch, using feature flags.",
+    "Prepares for a new release.",
+    "Show how the system works in motion."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Describes the internal parts of the system.”",
+   "o": [
+    "Composite structure diagram",
+    "Application versioning",
+    "Object diagram (snapshot)",
+    "Patch version"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Deployment diagram”?",
+   "o": [
+    "Correct answer: .",
+    "Explains the deployment.",
+    "New features or functionality while keeping backward compatibility.",
+    "Snapshot of the details of the system."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Organises dependencies between packages or modules.”",
+   "o": [
+    "Main branch (Gitflow)",
+    "Activity diagram",
+    "Package diagram",
+    "Hotfix branch"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Use case diagram”?",
+   "o": [
+    "Describes the behaviour of a system from the user's perspective.",
+    "Represent the static aspects of the system.",
+    "Snapshot of the details of the system.",
+    "Visualises the implementation view of the system."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Describes the behaviour of a system as a sequence of activities.”",
+   "o": [
+    "Deployment diagram",
+    "Component diagram",
+    "Prerelease",
+    "Activity diagram"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Interaction diagram”?",
+   "o": [
+    "Captures the interactive behaviour of a system, e.g. sequence and timing diagrams.",
+    "Stable, production-ready code.",
+    "Prepares for a new release.",
+    "Unified Modeling Language: creates visual representations of a software system. Started from the OMG."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “The blueprint and skeleton of a system: the highest-level framework.”",
+   "o": [
+    "Software architecture",
+    "Activity diagram",
+    "Component diagram (view)",
+    "Application versioning"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Version control system”?",
+   "o": [
+    "Visualises the implementation view of the system.",
+    "Manages and tracks changes made to code files (Git, SVN, Mercurial, CVS, Perforce).",
+    "Significant changes that may introduce backward-incompatible features.",
+    "The point of interaction between a component and its environment."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “All development happens on the main branch, using feature flags.”",
+   "o": [
+    "UML",
+    "Product Owner",
+    "Trunk-based development",
+    "Component diagram (view)"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Feature branching”?",
+   "o": [
+    "Static implementation view; helps us understand the main components of the system.",
+    "Each feature or task is developed in a different branch and merged with a pull request.",
+    "Concrete instances of classes at a particular moment.",
+    "Snapshot of the details of the system."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Two long-lived branches, main and develop, plus feature, hotfix and release branches.”",
+   "o": [
+    "Application environments",
+    "Software architecture",
+    "Model (UML)",
+    "Gitflow"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Main branch (Gitflow)”?",
+   "o": [
+    "Blueprint of the code.",
+    "Small updates, bug fixes or patches for issues found in the application.",
+    "Captures the interactive behaviour of a system, e.g. sequence and timing diagrams.",
+    "Stable, production-ready code."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Where all development takes place.”",
+   "o": [
+    "Uses of object diagrams",
+    "Release branch",
+    "Develop branch (Gitflow)",
+    "Object diagram"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Hotfix branch”?",
+   "o": [
+    "Unified Modeling Language: creates visual representations of a software system. Started from the OMG.",
+    "Quickly addresses critical issues in production code.",
+    "Describes the internal parts of the system.",
+    "Built before the actual work starts, to better understand existing or future systems."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Prepares for a new release.”",
+   "o": [
+    "Component diagram (view)",
+    "Interface (UML)",
+    "Release branch",
+    "Deployment diagram"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Application environments”?",
+   "o": [
+    "Manages and tracks changes and gives a reference for support and troubleshooting.",
+    "Development → QA → Stage/UAT (UAT sign-off) → production.",
+    "Significant changes that may introduce backward-incompatible features.",
+    "Each feature or task is developed in a different branch and merged with a pull request."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Manages and tracks changes and gives a reference for support and troubleshooting.”",
+   "o": [
+    "Application versioning",
+    "Component diagram (view)",
+    "Component diagram",
+    "Activity diagram"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Major version”?",
+   "o": [
+    "Significant changes that may introduce backward-incompatible features.",
+    "Explains the deployment.",
+    "Prepares for a new release.",
+    "The point of interaction between a component and its environment."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “New features or functionality while keeping backward compatibility.”",
+   "o": [
+    "Version control system",
+    "Feature branching",
+    "Minor version",
+    "Behavioural diagrams"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Patch version”?",
+   "o": [
+    "Abstract model of classes and their relationships.",
+    "Small updates, bug fixes or patches for issues found in the application.",
+    "Captures the interactive behaviour of a system, e.g. sequence and timing diagrams.",
+    "Manages and tracks changes and gives a reference for support and troubleshooting."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A version not yet considered stable or ready for production use.”",
+   "o": [
+    "Interface (UML)",
+    "Prerelease",
+    "Port (UML)",
+    "Component diagram (view)"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Correct answer: .”",
+   "o": [
+    "Interaction diagram",
+    "Behavioural diagrams",
+    "Class diagram",
+    "Product Owner"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Test planning”?",
+   "o": [
+    "Configuring the hardware, software and network needed for testing.",
+    "Before a release; wide, existing features (re-run suite: nothing broke).",
+    "Defining testing objectives, scope, strategy and plan, choosing techniques and allocating resources.",
+    "How it works: Sequential phases, no overlap. Best for: Stable, well-known requirements. Watch out: Late feedback, costly change."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Creating test cases based on the requirements and design documents.”",
+   "o": [
+    "Test pyramid",
+    "Functional testing",
+    "System / E2E testing",
+    "Test case development"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Test environment setup”?",
+   "o": [
+    "Defining testing objectives, scope, strategy and plan, choosing techniques and allocating resources.",
+    "Configuring the hardware, software and network needed for testing.",
+    "A 1–4 week iteration: product backlog → sprint planning → sprint → review → retro.",
+    "Summarising testing activities: coverage, defects found and their resolution status."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Running the test cases and comparing results with expected results to find defects.”",
+   "o": [
+    "DevOps",
+    "Agile / Scrum",
+    "Waterfall",
+    "Test execution"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Defect management and retesting”?",
+   "o": [
+    "Share of requirements or code exercised by tests.",
+    "After a defect is fixed; the failed test only (re-run TC-42).",
+    "Business users confirm it meets their needs.",
+    "Reporting, assigning and tracking defects found during execution."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Summarising testing activities: coverage, defects found and their resolution status.”",
+   "o": [
+    "Waterfall",
+    "Test pyramid",
+    "Mock",
+    "Test reporting"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Test closure”?",
+   "o": [
+    "Modules, APIs and databases tested together.",
+    "Defining testing objectives, scope, strategy and plan, choosing techniques and allocating resources.",
+    "Evaluating the testing process and deliverables against the defined objectives.",
+    "After every new build; broad and shallow (app starts, login works)."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Find defects early, build confidence in quality, prevent regressions, reduce business and safety risk, validate user needs.”",
+   "o": [
+    "Functional testing",
+    "Test environment setup",
+    "Testing goals",
+    "System / E2E testing"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Cost of late defects”?",
+   "o": [
+    "Creating test cases based on the requirements and design documents.",
+    "After a defect is fixed; the failed test only (re-run TC-42).",
+    "The later a defect is found, the more it costs.",
+    "Share of requirements or code exercised by tests."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Scrum Master”?",
+   "o": [
+    "A Scrum quality hook. It includes tested.",
+    "Share of code or needs tested.",
+    "Running the test cases and comparing results with expected results to find defects.",
+    "Owns the process."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Builds and tests.”",
+   "o": [
+    "Smoke test",
+    "Definition of Done",
+    "Test planning",
+    "Scrum team"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Sprint”?",
+   "o": [
+    "Unit test pattern: set up, run the code, check the result.",
+    "Build and smoke-test the test environment.",
+    "Creating test cases based on the requirements and design documents.",
+    "A 1–4 week iteration: product backlog → sprint planning → sprint → review → retro."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “A Scrum quality hook. It includes tested.”",
+   "o": [
+    "Non-functional testing",
+    "Test execution",
+    "Definition of Done",
+    "Unit testing"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Waterfall”?",
+   "o": [
+    "Asks: how well does it do it?",
+    "After every new build; broad and shallow (app starts, login works).",
+    "How it works: Sequential phases, no overlap. Best for: Stable, well-known requirements. Watch out: Late feedback, costly change.",
+    "Unit test pattern: set up, run the code, check the result."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “How it works: Each build phase paired with a test phase. Best for: Regulated or safety-critical systems. Watch out: Rigid, little flexibility.”",
+   "o": [
+    "V-Model",
+    "Regression",
+    "Sanity test",
+    "Test environment setup"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Agile / Scrum”?",
+   "o": [
+    "Asks: does it do the right thing?",
+    "How it works: Short iterations, continuous feedback. Best for: Evolving requirements. Watch out: Needs engaged stakeholders.",
+    "Summarising testing activities: coverage, defects found and their resolution status.",
+    "Share of requirements or code exercised by tests."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “How it works: Dev and Ops share automated CI/CD. Best for: Frequent, low-risk releases. Watch out: Tooling and culture investment.”",
+   "o": [
+    "System / E2E testing",
+    "Smoke test",
+    "Regression test",
+    "DevOps"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Unit testing”?",
+   "o": [
+    "Functions and classes, tested by developers.",
+    "Find defects early, build confidence in quality, prevent regressions, reduce business and safety risk, validate user needs.",
+    "Business users confirm it meets their needs.",
+    "Owns the process."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Modules, APIs and databases tested together.”",
+   "o": [
+    "Scrum Master",
+    "Test planning",
+    "Integration testing",
+    "Non-functional testing"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “System / E2E testing”?",
+   "o": [
+    "The whole product with real user flows.",
+    "A 1–4 week iteration: product backlog → sprint planning → sprint → review → retro.",
+    "Functions and classes, tested by developers.",
+    "After a defect is fixed; the failed test only (re-run TC-42)."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Business users confirm it meets their needs.”",
+   "o": [
+    "Functional testing",
+    "Sprint",
+    "V-Model",
+    "Acceptance / UAT"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Test pyramid”?",
+   "o": [
+    "Many fast unit tests, fewer slow end-to-end tests.",
+    "Running the test cases and comparing results with expected results to find defects.",
+    "Summarising testing activities: coverage, defects found and their resolution status.",
+    "Reporting, assigning and tracking defects found during execution."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Unit test pattern: set up, run the code, check the result.”",
+   "o": [
+    "Arrange–Act–Assert",
+    "Environment setup",
+    "Non-functional testing",
+    "System / E2E testing"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Functional testing”?",
+   "o": [
+    "Unit test pattern: set up, run the code, check the result.",
+    "Find defects early, build confidence in quality, prevent regressions, reduce business and safety risk, validate user needs.",
+    "Asks: does it do the right thing?",
+    "Modules, APIs and databases tested together."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Asks: how well does it do it?”",
+   "o": [
+    "Sanity test",
+    "Non-functional testing",
+    "Retest",
+    "DevOps"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Smoke test”?",
+   "o": [
+    "Asks: how well does it do it?",
+    "Builds and tests.",
+    "Build and smoke-test the test environment.",
+    "After every new build; broad and shallow (app starts, login works)."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “After a small fix; narrow and deep (fixed bug and nearby flow).”",
+   "o": [
+    "Environment setup",
+    "Sanity test",
+    "Arrange–Act–Assert",
+    "Functional testing"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Regression test”?",
+   "o": [
+    "After a small fix; narrow and deep (fixed bug and nearby flow).",
+    "Business users confirm it meets their needs.",
+    "Share of requirements or code exercised by tests.",
+    "Before a release; wide, existing features (re-run suite: nothing broke)."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “After a defect is fixed; the failed test only (re-run TC-42).”",
+   "o": [
+    "Functional testing",
+    "Test coverage",
+    "Retest",
+    "System / E2E testing"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Environment setup”?",
+   "o": [
+    "Build and smoke-test the test environment.",
+    "Builds and tests.",
+    "How it works: Sequential phases, no overlap. Best for: Stable, well-known requirements. Watch out: Late feedback, costly change.",
+    "How it works: Each build phase paired with a test phase. Best for: Regulated or safety-critical systems. Watch out: Rigid, little flexibility."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Equivalence partitioning”?",
+   "o": [
+    "Automate what is repetitive, stable and high-risk; keep humans for judgment.",
+    "Atomic, repeatable, traceable, clear expected result, independent.",
+    "Conditions to end a phase.",
+    "Group inputs into classes that behave the same and test one value per class."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Test at and around edges, where defects cluster: min, max, just inside and outside.”",
+   "o": [
+    "Boundary value analysis",
+    "Good test case traits",
+    "Test case design",
+    "Priority"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Decision tables”?",
+   "o": [
+    "Map combinations of conditions to expected actions for complex business rules.",
+    "Summarise metrics and lessons learned, and sign off.",
+    "Automate what is repetitive, stable and high-risk; keep humans for judgment.",
+    "A workaround exists."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Model states and events (New, Paid, Shipped) and test valid and invalid moves.”",
+   "o": [
+    "Exit criteria",
+    "Automation rule of thumb",
+    "State transition",
+    "Critical severity"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Good test case traits”?",
+   "o": [
+    "Run tests, log results and report defects.",
+    "Atomic, repeatable, traceable, clear expected result, independent.",
+    "Identify testable requirements and risks.",
+    "A key feature is broken."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Automate what is repetitive, stable and high-risk; keep humans for judgment.”",
+   "o": [
+    "Requirement analysis",
+    "Exit criteria",
+    "Automation rule of thumb",
+    "Decision tables"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “STLC”?",
+   "o": [
+    "Group inputs into classes that behave the same and test one value per class.",
+    "Reproducible, one bug per report, objective and neutral, backed by evidence.",
+    "Run tests, log results and report defects.",
+    "Software Testing Life Cycle: runs alongside the SDLC; each phase has entry and exit criteria."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Identify testable requirements and risks.”",
+   "o": [
+    "Major severity",
+    "Requirement analysis",
+    "Minor severity",
+    "Decision tables"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Test planning (STLC)”?",
+   "o": [
+    "Group inputs into classes that behave the same and test one value per class.",
+    "A workaround exists.",
+    "Conditions to end a phase.",
+    "Scope, strategy, effort, tools and schedule."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Write cases and scripts and prepare test data.”",
+   "o": [
+    "Test execution (STLC)",
+    "Test case design",
+    "Boundary value analysis",
+    "Critical severity"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Run tests, log results and report defects.”",
+   "o": [
+    "State transition",
+    "Test planning (STLC)",
+    "Boundary value analysis",
+    "Test execution (STLC)"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Test closure (STLC)”?",
+   "o": [
+    "Software Testing Life Cycle: runs alongside the SDLC; each phase has entry and exit criteria.",
+    "Summarise metrics and lessons learned, and sign off.",
+    "Model states and events (New, Paid, Shipped) and test valid and invalid moves.",
+    "A workaround exists."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “New → Assigned → In Progress → Fixed → Retest → Closed. Reopened if retest fails.”",
+   "o": [
+    "Defect life cycle",
+    "STLC",
+    "Boundary value analysis",
+    "Priority"
+   ],
+   "a": 0,
+   "section": "E"
+  }
  ]
 }

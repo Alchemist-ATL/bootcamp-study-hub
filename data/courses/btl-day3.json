@@ -4888,5 +4888,1107 @@
     "Avoiding customers"
    ]
   }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Middleware”?",
+   "o": [
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
+    "Software that connects applications and moves data between them.",
+    "Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately.",
+    "Technology firms offering innovative financial products and services."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Fintech”?",
+   "o": [
+    "Software that connects applications and moves data between them.",
+    "Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately.",
+    "Technology firms offering innovative financial products and services.",
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately.”",
+   "o": [
+    "Modular",
+    "Open banking",
+    "Fintech",
+    "Middleware"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Open banking”?",
+   "o": [
+    "Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately.",
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
+    "Technology firms offering innovative financial products and services.",
+    "Software that connects applications and moves data between them."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Software that connects applications and moves data between them.”",
+   "o": [
+    "Modular",
+    "Fintech",
+    "Middleware",
+    "Open banking"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Technology firms offering innovative financial products and services.”",
+   "o": [
+    "Fintech",
+    "Open banking",
+    "Middleware",
+    "Modular"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Modular”?",
+   "o": [
+    "Modern cores: independent services for accounts, lending, payments and reporting that can be upgraded separately.",
+    "Technology firms offering innovative financial products and services.",
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.",
+    "Software that connects applications and moves data between them."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service.”",
+   "o": [
+    "Fintech",
+    "Open banking",
+    "Modular",
+    "Middleware"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Core Banking System”?",
+   "o": [
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "The central platform that processes accounts, deposits, loans and transactions.",
+    "Prevents unauthorised access to the technology stack.",
+    "Rules engines applying business logic, such as how payments are routed."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Older platforms that still run critical processes but are hard to change.”",
+   "o": [
+    "Legacy Systems",
+    "Batch processing",
+    "Monolithic",
+    "Real-time posting"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Upgrading or replacing legacy cores to become faster and more flexible.”",
+   "o": [
+    "Core Modernisation",
+    "Strangler approach",
+    "Middleware layer",
+    "AML"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Batch processing”?",
+   "o": [
+    "Enterprise Resource Planning. ERP platforms sit in the backend layer.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "The feature that distinguishes modern cores from older batch systems."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The feature that distinguishes modern cores from older batch systems.”",
+   "o": [
+    "Real-time posting",
+    "KYC",
+    "Middleware layer",
+    "AML"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Monolithic”?",
+   "o": [
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
+    "Legacy systems: one tightly coupled block of code.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “COBOL”?",
+   "o": [
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "Enterprise Resource Planning. ERP platforms sit in the backend layer.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "Rules engines applying business logic, such as how payments are routed."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “With rigidity, it makes legacy cores costly to maintain and slow to evolve.”",
+   "o": [
+    "Technical debt",
+    "API",
+    "Monolithic",
+    "Middleware layer"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Strangler approach”?",
+   "o": [
+    "The traffic controller: authentication, integration and orchestration.",
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "Upgrading or replacing legacy cores to become faster and more flexible.",
+    "The central platform that processes accounts, deposits, loans and transactions."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.”",
+   "o": [
+    "Event-driven architecture",
+    "Presentation layer",
+    "API",
+    "Legacy Systems"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “One of the three things modern integration relies on, with APIs and middleware.”",
+   "o": [
+    "Event-driven architecture",
+    "Single source of truth",
+    "General ledger",
+    "Monolithic"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Single source of truth”?",
+   "o": [
+    "Upgrading or replacing legacy cores to become faster and more flexible.",
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "One of the three things modern integration relies on, with APIs and middleware."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The core integrates with it as part of managing ledgers and posting.”",
+   "o": [
+    "API",
+    "OPEX",
+    "Event-driven architecture",
+    "General ledger"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.”",
+   "o": [
+    "Orchestration",
+    "Presentation layer",
+    "ERP",
+    "Monolithic"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Middleware layer”?",
+   "o": [
+    "Prevents unauthorised access to the technology stack.",
+    "The traffic controller: authentication, integration and orchestration.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "Wrapping legacy cores with APIs and gradually adding new components."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.”",
+   "o": [
+    "Backend layer",
+    "General ledger",
+    "OPEX",
+    "Single source of truth"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Orchestration”?",
+   "o": [
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "Upgrading or replacing legacy cores to become faster and more flexible.",
+    "Rules engines applying business logic, such as how payments are routed.",
+    "Operating Expenditure. Modern cores shift to flexible OPEX models."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Prevents unauthorised access to the technology stack.”",
+   "o": [
+    "Firewall",
+    "Middleware layer",
+    "Monolithic",
+    "Legacy Systems"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “ISO8583”?",
+   "o": [
+    "The format of the authorisation request the ATM sends.",
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Operating Expenditure. Modern cores shift to flexible OPEX models.”",
+   "o": [
+    "OPEX",
+    "General ledger",
+    "Single source of truth",
+    "Real-time posting"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “AML”?",
+   "o": [
+    "The central platform that processes accounts, deposits, loans and transactions.",
+    "Rules engines applying business logic, such as how payments are routed.",
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Know Your Customer. Core audit trails and controls help banks meet KYC requirements.”",
+   "o": [
+    "API",
+    "Middleware layer",
+    "Strangler approach",
+    "KYC"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “ERP”?",
+   "o": [
+    "Enterprise Resource Planning. ERP platforms sit in the backend layer.",
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "The central platform that processes accounts, deposits, loans and transactions."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The central platform that processes accounts, deposits, loans and transactions.”",
+   "o": [
+    "Real-time posting",
+    "Firewall",
+    "API",
+    "Core Banking System"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Legacy Systems”?",
+   "o": [
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve.",
+    "Older platforms that still run critical processes but are hard to change.",
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Core Modernisation”?",
+   "o": [
+    "Rules engines applying business logic, such as how payments are routed.",
+    "Older platforms that still run critical processes but are hard to change.",
+    "Upgrading or replacing legacy cores to become faster and more flexible.",
+    "The feature that distinguishes modern cores from older batch systems."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.”",
+   "o": [
+    "Batch processing",
+    "Single source of truth",
+    "Backend layer",
+    "OPEX"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Real-time posting”?",
+   "o": [
+    "The feature that distinguishes modern cores from older batch systems.",
+    "Legacy systems: one tightly coupled block of code.",
+    "Prevents unauthorised access to the technology stack.",
+    "Wrapping legacy cores with APIs and gradually adding new components."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Legacy systems: one tightly coupled block of code.”",
+   "o": [
+    "AML",
+    "Monolithic",
+    "Orchestration",
+    "Firewall"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Common Business-Oriented Language. Legacy mainframe cores are built on it.”",
+   "o": [
+    "General ledger",
+    "COBOL",
+    "Backend layer",
+    "Monolithic"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Technical debt”?",
+   "o": [
+    "Wrapping legacy cores with APIs and gradually adding new components.",
+    "Operating Expenditure. Modern cores shift to flexible OPEX models.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Wrapping legacy cores with APIs and gradually adding new components.”",
+   "o": [
+    "Strangler approach",
+    "Real-time posting",
+    "Core Modernisation",
+    "KYC"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “API”?",
+   "o": [
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.",
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "The feature that distinguishes modern cores from older batch systems."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Event-driven architecture”?",
+   "o": [
+    "One of the three things modern integration relies on, with APIs and middleware.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
+    "Common Business-Oriented Language. Legacy mainframe cores are built on it.",
+    "The format of the authorisation request the ATM sends."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The centralised account ledger: every channel, from ATMs to mobile apps, works off it.”",
+   "o": [
+    "Firewall",
+    "Single source of truth",
+    "Orchestration",
+    "Monolithic"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “General ledger”?",
+   "o": [
+    "The format of the authorisation request the ATM sends.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
+    "Enterprise Resource Planning. ERP platforms sit in the backend layer.",
+    "The core integrates with it as part of managing ledgers and posting."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Presentation layer”?",
+   "o": [
+    "Prevents unauthorised access to the technology stack.",
+    "Where the bank meets the customer: mobile apps, ATMs, web portals and wearables. The digital storefront.",
+    "Early mainframes (1960s and 1970s): deposits and balances often did not update until overnight runs.",
+    "With rigidity, it makes legacy cores costly to maintain and slow to evolve."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The traffic controller: authentication, integration and orchestration.”",
+   "o": [
+    "Technical debt",
+    "Legacy Systems",
+    "COBOL",
+    "Middleware layer"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Backend layer”?",
+   "o": [
+    "Legacy systems: one tightly coupled block of code.",
+    "Core ledgers, payment engines, risk systems and ERP platforms: the true heart of banking.",
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Rules engines applying business logic, such as how payments are routed.”",
+   "o": [
+    "Orchestration",
+    "Legacy Systems",
+    "Single source of truth",
+    "OPEX"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Firewall”?",
+   "o": [
+    "Application Programming Interface. Modern integration relies on APIs, middleware and event-driven architecture.",
+    "The centralised account ledger: every channel, from ATMs to mobile apps, works off it.",
+    "The central platform that processes accounts, deposits, loans and transactions.",
+    "Prevents unauthorised access to the technology stack."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The format of the authorisation request the ATM sends.”",
+   "o": [
+    "Event-driven architecture",
+    "ISO8583",
+    "Presentation layer",
+    "Legacy Systems"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Mobile, web and USSD touchpoints customers use to bank.”",
+   "o": [
+    "Response code 00",
+    "NIBSS",
+    "Digital Channels",
+    "BIN"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Payment Switch”?",
+   "o": [
+    "Routes card and transfer transactions between banks and networks.",
+    "Usually at the end of the day.",
+    "The card's bank, which approves or declines the transaction.",
+    "Terminals for cash withdrawal and card payment at the point of sale."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Terminals for cash withdrawal and card payment at the point of sale.”",
+   "o": [
+    "Interswitch",
+    "Clearing and settlement",
+    "ATM and POS",
+    "STAN"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “USSD”?",
+   "o": [
+    "One of the digital channels: mobile, web, USSD and agents.",
+    "Instant payment and central switching infrastructure.",
+    "Routes card and transfer transactions between banks and networks.",
+    "Usually at the end of the day."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Instant payment and central switching infrastructure.”",
+   "o": [
+    "BIN",
+    "NIBSS",
+    "SWIFT",
+    "Interswitch"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Interswitch”?",
+   "o": [
+    "Usually at the end of the day.",
+    "One of the digital channels: mobile, web, USSD and agents.",
+    "Correct answer: .",
+    "Behind Verve cards and Quickteller."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Messaging network for cross-border payments.”",
+   "o": [
+    "Response code 00",
+    "Digital Channels",
+    "Payment Switch",
+    "SWIFT"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “What the switch reads to identify the issuer.”",
+   "o": [
+    "BIN",
+    "Response code 00",
+    "Payment Switch",
+    "STAN"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Issuer”?",
+   "o": [
+    "Usually at the end of the day.",
+    "Every leg of a transaction is logged for reconciliation (STAN).",
+    "The card's bank, which approves or declines the transaction.",
+    "What the switch reads to identify the issuer."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Correct answer: .”",
+   "o": [
+    "USSD",
+    "NIBSS",
+    "STAN",
+    "Response code 00"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “STAN”?",
+   "o": [
+    "Every leg of a transaction is logged for reconciliation (STAN).",
+    "What the switch reads to identify the issuer.",
+    "One of the digital channels: mobile, web, USSD and agents.",
+    "Behind Verve cards and Quickteller."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Usually at the end of the day.”",
+   "o": [
+    "Payment Switch",
+    "USSD",
+    "Interswitch",
+    "Clearing and settlement"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Digital Channels”?",
+   "o": [
+    "Instant payment and central switching infrastructure.",
+    "Every leg of a transaction is logged for reconciliation (STAN).",
+    "Mobile, web and USSD touchpoints customers use to bank.",
+    "Behind Verve cards and Quickteller."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Routes card and transfer transactions between banks and networks.”",
+   "o": [
+    "Payment Switch",
+    "Response code 00",
+    "BIN",
+    "Digital Channels"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “ATM and POS”?",
+   "o": [
+    "The card's bank, which approves or declines the transaction.",
+    "Routes card and transfer transactions between banks and networks.",
+    "Terminals for cash withdrawal and card payment at the point of sale.",
+    "Mobile, web and USSD touchpoints customers use to bank."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “One of the digital channels: mobile, web, USSD and agents.”",
+   "o": [
+    "BIN",
+    "NIBSS",
+    "Interswitch",
+    "USSD"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “NIBSS”?",
+   "o": [
+    "Terminals for cash withdrawal and card payment at the point of sale.",
+    "Behind Verve cards and Quickteller.",
+    "Instant payment and central switching infrastructure.",
+    "Every leg of a transaction is logged for reconciliation (STAN)."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Behind Verve cards and Quickteller.”",
+   "o": [
+    "STAN",
+    "Interswitch",
+    "USSD",
+    "Issuer"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “SWIFT”?",
+   "o": [
+    "Correct answer: .",
+    "Instant payment and central switching infrastructure.",
+    "Messaging network for cross-border payments.",
+    "One of the digital channels: mobile, web, USSD and agents."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “BIN”?",
+   "o": [
+    "One of the digital channels: mobile, web, USSD and agents.",
+    "Terminals for cash withdrawal and card payment at the point of sale.",
+    "The card's bank, which approves or declines the transaction.",
+    "What the switch reads to identify the issuer."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “The card's bank, which approves or declines the transaction.”",
+   "o": [
+    "STAN",
+    "ATM and POS",
+    "Interswitch",
+    "Issuer"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Response code 00”?",
+   "o": [
+    "Mobile, web and USSD touchpoints customers use to bank.",
+    "Every leg of a transaction is logged for reconciliation (STAN).",
+    "Correct answer: .",
+    "The card's bank, which approves or declines the transaction."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Every leg of a transaction is logged for reconciliation (STAN).”",
+   "o": [
+    "STAN",
+    "Payment Switch",
+    "BIN",
+    "Clearing and settlement"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Data Warehouse”?",
+   "o": [
+    "Reading the database log and streaming every insert, update and delete.",
+    "A central store of cleaned historical data used for reporting and analysis.",
+    "Analysis and reporting: what the data warehouse is built for.",
+    "Core processing that posts interest and charges, rolls the business date and balances the GL."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Customer Relationship Management software that tracks every customer interaction.”",
+   "o": [
+    "Dimension table",
+    "CRM",
+    "OLAP",
+    "Data Warehouse"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Renting computing, storage and services over the internet on demand.”",
+   "o": [
+    "Cloud Computing",
+    "CRM",
+    "Shared responsibility",
+    "End-of-Day (EOD)"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “End-of-Day (EOD)”?",
+   "o": [
+    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "Copying an entire table into the warehouse.",
+    "Middleware reduces it."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “OLAP”?",
+   "o": [
+    "Customer Relationship Management software that tracks every customer interaction.",
+    "Analysis and reporting: what the data warehouse is built for.",
+    "Middleware reduces it.",
+    "Copying only rows changed since the last load, using a timestamp."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Copying an entire table into the warehouse.”",
+   "o": [
+    "Shared responsibility",
+    "Full extract",
+    "Cloud Computing",
+    "Incremental extract"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Incremental extract”?",
+   "o": [
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "Records measurable events or states, such as one row per transaction.",
+    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
+    "Copying only rows changed since the last load, using a timestamp."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Reading the database log and streaming every insert, update and delete.”",
+   "o": [
+    "Fact table",
+    "Tight coupling",
+    "CRM",
+    "Change data capture"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Staging area”?",
+   "o": [
+    "Analysis and reporting: what the data warehouse is built for.",
+    "Middleware reduces it.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "Renting computing, storage and services over the internet on demand."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Records measurable events or states, such as one row per transaction.”",
+   "o": [
+    "Fact table",
+    "OLAP",
+    "Data Warehouse",
+    "Full extract"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Dimension table”?",
+   "o": [
+    "Core processing that posts interest and charges, rolls the business date and balances the GL.",
+    "Describes context: customer, account, product, branch, date.",
+    "Reading the database log and streaming every insert, update and delete.",
+    "Middleware reduces it."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Middleware reduces it.”",
+   "o": [
+    "Cloud Computing",
+    "Tight coupling",
+    "Incremental extract",
+    "End-of-Day (EOD)"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Shared responsibility”?",
+   "o": [
+    "In cloud, security is a shared responsibility. Well-governed cloud can exceed on-site security through it.",
+    "Analysis and reporting: what the data warehouse is built for.",
+    "Renting computing, storage and services over the internet on demand.",
+    "Copying only rows changed since the last load, using a timestamp."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “A central store of cleaned historical data used for reporting and analysis.”",
+   "o": [
+    "Data Warehouse",
+    "Shared responsibility",
+    "Dimension table",
+    "Incremental extract"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “CRM”?",
+   "o": [
+    "Customer Relationship Management software that tracks every customer interaction.",
+    "Renting computing, storage and services over the internet on demand.",
+    "A central store of cleaned historical data used for reporting and analysis.",
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Cloud Computing”?",
+   "o": [
+    "Reading the database log and streaming every insert, update and delete.",
+    "Renting computing, storage and services over the internet on demand.",
+    "Describes context: customer, account, product, branch, date.",
+    "Records measurable events or states, such as one row per transaction."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Core processing that posts interest and charges, rolls the business date and balances the GL.”",
+   "o": [
+    "Incremental extract",
+    "End-of-Day (EOD)",
+    "OLAP",
+    "Shared responsibility"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Cybersecurity”?",
+   "o": [
+    "Tools that monitor transactions and block suspicious activity in real time.",
+    "Technology firms offering innovative financial products and services.",
+    "Protecting systems, networks and data from attack and misuse.",
+    "Technology that automates compliance and regulatory reporting."
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Tools that monitor transactions and block suspicious activity in real time.”",
+   "o": [
+    "Middleware",
+    "Cybersecurity",
+    "Fraud Management",
+    "RegTech"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “RegTech”?",
+   "o": [
+    "Tools that monitor transactions and block suspicious activity in real time.",
+    "Technology that automates compliance and regulatory reporting.",
+    "Protecting systems, networks and data from attack and misuse.",
+    "With modular architecture, it lets banks connect with fintechs and deliver banking-as-a-service."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Protecting systems, networks and data from attack and misuse.”",
+   "o": [
+    "RegTech",
+    "Cybersecurity",
+    "Single source of truth",
+    "Fraud Management"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Fraud Management”?",
+   "o": [
+    "Protecting systems, networks and data from attack and misuse.",
+    "Records measurable events or states, such as one row per transaction.",
+    "Technology that automates compliance and regulatory reporting.",
+    "Tools that monitor transactions and block suspicious activity in real time."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Technology that automates compliance and regulatory reporting.”",
+   "o": [
+    "RegTech",
+    "End-of-Day (EOD)",
+    "Fraud Management",
+    "Cybersecurity"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Microservices”?",
+   "o": [
+    "Legacy systems: one tightly coupled block of code.",
+    "Plans and systems to restore operations after a major outage.",
+    "Anti-Money Laundering. Core audit trails and controls help banks meet AML requirements.",
+    "Small independent services that together form a flexible application."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Plans and systems to restore operations after a major outage.”",
+   "o": [
+    "Microservices",
+    "Disaster Recovery",
+    "Cloud Computing",
+    "ISO8583"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Small independent services that together form a flexible application.”",
+   "o": [
+    "Disaster Recovery",
+    "Microservices",
+    "Staging area",
+    "SWIFT"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Disaster Recovery”?",
+   "o": [
+    "A safe copy to reprocess, an audit trail, and isolation so bad data never touches the warehouse.",
+    "The card's bank, which approves or declines the transaction.",
+    "Small independent services that together form a flexible application.",
+    "Plans and systems to restore operations after a major outage."
+   ],
+   "a": 3,
+   "section": "F"
+  }
  ]
 }

@@ -6092,5 +6092,1107 @@
     "30 days"
    ]
   }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Personal effectiveness”?",
+   "o": [
+    "The ability to achieve the results that matter, consistently, using your time, energy, relationships and skills well.",
+    "Some pressure improves performance; too much for too long harms health, judgement, relationships.",
+    "Doing things right (doing tasks well and quickly).",
+    "Clear and precise. What exactly will I achieve?"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Doing things right (doing tasks well and quickly).”",
+   "o": [
+    "Efficiency",
+    "Unknown area",
+    "Giving feedback",
+    "Personal effectiveness"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Effectiveness”?",
+   "o": [
+    "Slow breathing for two minutes: in for 4 counts, out for 6.",
+    "Do not miss a habit two days in a row.",
+    "About three major goals at one time.",
+    "Doing the right things (choosing outcomes that matter)."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Being busy is not the same as being productive. Measure results, not hours.”",
+   "o": [
+    "Busy vs productive",
+    "Every yes...",
+    "Never miss twice",
+    "Hidden area"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Strengths”?",
+   "o": [
+    "Doing the right things (choosing outcomes that matter).",
+    "Things you do well and enjoy.",
+    "Doing things right (doing tasks well and quickly).",
+    "Position = what someone says they want. Interest = why. Focus on interests in conflict."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “What matters most to you. Choose your top five.”",
+   "o": [
+    "Values",
+    "Open area",
+    "Batching email",
+    "Efficiency"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Skills that would make the biggest difference if improved.”",
+   "o": [
+    "Unknown area",
+    "Strengths",
+    "Interests vs positions",
+    "Development areas"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Johari Window”?",
+   "o": [
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown.",
+    "Known to neither me nor others.",
+    "Being busy is not the same as being productive. Measure results, not hours.",
+    "A vision based on other people's expectations. It will not motivate you."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Known to me and known to others.”",
+   "o": [
+    "Unknown area",
+    "Strengths",
+    "Open area",
+    "70/30 rule"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Blind spot”?",
+   "o": [
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown.",
+    "Listen 70%, speak 30% in a difficult conversation.",
+    "Expressing needs and opinions clearly, honestly and respectfully. Result: trust and better outcomes.",
+    "Known to others but not to me."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Known to me but not to others.”",
+   "o": [
+    "Conflict steps",
+    "Hidden area",
+    "Strengths",
+    "Borrowed vision"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Unknown area”?",
+   "o": [
+    "Being busy is not the same as being productive. Measure results, not hours.",
+    "Information, not judgment.",
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown.",
+    "Known to neither me nor others."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Feedback and openness.”",
+   "o": [
+    "Personal effectiveness",
+    "Interests vs positions",
+    "How to grow the Open area",
+    "Goal to action steps"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Personal vision”?",
+   "o": [
+    "Known to neither me nor others.",
+    "Physical, Mental, Emotional, Purpose.",
+    "Known to others but not to me.",
+    "A picture of the future you want, written in the present tense, linked to your values. 5 to 8 sentences, 3 years ahead."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A vision based on other people's expectations. It will not motivate you.”",
+   "o": [
+    "Personal effectiveness",
+    "Development areas",
+    "Giving feedback",
+    "Borrowed vision"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Clear and precise. What exactly will I achieve?”",
+   "o": [
+    "Busy vs productive",
+    "Specific",
+    "Personal vision",
+    "Goal to action steps"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Goal to action steps”?",
+   "o": [
+    "Slow breathing for two minutes: in for 4 counts, out for 6.",
+    "Position = what someone says they want. Interest = why. Focus on interests in conflict.",
+    "Known to others but not to me.",
+    "90-day outcome, 3 to 5 milestones, next physical action, calendar this week, review weekly."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “About three major goals at one time.”",
+   "o": [
+    "Feedback is...",
+    "Effectiveness",
+    "Unknown area",
+    "Max active goals"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Every yes...”?",
+   "o": [
+    "Slow breathing for two minutes: in for 4 counts, out for 6.",
+    "...is a no to something else.",
+    "A vision based on other people's expectations. It will not motivate you.",
+    "Known to others but not to me."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Check email at set times (e.g. 12:00 and 16:00), not continuously.”",
+   "o": [
+    "Never miss twice",
+    "Unknown area",
+    "Batching email",
+    "Strengths"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Do not miss a habit two days in a row.”",
+   "o": [
+    "Never miss twice",
+    "Personal effectiveness",
+    "Max active goals",
+    "Busy vs productive"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Four energies”?",
+   "o": [
+    "Known to me but not to others.",
+    "Feedback and openness.",
+    "Some pressure improves performance; too much for too long harms health, judgement, relationships.",
+    "Physical, Mental, Emotional, Purpose."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “70/30 rule”?",
+   "o": [
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown.",
+    "Body, Thoughts, Feelings, Behaviour.",
+    "Listen 70%, speak 30% in a difficult conversation.",
+    "Position = what someone says they want. Interest = why. Focus on interests in conflict."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Expressing needs and opinions clearly, honestly and respectfully. Result: trust and better outcomes.”",
+   "o": [
+    "Borrowed vision",
+    "Unknown area",
+    "Goal to action steps",
+    "Assertive / Assertiveness"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Soon, in private, about behaviour not personality.”",
+   "o": [
+    "Giving feedback",
+    "Specific",
+    "Assertive / Assertiveness",
+    "Goal to action steps"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Information, not judgment.”",
+   "o": [
+    "Conflict steps",
+    "Johari Window",
+    "Feedback is...",
+    "How to grow the Open area"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Interests vs positions”?",
+   "o": [
+    "Position = what someone says they want. Interest = why. Focus on interests in conflict.",
+    "The ability to achieve the results that matter, consistently, using your time, energy, relationships and skills well.",
+    "Feedback and openness.",
+    "Known to me and known to others."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Stay calm, separate person from problem, seek interests, find options for both, agree actions and follow-up.”",
+   "o": [
+    "Open area",
+    "How to grow the Open area",
+    "Conflict steps",
+    "Assertive / Assertiveness"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Some pressure improves performance; too much for too long harms health, judgement, relationships.”",
+   "o": [
+    "Assertive / Assertiveness",
+    "4-6 breathing",
+    "Stress (pressure)",
+    "70/30 rule"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Four areas of stress signals”?",
+   "o": [
+    "Known to others but not to me.",
+    "Do not miss a habit two days in a row.",
+    "Body, Thoughts, Feelings, Behaviour.",
+    "Listen 70%, speak 30% in a difficult conversation."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Slow breathing for two minutes: in for 4 counts, out for 6.”",
+   "o": [
+    "Stress (pressure)",
+    "Four energies",
+    "4-6 breathing",
+    "How to grow the Open area"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The ability to achieve the results that matter, consistently, using your time, energy, relationships and skills well.”",
+   "o": [
+    "Blind spot",
+    "Borrowed vision",
+    "Personal effectiveness",
+    "Johari Window"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Efficiency”?",
+   "o": [
+    "Physical, Mental, Emotional, Purpose.",
+    "A vision based on other people's expectations. It will not motivate you.",
+    "Slow breathing for two minutes: in for 4 counts, out for 6.",
+    "Doing things right (doing tasks well and quickly)."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Doing the right things (choosing outcomes that matter).”",
+   "o": [
+    "Goal to action steps",
+    "Giving feedback",
+    "Every yes...",
+    "Effectiveness"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Busy vs productive”?",
+   "o": [
+    "Known to others but not to me.",
+    "Position = what someone says they want. Interest = why. Focus on interests in conflict.",
+    "Being busy is not the same as being productive. Measure results, not hours.",
+    "Skills that would make the biggest difference if improved."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Things you do well and enjoy.”",
+   "o": [
+    "Every yes...",
+    "Blind spot",
+    "Strengths",
+    "Goal to action steps"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Values”?",
+   "o": [
+    "Physical, Mental, Emotional, Purpose.",
+    "What matters most to you. Choose your top five.",
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown.",
+    "Things you do well and enjoy."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Development areas”?",
+   "o": [
+    "Feedback and openness.",
+    "Clear and precise. What exactly will I achieve?",
+    "Doing the right things (choosing outcomes that matter).",
+    "Skills that would make the biggest difference if improved."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown.”",
+   "o": [
+    "Stress (pressure)",
+    "Max active goals",
+    "4-6 breathing",
+    "Johari Window"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Open area”?",
+   "o": [
+    "Do not miss a habit two days in a row.",
+    "Known to me and known to others.",
+    "About three major goals at one time.",
+    "Listen 70%, speak 30% in a difficult conversation."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Known to others but not to me.”",
+   "o": [
+    "Borrowed vision",
+    "4-6 breathing",
+    "Effectiveness",
+    "Blind spot"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Hidden area”?",
+   "o": [
+    "What matters most to you. Choose your top five.",
+    "Known to me but not to others.",
+    "Feedback and openness.",
+    "Model of self-awareness with four areas: Open, Blind spot, Hidden, Unknown."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Known to neither me nor others.”",
+   "o": [
+    "Unknown area",
+    "How to grow the Open area",
+    "Hidden area",
+    "Blind spot"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “How to grow the Open area”?",
+   "o": [
+    "Feedback and openness.",
+    "Doing things right (doing tasks well and quickly).",
+    "Information, not judgment.",
+    "Listen 70%, speak 30% in a difficult conversation."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A picture of the future you want, written in the present tense, linked to your values. 5 to 8 sentences, 3 years ahead.”",
+   "o": [
+    "Strengths",
+    "Giving feedback",
+    "Personal vision",
+    "Feedback is..."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Borrowed vision”?",
+   "o": [
+    "What matters most to you. Choose your top five.",
+    "Known to others but not to me.",
+    "Skills that would make the biggest difference if improved.",
+    "A vision based on other people's expectations. It will not motivate you."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “SMART”?",
+   "o": [
+    "Demands attention now.",
+    "Pause, explain the trade-off, offer an alternative, be brief and kind.",
+    "Linked to your vision and role. Why does this matter?",
+    "Specific, Measurable, Achievable, Relevant, Time-bound."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Measurable”?",
+   "o": [
+    "Contributes to your goals.",
+    "Demands attention now.",
+    "Linked to your vision and role. Why does this matter?",
+    "Has a number or evidence. How will I know it is done?"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Challenging but realistic. Do I have the resources and skills?”",
+   "o": [
+    "Urgent",
+    "Achievable",
+    "Quadrant 1",
+    "Quadrant 3"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Relevant”?",
+   "o": [
+    "Tool for sorting tasks by urgency and importance into four quadrants.",
+    "Has a number or evidence. How will I know it is done?",
+    "Correct answer: .",
+    "Linked to your vision and role. Why does this matter?"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Has a deadline. By when?”",
+   "o": [
+    "Quadrant 3",
+    "Time-bound",
+    "Quadrant 4",
+    "Achievable"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Eisenhower matrix”?",
+   "o": [
+    "Pause, explain the trade-off, offer an alternative, be brief and kind.",
+    "Has a number or evidence. How will I know it is done?",
+    "Urgent and important: Do now.",
+    "Tool for sorting tasks by urgency and importance into four quadrants."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Demands attention now.”",
+   "o": [
+    "Quadrant 4",
+    "Urgent",
+    "Saying no well",
+    "Measurable"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Important”?",
+   "o": [
+    "Tool for sorting tasks by urgency and importance into four quadrants.",
+    "Contributes to your goals.",
+    "Specific, Measurable, Achievable, Relevant, Time-bound.",
+    "Correct answer: ."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Urgent and important: Do now.”",
+   "o": [
+    "Quadrant 1",
+    "Achievable",
+    "Urgent",
+    "Eisenhower matrix"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Urgent, not important: Delegate or limit.”",
+   "o": [
+    "Quadrant 3",
+    "Important",
+    "Relevant",
+    "Quadrant 1"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Quadrant 4”?",
+   "o": [
+    "Linked to your vision and role. Why does this matter?",
+    "Correct answer: .",
+    "Specific, Measurable, Achievable, Relevant, Time-bound.",
+    "Has a number or evidence. How will I know it is done?"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Pause, explain the trade-off, offer an alternative, be brief and kind.”",
+   "o": [
+    "Quadrant 3",
+    "Relevant",
+    "SMART",
+    "Saying no well"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Record activities in 30-minute blocks for 3 to 5 days, tag, count, then stop/delegate/shorten/batch.”",
+   "o": [
+    "Time audit",
+    "Pomodoro",
+    "Deep work",
+    "Eat the frog"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Time blocking”?",
+   "o": [
+    "Focused, distraction-free work (60 to 120 minutes) on demanding tasks.",
+    "25 minutes focus, 5 minutes break, longer break after four rounds. Best for starting tasks you avoid.",
+    "If it takes under two minutes, do it now.",
+    "Assigning tasks to specific times in the calendar instead of an open-ended list."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “About 20% of the week kept free for surprises.”",
+   "o": [
+    "Two-minute rule",
+    "Deep work",
+    "Pomodoro",
+    "Buffer time"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Pomodoro”?",
+   "o": [
+    "Really rapid task switching. Lowers quality, increases time.",
+    "25 minutes focus, 5 minutes break, longer break after four rounds. Best for starting tasks you avoid.",
+    "Record activities in 30-minute blocks for 3 to 5 days, tag, count, then stop/delegate/shorten/batch.",
+    "Assigning tasks to specific times in the calendar instead of an open-ended list."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Focused, distraction-free work (60 to 120 minutes) on demanding tasks.”",
+   "o": [
+    "Quiet hours",
+    "Multitasking",
+    "Deep work",
+    "Pomodoro"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Two-minute rule”?",
+   "o": [
+    "Really rapid task switching. Lowers quality, increases time.",
+    "If it takes under two minutes, do it now.",
+    "Record activities in 30-minute blocks for 3 to 5 days, tag, count, then stop/delegate/shorten/batch.",
+    "Agreed times with the team when you are not interrupted, with an emergency route."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Do the hardest task first. Beats procrastination.”",
+   "o": [
+    "Pomodoro",
+    "Two-minute rule",
+    "Eat the frog",
+    "Multitasking"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Multitasking”?",
+   "o": [
+    "Really rapid task switching. Lowers quality, increases time.",
+    "If it takes under two minutes, do it now.",
+    "Agreed times with the team when you are not interrupted, with an emergency route.",
+    "About 20% of the week kept free for surprises."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Quiet hours”?",
+   "o": [
+    "Focused, distraction-free work (60 to 120 minutes) on demanding tasks.",
+    "Do the hardest task first. Beats procrastination.",
+    "25 minutes focus, 5 minutes break, longer break after four rounds. Best for starting tasks you avoid.",
+    "Agreed times with the team when you are not interrupted, with an emergency route."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A behaviour repeated until it becomes automatic.”",
+   "o": [
+    "Habit",
+    "Purpose energy",
+    "Friction",
+    "Habit formula"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Habit loop”?",
+   "o": [
+    "Add friction to bad habits; remove friction from good ones.",
+    "A behaviour repeated until it becomes automatic.",
+    "Cue, Routine, Reward.",
+    "Renewed by sleep, movement, water, regular meals, breaks."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “The trigger that starts the habit.”",
+   "o": [
+    "Cue",
+    "Anchoring",
+    "Mental energy",
+    "Routine"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Routine”?",
+   "o": [
+    "The behaviour itself.",
+    "Renewed by sleep, movement, water, regular meals, breaks.",
+    "After [existing habit], I will [new habit] in [place].",
+    "Renewed by focusing on one task, removing distractions, learning something new."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “The benefit you feel.”",
+   "o": [
+    "Friction",
+    "Habit",
+    "Reward",
+    "Routine"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Habit formula”?",
+   "o": [
+    "Renewed by appreciation, positive relationships, things you enjoy.",
+    "After [existing habit], I will [new habit] in [place].",
+    "Relying on it alone often fails. Change the environment first.",
+    "Add friction to bad habits; remove friction from good ones."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Attaching a new habit to an existing one.”",
+   "o": [
+    "Friction",
+    "Mental energy",
+    "Anchoring",
+    "Reward"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Start tiny”?",
+   "o": [
+    "5 minutes, not 60.",
+    "The benefit you feel.",
+    "After [existing habit], I will [new habit] in [place].",
+    "Renewed by focusing on one task, removing distractions, learning something new."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Friction”?",
+   "o": [
+    "The behaviour itself.",
+    "Add friction to bad habits; remove friction from good ones.",
+    "Cue, Routine, Reward.",
+    "5 minutes, not 60."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Relying on it alone often fails. Change the environment first.”",
+   "o": [
+    "Mental energy",
+    "Willpower",
+    "Anchoring",
+    "Physical energy"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Renewed by sleep, movement, water, regular meals, breaks.”",
+   "o": [
+    "Habit formula",
+    "Purpose energy",
+    "Physical energy",
+    "Friction"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Mental energy”?",
+   "o": [
+    "The benefit you feel.",
+    "After [existing habit], I will [new habit] in [place].",
+    "The behaviour itself.",
+    "Renewed by focusing on one task, removing distractions, learning something new."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Renewed by appreciation, positive relationships, things you enjoy.”",
+   "o": [
+    "Reward",
+    "Emotional energy",
+    "Cue",
+    "Willpower"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Purpose energy”?",
+   "o": [
+    "The behaviour itself.",
+    "A behaviour repeated until it becomes automatic.",
+    "Renewed by connecting work to your values and vision.",
+    "Add friction to bad habits; remove friction from good ones."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Style”?",
+   "o": [
+    "Avoids saying what you need. Result: resentment, needs unmet.",
+    "How you like to work: detail or big picture, alone or with others, planning or improvising.",
+    "Wins at the other person's expense. Result: fear, damaged relationships.",
+    "A question that cannot be answered yes/no: 'What happened next?'"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Full attention, no interrupting, paraphrasing, open questions, noticing feelings.”",
+   "o": [
+    "SBI",
+    "Active listening",
+    "Passive",
+    "Paraphrase"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Paraphrase”?",
+   "o": [
+    "Repeating back in your own words: 'So what you are saying is...'",
+    "Does not remove it; small issues grow.",
+    "Listen, thank, ask questions; decide later what to act on.",
+    "Wins at the other person's expense. Result: fear, damaged relationships."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “A question that cannot be answered yes/no: 'What happened next?'”",
+   "o": [
+    "Passive",
+    "Open question",
+    "Style",
+    "Avoiding conflict"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Avoids saying what you need. Result: resentment, needs unmet.”",
+   "o": [
+    "Active listening",
+    "Passive",
+    "Style",
+    "Open question"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Aggressive”?",
+   "o": [
+    "Repeating back in your own words: 'So what you are saying is...'",
+    "A question that cannot be answered yes/no: 'What happened next?'",
+    "Full attention, no interrupting, paraphrasing, open questions, noticing feelings.",
+    "Wins at the other person's expense. Result: fear, damaged relationships."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “SBI”?",
+   "o": [
+    "Repeating back in your own words: 'So what you are saying is...'",
+    "Full attention, no interrupting, paraphrasing, open questions, noticing feelings.",
+    "A question that cannot be answered yes/no: 'What happened next?'",
+    "Situation, Behaviour, Impact feedback model."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Receiving feedback”?",
+   "o": [
+    "Situation, Behaviour, Impact feedback model.",
+    "Avoids saying what you need. Result: resentment, needs unmet.",
+    "Repeating back in your own words: 'So what you are saying is...'",
+    "Listen, thank, ask questions; decide later what to act on."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Avoiding conflict”?",
+   "o": [
+    "How you like to work: detail or big picture, alone or with others, planning or improvising.",
+    "A question that cannot be answered yes/no: 'What happened next?'",
+    "Avoids saying what you need. Result: resentment, needs unmet.",
+    "Does not remove it; small issues grow."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “How you like to work: detail or big picture, alone or with others, planning or improvising.”",
+   "o": [
+    "SBI",
+    "Style",
+    "Active listening",
+    "Open question"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Quadrant 2”?",
+   "o": [
+    "Ability to recover from setbacks and keep going. It can be developed.",
+    "List worries, circle those you can influence, act on one.",
+    "Learning: 70% from doing, 20% from others, 10% from courses.",
+    "Important, not urgent: Schedule. Where growth happens (planning, learning, relationships, prevention)."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Worry list”?",
+   "o": [
+    "Ability to recover from setbacks and keep going. It can be developed.",
+    "Important, not urgent: Schedule. Where growth happens (planning, learning, relationships, prevention).",
+    "Written at the end of the day to clear your head before sleep.",
+    "30: weekly planning + first milestone. 60: second habit + feedback conversation. 90: review with manager/mentor + next plan."
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “List worries, circle those you can influence, act on one.”",
+   "o": [
+    "Control what you can",
+    "Reframing",
+    "Resilience",
+    "30-60-90 commitments"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Resilience”?",
+   "o": [
+    "Ability to recover from setbacks and keep going. It can be developed.",
+    "Small regular learning beats one long session a month.",
+    "Learning: 70% from doing, 20% from others, 10% from courses.",
+    "Written at the end of the day to clear your head before sleep."
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Choosing a more useful way to interpret an event.”",
+   "o": [
+    "Control what you can",
+    "Reframing",
+    "30-60-90 commitments",
+    "Resilience"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “70-20-10”?",
+   "o": [
+    "Written at the end of the day to clear your head before sleep.",
+    "Learning: 70% from doing, 20% from others, 10% from courses.",
+    "Small regular learning beats one long session a month.",
+    "List worries, circle those you can influence, act on one."
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Small regular learning beats one long session a month.”",
+   "o": [
+    "20 minutes a day",
+    "Worry list",
+    "30-60-90 commitments",
+    "70-20-10"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Personal Effectiveness Plan”?",
+   "o": [
+    "Final output: vision, goals, priorities, habits, relationships, resilience. Reviewed monthly.",
+    "List worries, circle those you can influence, act on one.",
+    "Choosing a more useful way to interpret an event.",
+    "Written at the end of the day to clear your head before sleep."
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “30: weekly planning + first milestone. 60: second habit + feedback conversation. 90: review with manager/mentor + next plan.”",
+   "o": [
+    "Resilience",
+    "Quadrant 2",
+    "30-60-90 commitments",
+    "Worry list"
+   ],
+   "a": 2,
+   "section": "F"
+  }
  ]
 }

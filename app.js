@@ -363,10 +363,12 @@
   }
 
   /* ---------------- Quick Q&A: direct questions with options ---------------- */
-  function quickqa(c, el) {
-    var items = c.qa || [], P = (S.prefs[c.id] = S.prefs[c.id] || {});
-    var sec = P.qaSec || 'all', picked = {}, opts = {};
-    function optsFor(i) { return opts[i] || (opts[i] = shuffle([items[i].a].concat(items[i].w || []))); }
+  function qa2(c, el) { quickqa(c, el, null, null, 2); }
+  function quickqa(c, el, q0, s0, kind) {
+    var two = kind === 2, SK = two ? 'qa2Sec' : 'qaSec';
+    var items = two ? (c.qa2 || []).map(function (x) { return { q: x.q, a: x.o[x.a], o: x.o, section: x.section }; }) : (c.qa || []), P = (S.prefs[c.id] = S.prefs[c.id] || {});
+    var sec = P[SK] || 'all', picked = {}, opts = {};
+    function optsFor(i) { return opts[i] || (opts[i] = items[i].o ? items[i].o.slice() : shuffle([items[i].a].concat(items[i].w || []))); }
     function draw() {
       var ids = []; items.forEach(function (x, i) { if (sec === 'all' || x.section === sec) ids.push(i); });
       var done = ids.filter(function (i) { return picked[i] != null; }), right = done.filter(function (i) { return optsFor(i)[picked[i]] === items[i].a; });
@@ -381,7 +383,7 @@
       $('#qaCount').textContent = ids.length + (ids.length === 1 ? ' question' : ' questions');
       $('#qaScore').textContent = done.length ? right.length + ' of ' + done.length + ' right' : 'Tap an option to answer';
     }
-    el.innerHTML = '<div class="intro-card"><div><span class="eyebrow">Quick Q&amp;A</span><p>Short, direct questions on the basic facts. Tap an option: green is right, and red shows your wrong pick with the right answer in green.</p></div>' + mascot('happy', 'sm') + '</div>' +
+    el.innerHTML = '<div class="intro-card"><div><span class="eyebrow">' + (two ? 'QA 2' : 'Quick Q&amp;A') + '</span><p>' + (two ? 'Class-quiz style: “Which of the following best describes…?” and “Which term matches this description…?”. Tap an option: green is right, red is your wrong pick.' : 'Short, direct questions on the basic facts. Tap an option: green is right, and red shows your wrong pick with the right answer in green.') + '</p></div>' + mascot('happy', 'sm') + '</div>' +
       '<div class="section-head"><h2 class="h2">Questions and answers</h2><span class="small muted" style="font-weight:700" id="qaCount"></span></div>' +
       '<div class="qa-tools"><select id="qaSel" class="qa-sel" aria-label="Section"><option value="all">All sections</option>' + Object.keys(c.sections).sort().map(function (k) { return '<option value="' + k + '">' + k + '. ' + esc(c.sections[k]) + '</option>'; }).join('') + '</select>' +
       '<span class="small" style="font-weight:800" id="qaScore"></span><button class="chip" id="qaReset">Start again</button></div><div class="qa-list" id="qaList"></div>';
@@ -394,7 +396,7 @@
         var y = window.scrollY; draw(); window.scrollTo(0, y);
       }
     };
-    $('#qaSel').onchange = function (e) { sec = P.qaSec = e.target.value; save(); draw(); };
+    $('#qaSel').onchange = function (e) { sec = P[SK] = e.target.value; save(); draw(); };
     draw();
   }
 
@@ -581,7 +583,7 @@
   }
 
   /* ---------------- Course ---------------- */
-  var TABS = [['overview', 'Overview'], ['keypoints', 'Key points'], ['notes', 'Summary'], ['visual', 'Infographics'], ['slides', 'Lecture slides'], ['glossary', 'Glossary'], ['flashcards', 'Flashcards'], ['match', 'Match game'], ['qa', 'Quick Q&A'], ['quiz', 'Quiz'], ['mistakes', 'Mistakes'], ['examples', 'Worked examples'], ['cheatsheet', 'Cheat sheet']];
+  var TABS = [['overview', 'Overview'], ['keypoints', 'Key points'], ['notes', 'Summary'], ['visual', 'Infographics'], ['slides', 'Lecture slides'], ['glossary', 'Glossary'], ['flashcards', 'Flashcards'], ['match', 'Match game'], ['qa', 'Quick Q&A'], ['qa2', 'QA 2'], ['quiz', 'Quiz'], ['mistakes', 'Mistakes'], ['examples', 'Worked examples'], ['cheatsheet', 'Cheat sheet']];
   function course(c, tab, q) {
     GL = c._gl || (c._gl = buildGloss(c)); GU = {};
     document.documentElement.setAttribute('style', tint(c.color));
@@ -594,7 +596,7 @@
       }).join('') + '</nav><div id="tab"></div>');
     var a = $('.tabs a.active'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
     var el = $('#tab');
-    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, visual: infographics, slides: slides, glossary: glossary, match: match, qa: quickqa }[tab] || overview)(c, el, q, s);
+    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, visual: infographics, slides: slides, glossary: glossary, match: match, qa: quickqa, qa2: qa2 }[tab] || overview)(c, el, q, s);
   }
 
   /* ---------------- Infographics ---------------- */
