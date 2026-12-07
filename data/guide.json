@@ -839,6 +839,106 @@
      "meaning": "Identity document captured in digital KYC"
     }
    ]
+  },
+  {
+   "course": "sql-day6",
+   "topic": "Database and SQL",
+   "items": [
+    {
+     "term": "SQL",
+     "meaning": "Structured Query Language"
+    },
+    {
+     "term": "DQL",
+     "meaning": "Data Query Language (SELECT)"
+    },
+    {
+     "term": "DDL",
+     "meaning": "Data Definition Language (CREATE, ALTER, DROP, TRUNCATE)"
+    },
+    {
+     "term": "DML",
+     "meaning": "Data Manipulation Language (INSERT, UPDATE, DELETE)"
+    },
+    {
+     "term": "PK",
+     "meaning": "Primary key"
+    },
+    {
+     "term": "FK",
+     "meaning": "Foreign key"
+    },
+    {
+     "term": "ERD",
+     "meaning": "Entity-relationship diagram"
+    },
+    {
+     "term": "CTE",
+     "meaning": "Common table expression (WITH …)"
+    },
+    {
+     "term": "JSONB",
+     "meaning": "Binary JSON data type"
+    },
+    {
+     "term": "GUI",
+     "meaning": "Graphical user interface (pgAdmin 4)"
+    },
+    {
+     "term": "DOW",
+     "meaning": "Day of week (EXTRACT)"
+    }
+   ]
+  },
+  {
+   "course": "sql-day6",
+   "topic": "Banking terms",
+   "items": [
+    {
+     "term": "DPD",
+     "meaning": "Days past due"
+    },
+    {
+     "term": "NPL",
+     "meaning": "Non-Performing Loan (more than 90 DPD)"
+    },
+    {
+     "term": "CBN",
+     "meaning": "Central Bank of Nigeria"
+    },
+    {
+     "term": "KYC",
+     "meaning": "Know your customer"
+    },
+    {
+     "term": "BVN",
+     "meaning": "Bank Verification Number"
+    },
+    {
+     "term": "NUBAN",
+     "meaning": "10-digit account number standard"
+    },
+    {
+     "term": "EXCO",
+     "meaning": "Executive committee"
+    },
+    {
+     "term": "NGN",
+     "meaning": "Nigerian naira"
+    },
+    {
+     "term": "POS",
+     "meaning": "Point of sale"
+    },
+    {
+     "term": "ATM",
+     "meaning": "Automated teller machine"
+    },
+    {
+     "term": "USSD",
+     "meaning": "Short-code banking on any phone"
+    }
+   ]
   }
  ]
 }

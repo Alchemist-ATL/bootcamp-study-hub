@@ -1,0 +1,1221 @@
+{
+ "groups": [
+  {
+   "title": "Title and three habits",
+   "from": 1,
+   "to": 2,
+   "section": "A"
+  },
+  {
+   "title": "Module 1: business brief, PostgreSQL and pgAdmin 4",
+   "from": 3,
+   "to": 13,
+   "section": "A"
+  },
+  {
+   "title": "Module 2: schemas, types, constraints, DDL and DML",
+   "from": 14,
+   "to": 28,
+   "section": "B"
+  },
+  {
+   "title": "Module 3: retrieval and execution order",
+   "from": 29,
+   "to": 35,
+   "section": "C"
+  },
+  {
+   "title": "Module 4: filtering and NULL logic",
+   "from": 36,
+   "to": 46,
+   "section": "D"
+  },
+  {
+   "title": "Module 5: financial math, CASE and dates",
+   "from": 47,
+   "to": 58,
+   "section": "E"
+  },
+  {
+   "title": "Module 6: aggregating KPIs",
+   "from": 59,
+   "to": 65,
+   "section": "F"
+  },
+  {
+   "title": "Module 7: joins",
+   "from": 66,
+   "to": 76,
+   "section": "G"
+  },
+  {
+   "title": "Module 8: capstone and what comes next",
+   "from": 77,
+   "to": 83,
+   "section": "H"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/sql-day6/001.jpg",
+   "title": "SQL Fundamentals",
+   "text": [
+    "DATA & ANALYTICS BOOTCAMP  •  DAY 1 OF 3",
+    "From PostgreSQL Architecture & Table Creation to Safe Multi-Table Banking Queries",
+    "Architecture · Schemas · DDL / DML · Retrieval · Filtering · Financial Math · KPIs · Joins",
+    "PostgreSQL 16+ (14–18 Compatible) & pgAdmin 4 on core_db   |   100% Synthetic Banking Database"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/sql-day6/002.jpg",
+   "title": "Three Habits That Make Today Stick",
+   "text": [
+    "KEY IDEA",
+    "Type Every Query Yourself",
+    "Typing builds lasting muscle memory; fixing your own typo in pgAdmin teaches more than ten copy-pasted queries.",
+    "Check the Checksum Before Peeking",
+    "Every lab provides the exact expected row count and Naira figure. If your numbers differ, debug why before viewing reference SQL.",
+    "Always Ask: 'Does This Make Sense for the Bank?'",
+    "The most dangerous SQL mistakes do not throw errors — they return plausible-looking wrong numbers. Sanity-checking results is the #1 habit of a trusted bank analyst."
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/sql-day6/003.jpg",
+   "title": "The EXCO Brief, PostgreSQL Architecture, pgAdmin 4 & Connecting",
+   "text": [
+    "MODULE 1 OF 8  •  09:00 – 09:45 (45 Minutes)",
+    "MODULE OBJECTIVE",
+    "Understand the Bank EXCO diagnostic brief, separate the PostgreSQL server from the pgAdmin 4 client, navigate the 4-level hierarchy, create core_db, and run your first verified query."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/sql-day6/004.jpg",
+   "title": "The Business Problem — Bank EXCO Diagnostic Brief (1–3)",
+   "text": [
+    "SECTION 1.1",
+    "Business Intelligence Brief: The Head of Retail & Digital Banking has requested a Quarterly Channel Adoption, KYC Compliance & Account Dormancy Diagnostic ahead of EXCO. Spreadsheets cannot answer these six connected questions cleanly or repeatably:",
+    "Q1",
+    "Channel Reliability",
+    "Across Q3 (July–September 2026), which channels (MobileApp, OnlineBanking, USSD, Branch, POS, ATM) had the highest failure rates?",
+    "Q2",
+    "Digital Fee Leaders",
+    "Which of Nigeria's six geopolitical zones generated the most Successful fee revenue on digital channels?",
+    "Q3",
+    "KYC Remediation",
+    "Which Active account holders are missing an email address or phone number on file?"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/sql-day6/005.jpg",
+   "title": "The Business Problem — Bank EXCO Diagnostic Brief (4–6)",
+   "text": [
+    "SECTION 1.1 (cont.)",
+    "Q4",
+    "Dormancy Radar",
+    "How many Active accounts across Savings, Current, BizAccount, and Domiciliary have never recorded a single transaction?",
+    "Q5",
+    "Credit Portfolio Health",
+    "How are disbursed loans distributed across CBN-style delinquency risk tiers, and how many unique borrowers sit in each tier?",
+    "Q6",
+    "Unbanked-Credit Opportunity",
+    "Which customer segments and zones hold the largest pool of customers who have never taken a loan from the bank?"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/sql-day6/006.jpg",
+   "title": "New Concept — What Is SQL & Why PostgreSQL?",
+   "text": [
+    "SECTION 1.1 (cont.)",
+    "SQL — STRUCTURED QUERY LANGUAGE",
+    "▸ Universal Relational Language: SQL is the global standard used to define, store, and ask questions of relational databases.",
+    "▸ Enterprise Adoption: Every major commercial bank, fintech, telecom, and financial regulator runs on SQL.",
+    "▸ PostgreSQL Portability: PostgreSQL is one of the world's most respected enterprise open-source relational databases — and 95% of what you write transfers directly to SQL Server, Oracle, Snowflake, and BigQuery.",
+    "Define & Store",
+    "Tables, keys, strict banking types & integrity rules",
+    "Query & Audit",
+    "Repeatable, auditable answers to EXCO questions",
+    "95% Portable",
+    "Transfers to SQL Server, Oracle, Snowflake & BigQuery"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/sql-day6/007.jpg",
+   "title": "Agree the Banking Definitions First (Metric Governance)",
+   "text": [
+    "SECTION 1.2",
+    "Before writing a single line of SQL, analysts and business owners must lock in exact metric definitions. If two teams define 'Fee Revenue' differently, EXCO trusts neither report.",
+    "Banking Term · Exact Definition Used Across All 3 Bootcamp Days",
+    "Successful Transaction · A row in transactions where status = 'Successful'. Only Successful transactions affect account balances or count toward Fee Revenue.",
+    "Failed / Reversed · Failed attempts never settled; Reversed transactions were unwound. Neither counts as earned Fee Revenue.",
+    "Fee Revenue · SUM(fee_amount) across transactions where status = 'Successful'. (Credits carry fee_amount = 0.00.)",
+    "Digital Channels · Specifically: 'MobileApp', 'OnlineBanking', and 'USSD' (excluding Branch, POS, and ATM).",
+    "Q2 vs. Q3 2026 · Q2 runs from 2026-04-01 00:00:00 up to (<) 2026-07-01 00:00:00. Q3 runs from 2026-07-01 00:00:00 up to (<) 2026-10-01 00:00:00.",
+    "CBN Delinquency Tiers · 0 DPD = Performing / Paid Off; 1–30 DPD = Watchlist; 31–90 DPD = Substandard; >90 DPD = Non-Performing Loan (NPL)."
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/sql-day6/008.jpg",
+   "title": "PostgreSQL Server vs. pgAdmin 4 Client (Critical Distinction)",
+   "text": [
+    "SECTION 1.3",
+    "POSTGRESQL (DATABASE SERVER / ENGINE)",
+    "▸ Background Engine: Runs quietly on your laptop (localhost) or on a central bank server.",
+    "▸ Network Listener: Listens continuously on network port 5432.",
+    "▸ Storage & Integrity: Stores tables on disk, enforces primary/foreign key constraints, and executes SQL queries.",
+    "Port 5432",
+    "SQL Text →",
+    "← Result Grid",
+    "PGADMIN 4 (THE CLIENT / GUI COCKPIT)",
+    "▸ Graphical Window: Connects to the PostgreSQL server over port 5432.",
+    "▸ Query & Grid View: Sends your SQL text to the engine and displays returned rows as a clean data grid.",
+    "▸ One of Many Clients: Python, Power BI, Excel, and mobile banking apps connect to PostgreSQL the exact same way — pgAdmin is simply your analyst cockpit.",
+    "Permanent Mental Model: Closing pgAdmin 4 does NOT stop PostgreSQL or delete your data — the engine lives independently on port 5432."
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/sql-day6/009.jpg",
+   "title": "The 4-Level PostgreSQL Hierarchy",
+   "text": [
+    "SECTION 1.3 (cont.)",
+    "LEVEL 1  •  SERVER",
+    "Host : Port 5432",
+    "One PostgreSQL server can host many independent databases (e.g., postgres, core_db).",
+    "LEVEL 2  •  DATABASE",
+    "core_db",
+    "Isolated database container for all the training tables and analyst workspaces.",
+    "LEVEL 3  •  SCHEMA",
+    "public  /  sandbox",
+    "Logical folders / namespaces inside a database separating governed data from experiments.",
+    "LEVEL 4  •  OBJECTS",
+    "Tables, Columns, Constraints, Views",
+    "Actual banking tables (branches, customers, accounts, transactions, loans) and rules.",
+    "GOLDEN CONNECTION RULE",
+    "Always confirm which database your Query Tool tab is connected to (core_db — NOT postgres) before pressing F5."
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/sql-day6/010.jpg",
+   "title": "Connecting in pgAdmin 4 & Creating core_db",
+   "text": [
+    "SECTION 1.4",
+    "Open pgAdmin 4",
+    "Launch pgAdmin 4 and enter your master password if prompted.",
+    "Connect to Your Server",
+    "Option A (Local Install): Expand Servers → PostgreSQL 16 (or 14–18) and enter your postgres password.  Option B (Shared Server): Right-click Servers → Register → Server…, name it 'Bank Training', enter Host, Port 5432, Maintenance DB (postgres), Username & Password, and Save.",
+    "Create the Training Database",
+    "Right-click Databases → Create → Database…, type core_db (or your assigned core_uXX name on a shared server), and click Save.",
+    "Open a Query Tool on core_db",
+    "Click core_db once in the Browser tree, then click Tools → Query Tool. Confirm the tab header reads core_db (NOT postgres!)."
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/sql-day6/011.jpg",
+   "title": "A Two-Minute Tour of pgAdmin 4 — Analyst Cockpit Controls",
+   "text": [
+    "SECTION 1.5",
+    "pgAdmin Area / Shortcut · What It Does & Why It Matters",
+    "Browser Panel (Left) · Tree navigation: Servers → Databases → core_db → Schemas → public / sandbox → Tables.",
+    "Query Tool Editor (Top) · Where you type SQL. Check the connection strip at the top to confirm you are on core_db.",
+    "Data Output vs. Messages (Bottom) · Data Output displays your result grid. Messages displays row counts, timings, and exact red PostgreSQL error line numbers.",
+    "F5 (Execute) · Runs the ENTIRE editor if nothing is highlighted, or ONLY the highlighted SQL if you select a block. Highlighting one query at a time is the cleanest habit.",
+    "Ctrl+Space / Auto-Commit · Ctrl+Space auto-completes table/column names. Note: pgAdmin commits every statement automatically by default—so a careless UPDATE/DELETE without WHERE is permanent!"
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/sql-day6/012.jpg",
+   "title": "Lab 1.1 & Lab 1.2: First Connection Verification & Intentional Syntax Error Demo",
+   "text": [
+    "SECTION 1.6"
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/sql-day6/013.jpg",
+   "title": "Reading PostgreSQL Errors — Trailing Comma Before FROM",
+   "text": [
+    "SECTION 1.6 (cont.)",
+    "COMMON ERROR — TRAILING COMMA BEFORE FROM",
+    "ERROR:  syntax error at or near \"FROM\"",
+    "LINE 2: FROM public.branches;",
+    "^",
+    "HOW TO READ & FIX POSTGRESQL SYNTAX ERRORS",
+    "▸ Connection Verification: Confirm active_db reads core_db (or core_uXX) and active_schema reads public.",
+    "▸ Look One Word BEFORE the Caret (^): Whenever PostgreSQL points at FROM, you either left an extra trailing comma after the last column name or forgot a comma between two columns.",
+    "▸ Straight Quotes Only ('like this'): Never paste curly quotes from Microsoft Word or email into pgAdmin 4."
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/sql-day6/014.jpg",
+   "title": "Schemas, Tables, Constraints & Core DDL / DML",
+   "text": [
+    "MODULE 2 OF 8  •  09:45 – 10:35 (50 Minutes)",
+    "MODULE OBJECTIVE",
+    "Eliminate the 'black box': create your own schema and constrained banking tables, trigger real data-integrity errors, practice safe DML, load bootstrap/core_db.sql, and master Table Grain."
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/sql-day6/015.jpg",
+   "title": "Schemas & search_path — Governed Data vs. Isolated Sandbox",
+   "text": [
+    "SECTION 2.1",
+    "A schema is a logical container inside a database. PostgreSQL uses search_path to decide which schema to inspect when a table prefix is omitted.",
+    "public SCHEMA (GOVERNED PRODUCTION DATA)",
+    "▸ Production Separation: Banks store governed production tables inside schemas such as public or core_banking.",
+    "▸ On Default search_path: Because public sits on your default search_path, SELECT * FROM branches resolves automatically to public.branches.",
+    "▸ Master Bank Tables: Holds all 5 interconnected bank tables loaded in Section 2.5.",
+    "sandbox SCHEMA (ISOLATED ANALYST WORKSPACE)",
+    "▸ Safe Experimentation: Keeps DDL/DML drills cleanly separated from governed production tables.",
+    "▸ Explicit Prefix Required: Objects inside sandbox require explicit qualification (e.g., sandbox.branches, sandbox.customers).",
+    "▸ Zero Production Risk: Running bootstrap/core_db.sql resets only public tables while leaving sandbox untouched."
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/sql-day6/016.jpg",
+   "title": "Lab 2.1: Inspect search_path & Create Your Isolated Workspace",
+   "text": [
+    "SECTION 2.1"
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/sql-day6/017.jpg",
+   "title": "PostgreSQL Strict Data Types — Why Banking Money Uses NUMERIC",
+   "text": [
+    "SECTION 2.2",
+    "PostgreSQL Type · What It Stores · Banking Usage in core_db",
+    "INTEGER / IDENTITY · Exact whole numbers (auto-incrementing IDs) · branch_id, customer_id, account_id, txn_id, kyc_tier, days_past_due",
+    "NUMERIC(15,2) · Exact fixed-point decimals (up to 15 digits, 2 decimal places). Zero binary rounding drift—NEVER use FLOAT for Naira! · opening_balance, current_balance, amount, fee_amount, principal_amount",
+    "TEXT / VARCHAR / CHAR · Variable or fixed-length strings · full_name, narration, branch_code (VARCHAR(10)), account_number (CHAR(10)), currency (CHAR(3))",
+    "DATE / TIMESTAMP · Calendar date (YYYY-MM-DD) vs. exact date + time (YYYY-MM-DD HH:MM:SS) · onboarding_date, opened_date (DATE); txn_timestamp (TIMESTAMP)",
+    "BOOLEAN · Strict TRUE or FALSE · bvn_verified",
+    "JSONB · Structured binary JSON payload (activated on Day 3) · transactions.channel_metadata (device, app_ver, error_code)"
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/sql-day6/018.jpg",
+   "title": "Data-Integrity Constraints That Protect Financial Tables",
+   "text": [
+    "SECTION 2.3",
+    "Before loading the bank's 5-table database, building two constrained tables inside sandbox reveals how PostgreSQL enforces financial rules automatically:",
+    "PRIMARY KEY",
+    "Uniquely identifies every row (e.g., branch_id, customer_id) and blocks duplicates or NULLs.",
+    "UNIQUE",
+    "Prevents duplicate business identifiers such as branch_code ('BR-001') or 10-digit NUBAN account numbers.",
+    "FOREIGN KEY",
+    "Enforces valid parent-child links (REFERENCES sandbox.branches(branch_id)) — blocking orphan customer records.",
+    "NOT NULL",
+    "Guarantees mandatory banking attributes (full_name, segment, state) can never be left blank.",
+    "CHECK & DEFAULT",
+    "Enforces valid domains (segment IN ('Retail','Elite','SME','Corporate'); opening_deposit >= 0) and safe defaults."
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/sql-day6/019.jpg",
+   "title": "Lab 2.2: Hand-Code Two Constrained Tables in sandbox",
+   "text": [
+    "SECTION 2.3"
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/sql-day6/020.jpg",
+   "title": "Lab 2.3 & Lab 2.4: Insert Valid Records & Deliberate Constraint Rejection Drills",
+   "text": [
+    "SECTION 2.4"
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/sql-day6/021.jpg",
+   "title": "What This Means for the Bank — Storage-Layer Guardrails",
+   "text": [
+    "SECTION 2.4",
+    "UNCONSTRAINED SPREADSHEETS (VULNERABLE)",
+    "▸ No Storage Guardrails: Anyone can accidentally type -50000 as an opening deposit.",
+    "▸ Broken References: Invalid branch codes (e.g., Branch 99) or misspelled segments enter silently.",
+    "▸ Downstream Corruption: Bad cells silently distort monthly management packs and EXCO KPIs.",
+    "POSTGRESQL STORAGE GUARDRAILS (PROTECTED)",
+    "▸ Physical Rejection at Write Time: PostgreSQL rejects duplicate Primary Keys, orphan Foreign Keys, and negative CHECK violations before a row is ever stored.",
+    "▸ Zero Orphan Accounts or Duplicate NUBANs: Referential integrity holds regardless of which client app writes data.",
+    "▸ EXCO-Ready Foundation: Bad data is stopped at the storage layer before it can corrupt executive reports."
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/sql-day6/022.jpg",
+   "title": "Safe DML Guardrail, SQL Command Families & Cleanup Lifecycle",
+   "text": [
+    "SECTION 2.4 (cont.)",
+    "GOLDEN RULE OF UPDATE / DELETE: ALWAYS run a SELECT with your exact WHERE clause before running UPDATE or DELETE — forgetting WHERE updates or deletes every row in the table permanently (pgAdmin auto-commits by default)!",
+    "DQL (Query)",
+    "SELECT",
+    "Read-only data analysis — 95% of your day-to-day bank analyst work.",
+    "DDL (Structure)",
+    "CREATE • ALTER • DROP • TRUNCATE",
+    "Defines, modifies, or removes database objects and table structures.",
+    "DML (Data)",
+    "INSERT • UPDATE • DELETE",
+    "Adds, modifies, or removes data rows inside existing tables.",
+    "CLEANUP LIFECYCLE — DELETE vs. TRUNCATE vs. DROP",
+    "DELETE",
+    "Removes specific rows cleanly — supports a WHERE filter.",
+    "TRUNCATE",
+    "Instantly empties ALL rows while keeping the table structure intact.",
+    "DROP",
+    "Deletes BOTH the data and the table definition permanently."
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/sql-day6/023.jpg",
+   "title": "Lab 2.5: Safe UPDATE, DELETE & ALTER TABLE",
+   "text": [
+    "SECTION 2.4"
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/sql-day6/024.jpg",
+   "title": "Loading bootstrap/core_db.sql & Exact Load Checksums",
+   "text": [
+    "SECTION 2.5",
+    "▸ 1. Extract data.zip & Open Script: Extract data.zip locally, click the Open File icon (folder) inside your core_db Query Tool tab, and select bootstrap/core_db.sql.",
+    "▸ 2. Execute (F5): Press F5 with nothing highlighted. The script safely resets only the 5 public tables (leaving sandbox untouched), inserts all synthetic rows inside a transaction, and prints the 5-row checksum grid below.",
+    "branches",
+    "200",
+    "customers",
+    "260",
+    "accounts",
+    "4,000",
+    "transactions",
+    "loans",
+    "COMMON ERROR — Wrong database (\"postgres\"). Connect to core_db...",
+    "The seed script includes a built-in safety guard so you cannot accidentally pollute the default postgres database. Click core_db in the Browser tree, open a fresh Tools → Query Tool tab from there, and run bootstrap/core_db.sql again."
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/sql-day6/025.jpg",
+   "title": "The 5 Core Banking Tables — Row Grain & Keys",
+   "text": [
+    "SECTION 2.5 (cont.)",
+    "Tip: In pgAdmin 4, right-click core_db → ERD For Database to view the live visual entity-relationship diagram.",
+    "Table · Row Grain (1 Row =) · Rows · Primary Key & Foreign Keys",
+    "branches · One bank branch across Nigeria's 6 zones · 12 · PK: branch_id (UNIQUE: branch_code)",
+    "customers · One onboarded customer (Retail, Elite, SME, Corporate) · 200 · PK: customer_id | FK: home_branch_id → branches; referred_by_customer_id → customers",
+    "accounts · One customer bank account (10-digit NUBAN) · 260 · PK: account_id (UNIQUE: account_number) | FK: customer_id → customers; branch_id → branches",
+    "transactions · One transaction attempt (Credit or Debit) · 4,000 · PK: txn_id | FK: account_id → accounts",
+    "loans · One disbursed credit facility · 85 · PK: loan_id | FK: customer_id → customers"
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/sql-day6/026.jpg",
+   "title": "Visual ERD Topology (public Schema) & Table Grain",
+   "text": [
+    "SECTION 2.5 (cont.)",
+    "RELATIONAL TOPOLOGY — 1 = PARENT PRIMARY KEY   |   N = CHILD FOREIGN KEY",
+    "branches (12 rows)",
+    "PK: branch_id",
+    "customers (200 rows)",
+    "PK: customer_id",
+    "FK: home_branch_id",
+    "accounts (260 rows)",
+    "PK: account_id",
+    "FK: customer_id, branch_id",
+    "transactions (4,000 rows)",
+    "PK: txn_id",
+    "FK: account_id",
+    "1 : N",
+    "1 : N",
+    "1 : N",
+    "1 : N",
+    "loans (85 rows)",
+    "PK: loan_id",
+    "FK: customer_id",
+    "Additional Direct Relationships:",
+    "• branches (1) → accounts (N) via accounts.branch_id",
+    "• customers (1) → customers (N) via referred_by_customer_id",
+    "NEW CONCEPT — TABLE GRAIN (MEMORIZE BEFORE SUMMING ANY NAIRA COLUMN)",
+    "The grain of a table is what one single row represents. One customer can hold multiple accounts AND multiple loans; one account can have dozens of transactions. Always name the grain before summing any Naira column — forgetting grain causes the single most expensive reporting bug in banking SQL (Join Fan-Out, detected in Module 7 and solved on Day 2)."
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/sql-day6/027.jpg",
+   "title": "Enforced Domain Rules — Allowed Values (CHECK Constraints)",
+   "text": [
+    "SECTION 2.5 (cont.)",
+    "Column · Enforced Allowed Values (CHECK Constraints)",
+    "branches.zone · South West, South East, South South, North Central, North West, North East",
+    "customers.segment / kyc_tier · Retail, Elite, SME, Corporate  |  kyc_tier: 1, 2, 3  |  Only email, phone, referred_by_customer_id may be NULL",
+    "accounts.account_type / currency / status · Savings, Current, BizAccount, Domiciliary  |  NGN, USD, GBP  |  Active, Dormant, Frozen, Closed",
+    "transactions.txn_type / channel / status · Credit, Debit  |  MobileApp, OnlineBanking, USSD, Branch, POS, ATM  |  Successful, Failed, Reversed",
+    "loans.loan_product / loan_status · QuickKash, Personal Loan, SME Loan, Salary Advance  |  Performing, Watchlist, Non-Performing, Paid Off"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/sql-day6/028.jpg",
+   "title": "Lab 2.6: Inspect Loaded Master Data & Branches Preview",
+   "text": [
+    "SECTION 2.5"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/sql-day6/029.jpg",
+   "title": "Core Retrieval & SQL Logical Execution Order",
+   "text": [
+    "MODULE 3 OF 8  •  10:50 – 11:25 (35 Minutes)",
+    "MODULE OBJECTIVE",
+    "Write clean, deterministic SELECT queries with explicit columns, aliases, DISTINCT, ORDER BY (including NULLS LAST), and LIMIT / OFFSET — guided by PostgreSQL's Logical Execution Order."
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/sql-day6/030.jpg",
+   "title": "Precision Retrieval — SELECT, Aliases, DISTINCT, ORDER BY & LIMIT",
+   "text": [
+    "SECTION 3.1",
+    "Explicit Columns",
+    "Avoid SELECT * in production banking reports — name only the exact columns EXCO needs.",
+    "AS Aliases",
+    "Rename technical column names into clean executive headings (e.g., current_balance AS ngn_balance).",
+    "DISTINCT",
+    "Deduplicate repeated combinations (e.g., unique currency + account_type pairs across Active accounts).",
+    "ORDER BY + Tie-Breaker + NULLS LAST",
+    "Always control sort order explicitly with a tie-breaker (like account_id). PostgreSQL puts NULLs last in ASC and first in DESC — state NULLS LAST explicitly when sorting nullable columns like email.",
+    "LIMIT & OFFSET",
+    "Extract Top-N leaderboards (LIMIT 5) or paginate cleanly across result pages (LIMIT 5 OFFSET 5)."
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/sql-day6/031.jpg",
+   "title": "The Most Important Diagram of Day 1 — SQL Logical Execution Order",
+   "text": [
+    "SECTION 3.1 (cont.)",
+    "ORDER YOU WRITE SQL:",
+    "SELECT  →  FROM  →  JOIN  →  WHERE  →  GROUP BY  →  HAVING  →  ORDER BY  →  LIMIT",
+    "ORDER POSTGRESQL ACTUALLY EXECUTES SQL (STEPS 1 → 9):",
+    "Step 1: FROM",
+    "Locate base table",
+    "Step 2: JOIN",
+    "Combine tables",
+    "Step 3: WHERE",
+    "Filter raw rows",
+    "(No aliases yet!)",
+    "Step 4: GROUP BY",
+    "Form KPI buckets",
+    "Step 5: HAVING",
+    "Filter buckets",
+    "Step 6: SELECT",
+    "Create aliases!",
+    "(AS ngn_balance)",
+    "Step 7: DISTINCT",
+    "Remove duplicates",
+    "Step 8: ORDER BY",
+    "Sort output",
+    "(Aliases WORK!)",
+    "Step 9: LIMIT",
+    "Take Top-N rows",
+    "WHY THIS ELIMINATES 80% OF BEGINNER ERRORS",
+    "Because SELECT runs at Step 6, a column alias created in SELECT (e.g., AS ngn_balance) DOES NOT EXIST YET during WHERE (Step 3), so using it in WHERE throws an error — but it DOES exist by ORDER BY (Step 8), so ORDER BY ngn_balance DESC works cleanly!"
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/sql-day6/032.jpg",
+   "title": "Example 3.1: Execution-Order Error Demo & Corrected Top-5 NGN Query",
+   "text": [
+    "SECTION 3.1"
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/sql-day6/033.jpg",
+   "title": "Common Error — Column Alias Used Inside WHERE",
+   "text": [
+    "SECTION 3.1 (cont.)",
+    "COMMON ERROR — COLUMN ALIAS USED INSIDE WHERE",
+    "ERROR:  column \"ngn_balance\" does not exist",
+    "LINE 3: WHERE ngn_balance > 10000000;",
+    "THE PERMANENT FIX",
+    "▸ Inside WHERE (Step 3): Always filter on the real table column name (e.g., WHERE currency = 'NGN' AND current_balance > 10000000).",
+    "▸ Inside ORDER BY (Step 8): Use your SELECT alias freely (e.g., ORDER BY ngn_balance DESC, account_id LIMIT 5)."
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/sql-day6/034.jpg",
+   "title": "Lab 3: Basic Banking Retrieval (Tasks 1–3)",
+   "text": [
+    "SECTION 3.2"
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/sql-day6/035.jpg",
+   "title": "Lab 3 Verification Checksums (Verify Before Peeking!)",
+   "text": [
+    "SECTION 3.2 (cont.)",
+    "Match Your Query Row Counts & Top Rows Against These Audited Checksums:",
+    "Task 1 (Top 10 NGN Balances): 10 rows returned — #1 = account 0057424363 at ₦29,043,484.25.",
+    "Task 2 (Active Product Catalogue): 5 distinct (currency, account_type) rows returned.",
+    "Task 3 (Newest Onboardings): 10 rows returned — #1 = customer 195, Gbenga Sani, onboarded 2026-09-01."
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/sql-day6/036.jpg",
+   "title": "Surgical Filtering & Three-Valued NULL Logic",
+   "text": [
+    "MODULE 4 OF 8  •  11:25 – 12:20 (55 Minutes)",
+    "MODULE OBJECTIVE",
+    "Filter banking rows with surgical accuracy, defeat AND/OR operator-precedence bugs, match messy narrations with ILIKE, and master PostgreSQL three-valued NULL logic."
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/sql-day6/037.jpg",
+   "title": "Simple Conditions & PostgreSQL Strict Case-Sensitivity",
+   "text": [
+    "SECTION 4.1",
+    "WHERE keeps ONLY rows whose condition evaluates to TRUE — rows evaluating to FALSE or UNKNOWN are dropped.",
+    "=",
+    "Equal to",
+    "<>",
+    "Not equal",
+    "<",
+    "Strictly less",
+    "<=",
+    "Less or equal",
+    ">",
+    "Strictly greater",
+    ">=",
+    "Greater or equal",
+    "LITERAL QUOTING RULES",
+    "▸ Text Literals: Always use single straight quotes — e.g., segment = 'Corporate'.",
+    "▸ Numbers: Never wrap numeric values in quotes — e.g., amount > 50000.",
+    "▸ Dates: ISO format inside single quotes — e.g., '2026-09-30'.",
+    "POSTGRESQL STRICT CASE-SENSITIVITY",
+    "▸ Exact Casing Required: PostgreSQL text equality is strictly case-sensitive.",
+    "▸ Silent Zero-Row Trap: WHERE segment = 'corporate' throws ZERO error — it silently returns 0 rows instead of the 26 'Corporate' customers!"
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/sql-day6/038.jpg",
+   "title": "Example 4.1: Simple Equality Filter (26 Corporate Customers)",
+   "text": [
+    "SECTION 4.1"
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/sql-day6/039.jpg",
+   "title": "Live Trap #1 — Boolean Precedence (AND Evaluates Before OR)",
+   "text": [
+    "SECTION 4.2",
+    "Business Request: List all Elite OR SME customers whose home branch is Marina Head Office (home_branch_id = 1, Lagos).",
+    "WITHOUT PARENTHESES — SILENTLY WRONG!",
+    "WHERE segment = 'Elite'",
+    "OR segment = 'SME' AND home_branch_id = 1",
+    "SQL reads: ALL Elite nationwide OR (SME at Branch 1)",
+    "50 ROWS (NO ERROR!)",
+    "WITH PARENTHESES OR IN — EXACT!",
+    "WHERE (segment = 'Elite' OR segment = 'SME')",
+    "AND home_branch_id = 1",
+    "Or cleaner: WHERE segment IN ('Elite', 'SME') AND home_branch_id = 1",
+    "11 MARINA ROWS (EXACT!)",
+    "LIVE TRAP #1 RULE — NEVER MIX AND + OR WITHOUT PARENTHESES",
+    "Whenever a WHERE clause combines AND with OR, wrap the OR group in explicit parentheses — or replace repeated OR conditions on the same column with IN ('Elite', 'SME')."
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/sql-day6/040.jpg",
+   "title": "Live Trap #1: Boolean Precedence Bug — 50 Rows vs. 11 Rows",
+   "text": [
+    "SECTION 4.2"
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/sql-day6/041.jpg",
+   "title": "Filtering Shortcuts — IN, BETWEEN, LIKE & PostgreSQL ILIKE",
+   "text": [
+    "SECTION 4.3",
+    "IN (...)   —   Clean List Matching",
+    "Replaces chained OR conditions cleanly on one column (e.g., status IN ('Dormant', 'Frozen')).",
+    "BETWEEN a AND b   —   Inclusive Numeric / Date Range",
+    "Includes both endpoints (e.g., ₦1M to ₦5M). Warning: dangerous on TIMESTAMP columns (see Module 5 Live Trap #4!).",
+    "LIKE '%airtime%'   —   Case-Sensitive Wildcard (%)",
+    "Matches exact lowercase only — misses 'AIRTIME TOPUP' & 'Airtime Purchase' (returns only 37 rows!).",
+    "ILIKE '%airtime%'   —   PostgreSQL Case-Insensitive",
+    "Catches ALL mixed-case bank narrations ('AIRTIME TOPUP', 'Airtime Purchase', 'airtime recharge' → 244 rows!)."
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/sql-day6/042.jpg",
+   "title": "Example 4.3: Case-Sensitive LIKE (37 Rows) vs. Case-Insensitive ILIKE (244 Rows)",
+   "text": [
+    "SECTION 4.3"
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/sql-day6/043.jpg",
+   "title": "Live Trap #2 — Three-Valued NULL Logic (TRUE / FALSE / UNKNOWN)",
+   "text": [
+    "SECTION 4.4",
+    "TRUE",
+    "KEPT by WHERE",
+    "Row passes into query output",
+    "FALSE",
+    "DROPPED by WHERE",
+    "Row excluded cleanly",
+    "UNKNOWN (NULL)",
+    "DROPPED by WHERE!",
+    "email = NULL evaluates to UNKNOWN — never TRUE!",
+    "In SQL, NULL does NOT mean zero (0) or an empty string ('') — it means UNKNOWN. Asking 'Is this unknown email equal to unknown?' (WHERE email = NULL) evaluates to UNKNOWN, so PostgreSQL drops every single row with zero warning.",
+    "WRONG — BROKEN EQUALITY TEST",
+    "WHERE email = NULL",
+    "Silently returns 0 rows even though 31 customers have no email on file!",
+    "RIGHT — EXPLICIT NULL PREDICATE",
+    "WHERE email IS NULL  /  IS NOT NULL",
+    "Returns all 31 customers missing an email address cleanly!"
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/sql-day6/044.jpg",
+   "title": "Live Trap #2: Broken = NULL Test (0 Rows) vs. IS NULL (31 Rows)",
+   "text": [
+    "SECTION 4.4"
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/sql-day6/045.jpg",
+   "title": "Lab 4: Compliance & Operations Filter Tickets (Tasks 1–5)",
+   "text": [
+    "SECTION 4.5"
+   ]
+  },
+  {
+   "n": 46,
+   "img": "slides/sql-day6/046.jpg",
+   "title": "Lab 4 Verification Checksums (Verify Before Peeking!)",
+   "text": [
+    "SECTION 4.5 (cont.)",
+    "Match Your Filter Query Row Counts Against These Audited Checksums:",
+    "Task 1 (Missing Email OR Phone): 41 rows.",
+    "Task 2 (Unverified BVN Audit): 11 rows.",
+    "Task 3 (High-Value Failed USSD Debits > ₦50,000): 31 rows.",
+    "Task 4 (Airtime Narration Search using ILIKE): 244 rows.",
+    "Task 5 (Account Status & Balance Band): 27 Dormant/Frozen accounts & 97 NGN accounts between ₦1,000,000 and ₦5,000,000."
+   ]
+  },
+  {
+   "n": 47,
+   "img": "slides/sql-day6/047.jpg",
+   "title": "Financial Math, Casting, CASE Logic & Timestamps",
+   "text": [
+    "MODULE 5 OF 8  •  13:20 – 14:10 (50 Minutes)",
+    "MODULE OBJECTIVE",
+    "Defeat PostgreSQL's integer-division trap, protect financial ratios with NULLIF, classify CBN delinquency tiers with CASE WHEN, clean blanks with COALESCE, and filter timestamps safely."
+   ]
+  },
+  {
+   "n": 48,
+   "img": "slides/sql-day6/048.jpg",
+   "title": "Live Trap #3 — PostgreSQL Integer Division",
+   "text": [
+    "SECTION 5.1",
+    "When PostgreSQL divides two INTEGERs, it discards the decimal remainder completely. Calculating a 45% approval rate as 18 / 40 silently returns 0!",
+    "WRONG — INTEGER / INTEGER",
+    "18 / 40  =  0",
+    "Decimal remainder (.45) is truncated!",
+    "Zero error raised — silent wrong KPI.",
+    "RIGHT — DECIMAL LITERAL OR ::NUMERIC CAST",
+    "ROUND(100.0 * 18 / 40, 2)  →  45.00",
+    "ROUND((18::NUMERIC / 40) * 100, 2)  →  45.00",
+    "Permanent Habit: Always start every SQL percentage calculation with 100.0 (a decimal literal) or cast the numerator explicitly with ::NUMERIC."
+   ]
+  },
+  {
+   "n": 49,
+   "img": "slides/sql-day6/049.jpg",
+   "title": "Live Trap #3: Integer Division (0) vs. Explicit Numeric Casting (45.00%)",
+   "text": [
+    "SECTION 5.1"
+   ]
+  },
+  {
+   "n": 50,
+   "img": "slides/sql-day6/050.jpg",
+   "title": "Protecting Financial Ratios — ROUND & NULLIF",
+   "text": [
+    "SECTION 5.2",
+    "THE ZERO-DENOMINATOR CRASH",
+    "▸ Real Banking Edge Case: In core_db, loan_id = 1 is a reversed / zero-principal Paid Off record where principal_amount = 0.00.",
+    "▸ Report Failure: A single zero denominator crashes the entire report with ERROR: division by zero.",
+    "NULLIF(denominator, 0) SAFETY GUARD",
+    "▸ How NULLIF Works: NULLIF(principal_amount, 0) turns 0 into NULL cleanly while leaving non-zero values unchanged.",
+    "▸ Graceful Output: Dividing by NULL returns [null] for loan_id = 1 instead of crashing the query, while loans 2–85 calculate exact percentages cleanly with ROUND(..., 2).",
+    "PRODUCTION-SAFE RATIO PATTERN:",
+    "ROUND( 100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2 ) AS pct_repaid"
+   ]
+  },
+  {
+   "n": 51,
+   "img": "slides/sql-day6/051.jpg",
+   "title": "Example 5.2: Safe Loan Repayment Ratio with NULLIF (Notice loan_id = 1)",
+   "text": [
+    "SECTION 5.2"
+   ]
+  },
+  {
+   "n": 52,
+   "img": "slides/sql-day6/052.jpg",
+   "title": "Filling Gaps with COALESCE & Classifying Risk with CASE WHEN",
+   "text": [
+    "SECTION 5.3",
+    "COALESCE(value, fallback)",
+    "▸ Returns First Non-NULL Value: Replaces missing cells with clean business labels.",
+    "▸ Contact-Centre Ready: Ideal for KYC remediation lists — e.g., COALESCE(email, 'No Email on File') or COALESCE(phone, 'Missing').",
+    "EXAMPLE TRANSFORMATION:",
+    "email = NULL  →  'No Email on File'",
+    "email = 'ada@bank.ng'  →  'ada@bank.ng'",
+    "CASE WHEN — TOP-TO-BOTTOM EVALUATION (FIRST MATCH WINS)",
+    "Evaluates conditions top-to-bottom and stops at the FIRST match — always order thresholds cleanly and close with ELSE ... END AS alias.",
+    "WHEN days_past_due = 0",
+    "Performing / Paid Off (0 DPD)",
+    "WHEN days_past_due <= 30",
+    "Watchlist (1–30 DPD)",
+    "WHEN days_past_due <= 90",
+    "Substandard (31–90 DPD)",
+    "ELSE",
+    "NPL (>90 DPD)   [END AS cbn_risk_tier]"
+   ]
+  },
+  {
+   "n": 53,
+   "img": "slides/sql-day6/053.jpg",
+   "title": "Example 5.3: CBN-Style Delinquency Bucketing with CASE WHEN",
+   "text": [
+    "SECTION 5.3"
+   ]
+  },
+  {
+   "n": 54,
+   "img": "slides/sql-day6/054.jpg",
+   "title": "Live Trap #4 — The Timestamp BETWEEN Trap",
+   "text": [
+    "SECTION 5.4",
+    "transactions.txn_timestamp is a TIMESTAMP (hours, minutes, seconds). Writing BETWEEN '2026-09-01' AND '2026-09-30' stops at midnight (2026-09-30 00:00:00) — silently dropping every transaction during the day on September 30th!",
+    "SEPTEMBER 2026 TRANSACTION TIMELINE:",
+    "Sept 1 00:00:00  ──────────────────────────────  Sept 30 00:00:00",
+    "BETWEEN captures 682 rows",
+    "Sept 30 (Daytime)",
+    "24 ROWS DROPPED!",
+    "BROKEN — BETWEEN ON TIMESTAMP",
+    "WHERE txn_timestamp BETWEEN '2026-09-01' AND '2026-09-30'",
+    "Returns 682 rows — silently loses 24 transactions!",
+    "SAFE — HALF-OPEN RANGE (>= AND <)",
+    "WHERE txn_timestamp >= '2026-09-01'",
+    "AND txn_timestamp <  '2026-10-01'",
+    "Returns all 706 rows — 24 Sept 30 transactions saved!",
+    "PERMANENT HABIT + DAY 3 PERFORMANCE BONUS",
+    "For every TIMESTAMP filter, always write >= start AND < next_period_start. On Day 3, this exact half-open pattern is also 50x–100x faster with PostgreSQL indexes."
+   ]
+  },
+  {
+   "n": 55,
+   "img": "slides/sql-day6/055.jpg",
+   "title": "Live Trap #4: Timestamp BETWEEN Trap — 682 Rows vs. 706 Rows",
+   "text": [
+    "SECTION 5.4"
+   ]
+  },
+  {
+   "n": 56,
+   "img": "slides/sql-day6/056.jpg",
+   "title": "PostgreSQL Date & Timestamp Toolkit",
+   "text": [
+    "SECTION 5.4 (cont.)",
+    "PostgreSQL Date Tool · What It Does · Example",
+    "DATE_TRUNC('month', ts)::DATE · Rounds a date/timestamp down to the 1st of its month (sorts & charts natively as a real DATE) · 2026-09-17 11:08:50  →  2026-09-01",
+    "TO_CHAR(date_col, 'YYYY-MM') · Formats a date as text (always include YYYY so two different years never merge!) · 2026-09-17  →  '2026-09'",
+    "EXTRACT(YEAR FROM date_col) · Pulls an integer component (YEAR, MONTH, DAY, DOW) · 2026-09-17  →  2026",
+    "DATE '2026-09-30' - onboarding_date · Subtracts two DATEs to return exact tenure in whole days (fixed cutoff = repeatable reports) · 2026-09-30 - 2021-02-08  →  2060 days"
+   ]
+  },
+  {
+   "n": 57,
+   "img": "slides/sql-day6/057.jpg",
+   "title": "Lab 5: Risk Tiers, Clean Contacts & Q3 MobileApp Volume (Tasks 1–3)",
+   "text": [
+    "SECTION 5.5"
+   ]
+  },
+  {
+   "n": 58,
+   "img": "slides/sql-day6/058.jpg",
+   "title": "Lab 5 Verification Checksums (Verify Before Peeking!)",
+   "text": [
+    "SECTION 5.5 (cont.)",
+    "Match Your Calculations Against These Audited Checksums:",
+    "Task 1 (Contact Hygiene): First 5 customers missing email or phone displayed cleanly with 'No Email on File' / 'No Phone on File' via COALESCE.",
+    "Task 2 (Q3 MobileApp Throughput): 710 transactions  |  Total Amount = ₦90,712,224.00 (safe half-open range 2026-07-01 to < 2026-10-01).",
+    "Task 3 (Longest-Tenured Customers as of 2026-09-30): #1 = Ekaette Nwosu (onboarded 2021-02-08, 2,060 days with bank)."
+   ]
+  },
+  {
+   "n": 59,
+   "img": "slides/sql-day6/059.jpg",
+   "title": "Aggregating Banking KPIs (GROUP BY, HAVING & COUNT(DISTINCT))",
+   "text": [
+    "MODULE 6 OF 8  •  14:10 – 15:00 (50 Minutes)",
+    "MODULE OBJECTIVE",
+    "Turn thousands of raw transaction rows into executive KPIs, distinguish total transactions from unique active accounts, and apply WHERE vs. HAVING cleanly."
+   ]
+  },
+  {
+   "n": 60,
+   "img": "slides/sql-day6/060.jpg",
+   "title": "Aggregate Functions & The Three Essential Forms of COUNT",
+   "text": [
+    "SECTION 6.1",
+    "Aggregate functions collapse many rows into one summary number. In banking analytics, separating the three forms of COUNT is non-negotiable:",
+    "COUNT(*)",
+    "Total Rows / Attempts",
+    "Counts EVERY single row — including rows with NULL values (e.g., 200 total customers; 4,000 total transaction attempts).",
+    "COUNT(col)",
+    "Non-NULL Values Only",
+    "Automatically skips NULL cells — revealing data completeness (e.g., COUNT(email) = 169 vs. COUNT(phone) = 188).",
+    "COUNT(DISTINCT col)",
+    "Unique Entities",
+    "Counts unique active accounts or unique borrowers — preventing multi-transaction or multi-loan double counting!",
+    "COMPANION NUMERIC AGGREGATES",
+    "SUM(col)  •  AVG(col)  •  MIN(col)  •  MAX(col)   —   Pair with ROUND(..., 2) for executive Naira balance and fee reporting."
+   ]
+  },
+  {
+   "n": 61,
+   "img": "slides/sql-day6/061.jpg",
+   "title": "Demo 6.1 & Demo 6.2",
+   "text": [
+    "SECTION 6.1",
+    "Comparing the Three Forms of COUNT & Bank-Wide NGN Summary"
+   ]
+  },
+  {
+   "n": 62,
+   "img": "slides/sql-day6/062.jpg",
+   "title": "GROUP BY & PostgreSQL's Strict Grouping Rule",
+   "text": [
+    "SECTION 6.2",
+    "▸ How GROUP BY Works: Splits raw rows into logical buckets (e.g., by month and channel) and runs every aggregate function inside each bucket independently.",
+    "▸ Golden Rule of GROUP BY: Every column listed in SELECT must EITHER appear inside an aggregate function (COUNT, SUM, AVG, MIN, MAX) OR be explicitly listed in GROUP BY.",
+    "COMMON ERROR — MISSING COLUMN IN GROUP BY",
+    "ERROR:  column \"customers.segment\" must appear in the GROUP BY clause",
+    "or be used in an aggregate function",
+    "WHY POSTGRESQL IS STRICT (AND WHY THAT PROTECTS BANKING REPORTS)",
+    "If a query selects segment alongside COUNT(*) without GROUP BY segment, PostgreSQL refuses to guess which segment name to print — preventing arbitrary, non-deterministic summary rows. Fix: add every non-aggregated SELECT column to GROUP BY."
+   ]
+  },
+  {
+   "n": 63,
+   "img": "slides/sql-day6/063.jpg",
+   "title": "WHERE vs. HAVING & Inline Conditional Counting",
+   "text": [
+    "SECTION 6.3",
+    "WHERE  (EXECUTION STEP 3)",
+    "▸ Filters RAW ROWS before buckets are formed.",
+    "▸ Cannot reference aggregate functions like SUM() or COUNT().",
+    "▸ Example: WHERE channel IN ('MobileApp', 'OnlineBanking', 'USSD').",
+    "HAVING  (EXECUTION STEP 5)",
+    "▸ Filters SUMMARY BUCKETS after GROUP BY aggregates are computed.",
+    "▸ Built specifically to filter on COUNT(*), SUM(...), or AVG(...).",
+    "▸ Example: HAVING SUM(CASE WHEN status = 'Successful' THEN amount ELSE 0 END) > 10000000.",
+    "SINGLE-PASS INLINE CONDITIONAL COUNTING — SUM(CASE WHEN ...)",
+    "Combining SUM(CASE WHEN ...) inside GROUP BY computes total attempts, failed counts, successful throughput, and fee revenue in a single clean pass:",
+    "SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END) AS failed_txns"
+   ]
+  },
+  {
+   "n": 64,
+   "img": "slides/sql-day6/064.jpg",
+   "title": "Lab 6: Monthly Digital Channel KPIs & Multi-Account Holders (Tasks 1–2)",
+   "text": [
+    "SECTION 6.4"
+   ]
+  },
+  {
+   "n": 65,
+   "img": "slides/sql-day6/065.jpg",
+   "title": "Lab 6 Verification Checksums (Verify Before Peeking!)",
+   "text": [
+    "SECTION 6.4 (cont.)",
+    "Match Your Aggregated KPI Row Counts Against These Audited Checksums:",
+    "Task 1 (Monthly Digital Channel Performance): 13 rows pass HAVING successful_throughput > ₦10,000,000 (out of 18 total month × digital-channel rows; 5 USSD months fall below ₦10M).",
+    "Task 2 (Multi-Account Customers): 65 customers hold 2 or more accounts across the bank."
+   ]
+  },
+  {
+   "n": 66,
+   "img": "slides/sql-day6/066.jpg",
+   "title": "Connecting the Bank — Relational Joins",
+   "text": [
+    "MODULE 7 OF 8  •  15:15 – 16:15 (60 Minutes)",
+    "MODULE OBJECTIVE",
+    "Chain 2–4 tables with INNER JOIN, find missing and dormant records with LEFT JOIN anti-joins, defeat the LEFT JOIN + COUNT(*) bug, and lock in the Row-Count Sanity Check habit."
+   ]
+  },
+  {
+   "n": 67,
+   "img": "slides/sql-day6/067.jpg",
+   "title": "INNER JOIN Chaining, Table Aliases & Preventing Ambiguity",
+   "text": [
+    "SECTION 7.1",
+    "Almost every EXCO question spans multiple tables — e.g., 'Fee revenue by geopolitical zone' links transactions → accounts → customers → branches:",
+    "transactions  AS t",
+    "t.fee_amount",
+    "t.account_id",
+    "accounts  AS a",
+    "a.account_id",
+    "a.customer_id",
+    "customers  AS c",
+    "c.customer_id",
+    "c.home_branch_id",
+    "branches  AS b",
+    "b.branch_id",
+    "b.zone",
+    "COMMON ERROR — column reference \"account_id\" is ambiguous",
+    "ERROR:  column reference \"account_id\" is ambiguous",
+    "Qualification Standard: Give every table a short alias (t, a, c, b) and prefix EVERY column with its alias (t.account_id, a.account_id, b.zone) once more than one table appears in a query."
+   ]
+  },
+  {
+   "n": 68,
+   "img": "slides/sql-day6/068.jpg",
+   "title": "The #1 Safety Habit — Pre/Post-Join Row-Count Sanity Check",
+   "text": [
+    "SECTION 7.1 (cont.)",
+    "PRE-JOIN BASE TABLE",
+    "4,000",
+    "raw public.transactions rows",
+    "MUST EQUAL =",
+    "POST-JOIN 4-TABLE CHAIN",
+    "4,000",
+    "transactions → accounts → customers → branches",
+    "WHEN TO STOP IMMEDIATELY — JOIN FAN-OUT ALERT",
+    "▸ Always verify COUNT(*) before and after joining BEFORE summing any Naira amount.",
+    "▸ Joining a child table (transactions) UP to its parent lookup tables (accounts → customers → branches) MUST keep the exact 4,000 row count.",
+    "▸ If a join unexpectedly INCREASES your row count, STOP immediately — you have triggered row multiplication (Join Fan-Out), which Day 2 solves cleanly using CTEs."
+   ]
+  },
+  {
+   "n": 69,
+   "img": "slides/sql-day6/069.jpg",
+   "title": "Example 7.1: Mandatory Pre/Post-Join Row-Count Sanity Check (4,000 = 4,000)",
+   "text": [
+    "SECTION 7.1"
+   ]
+  },
+  {
+   "n": 70,
+   "img": "slides/sql-day6/070.jpg",
+   "title": "LEFT JOIN & The Anti-Join Pattern (WHERE right.pk IS NULL)",
+   "text": [
+    "SECTION 7.2",
+    "WHY INNER JOIN CANNOT FIND GAPS",
+    "INNER JOIN silently drops every row that lacks a match on the other side — making it impossible to answer 'Which onboarded customers have ZERO accounts?' or 'Which Active accounts have ZERO transactions?'",
+    "HOW LEFT JOIN + ANTI-JOIN ISOLATES GAPS",
+    "LEFT JOIN keeps EVERY row from the left table and pads unmatched right-table columns with NULL. Adding WHERE right.primary_key IS NULL keeps ONLY the unmatched gap rows (the Anti-Join pattern)!",
+    "ANTI-JOIN BANKING PATTERNS YOU USE TODAY:",
+    "▸ Customer Acquisition Gap: customers LEFT JOIN accounts ... WHERE a.account_id IS NULL → isolates 15 onboarded customers with ZERO bank accounts.",
+    "▸ Account Dormancy Radar: accounts LEFT JOIN transactions ... WHERE a.status = 'Active' AND t.txn_id IS NULL → isolates 30 Active accounts with ZERO transactions ever.",
+    "▸ Unbanked-Credit Opportunity: customers LEFT JOIN loans ... WHERE l.loan_id IS NULL → isolates 125 customers who have never taken a loan from the bank."
+   ]
+  },
+  {
+   "n": 71,
+   "img": "slides/sql-day6/071.jpg",
+   "title": "Example 7.2: LEFT JOIN Anti-Join — Customer Acquisition Gap (15 Rows)",
+   "text": [
+    "SECTION 7.2"
+   ]
+  },
+  {
+   "n": 72,
+   "img": "slides/sql-day6/072.jpg",
+   "title": "Live Trap #5 — The LEFT JOIN + COUNT(*) Bug (Branch 12)",
+   "text": [
+    "SECTION 7.3",
+    "After a LEFT JOIN, a branch with ZERO accounts (Branch 12, Yola Main Branch, North East) still appears as 1 row padded with NULLs on the right side.",
+    "WRONG — COUNT(*) COUNTS PADDED NULL ROW!",
+    "Branch 12 — Yola Main Branch",
+    "COUNT(*)  =  1",
+    "Falsely reports 1 account for an empty branch!",
+    "RIGHT — COUNT(a.account_id) SKIPS NULL!",
+    "Branch 12 — Yola Main Branch",
+    "COUNT(a.account_id) = 0",
+    "Accurately returns 0 accounts (while Branches 6, 11, 8, 10 return 15–18)!",
+    "Permanent LEFT JOIN Rule: Whenever counting child records after a LEFT JOIN, ALWAYS count the right table's primary key — COUNT(right.pk) — NEVER COUNT(*)!"
+   ]
+  },
+  {
+   "n": 73,
+   "img": "slides/sql-day6/073.jpg",
+   "title": "Live Trap #5: Proving COUNT(*) vs. COUNT(right.pk) on Branch 12",
+   "text": [
+    "SECTION 7.3"
+   ]
+  },
+  {
+   "n": 74,
+   "img": "slides/sql-day6/074.jpg",
+   "title": "Join Family Quick Reference — Choosing the Right Join",
+   "text": [
+    "SECTION 7.4",
+    "Join Type · What It Keeps · Banking Use Case",
+    "INNER JOIN · Only rows that match on BOTH sides. · Combining transactions with their accounts, customers, and branches.",
+    "LEFT JOIN · ALL rows from the left table + matching right rows (NULL if unmatched). · Finding dormant accounts, zero-loan customers, or counts that must include 0.",
+    "RIGHT JOIN · Mirror image of LEFT JOIN (all right rows). Teams rewrite as LEFT JOIN for readability. · Rarely used directly; flip table order and write LEFT JOIN instead.",
+    "FULL OUTER JOIN · ALL rows from BOTH sides (NULL where either side lacks a match). · Reconciling two mismatched populations (covered hands-on in Day 2 Module 2)."
+   ]
+  },
+  {
+   "n": 75,
+   "img": "slides/sql-day6/075.jpg",
+   "title": "Lab 7: Zone Fee Revenue & Dormancy Anti-Joins (Tasks 1–2)",
+   "text": [
+    "SECTION 7.5"
+   ]
+  },
+  {
+   "n": 76,
+   "img": "slides/sql-day6/076.jpg",
+   "title": "Lab 7 Verification Checksums (Verify Before Peeking!)",
+   "text": [
+    "SECTION 7.5 (cont.)",
+    "Match Your Multi-Table Join Outputs Against These Audited Checksums:",
+    "Task 1 (All-Channel Fee Revenue by Zone): 6 rows totaling ₦89,712.24 across all channels (#1 = South West at ₦22,831.50; #6 = North East at ₦9,287.58).",
+    "Task 2 (Active Dormancy List): Exactly 30 Active accounts have zero transactions ever."
+   ]
+  },
+  {
+   "n": 77,
+   "img": "slides/sql-day6/077.jpg",
+   "title": "Day 1 Capstone — The Bank EXCO Diagnostic Pack",
+   "text": [
+    "MODULE 8 OF 8  •  16:15 – 17:00 (45 Minutes)",
+    "MODULE OBJECTIVE",
+    "Independently answer all 6 EXCO business questions from a blank Query Tool, verify your outputs against the Checksum-First Table before reviewing solutions, and save exco_diagnostic_day1.sql."
+   ]
+  },
+  {
+   "n": 78,
+   "img": "slides/sql-day6/078.jpg",
+   "title": "Capstone 8.1: Six Bank EXCO Diagnostic Queries (Save as exco_diagnostic_day1.sql)",
+   "text": [
+    "SECTION 8.1"
+   ]
+  },
+  {
+   "n": 79,
+   "img": "slides/sql-day6/079.jpg",
+   "title": "Capstone Tasks & Checksum-First Verification Table (Q1 – Q3)",
+   "text": [
+    "SECTION 8.1",
+    "Work independently for 35 minutes and save all 6 queries in exco_diagnostic_day1.sql. Compare your row count and headline figure after every query.",
+    "# · EXCO Business Question · Expected Checksum (Verify Before Peeking!)",
+    "Q1 · Channel Reliability (Q3): For 2026-07-01 to < 2026-10-01, show each channel's attempts, failed_count, and failure_rate_pct (100.0 / NULLIF), highest failure rate first. · 6 rows | Worst: USSD (300 attempts, 48 failed, 16.00%) | Best: Branch (247 attempts, 5 failed, 2.02%)",
+    "Q2 · Digital Fee Leaders by Zone: 4-table INNER JOIN ranking all 6 zones by Successful fee_amount across MobileApp, OnlineBanking, and USSD. · 6 rows | Grand Total Digital Fees = ₦68,692.08 | #1 South West (₦17,546.47), #6 North East (₦6,958.81)",
+    "Q3 · KYC Contact Remediation List: Unique Active account holders missing email OR phone, displaying 'Missing' via COALESCE, with home branch and kyc_tier. · 32 unique customers (using DISTINCT so multi-account holders appear once)"
+   ]
+  },
+  {
+   "n": 80,
+   "img": "slides/sql-day6/080.jpg",
+   "title": "Capstone Tasks & Checksum-First Verification Table (Q4 – Q6)",
+   "text": [
+    "SECTION 8.1 (cont.)",
+    "# · EXCO Business Question · Expected Checksum (Verify Before Peeking!)",
+    "Q4 · All-Time Account Dormancy Radar: Count Active accounts per account_type that have never recorded a single transaction. · 4 rows totaling 30 accounts (Savings 10, Current 8, BizAccount 7, Domiciliary 5)",
+    "Q5 · Credit Portfolio Delinquency Mix: Group all loans into CBN CASE buckets (0 DPD, 1–30, 31–90, >90) showing loan_count, unique_borrowers, and total_outstanding_balance. · 4 rows | 85 total loans | Total Outstanding = ₦246,535,172.67 (0 DPD: 51 loans / 41 borrowers)",
+    "Q6 · Unbanked-Credit Opportunity by Segment & Zone: Customers with zero loans (customers LEFT JOIN loans), grouped by segment and home branch zone. · 23 rows totaling exactly 125 zero-loan customers (#1: Retail / South West = 14)"
+   ]
+  },
+  {
+   "n": 81,
+   "img": "slides/sql-day6/081.jpg",
+   "title": "Day 1 Exit Competency Checklist",
+   "text": [
+    "SECTION 8.3",
+    "✓",
+    "Architecture & pgAdmin",
+    "I can separate the PostgreSQL server from pgAdmin 4, connect to core_db, read error line numbers in the Messages tab, and navigate Server → Database → Schema → Table.",
+    "✓",
+    "Schemas, DDL & Safe DML",
+    "I can create a schema and constrained table (PK, FK, NOT NULL, CHECK, NUMERIC(15,2)), run safe UPDATE/DELETE with WHERE, and explain Table Grain.",
+    "✓",
+    "Query Mechanics",
+    "I know SQL Logical Execution Order, prevent AND/OR precedence bugs, use ILIKE and IS NULL properly, avoid integer division and timestamp BETWEEN traps, and guard ratios with NULLIF.",
+    "✓",
+    "KPIs & Joins",
+    "I can aggregate with COUNT(DISTINCT), GROUP BY, and HAVING, chain 2–4 INNER/LEFT joins, write anti-joins, avoid COUNT(*) on LEFT JOINs, and verify post-join row counts."
+   ]
+  },
+  {
+   "n": 82,
+   "img": "slides/sql-day6/082.jpg",
+   "title": "Preview of Day 2 (SQL Query Practice) — \"The Query That Breaks Day 1\"",
+   "text": [
+    "SECTION 8.3 (cont.)",
+    "TOMORROW AT 09:00 — ZERO NEW SETUP (KEEP core_db INTACT!)",
+    "Opening Challenge: \"What is each customer's Total Deposits AND Total Loan Exposure in one table?\"",
+    "NAIVE DIRECT JOIN: customers → accounts → loans",
+    "+9.50% Deposits   |   +82.77% Loans",
+    "Silent row multiplication (Join Fan-Out) corrupts bank-wide totals!",
+    "WHAT YOU MASTER ON DAY 2",
+    "▸ Join Fan-Out Resolution & CTEs (WITH ...)",
+    "▸ Set Operations (UNION / INTERSECT / EXCEPT)",
+    "▸ FILTER Pivots & Core Ledger Reconciliation",
+    "OPTIONAL 20-MINUTE PRACTICE BEFORE TOMORROW",
+    "Re-type Capstone Q1–Q6 from a blank Query Tool editor without peeking at the reference solutions, then write one new EXCO question of your own (for example: which branch oversees the most SME customers?)."
+   ]
+  },
+  {
+   "n": 83,
+   "img": "slides/sql-day6/083.jpg",
+   "title": "DAY 1 COMPLETE • KEEP core_db INTACT",
+   "text": [
+    "Ready for Day 2: SQL Query Practice",
+    "Tomorrow at 09:00: \"The Query That Breaks Day 1\" — Join Fan-Out Resolution, CTEs, Set Operations, FILTER Pivots & Core Ledger Audits."
+   ]
+  }
+ ]
+}

@@ -106,6 +106,21 @@
         "questions": 80
       },
       "slides": "data/slides/tmb-day5.json"
+    },
+    {
+      "id": "sql-day6",
+      "day": 6,
+      "title": "SQL Fundamentals",
+      "short": "SQL",
+      "subtitle": "PostgreSQL and pgAdmin 4: tables and constraints through to safe multi-table banking queries.",
+      "facilitator": "Data & Analytics Bootcamp",
+      "color": "#2f6fdf",
+      "file": "data/courses/sql-day6.json",
+      "counts": {
+        "flashcards": 90,
+        "questions": 114
+      },
+      "slides": "data/slides/sql-day6.json"
     }
   ]
 }

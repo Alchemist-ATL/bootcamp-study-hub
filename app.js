@@ -101,6 +101,11 @@
       '<rect x="60" y="34" width="18" height="6" rx="3" fill="#1e2340" opacity=".25"/><rect x="60" y="56" width="18" height="6" rx="3" fill="#1e2340" opacity=".25"/><rect x="60" y="80" width="18" height="6" rx="3" fill="#1e2340" opacity=".25"/>' +
       '<circle cx="98" cy="74" r="16" fill="none" stroke="#fff" stroke-width="6"/><path d="M110 86l14 14" stroke="#fff" stroke-width="7" stroke-linecap="round"/>' +
       '<path d="M112 22l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffe58a"/></svg>';
+    if (/sql/i.test(c.id)) return '<svg class="art" viewBox="0 0 140 120" aria-hidden="true">' +
+      '<circle cx="70" cy="60" r="48" fill="#fff" opacity=".16"/><ellipse cx="62" cy="28" rx="34" ry="11" fill="#fff"/><path d="M28 28v56c0 6 15 11 34 11s34-5 34-11V28c0 6-15 11-34 11s-34-5-34-11z" fill="#fff" opacity=".9"/>' +
+      '<path d="M28 47c0 6 15 11 34 11s34-5 34-11M28 66c0 6 15 11 34 11s34-5 34-11" stroke="#1e2340" stroke-width="3" fill="none" opacity=".25"/>' +
+      '<rect x="78" y="64" width="46" height="30" rx="7" fill="#1e2340"/><text x="101" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#ffe58a" font-family="monospace">SQL</text>' +
+      '<path d="M116 20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffe58a"/></svg>';
     if (/grc/i.test(c.id)) return '<svg class="art" viewBox="0 0 140 120" aria-hidden="true">' +
       '<circle cx="70" cy="60" r="48" fill="#fff" opacity=".16"/><path d="M70 14l38 14v28c0 26-16 44-38 52-22-8-38-26-38-52V28z" fill="#fff" opacity=".95"/>' +
       '<path d="M70 24l28 10v22c0 20-12 34-28 40z" fill="#ffd0d6"/><path d="M54 60l11 11 21-23" stroke="#1e2340" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
