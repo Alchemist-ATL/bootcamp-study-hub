@@ -117,8 +117,8 @@
       "color": "#2f6fdf",
       "file": "data/courses/sql-day6.json",
       "counts": {
-        "flashcards": 90,
-        "questions": 114
+        "flashcards": 80,
+        "questions": 175
       },
       "slides": "data/slides/sql-day6.json"
     }

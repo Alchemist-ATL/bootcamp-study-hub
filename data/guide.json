@@ -873,10 +873,6 @@
      "meaning": "Entity-relationship diagram"
     },
     {
-     "term": "CTE",
-     "meaning": "Common table expression (WITH …)"
-    },
-    {
      "term": "JSONB",
      "meaning": "Binary JSON data type"
     },
