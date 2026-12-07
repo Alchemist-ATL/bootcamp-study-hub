@@ -118,7 +118,8 @@
       "file": "data/courses/sql-day6.json",
       "counts": {
         "flashcards": 80,
-        "questions": 175
+        "questions": 81,
+        "general": 94
       },
       "slides": "data/slides/sql-day6.json"
     }

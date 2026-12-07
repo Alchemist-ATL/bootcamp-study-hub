@@ -625,7 +625,7 @@
   }
 
   /* ---------------- Course ---------------- */
-  var TABS = [['overview', 'Overview'], ['keypoints', 'Key points'], ['notes', 'Summary'], ['visual', 'Infographics'], ['slides', 'Lecture slides'], ['glossary', 'Glossary'], ['flashcards', 'Flashcards'], ['match', 'Match game'], ['qa', 'Quick Q&A'], ['qa2', 'QA 2'], ['quiz', 'Quiz'], ['mistakes', 'Mistakes'], ['examples', 'Worked examples'], ['cheatsheet', 'Cheat sheet']];
+  var TABS = [['overview', 'Overview'], ['keypoints', 'Key points'], ['notes', 'Summary'], ['visual', 'Infographics'], ['slides', 'Lecture slides'], ['glossary', 'Glossary'], ['flashcards', 'Flashcards'], ['match', 'Match game'], ['qa', 'Quick Q&A'], ['qa2', 'QA 2'], ['quiz', 'Quiz'], ['gquiz', 'General Quiz'], ['mistakes', 'Mistakes'], ['examples', 'Worked examples'], ['cheatsheet', 'Cheat sheet']];
   function course(c, tab, q) {
     GL = c._gl || (c._gl = buildGloss(c)); GU = {};
     document.documentElement.setAttribute('style', tint(c.color));
@@ -633,12 +633,12 @@
     view('<div class="crumbs"><a href="#/">← Dashboard</a> · Day ' + esc(c.day) + '</div>' +
       '<div class="course-head"><div class="mastery"><div class="ring" style="--p:' + s.mastery + '"><span>' + s.mastery + '%</span></div><small>mastery</small></div>' +
       '<div><h1 class="display" style="margin:0 0 4px">' + esc(c.title) + '</h1><p style="margin:0">' + esc(c.subtitle) + ' · ' + esc(c.facilitator) + '</p></div>' + art(c) + '</div>' +
-      '<nav class="tabs" aria-label="Course">' + TABS.filter(function (t) { return t[0] !== 'visual' || (c.infographics && c.infographics.length); }).map(function (t) {
+      '<nav class="tabs" aria-label="Course">' + TABS.filter(function (t) { return (t[0] !== 'visual' || (c.infographics && c.infographics.length)) && (t[0] !== 'gquiz' || (c.general && c.general.length)); }).map(function (t) {
         return '<a href="#/course/' + c.id + '/' + t[0] + '" class="' + (t[0] === tab ? 'active' : '') + '">' + t[1] + (t[0] === 'mistakes' && s.mistakes ? '<span class="count">' + s.mistakes + '</span>' : '') + (t[0] === 'quiz' && S.session[c.id] ? '<span class="count">•</span>' : '') + '</a>';
       }).join('') + '</nav><div id="tab"></div>');
     var a = $('.tabs a.active'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest', inline: 'center' });
     var el = $('#tab');
-    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, visual: infographics, slides: slides, glossary: glossary, match: match, qa: quickqa, qa2: qa2 }[tab] || overview)(c, el, q, s);
+    ({ overview: overview, keypoints: keypoints, flashcards: flashcards, quiz: quiz, gquiz: function (c, el, q) { quiz(genQuiz(c), el, q); }, mistakes: mistakes, examples: examples, cheatsheet: function (c, el) { el.innerHTML = docHTML(c.cheatsheet); }, notes: summary, visual: infographics, slides: slides, glossary: glossary, match: match, qa: quickqa, qa2: qa2 }[tab] || overview)(c, el, q, s);
   }
 
   /* ---------------- Infographics ---------------- */
@@ -809,11 +809,13 @@
     se.items.push({ id: q.id, opts: shuffle([q.answer].concat(q.wrong)), picked: null });
     return true;
   }
-  function qById(c) { var m = {}; c.questions.forEach(function (q) { m[q.id] = q; }); return m; }
+  function qById(c) { var m = {}; c.questions.concat(c.general || []).forEach(function (q) { m[q.id] = q; }); return m; }
 
+  /* General Quiz (Harold, 7 Dec): the same quiz engine over the course's mixed-style bank (c.general), with its own saved session. */
+  function genQuiz(c) { var g = c._gq; if (!g) { g = c._gq = Object.create(c); g.questions = c.general || []; g._qt = 'gquiz'; g._sk = c.id + '~g'; } return g; }
   function quiz(c, el, query) {
-    if (S.session[c.id] && query.get('go')) return run(c, el);
-    if (S.session[c.id] && !query.get('new')) return resumePrompt(c, el, query);
+    if (S.session[c._sk || c.id] && query.get('go')) return run(c, el);
+    if (S.session[c._sk || c.id] && !query.get('new')) return resumePrompt(c, el, query);
     var ss = secStats(c);
     var pre = query.get('section');
     var st = { tm: query.get('mode') === 'exam' ? 'total' : (S.prefs.tm || 'off'), per: S.prefs.per || 45, tot: 'auto', mode: query.get('mode') === 'exam' ? 'exam' : 'practice', pool: 'all', n: query.get('mode') === 'exam' ? 100 : 20, diff: query.get('diff') || 'all' };
@@ -873,8 +875,8 @@
         if (st.diff === 'adapt') {
           var se0 = makeSession(c, [], 'practice', tmObj(list.length)), Qm = qById(c);
           se0.adaptive = { pool: shuffle(pool()).map(function (q) { return q.id; }), lvl: startLevel(c), streak: 0, target: list.length };
-          adaptNext(se0, Qm); S.session[c.id] = se0;
-        } else S.session[c.id] = makeSession(c, list, st.mode, tmObj(list.length));
+          adaptNext(se0, Qm); S.session[c._sk || c.id] = se0;
+        } else S.session[c._sk || c.id] = makeSession(c, list, st.mode, tmObj(list.length));
         save(); studied();
         return run(c, el);
       } else return;
@@ -887,17 +889,17 @@
     sync();
   }
   function resumePrompt(c, el, query) {
-    var se = S.session[c.id], done = se.items.filter(function (i) { return i.picked != null; }).length;
+    var se = S.session[c._sk || c.id], done = se.items.filter(function (i) { return i.picked != null; }).length;
     el.innerHTML = '<div class="qwrap"><div class="resume"><div><div class="eyebrow">Unfinished ' + (se.mode === 'exam' ? 'exam' : 'practice quiz') + '</div><div>' + done + ' of ' + (se.adaptive ? se.adaptive.target : se.items.length) + ' answered' + (se.left != null ? ' · ' + clock(se.left) + ' left' : '') + '</div></div>' +
       '<div class="row"><button class="btn" id="discard">Discard</button><button class="btn btn-ink" id="resume">Resume ' + ARROW + '</button></div></div></div>';
     app.onclick = function (e) {
       if (e.target.closest('#resume')) run(c, el);
-      if (e.target.closest('#discard')) { delete S.session[c.id]; save(); var p = new URLSearchParams(query); p.set('new', '1'); go('#/course/' + c.id + '/quiz?' + p.toString()); }
+      if (e.target.closest('#discard')) { delete S.session[c._sk || c.id]; save(); var p = new URLSearchParams(query); p.set('new', '1'); go('#/course/' + c.id + '/' + (c._qt || 'quiz') + '?' + p.toString()); }
     };
   }
 
   function run(c, el) {
-    var se = S.session[c.id], Q = qById(c);
+    var se = S.session[c._sk || c.id], Q = qById(c);
     se.items = se.items.filter(function (i) { return Q[i.id]; });
     if (!se.tm) se.tm = se.mode === 'exam' ? { kind: 'total', sec: se.left || 0 } : { kind: 'off' };
     var TK = se.tm.kind, timed = TK !== 'off';
@@ -911,7 +913,7 @@
     function correctIdx(it) { return it.opts.indexOf(Q[it.id].answer); }
     function answered() { return se.items.filter(function (i) { return i.picked != null; }).length; }
     function score() { return se.items.filter(function (i) { return i.picked === correctIdx(i); }).length; }
-    function persist() { if (!finished) { S.session[c.id] = se; save(); } }
+    function persist() { if (!finished) { S.session[c._sk || c.id] = se; save(); } }
     function draw() {
       var it = cur(), q = Q[it.id], ci = correctIdx(it), shown = !exam && it.picked != null;
       var bar = '<div class="qbar">' + (timed ? '<span class="timer" id="timer">' + clock(TK === 'per' ? se.qLeft : se.left) + '</span>' : '') + (exam ? '' : '<span class="num" style="color:var(--good)">' + score() + ' correct</span>' + (combo >= 2 ? '<span class="combo hot">' + IC.flame + combo + ' in a row</span>' : '')) +
@@ -963,8 +965,8 @@
       finished = true; if (timer) clearInterval(timer);
       if (exam) se.items.forEach(function (it) { if (it.picked != null) record(it.id, it.picked === correctIdx(it)); else S.mistakes[it.id] = 1; });
       var sc = score(), secs = Math.round((Date.now() - se.started) / 1000);
-      (S.exams[c.id] = S.exams[c.id] || []).push({ date: Date.now(), score: sc, total: se.items.length, secs: Math.max(0, secs), mode: se.mode, timed: timed });
-      var items = se.items; delete S.session[c.id]; save(); studied();
+      (S.exams[c._sk || c.id] = S.exams[c._sk || c.id] || []).push({ date: Date.now(), score: sc, total: se.items.length, secs: Math.max(0, secs), mode: se.mode, timed: timed });
+      var items = se.items; delete S.session[c._sk || c.id]; save(); studied();
       var bonus = exam ? sc * 10 : 0; if (pct(sc, items.length) >= 85 && items.length >= 10) bonus += 50;
       earned += bonus; if (bonus) addXP(bonus);
       document.body.classList.remove('quiz-on');
@@ -980,7 +982,7 @@
       if (t.closest('#flag')) { se.flags[se.pos] = !se.flags[se.pos]; persist(); return draw(); }
       if (t.closest('#submit') || t.closest('#submit2')) return finish(false);
       if (t.closest('#finish')) return finish(true);
-      if (t.closest('#quit')) { if (answered() === 0 || confirm('End this quiz now? Your answers so far are counted.')) { se.items = se.items.filter(function (i) { return i.picked != null; }); if (!se.items.length) { delete S.session[c.id]; save(); return route(); } finish(true); } }
+      if (t.closest('#quit')) { if (answered() === 0 || confirm('End this quiz now? Your answers so far are counted.')) { se.items = se.items.filter(function (i) { return i.picked != null; }); if (!se.items.length) { delete S.session[c._sk || c.id]; save(); return route(); } finish(true); } }
     };
     function key(e) {
       if (e.target.matches('input,textarea')) return;
@@ -1023,7 +1025,7 @@
     var title = p >= 85 ? 'Brilliant work!' : p >= 70 ? 'Nicely done!' : p >= 50 ? 'Good effort!' : 'Keep at it!';
     el.innerHTML = '<div class="result">' + mascot(p >= 70 ? 'cheer' : p >= 50 ? 'happy' : 'sad') + '<div><div class="eyebrow">' + title + '</div><div class="score">' + p + '<small>%</small></div>' +
       '<div class="earned"><span class="pill" style="color:var(--good)">' + IC.check + sc + ' of ' + items.length + ' correct</span>' + (earned ? '<span class="pill xp">' + IC.bolt + '+' + earned + ' XP</span>' : '') + '</div><p class="lede" style="margin:0 0 16px">' + verdict + '</p>' +
-      '<div class="row"><a class="btn btn-ink" href="#/course/' + c.id + '/quiz?new=1">New quiz ' + ARROW + '</a>' + (sc < items.length ? '<a class="btn" href="#/course/' + c.id + '/mistakes">Fix mistakes</a>' : '') + '</div></div></div>' +
+      '<div class="row"><a class="btn btn-ink" href="#/course/' + c.id + '/' + (c._qt || 'quiz') + '?new=1">New quiz ' + ARROW + '</a>' + (sc < items.length ? '<a class="btn" href="#/course/' + c.id + '/mistakes">Fix mistakes</a>' : '') + '</div></div></div>' +
       '<section class="section"><div class="section-head"><h2 class="h2">By section</h2></div><table class="table"><tbody>' +
       Object.keys(by).sort().map(function (k) { var b = by[k]; return '<tr><td style="width:32px" class="num muted">' + k + '</td><td>' + esc(c.sections[k]) + '</td><td class="num">' + b.r + '/' + b.t + '</td><td class="num" style="width:64px">' + pct(b.r, b.t) + '%</td></tr>'; }).join('') +
       '</tbody></table></section><section class="section" id="rev"><div class="section-head"><h2 class="h2">Review your answers</h2></div>' + reviewBar(items, Q) + '<div class="review">' + reviewHTML(items, Q) + '</div></section>';
@@ -1032,7 +1034,7 @@
     app.onclick = function (e) {
       var b = e.target.closest('[data-rf]');
       if (b) { var f = b.getAttribute('data-rf'); el.querySelectorAll('[data-rf]').forEach(function (x) { x.classList.toggle('on', x === b); }); var shown = 0; el.querySelectorAll('.ritem').forEach(function (r) { var on = f === 'all' || r.getAttribute('data-k') === f; r.hidden = !on; if (on) shown++; }); var em = el.querySelector('.rev-empty'); em.hidden = shown > 0; return; }
-      if (e.target.closest('#retryMiss') && miss.length) { S.session[c.id] = makeSession(c, shuffle(miss), 'practice'); save(); go('#/course/' + c.id + '/quiz?go=' + Date.now()); }
+      if (e.target.closest('#retryMiss') && miss.length) { S.session[c._sk || c.id] = makeSession(c, shuffle(miss), 'practice'); save(); go('#/course/' + c.id + '/' + (c._qt || 'quiz') + '?go=' + Date.now()); }
     };
     if (p >= 70) setTimeout(function () { confetti(p >= 85 ? 160 : 90); }, 250);
   }
@@ -1118,7 +1120,7 @@
   }
 
   function mistakes(c, el) {
-    var list = c.questions.filter(function (q) { return S.mistakes[q.id]; });
+    var list = c.questions.concat(c.general || []).filter(function (q) { return S.mistakes[q.id]; });
     if (!list.length) { el.innerHTML = '<div class="empty">' + mascot('cheer', 'sm') + '<p class="h2">Nothing to fix</p><p>Questions you get wrong land here until you get them right.</p><a class="btn btn-ink" href="#/course/' + c.id + '/quiz">Build a quiz ' + ARROW + '</a></div>'; return; }
     el.innerHTML = '<div class="row" style="margin-bottom:8px"><div><h2 class="h2">' + list.length + ' to fix</h2><p class="muted" style="margin:4px 0 0">Answer one correctly and it leaves this list.</p></div><span class="spacer"></span><button class="btn btn-ink" id="retry">Retry them now ' + ARROW + '</button></div>' +
       '<div class="review">' + list.map(function (q, n) { var a = S.answers[q.id] || { w: 0 }; return '<div class="ritem no"><span class="n">' + pad(n + 1) + '</span><div><div class="q">' + rich(q.q) + '</div><div class="a"><strong>' + rich(q.answer) + '</strong> <span class="small muted num">· missed ' + a.w + '×</span></div><div class="w">' + rich(q.why) + '</div></div></div>'; }).join('') + '</div>';

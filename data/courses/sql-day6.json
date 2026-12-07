@@ -1724,6 +1724,1061 @@
  ],
  "questions": [
   {
+   "id": "sql6-115",
+   "section": "A",
+   "q": "What does SQL stand for?",
+   "answer": "Structured Query Language",
+   "wrong": [
+    "Standard Question Logic",
+    "System Query Link",
+    "Sequential Quality Language"
+   ],
+   "why": "SQL = Structured Query Language.",
+   "level": 1
+  },
+  {
+   "id": "sql6-116",
+   "section": "A",
+   "q": "PostgreSQL is best described as:",
+   "answer": "An enterprise open-source relational database",
+   "wrong": [
+    "A spreadsheet application",
+    "A programming language for mobile apps",
+    "A graphical client for viewing tables"
+   ],
+   "why": "PostgreSQL is an enterprise open-source relational database.",
+   "level": 1
+  },
+  {
+   "id": "sql6-117",
+   "section": "A",
+   "q": "pgAdmin 4 is best described as:",
+   "answer": "The graphical client (analyst cockpit) used to work with PostgreSQL",
+   "wrong": [
+    "The database engine that stores the tables",
+    "A type of SQL constraint",
+    "A backup of the database"
+   ],
+   "why": "pgAdmin 4 is the GUI client; PostgreSQL is the server.",
+   "level": 1
+  },
+  {
+   "id": "sql6-118",
+   "section": "A",
+   "q": "Which pgAdmin 4 area shows the result grid of a query?",
+   "answer": "Data Output",
+   "wrong": [
+    "Messages",
+    "Browser panel",
+    "Connection strip"
+   ],
+   "why": "Data Output shows the grid; Messages shows counts, timings and errors.",
+   "level": 1
+  },
+  {
+   "id": "sql6-119",
+   "section": "A",
+   "q": "Which key runs a query in the pgAdmin 4 Query Tool?",
+   "answer": "F5",
+   "wrong": [
+    "F1",
+    "Ctrl+Space",
+    "Esc"
+   ],
+   "why": "F5 executes; Ctrl+Space auto-completes.",
+   "level": 1
+  },
+  {
+   "id": "sql6-120",
+   "section": "A",
+   "q": "What does Ctrl+Space do in the pgAdmin 4 Query Tool?",
+   "answer": "Auto-completes table and column names",
+   "wrong": [
+    "Runs the whole editor",
+    "Commits the last statement",
+    "Opens a new database"
+   ],
+   "why": "Ctrl+Space auto-completes names.",
+   "level": 1
+  },
+  {
+   "id": "sql6-121",
+   "section": "A",
+   "q": "In the pgAdmin 4 Browser panel, which path leads to the tables?",
+   "answer": "Servers → Databases → database → Schemas → Tables",
+   "wrong": [
+    "Tables → Schemas → Databases → Servers",
+    "Databases → Servers → Tables → Schemas",
+    "Schemas → Servers → Tables → Databases"
+   ],
+   "why": "The tree goes from server down to tables.",
+   "level": 1
+  },
+  {
+   "id": "sql6-122",
+   "section": "A",
+   "q": "Which is the most important habit of a trusted bank analyst?",
+   "answer": "Sanity-checking results: asking whether the numbers make sense",
+   "wrong": [
+    "Copy-pasting reference queries",
+    "Running every query twice",
+    "Using SELECT * on every table"
+   ],
+   "why": "The most dangerous SQL mistakes return plausible-looking wrong numbers.",
+   "level": 1
+  },
+  {
+   "id": "sql6-123",
+   "section": "A",
+   "q": "What is the best way to build lasting SQL skill?",
+   "answer": "Type every query yourself",
+   "wrong": [
+    "Copy and paste reference SQL",
+    "Only read the notes once",
+    "Use the same query for every task"
+   ],
+   "why": "Fixing your own typo teaches more than ten copy-pasted queries.",
+   "level": 1
+  },
+  {
+   "id": "sql6-124",
+   "section": "A",
+   "q": "What does EXCO stand for?",
+   "answer": "Executive committee",
+   "wrong": [
+    "Exchange control",
+    "External compliance office",
+    "Executive cost"
+   ],
+   "why": "EXCO is the executive committee that receives the diagnostic pack.",
+   "level": 1
+  },
+  {
+   "id": "sql6-125",
+   "section": "A",
+   "q": "Credit transactions carry a fee_amount of:",
+   "answer": "0.00",
+   "wrong": [
+    "The full amount",
+    "1% of the amount",
+    "NULL"
+   ],
+   "why": "Credits carry fee_amount = 0.00.",
+   "level": 1
+  },
+  {
+   "id": "sql6-126",
+   "section": "A",
+   "q": "A Reversed transaction is one that:",
+   "answer": "Was unwound",
+   "wrong": [
+    "Never settled",
+    "Was charged twice",
+    "Was made at a branch"
+   ],
+   "why": "Failed attempts never settled; Reversed transactions were unwound.",
+   "level": 2
+  },
+  {
+   "id": "sql6-127",
+   "section": "A",
+   "q": "Which of these is NOT a digital channel?",
+   "answer": "ATM",
+   "wrong": [
+    "USSD",
+    "The mobile app",
+    "Online banking"
+   ],
+   "why": "Digital channels are the mobile app, online banking and USSD; Branch, POS and ATM are not.",
+   "level": 1
+  },
+  {
+   "id": "sql6-128",
+   "section": "A",
+   "q": "In the CBN delinquency tiers, a loan more than 90 days past due is:",
+   "answer": "A Non-Performing Loan (NPL)",
+   "wrong": [
+    "Watchlist",
+    "Substandard",
+    "Performing"
+   ],
+   "why": "Over 90 DPD = NPL.",
+   "level": 1
+  },
+  {
+   "id": "sql6-129",
+   "section": "A",
+   "q": "What does DPD stand for?",
+   "answer": "Days past due",
+   "wrong": [
+    "Daily payment deposit",
+    "Debit posting date",
+    "Deposit per day"
+   ],
+   "why": "DPD = days past due.",
+   "level": 1
+  },
+  {
+   "id": "sql6-130",
+   "section": "A",
+   "q": "A loan that is 1 to 30 days past due is in which tier?",
+   "answer": "Watchlist",
+   "wrong": [
+    "Substandard",
+    "Non-Performing",
+    "Paid Off"
+   ],
+   "why": "1–30 DPD = Watchlist.",
+   "level": 1
+  },
+  {
+   "id": "sql6-131",
+   "section": "B",
+   "q": "What does DDL stand for?",
+   "answer": "Data Definition Language",
+   "wrong": [
+    "Data Deletion Logic",
+    "Database Design Layer",
+    "Direct Data Load"
+   ],
+   "why": "DDL: CREATE, ALTER, DROP, TRUNCATE.",
+   "level": 1
+  },
+  {
+   "id": "sql6-132",
+   "section": "B",
+   "q": "What does DML stand for?",
+   "answer": "Data Manipulation Language",
+   "wrong": [
+    "Data Modelling Logic",
+    "Database Management Layer",
+    "Direct Memory Load"
+   ],
+   "why": "DML: INSERT, UPDATE, DELETE.",
+   "level": 1
+  },
+  {
+   "id": "sql6-133",
+   "section": "B",
+   "q": "What does DQL stand for?",
+   "answer": "Data Query Language",
+   "wrong": [
+    "Data Quality Level",
+    "Database Queue Logic",
+    "Direct Query Link"
+   ],
+   "why": "DQL: SELECT.",
+   "level": 1
+  },
+  {
+   "id": "sql6-134",
+   "section": "B",
+   "q": "Which command adds new rows to a table?",
+   "answer": "INSERT",
+   "wrong": [
+    "ALTER",
+    "SELECT",
+    "DROP"
+   ],
+   "why": "INSERT is DML: it adds rows.",
+   "level": 1
+  },
+  {
+   "id": "sql6-135",
+   "section": "B",
+   "q": "Which command changes the structure of an existing table, for example adding a column?",
+   "answer": "ALTER",
+   "wrong": [
+    "UPDATE",
+    "INSERT",
+    "SELECT"
+   ],
+   "why": "ALTER is DDL; UPDATE changes row values.",
+   "level": 1
+  },
+  {
+   "id": "sql6-136",
+   "section": "B",
+   "q": "Which command changes values in existing rows?",
+   "answer": "UPDATE",
+   "wrong": [
+    "ALTER",
+    "CREATE",
+    "TRUNCATE"
+   ],
+   "why": "UPDATE is DML.",
+   "level": 1
+  },
+  {
+   "id": "sql6-137",
+   "section": "B",
+   "q": "Which of the following is NOT a DML command?",
+   "answer": "CREATE",
+   "wrong": [
+    "INSERT",
+    "UPDATE",
+    "DELETE"
+   ],
+   "why": "CREATE is DDL.",
+   "level": 1
+  },
+  {
+   "id": "sql6-138",
+   "section": "B",
+   "q": "Which of the following is NOT a DDL command?",
+   "answer": "SELECT",
+   "wrong": [
+    "CREATE",
+    "ALTER",
+    "DROP"
+   ],
+   "why": "SELECT is DQL.",
+   "level": 1
+  },
+  {
+   "id": "sql6-139",
+   "section": "B",
+   "q": "About how much of a bank analyst's day-to-day SQL work is SELECT (read-only analysis)?",
+   "answer": "95%",
+   "wrong": [
+    "5%",
+    "25%",
+    "50%"
+   ],
+   "why": "DQL is about 95% of day-to-day work.",
+   "level": 1
+  },
+  {
+   "id": "sql6-140",
+   "section": "B",
+   "q": "Which data type is used for auto-incrementing IDs such as customer_id?",
+   "answer": "INTEGER / IDENTITY",
+   "wrong": [
+    "NUMERIC(15,2)",
+    "BOOLEAN",
+    "JSONB"
+   ],
+   "why": "INTEGER/IDENTITY stores exact whole numbers.",
+   "level": 1
+  },
+  {
+   "id": "sql6-141",
+   "section": "B",
+   "q": "Which data type stores a calendar date only (YYYY-MM-DD)?",
+   "answer": "DATE",
+   "wrong": [
+    "TIMESTAMP",
+    "TEXT",
+    "BOOLEAN"
+   ],
+   "why": "DATE vs TIMESTAMP (date plus time).",
+   "level": 1
+  },
+  {
+   "id": "sql6-142",
+   "section": "B",
+   "q": "Which data type stores a structured binary JSON payload, such as device and app version details?",
+   "answer": "JSONB",
+   "wrong": [
+    "CHAR(3)",
+    "BOOLEAN",
+    "NUMERIC"
+   ],
+   "why": "transactions.channel_metadata is JSONB.",
+   "level": 1
+  },
+  {
+   "id": "sql6-143",
+   "section": "B",
+   "q": "Which data type suits a 3-letter currency code such as NGN?",
+   "answer": "CHAR(3)",
+   "wrong": [
+    "BOOLEAN",
+    "NUMERIC(15,2)",
+    "TIMESTAMP"
+   ],
+   "why": "currency is CHAR(3).",
+   "level": 1
+  },
+  {
+   "id": "sql6-144",
+   "section": "B",
+   "q": "Which constraint is used to link a child table to a parent table?",
+   "answer": "FOREIGN KEY",
+   "wrong": [
+    "DEFAULT",
+    "UNIQUE",
+    "CHECK"
+   ],
+   "why": "FOREIGN KEY ... REFERENCES parent(key).",
+   "level": 1
+  },
+  {
+   "id": "sql6-145",
+   "section": "B",
+   "q": "What does a DEFAULT constraint do?",
+   "answer": "Supplies a value automatically when an insert does not give one",
+   "wrong": [
+    "Blocks duplicate values",
+    "Links two tables",
+    "Deletes NULL values"
+   ],
+   "why": "CHECK & DEFAULT: valid domains and safe defaults.",
+   "level": 1
+  },
+  {
+   "id": "sql6-146",
+   "section": "B",
+   "q": "A PRIMARY KEY column can contain:",
+   "answer": "Only unique, non-NULL values",
+   "wrong": [
+    "Duplicate values",
+    "NULL values",
+    "Only text"
+   ],
+   "why": "PRIMARY KEY blocks duplicates and NULLs.",
+   "level": 1
+  },
+  {
+   "id": "sql6-147",
+   "section": "B",
+   "q": "What is an orphan record?",
+   "answer": "A child row whose parent record does not exist",
+   "wrong": [
+    "A row with no columns",
+    "A table with no rows",
+    "A duplicate primary key"
+   ],
+   "why": "FOREIGN KEY constraints block orphan records.",
+   "level": 1
+  },
+  {
+   "id": "sql6-148",
+   "section": "B",
+   "q": "What is the purpose of the sandbox schema?",
+   "answer": "A safe, isolated workspace for practice and experiments",
+   "wrong": [
+    "Storing governed production tables",
+    "Backing up the server",
+    "Running the database engine"
+   ],
+   "why": "sandbox keeps DDL/DML drills away from governed data.",
+   "level": 1
+  },
+  {
+   "id": "sql6-149",
+   "section": "B",
+   "q": "Which schema holds the governed production tables by default?",
+   "answer": "public",
+   "wrong": [
+    "sandbox",
+    "postgres",
+    "core"
+   ],
+   "why": "public is on the default search_path.",
+   "level": 1
+  },
+  {
+   "id": "sql6-150",
+   "section": "B",
+   "q": "Which pgAdmin 4 option shows a visual diagram of tables and their relationships?",
+   "answer": "ERD For Database",
+   "wrong": [
+    "Query Tool",
+    "Data Output",
+    "Messages"
+   ],
+   "why": "Right-click the database → ERD For Database.",
+   "level": 1
+  },
+  {
+   "id": "sql6-151",
+   "section": "B",
+   "q": "What does ERD stand for?",
+   "answer": "Entity-relationship diagram",
+   "wrong": [
+    "Error report document",
+    "External relational database",
+    "Entry record diagram"
+   ],
+   "why": "ERD = entity-relationship diagram.",
+   "level": 1
+  },
+  {
+   "id": "sql6-152",
+   "section": "B",
+   "q": "In the accounts table, one row represents:",
+   "answer": "One customer bank account",
+   "wrong": [
+    "One customer",
+    "One branch",
+    "One transaction"
+   ],
+   "why": "Grain of accounts = one account (10-digit NUBAN).",
+   "level": 1
+  },
+  {
+   "id": "sql6-153",
+   "section": "B",
+   "q": "How many rows does the training loans table hold?",
+   "answer": "85",
+   "wrong": [
+    "12",
+    "200",
+    "4,000"
+   ],
+   "why": "branches 12, customers 200, accounts 260, transactions 4,000, loans 85.",
+   "level": 2
+  },
+  {
+   "id": "sql6-154",
+   "section": "B",
+   "q": "Which of these is a valid customer segment?",
+   "answer": "Elite",
+   "wrong": [
+    "Gold",
+    "Premium",
+    "Basic"
+   ],
+   "why": "Segments: Retail, Elite, SME, Corporate.",
+   "level": 1
+  },
+  {
+   "id": "sql6-155",
+   "section": "B",
+   "q": "Which of these is NOT a valid account status?",
+   "answer": "Pending",
+   "wrong": [
+    "Active",
+    "Dormant",
+    "Frozen"
+   ],
+   "why": "Account status: Active, Dormant, Frozen, Closed.",
+   "level": 1
+  },
+  {
+   "id": "sql6-156",
+   "section": "B",
+   "q": "Which of these is a valid transaction status?",
+   "answer": "Reversed",
+   "wrong": [
+    "Pending",
+    "Cancelled",
+    "Approved"
+   ],
+   "why": "Transaction status: Successful, Failed, Reversed.",
+   "level": 1
+  },
+  {
+   "id": "sql6-157",
+   "section": "C",
+   "q": "What does the AS keyword do in a SELECT?",
+   "answer": "Gives a column a clean output name (alias)",
+   "wrong": [
+    "Sorts the rows",
+    "Removes duplicates",
+    "Filters the rows"
+   ],
+   "why": "current_balance AS ngn_balance.",
+   "level": 1
+  },
+  {
+   "id": "sql6-158",
+   "section": "C",
+   "q": "What does DISTINCT do?",
+   "answer": "Removes duplicate rows from the output",
+   "wrong": [
+    "Sorts the output",
+    "Counts the rows",
+    "Limits the output to 10 rows"
+   ],
+   "why": "DISTINCT deduplicates.",
+   "level": 1
+  },
+  {
+   "id": "sql6-159",
+   "section": "C",
+   "q": "Which keyword sorts query output?",
+   "answer": "ORDER BY",
+   "wrong": [
+    "GROUP BY",
+    "SORT",
+    "LIMIT"
+   ],
+   "why": "ORDER BY controls sort order.",
+   "level": 1
+  },
+  {
+   "id": "sql6-160",
+   "section": "C",
+   "q": "Which keyword returns only the first N rows of the output?",
+   "answer": "LIMIT",
+   "wrong": [
+    "TOP",
+    "OFFSET",
+    "DISTINCT"
+   ],
+   "why": "LIMIT 5 takes the top five rows.",
+   "level": 1
+  },
+  {
+   "id": "sql6-161",
+   "section": "C",
+   "q": "What does OFFSET do?",
+   "answer": "Skips a number of rows, used for paging",
+   "wrong": [
+    "Sorts in reverse",
+    "Removes NULLs",
+    "Counts rows"
+   ],
+   "why": "LIMIT 5 OFFSET 5 returns rows 6 to 10.",
+   "level": 1
+  },
+  {
+   "id": "sql6-162",
+   "section": "C",
+   "q": "By default, ORDER BY sorts in which direction?",
+   "answer": "Ascending (ASC)",
+   "wrong": [
+    "Descending (DESC)",
+    "Random",
+    "Insertion order"
+   ],
+   "why": "NULLs go last in ASC and first in DESC by default.",
+   "level": 1
+  },
+  {
+   "id": "sql6-163",
+   "section": "C",
+   "q": "What does NULLS LAST do in an ORDER BY?",
+   "answer": "Puts NULL values at the end of the sorted output",
+   "wrong": [
+    "Deletes NULL values",
+    "Turns NULLs into zero",
+    "Sorts only the NULL values"
+   ],
+   "why": "State NULLS LAST when sorting nullable columns.",
+   "level": 1
+  },
+  {
+   "id": "sql6-164",
+   "section": "C",
+   "q": "Which clause runs last in the logical execution order?",
+   "answer": "LIMIT",
+   "wrong": [
+    "ORDER BY",
+    "SELECT",
+    "FROM"
+   ],
+   "why": "Step 9: LIMIT.",
+   "level": 1
+  },
+  {
+   "id": "sql6-165",
+   "section": "C",
+   "q": "At which step of the logical execution order does SELECT run?",
+   "answer": "Step 6",
+   "wrong": [
+    "Step 1",
+    "Step 3",
+    "Step 9"
+   ],
+   "why": "FROM 1, JOIN 2, WHERE 3, GROUP BY 4, HAVING 5, SELECT 6.",
+   "level": 1
+  },
+  {
+   "id": "sql6-166",
+   "section": "D",
+   "q": "Which operator means 'not equal' in SQL?",
+   "answer": "<>",
+   "wrong": [
+    "!==",
+    "=/=",
+    "><"
+   ],
+   "why": "<> is not equal.",
+   "level": 1
+  },
+  {
+   "id": "sql6-167",
+   "section": "D",
+   "q": "Which operator means 'greater than or equal to'?",
+   "answer": ">=",
+   "wrong": [
+    "=>",
+    ">>",
+    "=+"
+   ],
+   "why": ">= greater or equal.",
+   "level": 1
+  },
+  {
+   "id": "sql6-168",
+   "section": "D",
+   "q": "How should text values be written in a WHERE clause?",
+   "answer": "In single straight quotes, e.g. 'Corporate'",
+   "wrong": [
+    "In double quotes, e.g. \"Corporate\"",
+    "Without quotes",
+    "In brackets, e.g. (Corporate)"
+   ],
+   "why": "Text literals use single straight quotes.",
+   "level": 1
+  },
+  {
+   "id": "sql6-169",
+   "section": "D",
+   "q": "How should a number be written in a WHERE clause?",
+   "answer": "Without quotes, e.g. amount > 50000",
+   "wrong": [
+    "In single quotes, e.g. '50000'",
+    "In double quotes",
+    "With a ₦ sign"
+   ],
+   "why": "Numbers are never wrapped in quotes.",
+   "level": 1
+  },
+  {
+   "id": "sql6-170",
+   "section": "D",
+   "q": "How should a date be written in a WHERE clause?",
+   "answer": "ISO format in single quotes, e.g. '2026-09-30'",
+   "wrong": [
+    "30/09/2026 with no quotes",
+    "September 30 2026",
+    "As a number, 20260930"
+   ],
+   "why": "Dates: ISO format inside single quotes.",
+   "level": 1
+  },
+  {
+   "id": "sql6-171",
+   "section": "D",
+   "q": "Which keyword performs a case-insensitive pattern match in PostgreSQL?",
+   "answer": "ILIKE",
+   "wrong": [
+    "LIKE",
+    "IN",
+    "BETWEEN"
+   ],
+   "why": "ILIKE is PostgreSQL's case-insensitive match.",
+   "level": 1
+  },
+  {
+   "id": "sql6-172",
+   "section": "D",
+   "q": "Which keyword matches a value against a list of values?",
+   "answer": "IN",
+   "wrong": [
+    "LIKE",
+    "BETWEEN",
+    "IS"
+   ],
+   "why": "IN replaces chained ORs on one column.",
+   "level": 1
+  },
+  {
+   "id": "sql6-173",
+   "section": "D",
+   "q": "Which keyword selects values within an inclusive range?",
+   "answer": "BETWEEN",
+   "wrong": [
+    "IN",
+    "LIKE",
+    "LIMIT"
+   ],
+   "why": "BETWEEN includes both endpoints.",
+   "level": 1
+  },
+  {
+   "id": "sql6-174",
+   "section": "D",
+   "q": "Which is the correct way to find rows where email is missing?",
+   "answer": "WHERE email IS NULL",
+   "wrong": [
+    "WHERE email = NULL",
+    "WHERE email = ''",
+    "WHERE email = 0"
+   ],
+   "why": "= NULL never returns TRUE; use IS NULL.",
+   "level": 1
+  },
+  {
+   "id": "sql6-175",
+   "section": "D",
+   "q": "What are the three possible results of a condition in SQL?",
+   "answer": "TRUE, FALSE and UNKNOWN",
+   "wrong": [
+    "TRUE, FALSE and ZERO",
+    "YES, NO and MAYBE",
+    "1, 0 and -1"
+   ],
+   "why": "Three-valued logic: TRUE, FALSE, UNKNOWN.",
+   "level": 1
+  },
+  {
+   "id": "sql6-176",
+   "section": "D",
+   "q": "Which wildcard is used with LIKE to stand for any characters?",
+   "answer": "%",
+   "wrong": [
+    "*",
+    "#",
+    "?"
+   ],
+   "why": "LIKE '%airtime%'.",
+   "level": 1
+  },
+  {
+   "id": "sql6-177",
+   "section": "E",
+   "q": "What does COALESCE do?",
+   "answer": "Returns the first non-NULL value",
+   "wrong": [
+    "Divides two numbers safely",
+    "Rounds a number",
+    "Counts NULL values"
+   ],
+   "why": "COALESCE(email, 'No Email on File').",
+   "level": 1
+  },
+  {
+   "id": "sql6-178",
+   "section": "E",
+   "q": "What does NULLIF(x, 0) protect a ratio against?",
+   "answer": "Division by zero",
+   "wrong": [
+    "Duplicate rows",
+    "Negative numbers",
+    "Case-sensitive text"
+   ],
+   "why": "NULLIF turns 0 into NULL.",
+   "level": 1
+  },
+  {
+   "id": "sql6-179",
+   "section": "E",
+   "q": "What does ROUND(x, 2) do?",
+   "answer": "Rounds x to two decimal places",
+   "wrong": [
+    "Multiplies x by 2",
+    "Divides x by 2",
+    "Rounds x to the nearest 2"
+   ],
+   "why": "Pair aggregates and ratios with ROUND(..., 2).",
+   "level": 1
+  },
+  {
+   "id": "sql6-180",
+   "section": "E",
+   "q": "What does ::NUMERIC do?",
+   "answer": "Casts (converts) a value to NUMERIC",
+   "wrong": [
+    "Comments out a line",
+    "Rounds a number",
+    "Joins two values"
+   ],
+   "why": "18::NUMERIC / 40 avoids integer division.",
+   "level": 1
+  },
+  {
+   "id": "sql6-181",
+   "section": "E",
+   "q": "A CASE expression must end with:",
+   "answer": "END",
+   "wrong": [
+    "STOP",
+    "CLOSE",
+    "FINISH"
+   ],
+   "why": "Close with ELSE … END AS alias.",
+   "level": 1
+  },
+  {
+   "id": "sql6-182",
+   "section": "E",
+   "q": "What does EXTRACT do?",
+   "answer": "Pulls an integer part such as YEAR or MONTH out of a date",
+   "wrong": [
+    "Formats a date as text",
+    "Rounds a date to the month",
+    "Subtracts two dates"
+   ],
+   "why": "EXTRACT(YEAR FROM date_col).",
+   "level": 1
+  },
+  {
+   "id": "sql6-183",
+   "section": "E",
+   "q": "Which function formats a date as text, such as '2026-09'?",
+   "answer": "TO_CHAR",
+   "wrong": [
+    "DATE_TRUNC",
+    "EXTRACT",
+    "COALESCE"
+   ],
+   "why": "TO_CHAR(date_col, 'YYYY-MM').",
+   "level": 1
+  },
+  {
+   "id": "sql6-184",
+   "section": "E",
+   "q": "Which function rounds a timestamp down to the first day of its month?",
+   "answer": "DATE_TRUNC",
+   "wrong": [
+    "TO_CHAR",
+    "EXTRACT",
+    "ROUND"
+   ],
+   "why": "DATE_TRUNC('month', ts)::DATE.",
+   "level": 1
+  },
+  {
+   "id": "sql6-185",
+   "section": "E",
+   "q": "What is the safe way to filter a TIMESTAMP column for a month?",
+   "answer": ">= start of the month AND < start of the next month",
+   "wrong": [
+    "BETWEEN the first and last day",
+    "= the month name",
+    "LIKE the month"
+   ],
+   "why": "Half-open range: >= start AND < next period start.",
+   "level": 1
+  },
+  {
+   "id": "sql6-186",
+   "section": "F",
+   "q": "What is an aggregate function?",
+   "answer": "A function that collapses many rows into one summary number",
+   "wrong": [
+    "A function that joins tables",
+    "A function that sorts rows",
+    "A function that creates a table"
+   ],
+   "why": "COUNT, SUM, AVG, MIN, MAX.",
+   "level": 1
+  },
+  {
+   "id": "sql6-187",
+   "section": "F",
+   "q": "Which of these is NOT an aggregate function?",
+   "answer": "ROUND",
+   "wrong": [
+    "COUNT",
+    "SUM",
+    "AVG"
+   ],
+   "why": "ROUND rounds a value; it does not aggregate rows.",
+   "level": 1
+  },
+  {
+   "id": "sql6-188",
+   "section": "F",
+   "q": "Which aggregate returns the average value?",
+   "answer": "AVG",
+   "wrong": [
+    "MEAN",
+    "SUM",
+    "MID"
+   ],
+   "why": "SUM, AVG, MIN, MAX.",
+   "level": 1
+  },
+  {
+   "id": "sql6-189",
+   "section": "F",
+   "q": "Which aggregate returns the highest value?",
+   "answer": "MAX",
+   "wrong": [
+    "TOP",
+    "HIGH",
+    "SUM"
+   ],
+   "why": "MIN and MAX.",
+   "level": 1
+  },
+  {
+   "id": "sql6-190",
+   "section": "F",
+   "q": "What does COUNT(col) skip?",
+   "answer": "NULL values",
+   "wrong": [
+    "Duplicate values",
+    "Zero values",
+    "Negative values"
+   ],
+   "why": "COUNT(col) counts non-NULL values only.",
+   "level": 1
+  },
+  {
+   "id": "sql6-191",
+   "section": "F",
+   "q": "Which aggregate counts unique values only?",
+   "answer": "COUNT(DISTINCT col)",
+   "wrong": [
+    "COUNT(*)",
+    "COUNT(col)",
+    "SUM(DISTINCT)"
+   ],
+   "why": "COUNT(DISTINCT) prevents double counting.",
+   "level": 1
+  },
+  {
+   "id": "sql6-192",
+   "section": "F",
+   "q": "Which clause splits rows into groups (buckets) for aggregation?",
+   "answer": "GROUP BY",
+   "wrong": [
+    "ORDER BY",
+    "HAVING",
+    "DISTINCT"
+   ],
+   "why": "GROUP BY forms KPI buckets.",
+   "level": 1
+  },
+  {
+   "id": "sql6-193",
+   "section": "F",
+   "q": "Which clause filters groups after aggregation?",
+   "answer": "HAVING",
+   "wrong": [
+    "WHERE",
+    "ORDER BY",
+    "LIMIT"
+   ],
+   "why": "HAVING filters buckets; WHERE filters rows.",
+   "level": 1
+  },
+  {
+   "id": "sql6-194",
+   "section": "F",
+   "q": "Which clause cannot use aggregate functions such as SUM() or COUNT()?",
+   "answer": "WHERE",
+   "wrong": [
+    "HAVING",
+    "SELECT",
+    "ORDER BY"
+   ],
+   "why": "WHERE runs before grouping.",
+   "level": 1
+  },
+  {
+   "id": "sql6-195",
+   "section": "F",
+   "q": "Which runs first: WHERE or HAVING?",
+   "answer": "WHERE",
+   "wrong": [
+    "HAVING",
+    "They run at the same time",
+    "It depends on the query"
+   ],
+   "why": "WHERE is step 3, HAVING step 5.",
+   "level": 1
+  }
+ ],
+ "general": [
+  {
    "id": "sql6-001",
    "section": "A",
    "q": "Which statement best describes the relationship between PostgreSQL and pgAdmin 4?",
@@ -2944,1059 +3999,6 @@
    ],
    "why": "WHERE filters raw rows; HAVING filters buckets.",
    "level": 2
-  },
-  {
-   "id": "sql6-115",
-   "section": "A",
-   "q": "What does SQL stand for?",
-   "answer": "Structured Query Language",
-   "wrong": [
-    "Standard Question Logic",
-    "System Query Link",
-    "Sequential Quality Language"
-   ],
-   "why": "SQL = Structured Query Language.",
-   "level": 1
-  },
-  {
-   "id": "sql6-116",
-   "section": "A",
-   "q": "PostgreSQL is best described as:",
-   "answer": "An enterprise open-source relational database",
-   "wrong": [
-    "A spreadsheet application",
-    "A programming language for mobile apps",
-    "A graphical client for viewing tables"
-   ],
-   "why": "PostgreSQL is an enterprise open-source relational database.",
-   "level": 1
-  },
-  {
-   "id": "sql6-117",
-   "section": "A",
-   "q": "pgAdmin 4 is best described as:",
-   "answer": "The graphical client (analyst cockpit) used to work with PostgreSQL",
-   "wrong": [
-    "The database engine that stores the tables",
-    "A type of SQL constraint",
-    "A backup of the database"
-   ],
-   "why": "pgAdmin 4 is the GUI client; PostgreSQL is the server.",
-   "level": 1
-  },
-  {
-   "id": "sql6-118",
-   "section": "A",
-   "q": "Which pgAdmin 4 area shows the result grid of a query?",
-   "answer": "Data Output",
-   "wrong": [
-    "Messages",
-    "Browser panel",
-    "Connection strip"
-   ],
-   "why": "Data Output shows the grid; Messages shows counts, timings and errors.",
-   "level": 1
-  },
-  {
-   "id": "sql6-119",
-   "section": "A",
-   "q": "Which key runs a query in the pgAdmin 4 Query Tool?",
-   "answer": "F5",
-   "wrong": [
-    "F1",
-    "Ctrl+Space",
-    "Esc"
-   ],
-   "why": "F5 executes; Ctrl+Space auto-completes.",
-   "level": 1
-  },
-  {
-   "id": "sql6-120",
-   "section": "A",
-   "q": "What does Ctrl+Space do in the pgAdmin 4 Query Tool?",
-   "answer": "Auto-completes table and column names",
-   "wrong": [
-    "Runs the whole editor",
-    "Commits the last statement",
-    "Opens a new database"
-   ],
-   "why": "Ctrl+Space auto-completes names.",
-   "level": 1
-  },
-  {
-   "id": "sql6-121",
-   "section": "A",
-   "q": "In the pgAdmin 4 Browser panel, which path leads to the tables?",
-   "answer": "Servers → Databases → database → Schemas → Tables",
-   "wrong": [
-    "Tables → Schemas → Databases → Servers",
-    "Databases → Servers → Tables → Schemas",
-    "Schemas → Servers → Tables → Databases"
-   ],
-   "why": "The tree goes from server down to tables.",
-   "level": 1
-  },
-  {
-   "id": "sql6-122",
-   "section": "A",
-   "q": "Which is the most important habit of a trusted bank analyst?",
-   "answer": "Sanity-checking results: asking whether the numbers make sense",
-   "wrong": [
-    "Copy-pasting reference queries",
-    "Running every query twice",
-    "Using SELECT * on every table"
-   ],
-   "why": "The most dangerous SQL mistakes return plausible-looking wrong numbers.",
-   "level": 1
-  },
-  {
-   "id": "sql6-123",
-   "section": "A",
-   "q": "What is the best way to build lasting SQL skill?",
-   "answer": "Type every query yourself",
-   "wrong": [
-    "Copy and paste reference SQL",
-    "Only read the notes once",
-    "Use the same query for every task"
-   ],
-   "why": "Fixing your own typo teaches more than ten copy-pasted queries.",
-   "level": 1
-  },
-  {
-   "id": "sql6-124",
-   "section": "A",
-   "q": "What does EXCO stand for?",
-   "answer": "Executive committee",
-   "wrong": [
-    "Exchange control",
-    "External compliance office",
-    "Executive cost"
-   ],
-   "why": "EXCO is the executive committee that receives the diagnostic pack.",
-   "level": 1
-  },
-  {
-   "id": "sql6-125",
-   "section": "A",
-   "q": "Credit transactions carry a fee_amount of:",
-   "answer": "0.00",
-   "wrong": [
-    "The full amount",
-    "1% of the amount",
-    "NULL"
-   ],
-   "why": "Credits carry fee_amount = 0.00.",
-   "level": 1
-  },
-  {
-   "id": "sql6-126",
-   "section": "A",
-   "q": "A Reversed transaction is one that:",
-   "answer": "Was unwound",
-   "wrong": [
-    "Never settled",
-    "Was charged twice",
-    "Was made at a branch"
-   ],
-   "why": "Failed attempts never settled; Reversed transactions were unwound.",
-   "level": 2
-  },
-  {
-   "id": "sql6-127",
-   "section": "A",
-   "q": "Which of these is NOT a digital channel?",
-   "answer": "ATM",
-   "wrong": [
-    "USSD",
-    "The mobile app",
-    "Online banking"
-   ],
-   "why": "Digital channels are the mobile app, online banking and USSD; Branch, POS and ATM are not.",
-   "level": 1
-  },
-  {
-   "id": "sql6-128",
-   "section": "A",
-   "q": "In the CBN delinquency tiers, a loan more than 90 days past due is:",
-   "answer": "A Non-Performing Loan (NPL)",
-   "wrong": [
-    "Watchlist",
-    "Substandard",
-    "Performing"
-   ],
-   "why": "Over 90 DPD = NPL.",
-   "level": 1
-  },
-  {
-   "id": "sql6-129",
-   "section": "A",
-   "q": "What does DPD stand for?",
-   "answer": "Days past due",
-   "wrong": [
-    "Daily payment deposit",
-    "Debit posting date",
-    "Deposit per day"
-   ],
-   "why": "DPD = days past due.",
-   "level": 1
-  },
-  {
-   "id": "sql6-130",
-   "section": "A",
-   "q": "A loan that is 1 to 30 days past due is in which tier?",
-   "answer": "Watchlist",
-   "wrong": [
-    "Substandard",
-    "Non-Performing",
-    "Paid Off"
-   ],
-   "why": "1–30 DPD = Watchlist.",
-   "level": 1
-  },
-  {
-   "id": "sql6-131",
-   "section": "B",
-   "q": "What does DDL stand for?",
-   "answer": "Data Definition Language",
-   "wrong": [
-    "Data Deletion Logic",
-    "Database Design Layer",
-    "Direct Data Load"
-   ],
-   "why": "DDL: CREATE, ALTER, DROP, TRUNCATE.",
-   "level": 1
-  },
-  {
-   "id": "sql6-132",
-   "section": "B",
-   "q": "What does DML stand for?",
-   "answer": "Data Manipulation Language",
-   "wrong": [
-    "Data Modelling Logic",
-    "Database Management Layer",
-    "Direct Memory Load"
-   ],
-   "why": "DML: INSERT, UPDATE, DELETE.",
-   "level": 1
-  },
-  {
-   "id": "sql6-133",
-   "section": "B",
-   "q": "What does DQL stand for?",
-   "answer": "Data Query Language",
-   "wrong": [
-    "Data Quality Level",
-    "Database Queue Logic",
-    "Direct Query Link"
-   ],
-   "why": "DQL: SELECT.",
-   "level": 1
-  },
-  {
-   "id": "sql6-134",
-   "section": "B",
-   "q": "Which command adds new rows to a table?",
-   "answer": "INSERT",
-   "wrong": [
-    "ALTER",
-    "SELECT",
-    "DROP"
-   ],
-   "why": "INSERT is DML: it adds rows.",
-   "level": 1
-  },
-  {
-   "id": "sql6-135",
-   "section": "B",
-   "q": "Which command changes the structure of an existing table, for example adding a column?",
-   "answer": "ALTER",
-   "wrong": [
-    "UPDATE",
-    "INSERT",
-    "SELECT"
-   ],
-   "why": "ALTER is DDL; UPDATE changes row values.",
-   "level": 1
-  },
-  {
-   "id": "sql6-136",
-   "section": "B",
-   "q": "Which command changes values in existing rows?",
-   "answer": "UPDATE",
-   "wrong": [
-    "ALTER",
-    "CREATE",
-    "TRUNCATE"
-   ],
-   "why": "UPDATE is DML.",
-   "level": 1
-  },
-  {
-   "id": "sql6-137",
-   "section": "B",
-   "q": "Which of the following is NOT a DML command?",
-   "answer": "CREATE",
-   "wrong": [
-    "INSERT",
-    "UPDATE",
-    "DELETE"
-   ],
-   "why": "CREATE is DDL.",
-   "level": 1
-  },
-  {
-   "id": "sql6-138",
-   "section": "B",
-   "q": "Which of the following is NOT a DDL command?",
-   "answer": "SELECT",
-   "wrong": [
-    "CREATE",
-    "ALTER",
-    "DROP"
-   ],
-   "why": "SELECT is DQL.",
-   "level": 1
-  },
-  {
-   "id": "sql6-139",
-   "section": "B",
-   "q": "About how much of a bank analyst's day-to-day SQL work is SELECT (read-only analysis)?",
-   "answer": "95%",
-   "wrong": [
-    "5%",
-    "25%",
-    "50%"
-   ],
-   "why": "DQL is about 95% of day-to-day work.",
-   "level": 1
-  },
-  {
-   "id": "sql6-140",
-   "section": "B",
-   "q": "Which data type is used for auto-incrementing IDs such as customer_id?",
-   "answer": "INTEGER / IDENTITY",
-   "wrong": [
-    "NUMERIC(15,2)",
-    "BOOLEAN",
-    "JSONB"
-   ],
-   "why": "INTEGER/IDENTITY stores exact whole numbers.",
-   "level": 1
-  },
-  {
-   "id": "sql6-141",
-   "section": "B",
-   "q": "Which data type stores a calendar date only (YYYY-MM-DD)?",
-   "answer": "DATE",
-   "wrong": [
-    "TIMESTAMP",
-    "TEXT",
-    "BOOLEAN"
-   ],
-   "why": "DATE vs TIMESTAMP (date plus time).",
-   "level": 1
-  },
-  {
-   "id": "sql6-142",
-   "section": "B",
-   "q": "Which data type stores a structured binary JSON payload, such as device and app version details?",
-   "answer": "JSONB",
-   "wrong": [
-    "CHAR(3)",
-    "BOOLEAN",
-    "NUMERIC"
-   ],
-   "why": "transactions.channel_metadata is JSONB.",
-   "level": 1
-  },
-  {
-   "id": "sql6-143",
-   "section": "B",
-   "q": "Which data type suits a 3-letter currency code such as NGN?",
-   "answer": "CHAR(3)",
-   "wrong": [
-    "BOOLEAN",
-    "NUMERIC(15,2)",
-    "TIMESTAMP"
-   ],
-   "why": "currency is CHAR(3).",
-   "level": 1
-  },
-  {
-   "id": "sql6-144",
-   "section": "B",
-   "q": "Which constraint is used to link a child table to a parent table?",
-   "answer": "FOREIGN KEY",
-   "wrong": [
-    "DEFAULT",
-    "UNIQUE",
-    "CHECK"
-   ],
-   "why": "FOREIGN KEY ... REFERENCES parent(key).",
-   "level": 1
-  },
-  {
-   "id": "sql6-145",
-   "section": "B",
-   "q": "What does a DEFAULT constraint do?",
-   "answer": "Supplies a value automatically when an insert does not give one",
-   "wrong": [
-    "Blocks duplicate values",
-    "Links two tables",
-    "Deletes NULL values"
-   ],
-   "why": "CHECK & DEFAULT: valid domains and safe defaults.",
-   "level": 1
-  },
-  {
-   "id": "sql6-146",
-   "section": "B",
-   "q": "A PRIMARY KEY column can contain:",
-   "answer": "Only unique, non-NULL values",
-   "wrong": [
-    "Duplicate values",
-    "NULL values",
-    "Only text"
-   ],
-   "why": "PRIMARY KEY blocks duplicates and NULLs.",
-   "level": 1
-  },
-  {
-   "id": "sql6-147",
-   "section": "B",
-   "q": "What is an orphan record?",
-   "answer": "A child row whose parent record does not exist",
-   "wrong": [
-    "A row with no columns",
-    "A table with no rows",
-    "A duplicate primary key"
-   ],
-   "why": "FOREIGN KEY constraints block orphan records.",
-   "level": 1
-  },
-  {
-   "id": "sql6-148",
-   "section": "B",
-   "q": "What is the purpose of the sandbox schema?",
-   "answer": "A safe, isolated workspace for practice and experiments",
-   "wrong": [
-    "Storing governed production tables",
-    "Backing up the server",
-    "Running the database engine"
-   ],
-   "why": "sandbox keeps DDL/DML drills away from governed data.",
-   "level": 1
-  },
-  {
-   "id": "sql6-149",
-   "section": "B",
-   "q": "Which schema holds the governed production tables by default?",
-   "answer": "public",
-   "wrong": [
-    "sandbox",
-    "postgres",
-    "core"
-   ],
-   "why": "public is on the default search_path.",
-   "level": 1
-  },
-  {
-   "id": "sql6-150",
-   "section": "B",
-   "q": "Which pgAdmin 4 option shows a visual diagram of tables and their relationships?",
-   "answer": "ERD For Database",
-   "wrong": [
-    "Query Tool",
-    "Data Output",
-    "Messages"
-   ],
-   "why": "Right-click the database → ERD For Database.",
-   "level": 1
-  },
-  {
-   "id": "sql6-151",
-   "section": "B",
-   "q": "What does ERD stand for?",
-   "answer": "Entity-relationship diagram",
-   "wrong": [
-    "Error report document",
-    "External relational database",
-    "Entry record diagram"
-   ],
-   "why": "ERD = entity-relationship diagram.",
-   "level": 1
-  },
-  {
-   "id": "sql6-152",
-   "section": "B",
-   "q": "In the accounts table, one row represents:",
-   "answer": "One customer bank account",
-   "wrong": [
-    "One customer",
-    "One branch",
-    "One transaction"
-   ],
-   "why": "Grain of accounts = one account (10-digit NUBAN).",
-   "level": 1
-  },
-  {
-   "id": "sql6-153",
-   "section": "B",
-   "q": "How many rows does the training loans table hold?",
-   "answer": "85",
-   "wrong": [
-    "12",
-    "200",
-    "4,000"
-   ],
-   "why": "branches 12, customers 200, accounts 260, transactions 4,000, loans 85.",
-   "level": 2
-  },
-  {
-   "id": "sql6-154",
-   "section": "B",
-   "q": "Which of these is a valid customer segment?",
-   "answer": "Elite",
-   "wrong": [
-    "Gold",
-    "Premium",
-    "Basic"
-   ],
-   "why": "Segments: Retail, Elite, SME, Corporate.",
-   "level": 1
-  },
-  {
-   "id": "sql6-155",
-   "section": "B",
-   "q": "Which of these is NOT a valid account status?",
-   "answer": "Pending",
-   "wrong": [
-    "Active",
-    "Dormant",
-    "Frozen"
-   ],
-   "why": "Account status: Active, Dormant, Frozen, Closed.",
-   "level": 1
-  },
-  {
-   "id": "sql6-156",
-   "section": "B",
-   "q": "Which of these is a valid transaction status?",
-   "answer": "Reversed",
-   "wrong": [
-    "Pending",
-    "Cancelled",
-    "Approved"
-   ],
-   "why": "Transaction status: Successful, Failed, Reversed.",
-   "level": 1
-  },
-  {
-   "id": "sql6-157",
-   "section": "C",
-   "q": "What does the AS keyword do in a SELECT?",
-   "answer": "Gives a column a clean output name (alias)",
-   "wrong": [
-    "Sorts the rows",
-    "Removes duplicates",
-    "Filters the rows"
-   ],
-   "why": "current_balance AS ngn_balance.",
-   "level": 1
-  },
-  {
-   "id": "sql6-158",
-   "section": "C",
-   "q": "What does DISTINCT do?",
-   "answer": "Removes duplicate rows from the output",
-   "wrong": [
-    "Sorts the output",
-    "Counts the rows",
-    "Limits the output to 10 rows"
-   ],
-   "why": "DISTINCT deduplicates.",
-   "level": 1
-  },
-  {
-   "id": "sql6-159",
-   "section": "C",
-   "q": "Which keyword sorts query output?",
-   "answer": "ORDER BY",
-   "wrong": [
-    "GROUP BY",
-    "SORT",
-    "LIMIT"
-   ],
-   "why": "ORDER BY controls sort order.",
-   "level": 1
-  },
-  {
-   "id": "sql6-160",
-   "section": "C",
-   "q": "Which keyword returns only the first N rows of the output?",
-   "answer": "LIMIT",
-   "wrong": [
-    "TOP",
-    "OFFSET",
-    "DISTINCT"
-   ],
-   "why": "LIMIT 5 takes the top five rows.",
-   "level": 1
-  },
-  {
-   "id": "sql6-161",
-   "section": "C",
-   "q": "What does OFFSET do?",
-   "answer": "Skips a number of rows, used for paging",
-   "wrong": [
-    "Sorts in reverse",
-    "Removes NULLs",
-    "Counts rows"
-   ],
-   "why": "LIMIT 5 OFFSET 5 returns rows 6 to 10.",
-   "level": 1
-  },
-  {
-   "id": "sql6-162",
-   "section": "C",
-   "q": "By default, ORDER BY sorts in which direction?",
-   "answer": "Ascending (ASC)",
-   "wrong": [
-    "Descending (DESC)",
-    "Random",
-    "Insertion order"
-   ],
-   "why": "NULLs go last in ASC and first in DESC by default.",
-   "level": 1
-  },
-  {
-   "id": "sql6-163",
-   "section": "C",
-   "q": "What does NULLS LAST do in an ORDER BY?",
-   "answer": "Puts NULL values at the end of the sorted output",
-   "wrong": [
-    "Deletes NULL values",
-    "Turns NULLs into zero",
-    "Sorts only the NULL values"
-   ],
-   "why": "State NULLS LAST when sorting nullable columns.",
-   "level": 1
-  },
-  {
-   "id": "sql6-164",
-   "section": "C",
-   "q": "Which clause runs last in the logical execution order?",
-   "answer": "LIMIT",
-   "wrong": [
-    "ORDER BY",
-    "SELECT",
-    "FROM"
-   ],
-   "why": "Step 9: LIMIT.",
-   "level": 1
-  },
-  {
-   "id": "sql6-165",
-   "section": "C",
-   "q": "At which step of the logical execution order does SELECT run?",
-   "answer": "Step 6",
-   "wrong": [
-    "Step 1",
-    "Step 3",
-    "Step 9"
-   ],
-   "why": "FROM 1, JOIN 2, WHERE 3, GROUP BY 4, HAVING 5, SELECT 6.",
-   "level": 1
-  },
-  {
-   "id": "sql6-166",
-   "section": "D",
-   "q": "Which operator means 'not equal' in SQL?",
-   "answer": "<>",
-   "wrong": [
-    "!==",
-    "=/=",
-    "><"
-   ],
-   "why": "<> is not equal.",
-   "level": 1
-  },
-  {
-   "id": "sql6-167",
-   "section": "D",
-   "q": "Which operator means 'greater than or equal to'?",
-   "answer": ">=",
-   "wrong": [
-    "=>",
-    ">>",
-    "=+"
-   ],
-   "why": ">= greater or equal.",
-   "level": 1
-  },
-  {
-   "id": "sql6-168",
-   "section": "D",
-   "q": "How should text values be written in a WHERE clause?",
-   "answer": "In single straight quotes, e.g. 'Corporate'",
-   "wrong": [
-    "In double quotes, e.g. \"Corporate\"",
-    "Without quotes",
-    "In brackets, e.g. (Corporate)"
-   ],
-   "why": "Text literals use single straight quotes.",
-   "level": 1
-  },
-  {
-   "id": "sql6-169",
-   "section": "D",
-   "q": "How should a number be written in a WHERE clause?",
-   "answer": "Without quotes, e.g. amount > 50000",
-   "wrong": [
-    "In single quotes, e.g. '50000'",
-    "In double quotes",
-    "With a ₦ sign"
-   ],
-   "why": "Numbers are never wrapped in quotes.",
-   "level": 1
-  },
-  {
-   "id": "sql6-170",
-   "section": "D",
-   "q": "How should a date be written in a WHERE clause?",
-   "answer": "ISO format in single quotes, e.g. '2026-09-30'",
-   "wrong": [
-    "30/09/2026 with no quotes",
-    "September 30 2026",
-    "As a number, 20260930"
-   ],
-   "why": "Dates: ISO format inside single quotes.",
-   "level": 1
-  },
-  {
-   "id": "sql6-171",
-   "section": "D",
-   "q": "Which keyword performs a case-insensitive pattern match in PostgreSQL?",
-   "answer": "ILIKE",
-   "wrong": [
-    "LIKE",
-    "IN",
-    "BETWEEN"
-   ],
-   "why": "ILIKE is PostgreSQL's case-insensitive match.",
-   "level": 1
-  },
-  {
-   "id": "sql6-172",
-   "section": "D",
-   "q": "Which keyword matches a value against a list of values?",
-   "answer": "IN",
-   "wrong": [
-    "LIKE",
-    "BETWEEN",
-    "IS"
-   ],
-   "why": "IN replaces chained ORs on one column.",
-   "level": 1
-  },
-  {
-   "id": "sql6-173",
-   "section": "D",
-   "q": "Which keyword selects values within an inclusive range?",
-   "answer": "BETWEEN",
-   "wrong": [
-    "IN",
-    "LIKE",
-    "LIMIT"
-   ],
-   "why": "BETWEEN includes both endpoints.",
-   "level": 1
-  },
-  {
-   "id": "sql6-174",
-   "section": "D",
-   "q": "Which is the correct way to find rows where email is missing?",
-   "answer": "WHERE email IS NULL",
-   "wrong": [
-    "WHERE email = NULL",
-    "WHERE email = ''",
-    "WHERE email = 0"
-   ],
-   "why": "= NULL never returns TRUE; use IS NULL.",
-   "level": 1
-  },
-  {
-   "id": "sql6-175",
-   "section": "D",
-   "q": "What are the three possible results of a condition in SQL?",
-   "answer": "TRUE, FALSE and UNKNOWN",
-   "wrong": [
-    "TRUE, FALSE and ZERO",
-    "YES, NO and MAYBE",
-    "1, 0 and -1"
-   ],
-   "why": "Three-valued logic: TRUE, FALSE, UNKNOWN.",
-   "level": 1
-  },
-  {
-   "id": "sql6-176",
-   "section": "D",
-   "q": "Which wildcard is used with LIKE to stand for any characters?",
-   "answer": "%",
-   "wrong": [
-    "*",
-    "#",
-    "?"
-   ],
-   "why": "LIKE '%airtime%'.",
-   "level": 1
-  },
-  {
-   "id": "sql6-177",
-   "section": "E",
-   "q": "What does COALESCE do?",
-   "answer": "Returns the first non-NULL value",
-   "wrong": [
-    "Divides two numbers safely",
-    "Rounds a number",
-    "Counts NULL values"
-   ],
-   "why": "COALESCE(email, 'No Email on File').",
-   "level": 1
-  },
-  {
-   "id": "sql6-178",
-   "section": "E",
-   "q": "What does NULLIF(x, 0) protect a ratio against?",
-   "answer": "Division by zero",
-   "wrong": [
-    "Duplicate rows",
-    "Negative numbers",
-    "Case-sensitive text"
-   ],
-   "why": "NULLIF turns 0 into NULL.",
-   "level": 1
-  },
-  {
-   "id": "sql6-179",
-   "section": "E",
-   "q": "What does ROUND(x, 2) do?",
-   "answer": "Rounds x to two decimal places",
-   "wrong": [
-    "Multiplies x by 2",
-    "Divides x by 2",
-    "Rounds x to the nearest 2"
-   ],
-   "why": "Pair aggregates and ratios with ROUND(..., 2).",
-   "level": 1
-  },
-  {
-   "id": "sql6-180",
-   "section": "E",
-   "q": "What does ::NUMERIC do?",
-   "answer": "Casts (converts) a value to NUMERIC",
-   "wrong": [
-    "Comments out a line",
-    "Rounds a number",
-    "Joins two values"
-   ],
-   "why": "18::NUMERIC / 40 avoids integer division.",
-   "level": 1
-  },
-  {
-   "id": "sql6-181",
-   "section": "E",
-   "q": "A CASE expression must end with:",
-   "answer": "END",
-   "wrong": [
-    "STOP",
-    "CLOSE",
-    "FINISH"
-   ],
-   "why": "Close with ELSE … END AS alias.",
-   "level": 1
-  },
-  {
-   "id": "sql6-182",
-   "section": "E",
-   "q": "What does EXTRACT do?",
-   "answer": "Pulls an integer part such as YEAR or MONTH out of a date",
-   "wrong": [
-    "Formats a date as text",
-    "Rounds a date to the month",
-    "Subtracts two dates"
-   ],
-   "why": "EXTRACT(YEAR FROM date_col).",
-   "level": 1
-  },
-  {
-   "id": "sql6-183",
-   "section": "E",
-   "q": "Which function formats a date as text, such as '2026-09'?",
-   "answer": "TO_CHAR",
-   "wrong": [
-    "DATE_TRUNC",
-    "EXTRACT",
-    "COALESCE"
-   ],
-   "why": "TO_CHAR(date_col, 'YYYY-MM').",
-   "level": 1
-  },
-  {
-   "id": "sql6-184",
-   "section": "E",
-   "q": "Which function rounds a timestamp down to the first day of its month?",
-   "answer": "DATE_TRUNC",
-   "wrong": [
-    "TO_CHAR",
-    "EXTRACT",
-    "ROUND"
-   ],
-   "why": "DATE_TRUNC('month', ts)::DATE.",
-   "level": 1
-  },
-  {
-   "id": "sql6-185",
-   "section": "E",
-   "q": "What is the safe way to filter a TIMESTAMP column for a month?",
-   "answer": ">= start of the month AND < start of the next month",
-   "wrong": [
-    "BETWEEN the first and last day",
-    "= the month name",
-    "LIKE the month"
-   ],
-   "why": "Half-open range: >= start AND < next period start.",
-   "level": 1
-  },
-  {
-   "id": "sql6-186",
-   "section": "F",
-   "q": "What is an aggregate function?",
-   "answer": "A function that collapses many rows into one summary number",
-   "wrong": [
-    "A function that joins tables",
-    "A function that sorts rows",
-    "A function that creates a table"
-   ],
-   "why": "COUNT, SUM, AVG, MIN, MAX.",
-   "level": 1
-  },
-  {
-   "id": "sql6-187",
-   "section": "F",
-   "q": "Which of these is NOT an aggregate function?",
-   "answer": "ROUND",
-   "wrong": [
-    "COUNT",
-    "SUM",
-    "AVG"
-   ],
-   "why": "ROUND rounds a value; it does not aggregate rows.",
-   "level": 1
-  },
-  {
-   "id": "sql6-188",
-   "section": "F",
-   "q": "Which aggregate returns the average value?",
-   "answer": "AVG",
-   "wrong": [
-    "MEAN",
-    "SUM",
-    "MID"
-   ],
-   "why": "SUM, AVG, MIN, MAX.",
-   "level": 1
-  },
-  {
-   "id": "sql6-189",
-   "section": "F",
-   "q": "Which aggregate returns the highest value?",
-   "answer": "MAX",
-   "wrong": [
-    "TOP",
-    "HIGH",
-    "SUM"
-   ],
-   "why": "MIN and MAX.",
-   "level": 1
-  },
-  {
-   "id": "sql6-190",
-   "section": "F",
-   "q": "What does COUNT(col) skip?",
-   "answer": "NULL values",
-   "wrong": [
-    "Duplicate values",
-    "Zero values",
-    "Negative values"
-   ],
-   "why": "COUNT(col) counts non-NULL values only.",
-   "level": 1
-  },
-  {
-   "id": "sql6-191",
-   "section": "F",
-   "q": "Which aggregate counts unique values only?",
-   "answer": "COUNT(DISTINCT col)",
-   "wrong": [
-    "COUNT(*)",
-    "COUNT(col)",
-    "SUM(DISTINCT)"
-   ],
-   "why": "COUNT(DISTINCT) prevents double counting.",
-   "level": 1
-  },
-  {
-   "id": "sql6-192",
-   "section": "F",
-   "q": "Which clause splits rows into groups (buckets) for aggregation?",
-   "answer": "GROUP BY",
-   "wrong": [
-    "ORDER BY",
-    "HAVING",
-    "DISTINCT"
-   ],
-   "why": "GROUP BY forms KPI buckets.",
-   "level": 1
-  },
-  {
-   "id": "sql6-193",
-   "section": "F",
-   "q": "Which clause filters groups after aggregation?",
-   "answer": "HAVING",
-   "wrong": [
-    "WHERE",
-    "ORDER BY",
-    "LIMIT"
-   ],
-   "why": "HAVING filters buckets; WHERE filters rows.",
-   "level": 1
-  },
-  {
-   "id": "sql6-194",
-   "section": "F",
-   "q": "Which clause cannot use aggregate functions such as SUM() or COUNT()?",
-   "answer": "WHERE",
-   "wrong": [
-    "HAVING",
-    "SELECT",
-    "ORDER BY"
-   ],
-   "why": "WHERE runs before grouping.",
-   "level": 1
-  },
-  {
-   "id": "sql6-195",
-   "section": "F",
-   "q": "Which runs first: WHERE or HAVING?",
-   "answer": "WHERE",
-   "wrong": [
-    "HAVING",
-    "They run at the same time",
-    "It depends on the query"
-   ],
-   "why": "WHERE is step 3, HAVING step 5.",
-   "level": 1
   }
  ],
  "keypoints": [
@@ -4341,9 +4343,9 @@
    "a": "Structured Query Language: the global standard used to define, store and ask questions of relational databases.",
    "section": "A",
    "w": [
-    "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL.",
     "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery.",
-    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count."
+    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
+    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels."
    ]
   },
   {
@@ -4351,9 +4353,9 @@
    "a": "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery.",
    "section": "A",
    "w": [
-    "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid.",
-    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
-    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database)."
+    "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL.",
+    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
+    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan."
    ]
   },
   {
@@ -4361,9 +4363,9 @@
    "a": "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL.",
    "section": "A",
    "w": [
-    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
-    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
-    "Supplies a safe value automatically when an insert does not give one."
+    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
+    "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery.",
+    "An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers."
    ]
   },
   {
@@ -4371,9 +4373,9 @@
    "a": "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid.",
    "section": "A",
    "w": [
-    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
     "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views)."
+    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
+    "Structured Query Language: the global standard used to define, store and ask questions of relational databases."
    ]
   },
   {
@@ -4381,9 +4383,9 @@
    "a": "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).",
    "section": "A",
    "w": [
-    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
-    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
-    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records."
+    "Structured Query Language: the global standard used to define, store and ask questions of relational databases.",
+    "Places NULLs at the end of a sort. By default PostgreSQL puts NULLs last in ASC and first in DESC.",
+    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels."
    ]
   },
   {
@@ -4391,9 +4393,9 @@
    "a": "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
    "section": "A",
    "w": [
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).",
-    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
-    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix."
+    "Days past due: how late a loan repayment is",
+    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
+    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0."
    ]
   },
   {
@@ -4401,19 +4403,9 @@
    "a": "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
    "section": "A",
    "w": [
-    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
-    "Pattern matching with the % wildcard. Case-sensitive",
-    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns."
-   ]
-  },
-  {
-   "q": "What is meant by **DEFAULT**?",
-   "a": "Supplies a safe value automatically when an insert does not give one.",
-   "section": "A",
-   "w": [
-    "Matches any value in a list, replacing chained OR conditions on one column.",
-    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero.",
-    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan."
+    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
+    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
+    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels."
    ]
   },
   {
@@ -4421,9 +4413,9 @@
    "a": "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
    "section": "A",
    "w": [
-    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
-    "Structured Query Language: the global standard used to define, store and ask questions of relational databases.",
-    "Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number."
+    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures.",
+    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
+    "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL."
    ]
   },
   {
@@ -4431,9 +4423,9 @@
    "a": "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
    "section": "A",
    "w": [
-    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
+    "Structured Query Language: the global standard used to define, store and ask questions of relational databases.",
     "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery.",
-    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0."
+    "An isolated container inside a server. One PostgreSQL server can host many independent databases."
    ]
   },
   {
@@ -4441,9 +4433,9 @@
    "a": "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
    "section": "A",
    "w": [
-    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
-    "Matches any value in a list, replacing chained OR conditions on one column.",
-    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT."
+    "Days past due: how late a loan repayment is",
+    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
+    "An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers."
    ]
   },
   {
@@ -4451,19 +4443,9 @@
    "a": "Days past due: how late a loan repayment is",
    "section": "A",
    "w": [
-    "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL.",
-    "Pattern matching with the % wildcard. Case-sensitive",
-    "Matches any value in a list, replacing chained OR conditions on one column."
-   ]
-  },
-  {
-   "q": "What is meant by **WHERE**?",
-   "a": "Keeps only rows whose condition is TRUE. Rows that are FALSE or UNKNOWN are dropped.",
-   "section": "A",
-   "w": [
-    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
-    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
-    "Counts only non-NULL values in a column, which reveals data completeness."
+    "Instantly empties all rows while keeping the table structure.",
+    "Removes duplicate rows or combinations from the output",
+    "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid."
    ]
   },
   {
@@ -4471,9 +4453,9 @@
    "a": "Matches any value in a list, replacing chained OR conditions on one column.",
    "section": "A",
    "w": [
-    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero.",
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).",
-    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX."
+    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
+    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.",
+    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File')."
    ]
   },
   {
@@ -4483,107 +4465,7 @@
    "w": [
     "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery.",
     "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
-    "Keeps only rows whose condition is TRUE. Rows that are FALSE or UNKNOWN are dropped."
-   ]
-  },
-  {
-   "q": "What is meant by **LIKE**?",
-   "a": "Pattern matching with the % wildcard. Case-sensitive",
-   "section": "A",
-   "w": [
-    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.",
-    "Supplies a safe value automatically when an insert does not give one.",
-    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count."
-   ]
-  },
-  {
-   "q": "On which network port does the PostgreSQL server listen?",
-   "a": "5432",
-   "section": "A",
-   "w": [
-    "3306",
-    "8080",
-    "1433"
-   ]
-  },
-  {
-   "q": "Which of these can connect to a PostgreSQL server in the same way pgAdmin 4 does?",
-   "a": "Python, Power BI, Excel and mobile banking apps",
-   "section": "A",
-   "w": [
-    "Nothing else: only pgAdmin 4 can connect",
-    "Only tools installed on the server machine itself",
-    "Only other copies of pgAdmin 4"
-   ]
-  },
-  {
-   "q": "In pgAdmin 4, where do you find row counts, timings and the exact line number of an error?",
-   "a": "The Messages tab",
-   "section": "A",
-   "w": [
-    "The Data Output grid",
-    "The Browser panel",
-    "The Query Tool connection strip"
-   ]
-  },
-  {
-   "q": "PostgreSQL returns ERROR: syntax error at or near \"FROM\", with the caret under FROM. What is the most likely cause?",
-   "a": "A trailing comma after the last column, or a missing comma between two columns",
-   "section": "A",
-   "w": [
-    "The table after FROM does not exist",
-    "The query is connected to the wrong database",
-    "A number was wrapped in quotes"
-   ]
-  },
-  {
-   "q": "Why should SQL copied from Word or an email be checked before running it?",
-   "a": "Curly quotes break SQL; text literals need straight single quotes",
-   "section": "A",
-   "w": [
-    "Word adds hidden semicolons that run twice",
-    "Email text is always in lowercase",
-    "Copied SQL cannot be run with F5"
-   ]
-  },
-  {
-   "q": "What is SQL?",
-   "a": "The global standard language used to define, store and ask questions of relational databases",
-   "section": "A",
-   "w": [
-    "A spreadsheet formula language",
-    "A language used only for building mobile apps",
-    "A reporting tool that works only with PostgreSQL"
-   ]
-  },
-  {
-   "q": "Roughly how much of what you write in PostgreSQL transfers directly to SQL Server, Oracle, Snowflake and BigQuery?",
-   "a": "95%",
-   "section": "A",
-   "w": [
-    "50%",
-    "25%",
-    "10%"
-   ]
-  },
-  {
-   "q": "Under the agreed definition, which transactions count toward fee revenue?",
-   "a": "Only transactions with status 'Successful'",
-   "section": "A",
-   "w": [
-    "Successful and Reversed transactions",
-    "Every transaction attempt",
-    "Failed and Reversed transactions"
-   ]
-  },
-  {
-   "q": "Which channels count as digital channels?",
-   "a": "The mobile app, online banking and USSD",
-   "section": "A",
-   "w": [
-    "Branch, POS and ATM",
-    "All six channels including Branch",
-    "Only ATM and POS"
+    "An isolated container inside a server. One PostgreSQL server can host many independent databases."
    ]
   },
   {
@@ -4677,13 +4559,93 @@
    ]
   },
   {
+   "q": "On which network port does the PostgreSQL server listen?",
+   "a": "5432",
+   "section": "A",
+   "w": [
+    "3306",
+    "8080",
+    "1433"
+   ]
+  },
+  {
+   "q": "Which of these can connect to a PostgreSQL server in the same way pgAdmin 4 does?",
+   "a": "Python, Power BI, Excel and mobile banking apps",
+   "section": "A",
+   "w": [
+    "Nothing else: only pgAdmin 4 can connect",
+    "Only tools installed on the server machine itself",
+    "Only other copies of pgAdmin 4"
+   ]
+  },
+  {
+   "q": "In pgAdmin 4, where do you find row counts, timings and the exact line number of an error?",
+   "a": "The Messages tab",
+   "section": "A",
+   "w": [
+    "The Data Output grid",
+    "The Browser panel",
+    "The Query Tool connection strip"
+   ]
+  },
+  {
+   "q": "PostgreSQL returns ERROR: syntax error at or near \"FROM\", with the caret under FROM. What is the most likely cause?",
+   "a": "A trailing comma after the last column, or a missing comma between two columns",
+   "section": "A",
+   "w": [
+    "The table after FROM does not exist",
+    "The query is connected to the wrong database",
+    "A number was wrapped in quotes"
+   ]
+  },
+  {
+   "q": "Why should SQL copied from Word or an email be checked before running it?",
+   "a": "Curly quotes break SQL; text literals need straight single quotes",
+   "section": "A",
+   "w": [
+    "Word adds hidden semicolons that run twice",
+    "Email text is always in lowercase",
+    "Copied SQL cannot be run with F5"
+   ]
+  },
+  {
+   "q": "What is SQL?",
+   "a": "The global standard language used to define, store and ask questions of relational databases",
+   "section": "A",
+   "w": [
+    "A spreadsheet formula language",
+    "A language used only for building mobile apps",
+    "A reporting tool that works only with PostgreSQL"
+   ]
+  },
+  {
+   "q": "Under the agreed definition, which transactions count toward fee revenue?",
+   "a": "Only transactions with status 'Successful'",
+   "section": "A",
+   "w": [
+    "Successful and Reversed transactions",
+    "Every transaction attempt",
+    "Failed and Reversed transactions"
+   ]
+  },
+  {
+   "q": "Which channels count as digital channels?",
+   "a": "The mobile app, online banking and USSD",
+   "section": "A",
+   "w": [
+    "Branch, POS and ATM",
+    "All six channels including Branch",
+    "Only ATM and POS"
+   ]
+  },
+  {
    "q": "What is meant by **Schema**?",
    "a": "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
    "section": "B",
    "w": [
-    "Places NULLs at the end of a sort. By default PostgreSQL puts NULLs last in ASC and first in DESC.",
-    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
-    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT."
+    "Supplies a safe value automatically when an insert does not give one.",
+    "An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers.",
+    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables."
    ]
   },
   {
@@ -4691,9 +4653,9 @@
    "a": "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
    "section": "B",
    "w": [
-    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
-    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
-    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count."
+    "Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number.",
+    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
+    "Instantly empties all rows while keeping the table structure."
    ]
   },
   {
@@ -4701,9 +4663,9 @@
    "a": "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
    "section": "B",
    "w": [
+    "Supplies a safe value automatically when an insert does not give one.",
     "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
-    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
-    "An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers."
+    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0."
    ]
   },
   {
@@ -4711,9 +4673,9 @@
    "a": "An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers.",
    "section": "B",
    "w": [
-    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
+    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
     "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work.",
-    "Structured Query Language: the global standard used to define, store and ask questions of relational databases."
+    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures."
    ]
   },
   {
@@ -4721,9 +4683,9 @@
    "a": "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
    "section": "B",
    "w": [
-    "Unknown. Not zero and not an empty string",
+    "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery.",
     "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
-    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix."
+    "An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers."
    ]
   },
   {
@@ -4731,8 +4693,8 @@
    "a": "Uniquely identifies every row and blocks duplicates or NULLs.",
    "section": "B",
    "w": [
-    "Instantly empties all rows while keeping the table structure.",
-    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
+    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW.",
+    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
     "Removes duplicate rows or combinations from the output"
    ]
   },
@@ -4741,9 +4703,19 @@
    "a": "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
    "section": "B",
    "w": [
-    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
-    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero.",
-    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work."
+    "Keeps only rows whose condition is TRUE. Rows that are FALSE or UNKNOWN are dropped.",
+    "Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number.",
+    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns."
+   ]
+  },
+  {
+   "q": "What is meant by **DEFAULT**?",
+   "a": "Supplies a safe value automatically when an insert does not give one.",
+   "section": "B",
+   "w": [
+    ">= start AND < next period start. The safe way to filter a TIMESTAMP.",
+    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
+    "Counts only non-NULL values in a column, which reveals data completeness."
    ]
   },
   {
@@ -4751,9 +4723,9 @@
    "a": "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work.",
    "section": "B",
    "w": [
-    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
-    "Instantly empties all rows while keeping the table structure.",
-    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox)."
+    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
+    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
+    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix."
    ]
   },
   {
@@ -4761,9 +4733,9 @@
    "a": "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures.",
    "section": "B",
    "w": [
-    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
-    "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL.",
-    "Permanently deletes both the data and the table definition"
+    "Removes specific rows and supports a WHERE filter",
+    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
+    "Structured Query Language: the global standard used to define, store and ask questions of relational databases."
    ]
   },
   {
@@ -4771,9 +4743,9 @@
    "a": "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
    "section": "B",
    "w": [
-    "Places NULLs at the end of a sort. By default PostgreSQL puts NULLs last in ASC and first in DESC.",
     "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
-    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work."
+    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
+    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records."
    ]
   },
   {
@@ -4781,9 +4753,9 @@
    "a": "Removes specific rows and supports a WHERE filter",
    "section": "B",
    "w": [
-    "Unknown. Not zero and not an empty string",
+    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
     "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
-    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures."
+    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW."
    ]
   },
   {
@@ -4792,8 +4764,8 @@
    "section": "B",
    "w": [
     "Uniquely identifies every row and blocks duplicates or NULLs.",
-    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
-    "Removes duplicate rows or combinations from the output"
+    "Pattern matching with the % wildcard. Case-sensitive",
+    "Removes specific rows and supports a WHERE filter"
    ]
   },
   {
@@ -4801,8 +4773,8 @@
    "a": "Permanently deletes both the data and the table definition",
    "section": "B",
    "w": [
-    "Counts every row, including rows with NULL values",
-    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
+    "A cast that converts a value to NUMERIC, e.g. 18::NUMERIC / 40.",
+    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
     "Supplies a safe value automatically when an insert does not give one."
    ]
   },
@@ -4811,19 +4783,209 @@
    "a": "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
    "section": "B",
    "w": [
-    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
-    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
-    "Permanently deletes both the data and the table definition"
+    "Permanently deletes both the data and the table definition",
+    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures.",
+    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work."
    ]
   },
   {
-   "q": "What is meant by **NULL**?",
-   "a": "Unknown. Not zero and not an empty string",
+   "q": "What does DDL stand for?",
+   "a": "Data Definition Language",
    "section": "B",
    "w": [
-    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work.",
-    "Instantly empties all rows while keeping the table structure.",
-    "Uniquely identifies every row and blocks duplicates or NULLs."
+    "Data Deletion Logic",
+    "Database Design Layer",
+    "Direct Data Load"
+   ]
+  },
+  {
+   "q": "What does DML stand for?",
+   "a": "Data Manipulation Language",
+   "section": "B",
+   "w": [
+    "Data Modelling Logic",
+    "Database Management Layer",
+    "Direct Memory Load"
+   ]
+  },
+  {
+   "q": "What does DQL stand for?",
+   "a": "Data Query Language",
+   "section": "B",
+   "w": [
+    "Data Quality Level",
+    "Database Queue Logic",
+    "Direct Query Link"
+   ]
+  },
+  {
+   "q": "Which command adds new rows to a table?",
+   "a": "INSERT",
+   "section": "B",
+   "w": [
+    "ALTER",
+    "SELECT",
+    "DROP"
+   ]
+  },
+  {
+   "q": "Which command changes the structure of an existing table, for example adding a column?",
+   "a": "ALTER",
+   "section": "B",
+   "w": [
+    "UPDATE",
+    "INSERT",
+    "SELECT"
+   ]
+  },
+  {
+   "q": "Which command changes values in existing rows?",
+   "a": "UPDATE",
+   "section": "B",
+   "w": [
+    "ALTER",
+    "CREATE",
+    "TRUNCATE"
+   ]
+  },
+  {
+   "q": "About how much of a bank analyst's day-to-day SQL work is SELECT (read-only analysis)?",
+   "a": "95%",
+   "section": "B",
+   "w": [
+    "5%",
+    "25%",
+    "50%"
+   ]
+  },
+  {
+   "q": "Which data type is used for auto-incrementing IDs such as customer_id?",
+   "a": "INTEGER / IDENTITY",
+   "section": "B",
+   "w": [
+    "NUMERIC(15,2)",
+    "BOOLEAN",
+    "JSONB"
+   ]
+  },
+  {
+   "q": "Which data type stores a calendar date only (YYYY-MM-DD)?",
+   "a": "DATE",
+   "section": "B",
+   "w": [
+    "TIMESTAMP",
+    "TEXT",
+    "BOOLEAN"
+   ]
+  },
+  {
+   "q": "Which data type stores a structured binary JSON payload, such as device and app version details?",
+   "a": "JSONB",
+   "section": "B",
+   "w": [
+    "CHAR(3)",
+    "BOOLEAN",
+    "NUMERIC"
+   ]
+  },
+  {
+   "q": "Which data type suits a 3-letter currency code such as NGN?",
+   "a": "CHAR(3)",
+   "section": "B",
+   "w": [
+    "BOOLEAN",
+    "NUMERIC(15,2)",
+    "TIMESTAMP"
+   ]
+  },
+  {
+   "q": "Which constraint is used to link a child table to a parent table?",
+   "a": "FOREIGN KEY",
+   "section": "B",
+   "w": [
+    "DEFAULT",
+    "UNIQUE",
+    "CHECK"
+   ]
+  },
+  {
+   "q": "What does a DEFAULT constraint do?",
+   "a": "Supplies a value automatically when an insert does not give one",
+   "section": "B",
+   "w": [
+    "Blocks duplicate values",
+    "Links two tables",
+    "Deletes NULL values"
+   ]
+  },
+  {
+   "q": "What is an orphan record?",
+   "a": "A child row whose parent record does not exist",
+   "section": "B",
+   "w": [
+    "A row with no columns",
+    "A table with no rows",
+    "A duplicate primary key"
+   ]
+  },
+  {
+   "q": "What is the purpose of the sandbox schema?",
+   "a": "A safe, isolated workspace for practice and experiments",
+   "section": "B",
+   "w": [
+    "Storing governed production tables",
+    "Backing up the server",
+    "Running the database engine"
+   ]
+  },
+  {
+   "q": "Which schema holds the governed production tables by default?",
+   "a": "public",
+   "section": "B",
+   "w": [
+    "sandbox",
+    "postgres",
+    "core"
+   ]
+  },
+  {
+   "q": "Which pgAdmin 4 option shows a visual diagram of tables and their relationships?",
+   "a": "ERD For Database",
+   "section": "B",
+   "w": [
+    "Query Tool",
+    "Data Output",
+    "Messages"
+   ]
+  },
+  {
+   "q": "What does ERD stand for?",
+   "a": "Entity-relationship diagram",
+   "section": "B",
+   "w": [
+    "Error report document",
+    "External relational database",
+    "Entry record diagram"
+   ]
+  },
+  {
+   "q": "In the accounts table, one row represents:",
+   "a": "One customer bank account",
+   "section": "B",
+   "w": [
+    "One customer",
+    "One branch",
+    "One transaction"
+   ]
+  },
+  {
+   "q": "How many rows does the training loans table hold?",
+   "a": "85",
+   "section": "B",
+   "w": [
+    "12",
+    "200",
+    "4,000"
    ]
   },
   {
@@ -4987,193 +5149,13 @@
    ]
   },
   {
-   "q": "What does DDL stand for?",
-   "a": "Data Definition Language",
-   "section": "B",
+   "q": "What is meant by **Logical execution order**?",
+   "a": "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.",
+   "section": "C",
    "w": [
-    "Data Deletion Logic",
-    "Database Design Layer",
-    "Direct Data Load"
-   ]
-  },
-  {
-   "q": "What does DML stand for?",
-   "a": "Data Manipulation Language",
-   "section": "B",
-   "w": [
-    "Data Modelling Logic",
-    "Database Management Layer",
-    "Direct Memory Load"
-   ]
-  },
-  {
-   "q": "What does DQL stand for?",
-   "a": "Data Query Language",
-   "section": "B",
-   "w": [
-    "Data Quality Level",
-    "Database Queue Logic",
-    "Direct Query Link"
-   ]
-  },
-  {
-   "q": "Which command adds new rows to a table?",
-   "a": "INSERT",
-   "section": "B",
-   "w": [
-    "ALTER",
-    "SELECT",
-    "DROP"
-   ]
-  },
-  {
-   "q": "Which command changes the structure of an existing table, for example adding a column?",
-   "a": "ALTER",
-   "section": "B",
-   "w": [
-    "UPDATE",
-    "INSERT",
-    "SELECT"
-   ]
-  },
-  {
-   "q": "Which command changes values in existing rows?",
-   "a": "UPDATE",
-   "section": "B",
-   "w": [
-    "ALTER",
-    "CREATE",
-    "TRUNCATE"
-   ]
-  },
-  {
-   "q": "Which data type is used for auto-incrementing IDs such as customer_id?",
-   "a": "INTEGER / IDENTITY",
-   "section": "B",
-   "w": [
-    "NUMERIC(15,2)",
-    "BOOLEAN",
-    "JSONB"
-   ]
-  },
-  {
-   "q": "Which data type stores a calendar date only (YYYY-MM-DD)?",
-   "a": "DATE",
-   "section": "B",
-   "w": [
-    "TIMESTAMP",
-    "TEXT",
-    "BOOLEAN"
-   ]
-  },
-  {
-   "q": "Which data type stores a structured binary JSON payload, such as device and app version details?",
-   "a": "JSONB",
-   "section": "B",
-   "w": [
-    "CHAR(3)",
-    "BOOLEAN",
-    "NUMERIC"
-   ]
-  },
-  {
-   "q": "Which data type suits a 3-letter currency code such as NGN?",
-   "a": "CHAR(3)",
-   "section": "B",
-   "w": [
-    "BOOLEAN",
-    "NUMERIC(15,2)",
-    "TIMESTAMP"
-   ]
-  },
-  {
-   "q": "Which constraint is used to link a child table to a parent table?",
-   "a": "FOREIGN KEY",
-   "section": "B",
-   "w": [
-    "DEFAULT",
-    "UNIQUE",
-    "CHECK"
-   ]
-  },
-  {
-   "q": "What does a DEFAULT constraint do?",
-   "a": "Supplies a value automatically when an insert does not give one",
-   "section": "B",
-   "w": [
-    "Blocks duplicate values",
-    "Links two tables",
-    "Deletes NULL values"
-   ]
-  },
-  {
-   "q": "What is an orphan record?",
-   "a": "A child row whose parent record does not exist",
-   "section": "B",
-   "w": [
-    "A row with no columns",
-    "A table with no rows",
-    "A duplicate primary key"
-   ]
-  },
-  {
-   "q": "What is the purpose of the sandbox schema?",
-   "a": "A safe, isolated workspace for practice and experiments",
-   "section": "B",
-   "w": [
-    "Storing governed production tables",
-    "Backing up the server",
-    "Running the database engine"
-   ]
-  },
-  {
-   "q": "Which schema holds the governed production tables by default?",
-   "a": "public",
-   "section": "B",
-   "w": [
-    "sandbox",
-    "postgres",
-    "core"
-   ]
-  },
-  {
-   "q": "Which pgAdmin 4 option shows a visual diagram of tables and their relationships?",
-   "a": "ERD For Database",
-   "section": "B",
-   "w": [
-    "Query Tool",
-    "Data Output",
-    "Messages"
-   ]
-  },
-  {
-   "q": "What does ERD stand for?",
-   "a": "Entity-relationship diagram",
-   "section": "B",
-   "w": [
-    "Error report document",
-    "External relational database",
-    "Entry record diagram"
-   ]
-  },
-  {
-   "q": "In the accounts table, one row represents:",
-   "a": "One customer bank account",
-   "section": "B",
-   "w": [
-    "One customer",
-    "One branch",
-    "One transaction"
-   ]
-  },
-  {
-   "q": "How many rows does the training loans table hold?",
-   "a": "85",
-   "section": "B",
-   "w": [
-    "12",
-    "200",
-    "4,000"
+    "Unknown. Not zero and not an empty string",
+    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
+    "Removes duplicate rows or combinations from the output"
    ]
   },
   {
@@ -5181,9 +5163,9 @@
    "a": "Removes duplicate rows or combinations from the output",
    "section": "C",
    "w": [
+    "Counts every row, including rows with NULL values",
     "A cast that converts a value to NUMERIC, e.g. 18::NUMERIC / 40.",
-    "Permanently deletes both the data and the table definition",
-    "Non-Performing Loan: a loan more than 90 days past due"
+    "Uniquely identifies every row and blocks duplicates or NULLs."
    ]
   },
   {
@@ -5191,89 +5173,19 @@
    "a": "Places NULLs at the end of a sort. By default PostgreSQL puts NULLs last in ASC and first in DESC.",
    "section": "C",
    "w": [
-    "Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number.",
-    "Structured Query Language: the global standard used to define, store and ask questions of relational databases.",
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views)."
+    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
+    "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.",
+    "Removes duplicate rows or combinations from the output"
    ]
   },
   {
-   "q": "Which clause does PostgreSQL execute first?",
-   "a": "FROM",
+   "q": "What is meant by **NULL**?",
+   "a": "Unknown. Not zero and not an empty string",
    "section": "C",
    "w": [
-    "SELECT",
-    "WHERE",
-    "ORDER BY"
-   ]
-  },
-  {
-   "q": "Can a column alias created in SELECT be used in ORDER BY?",
-   "a": "Yes, because ORDER BY runs after SELECT",
-   "section": "C",
-   "w": [
-    "No, aliases only work in WHERE",
-    "No, ORDER BY runs before SELECT",
-    "Only if the alias is also in GROUP BY"
-   ]
-  },
-  {
-   "q": "Why should production banking reports avoid SELECT *?",
-   "a": "They should name only the exact columns needed",
-   "section": "C",
-   "w": [
-    "SELECT * cannot be sorted",
-    "SELECT * ignores the WHERE clause",
-    "SELECT * only returns the first column"
-   ]
-  },
-  {
-   "q": "Customers are sorted by email in descending order. Where do customers with a NULL email appear by default in PostgreSQL?",
-   "a": "First",
-   "section": "C",
-   "w": [
-    "Last",
-    "They are removed from the result",
-    "In the middle"
-   ]
-  },
-  {
-   "q": "Why add account_id as a second ORDER BY column after the balance?",
-   "a": "As a tie-breaker, so rows with equal balances always sort the same way",
-   "section": "C",
-   "w": [
-    "To filter out duplicate balances",
-    "To make the query run faster",
-    "Because ORDER BY needs at least two columns"
-   ]
-  },
-  {
-   "q": "Which rows does LIMIT 5 OFFSET 5 return?",
-   "a": "Rows 6 to 10",
-   "section": "C",
-   "w": [
-    "Rows 1 to 5",
-    "Rows 5 to 10",
-    "Rows 1 to 10"
-   ]
-  },
-  {
-   "q": "Which keyword returns each currency and account_type combination only once?",
-   "a": "DISTINCT",
-   "section": "C",
-   "w": [
-    "LIMIT",
-    "GROUP",
-    "UNIQUE"
-   ]
-  },
-  {
-   "q": "Which clause pair produces a top-5 list of the highest balances?",
-   "a": "ORDER BY balance DESC LIMIT 5",
-   "section": "C",
-   "w": [
-    "ORDER BY balance ASC LIMIT 5",
-    "WHERE balance LIMIT 5",
-    "GROUP BY balance LIMIT 5"
+    "Counts every row, including rows with NULL values",
+    "Instantly empties all rows while keeping the table structure.",
+    "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT."
    ]
   },
   {
@@ -5357,83 +5269,113 @@
    ]
   },
   {
+   "q": "Which clause does PostgreSQL execute first?",
+   "a": "FROM",
+   "section": "C",
+   "w": [
+    "SELECT",
+    "WHERE",
+    "ORDER BY"
+   ]
+  },
+  {
+   "q": "Can a column alias created in SELECT be used in ORDER BY?",
+   "a": "Yes, because ORDER BY runs after SELECT",
+   "section": "C",
+   "w": [
+    "No, aliases only work in WHERE",
+    "No, ORDER BY runs before SELECT",
+    "Only if the alias is also in GROUP BY"
+   ]
+  },
+  {
+   "q": "Why should production banking reports avoid SELECT *?",
+   "a": "They should name only the exact columns needed",
+   "section": "C",
+   "w": [
+    "SELECT * cannot be sorted",
+    "SELECT * ignores the WHERE clause",
+    "SELECT * only returns the first column"
+   ]
+  },
+  {
+   "q": "Customers are sorted by email in descending order. Where do customers with a NULL email appear by default in PostgreSQL?",
+   "a": "First",
+   "section": "C",
+   "w": [
+    "Last",
+    "They are removed from the result",
+    "In the middle"
+   ]
+  },
+  {
+   "q": "Why add account_id as a second ORDER BY column after the balance?",
+   "a": "As a tie-breaker, so rows with equal balances always sort the same way",
+   "section": "C",
+   "w": [
+    "To filter out duplicate balances",
+    "To make the query run faster",
+    "Because ORDER BY needs at least two columns"
+   ]
+  },
+  {
+   "q": "Which rows does LIMIT 5 OFFSET 5 return?",
+   "a": "Rows 6 to 10",
+   "section": "C",
+   "w": [
+    "Rows 1 to 5",
+    "Rows 5 to 10",
+    "Rows 1 to 10"
+   ]
+  },
+  {
+   "q": "Which keyword returns each currency and account_type combination only once?",
+   "a": "DISTINCT",
+   "section": "C",
+   "w": [
+    "LIMIT",
+    "GROUP",
+    "UNIQUE"
+   ]
+  },
+  {
+   "q": "Which clause pair produces a top-5 list of the highest balances?",
+   "a": "ORDER BY balance DESC LIMIT 5",
+   "section": "C",
+   "w": [
+    "ORDER BY balance ASC LIMIT 5",
+    "WHERE balance LIMIT 5",
+    "GROUP BY balance LIMIT 5"
+   ]
+  },
+  {
+   "q": "What is meant by **WHERE**?",
+   "a": "Keeps only rows whose condition is TRUE. Rows that are FALSE or UNKNOWN are dropped.",
+   "section": "D",
+   "w": [
+    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
+    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
+    "Matches any value in a list, replacing chained OR conditions on one column."
+   ]
+  },
+  {
+   "q": "What is meant by **LIKE**?",
+   "a": "Pattern matching with the % wildcard. Case-sensitive",
+   "section": "D",
+   "w": [
+    "Days past due: how late a loan repayment is",
+    "Removes duplicate rows or combinations from the output",
+    "Removes specific rows and supports a WHERE filter"
+   ]
+  },
+  {
    "q": "What is meant by **ILIKE**?",
    "a": "PostgreSQL case-insensitive pattern matching",
    "section": "D",
    "w": [
-    "Uniquely identifies every row and blocks duplicates or NULLs.",
-    "Rounds a value to two decimal places for executive reporting.",
-    "Permanently deletes both the data and the table definition"
-   ]
-  },
-  {
-   "q": "Which rows does a WHERE clause keep?",
-   "a": "Only rows whose condition is TRUE",
-   "section": "D",
-   "w": [
-    "Rows that are TRUE or UNKNOWN",
-    "Every row except those that are FALSE",
-    "Every row, but it sorts TRUE rows first"
-   ]
-  },
-  {
-   "q": "Which WHERE clause quotes its literals correctly?",
-   "a": "WHERE segment = 'Corporate' AND amount > 50000",
-   "section": "D",
-   "w": [
-    "Removes specific rows and supports a WHERE filter",
-    "One transaction attempt (a credit or a debit)",
-    "In single straight quotes, e.g. 'Corporate'"
-   ]
-  },
-  {
-   "q": "In SQL, which is evaluated first: AND or OR?",
-   "a": "AND",
-   "section": "D",
-   "w": [
-    "OR",
-    "Whichever is written first",
-    "They are evaluated at the same time"
-   ]
-  },
-  {
-   "q": "status IN ('Dormant', 'Frozen') means the same as:",
-   "a": "status = 'Dormant' OR status = 'Frozen'",
-   "section": "D",
-   "w": [
-    "status = 'Dormant' AND status = 'Frozen'",
-    "status BETWEEN 'Dormant' AND 'Frozen'",
-    "status LIKE 'Dormant%Frozen'"
-   ]
-  },
-  {
-   "q": "Does WHERE current_balance BETWEEN 1000000 AND 5000000 include an account holding exactly ₦5,000,000?",
-   "a": "Yes, BETWEEN includes both endpoints",
-   "section": "D",
-   "w": [
-    "No, BETWEEN excludes the upper value",
-    "No, BETWEEN excludes both endpoints",
-    "Only if the column is INTEGER"
-   ]
-  },
-  {
-   "q": "In LIKE '%airtime%', what does % stand for?",
-   "a": "Any sequence of characters",
-   "section": "D",
-   "w": [
-    "Exactly one character",
-    "A percentage value",
-    "The end of the text only"
-   ]
-  },
-  {
-   "q": "Which condition finds customers missing an email OR a phone number?",
-   "a": "WHERE email IS NULL OR phone IS NULL",
-   "section": "D",
-   "w": [
-    "WHERE email = NULL OR phone = NULL",
-    "WHERE email AND phone IS NULL",
-    "WHERE email IS NULL AND phone IS NULL"
+    "Days past due: how late a loan repayment is",
+    "Counts every row, including rows with NULL values",
+    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW."
    ]
   },
   {
@@ -5441,9 +5383,9 @@
    "a": "<>",
    "section": "D",
    "w": [
-    "DDL",
-    "5432",
-    "AND"
+    "IN",
+    "AND",
+    "0.00"
    ]
   },
   {
@@ -5517,13 +5459,83 @@
    ]
   },
   {
+   "q": "Which rows does a WHERE clause keep?",
+   "a": "Only rows whose condition is TRUE",
+   "section": "D",
+   "w": [
+    "Rows that are TRUE or UNKNOWN",
+    "Every row except those that are FALSE",
+    "Every row, but it sorts TRUE rows first"
+   ]
+  },
+  {
+   "q": "Which WHERE clause quotes its literals correctly?",
+   "a": "WHERE segment = 'Corporate' AND amount > 50000",
+   "section": "D",
+   "w": [
+    "Days past due: how late a loan repayment is",
+    "A child row whose parent record does not exist",
+    "Python, Power BI, Excel and mobile banking apps"
+   ]
+  },
+  {
+   "q": "In SQL, which is evaluated first: AND or OR?",
+   "a": "AND",
+   "section": "D",
+   "w": [
+    "OR",
+    "Whichever is written first",
+    "They are evaluated at the same time"
+   ]
+  },
+  {
+   "q": "status IN ('Dormant', 'Frozen') means the same as:",
+   "a": "status = 'Dormant' OR status = 'Frozen'",
+   "section": "D",
+   "w": [
+    "status = 'Dormant' AND status = 'Frozen'",
+    "status BETWEEN 'Dormant' AND 'Frozen'",
+    "status LIKE 'Dormant%Frozen'"
+   ]
+  },
+  {
+   "q": "Does WHERE current_balance BETWEEN 1000000 AND 5000000 include an account holding exactly ₦5,000,000?",
+   "a": "Yes, BETWEEN includes both endpoints",
+   "section": "D",
+   "w": [
+    "No, BETWEEN excludes the upper value",
+    "No, BETWEEN excludes both endpoints",
+    "Only if the column is INTEGER"
+   ]
+  },
+  {
+   "q": "In LIKE '%airtime%', what does % stand for?",
+   "a": "Any sequence of characters",
+   "section": "D",
+   "w": [
+    "Exactly one character",
+    "A percentage value",
+    "The end of the text only"
+   ]
+  },
+  {
+   "q": "Which condition finds customers missing an email OR a phone number?",
+   "a": "WHERE email IS NULL OR phone IS NULL",
+   "section": "D",
+   "w": [
+    "WHERE email = NULL OR phone = NULL",
+    "WHERE email AND phone IS NULL",
+    "WHERE email IS NULL AND phone IS NULL"
+   ]
+  },
+  {
    "q": "What is meant by **NPL**?",
    "a": "Non-Performing Loan: a loan more than 90 days past due",
    "section": "E",
    "w": [
-    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
-    "Removes duplicate rows or combinations from the output",
-    "Instantly empties all rows while keeping the table structure."
+    "Rounds a value to two decimal places for executive reporting.",
+    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW.",
+    "Removes duplicate rows or combinations from the output"
    ]
   },
   {
@@ -5531,7 +5543,7 @@
    "a": "A cast that converts a value to NUMERIC, e.g. 18::NUMERIC / 40.",
    "section": "E",
    "w": [
-    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
+    "Supplies a safe value automatically when an insert does not give one.",
     ">= start AND < next period start. The safe way to filter a TIMESTAMP.",
     "Uniquely identifies every row and blocks duplicates or NULLs."
    ]
@@ -5541,9 +5553,9 @@
    "a": "Rounds a value to two decimal places for executive reporting.",
    "section": "E",
    "w": [
-    "Permanently deletes both the data and the table definition",
-    "Removes duplicate rows or combinations from the output",
-    ">= start AND < next period start. The safe way to filter a TIMESTAMP."
+    "A cast that converts a value to NUMERIC, e.g. 18::NUMERIC / 40.",
+    ">= start AND < next period start. The safe way to filter a TIMESTAMP.",
+    "Non-Performing Loan: a loan more than 90 days past due"
    ]
   },
   {
@@ -5551,9 +5563,9 @@
    "a": "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero.",
    "section": "E",
    "w": [
-    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.",
-    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
-    "Matches any value in a list, replacing chained OR conditions on one column."
+    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
+    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW.",
+    "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG."
    ]
   },
   {
@@ -5561,9 +5573,9 @@
    "a": "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
    "section": "E",
    "w": [
-    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
     "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
-    ">= start AND < next period start. The safe way to filter a TIMESTAMP."
+    "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.",
+    "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG."
    ]
   },
   {
@@ -5571,9 +5583,9 @@
    "a": ">= start AND < next period start. The safe way to filter a TIMESTAMP.",
    "section": "E",
    "w": [
-    "Instantly empties all rows while keeping the table structure.",
-    "Counts only non-NULL values in a column, which reveals data completeness.",
-    "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG."
+    "Non-Performing Loan: a loan more than 90 days past due",
+    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
+    "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT."
    ]
   },
   {
@@ -5581,89 +5593,9 @@
    "a": "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW.",
    "section": "E",
    "w": [
-    "Rounds a value to two decimal places for executive reporting.",
-    "Permanently deletes both the data and the table definition",
-    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero."
-   ]
-  },
-  {
-   "q": "Both values are INTEGERs. What does PostgreSQL return for 18 / 40?",
-   "a": "0",
-   "section": "E",
-   "w": [
-    "0.45",
-    "45",
-    "An error"
-   ]
-  },
-  {
-   "q": "What is the permanent habit for every SQL percentage calculation?",
-   "a": "Start with 100.0 or cast the numerator with ::NUMERIC",
-   "section": "E",
-   "w": [
-    "Always divide by 100 at the end",
-    "Wrap the result in COALESCE",
-    "Use INTEGER columns only"
-   ]
-  },
-  {
-   "q": "What does NULLIF(principal_amount, 0) return?",
-   "a": "NULL when principal_amount is 0; otherwise principal_amount",
-   "section": "E",
-   "w": [
-    "0 when principal_amount is NULL",
-    "Always 0",
-    "The first non-NULL value in a list"
-   ]
-  },
-  {
-   "q": "COALESCE(email, 'No Email on File') is applied to a customer whose email is 'ada@bank.ng'. What is returned?",
-   "a": "'ada@bank.ng'",
-   "section": "E",
-   "w": [
-    "'No Email on File'",
-    "NULL",
-    "Both values joined"
-   ]
-  },
-  {
-   "q": "What does DATE_TRUNC('month', TIMESTAMP '2026-09-17 11:08:50')::DATE return?",
-   "a": "2026-09-01",
-   "section": "E",
-   "w": [
-    "2026-09-17",
-    "2026-10-01",
-    "'2026-09'"
-   ]
-  },
-  {
-   "q": "Why should TO_CHAR(date_col, 'MM') be replaced with TO_CHAR(date_col, 'YYYY-MM') when grouping by month?",
-   "a": "So the same month in two different years is not merged",
-   "section": "E",
-   "w": [
-    "Because 'MM' returns minutes",
-    "Because TO_CHAR cannot return two digits",
-    "Because 'YYYY-MM' runs faster"
-   ]
-  },
-  {
-   "q": "What does DATE '2026-09-30' - DATE '2021-02-08' return?",
-   "a": "2,060 days",
-   "section": "E",
-   "w": [
-    "5 years",
-    "68 months",
-    "An error: dates cannot be subtracted"
-   ]
-  },
-  {
-   "q": "What does EXTRACT(YEAR FROM DATE '2026-09-17') return?",
-   "a": "2026",
-   "section": "E",
-   "w": [
-    "2026-09-01",
-    "17",
-    "'2026-09'"
+    "Instantly empties all rows while keeping the table structure.",
+    "Supplies a safe value automatically when an insert does not give one.",
+    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File')."
    ]
   },
   {
@@ -5747,22 +5679,92 @@
    ]
   },
   {
+   "q": "Both values are INTEGERs. What does PostgreSQL return for 18 / 40?",
+   "a": "0",
+   "section": "E",
+   "w": [
+    "0.45",
+    "45",
+    "An error"
+   ]
+  },
+  {
+   "q": "What is the permanent habit for every SQL percentage calculation?",
+   "a": "Start with 100.0 or cast the numerator with ::NUMERIC",
+   "section": "E",
+   "w": [
+    "Always divide by 100 at the end",
+    "Wrap the result in COALESCE",
+    "Use INTEGER columns only"
+   ]
+  },
+  {
+   "q": "What does NULLIF(principal_amount, 0) return?",
+   "a": "NULL when principal_amount is 0; otherwise principal_amount",
+   "section": "E",
+   "w": [
+    "0 when principal_amount is NULL",
+    "Always 0",
+    "The first non-NULL value in a list"
+   ]
+  },
+  {
+   "q": "COALESCE(email, 'No Email on File') is applied to a customer whose email is 'ada@bank.ng'. What is returned?",
+   "a": "'ada@bank.ng'",
+   "section": "E",
+   "w": [
+    "'No Email on File'",
+    "NULL",
+    "Both values joined"
+   ]
+  },
+  {
+   "q": "What does DATE_TRUNC('month', TIMESTAMP '2026-09-17 11:08:50')::DATE return?",
+   "a": "2026-09-01",
+   "section": "E",
+   "w": [
+    "2026-09-17",
+    "2026-10-01",
+    "'2026-09'"
+   ]
+  },
+  {
+   "q": "Why should TO_CHAR(date_col, 'MM') be replaced with TO_CHAR(date_col, 'YYYY-MM') when grouping by month?",
+   "a": "So the same month in two different years is not merged",
+   "section": "E",
+   "w": [
+    "Because 'MM' returns minutes",
+    "Because TO_CHAR cannot return two digits",
+    "Because 'YYYY-MM' runs faster"
+   ]
+  },
+  {
+   "q": "What does DATE '2026-09-30' - DATE '2021-02-08' return?",
+   "a": "2,060 days",
+   "section": "E",
+   "w": [
+    "5 years",
+    "68 months",
+    "An error: dates cannot be subtracted"
+   ]
+  },
+  {
+   "q": "What does EXTRACT(YEAR FROM DATE '2026-09-17') return?",
+   "a": "2026",
+   "section": "E",
+   "w": [
+    "2026-09-01",
+    "17",
+    "'2026-09'"
+   ]
+  },
+  {
    "q": "What is meant by **UNIQUE**?",
    "a": "Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number.",
    "section": "F",
    "w": [
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).",
-    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
-    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox)."
-   ]
-  },
-  {
-   "q": "What is meant by **Logical execution order**?",
-   "a": "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.",
-   "section": "F",
-   "w": [
-    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
-    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
+    "Places NULLs at the end of a sort. By default PostgreSQL puts NULLs last in ASC and first in DESC.",
+    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
     "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views)."
    ]
   },
@@ -5771,7 +5773,7 @@
    "a": "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
    "section": "F",
    "w": [
-    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
+    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero.",
     "Supplies a safe value automatically when an insert does not give one.",
     "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG."
    ]
@@ -5781,9 +5783,9 @@
    "a": "Counts every row, including rows with NULL values",
    "section": "F",
    "w": [
-    "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.",
     "Uniquely identifies every row and blocks duplicates or NULLs.",
-    "Days past due: how late a loan repayment is"
+    "Non-Performing Loan: a loan more than 90 days past due",
+    "Splits rows into buckets and runs each aggregate inside every bucket separately."
    ]
   },
   {
@@ -5791,9 +5793,9 @@
    "a": "Counts only non-NULL values in a column, which reveals data completeness.",
    "section": "F",
    "w": [
-    "Counts every row, including rows with NULL values",
-    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.",
-    "Supplies a safe value automatically when an insert does not give one."
+    ">= start AND < next period start. The safe way to filter a TIMESTAMP.",
+    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
+    "A cast that converts a value to NUMERIC, e.g. 18::NUMERIC / 40."
    ]
   },
   {
@@ -5801,8 +5803,8 @@
    "a": "Splits rows into buckets and runs each aggregate inside every bucket separately.",
    "section": "F",
    "w": [
-    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
-    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.",
+    "Counts every row, including rows with NULL values",
+    "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.",
     "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG."
    ]
   },
@@ -5811,49 +5813,9 @@
    "a": "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG.",
    "section": "F",
    "w": [
-    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero.",
-    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
-    "Counts every row, including rows with NULL values"
-   ]
-  },
-  {
-   "q": "The customers table has 200 rows and 31 customers have no email. What do COUNT(*) and COUNT(email) return?",
-   "a": "200 and 169",
-   "section": "F",
-   "w": [
-    "200 and 200",
-    "169 and 169",
-    "231 and 200"
-   ]
-  },
-  {
-   "q": "Which aggregate counts every row, including rows that contain NULLs?",
-   "a": "COUNT(*)",
-   "section": "F",
-   "w": [
-    "COUNT(col)",
-    "COUNT(DISTINCT col)",
-    "SUM(col)"
-   ]
-  },
-  {
-   "q": "What is the golden rule of GROUP BY?",
-   "a": "Every SELECT column must be inside an aggregate function or included in GROUP BY",
-   "section": "F",
-   "w": [
-    "GROUP BY must always come before FROM",
-    "Only one column can be grouped at a time",
-    "GROUP BY must be used with HAVING"
-   ]
-  },
-  {
-   "q": "At which steps of the logical execution order do WHERE and HAVING run?",
-   "a": "WHERE at step 3, before grouping; HAVING at step 5, after grouping",
-   "section": "F",
-   "w": [
-    "Both at step 3",
-    "HAVING at step 3; WHERE at step 5",
-    "Both after SELECT"
+    "Counts only non-NULL values in a column, which reveals data completeness.",
+    "Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number.",
+    "Matches any value in a list, replacing chained OR conditions on one column."
    ]
   },
   {
@@ -5935,18 +5897,58 @@
     "SELECT",
     "ORDER BY"
    ]
+  },
+  {
+   "q": "The customers table has 200 rows and 31 customers have no email. What do COUNT(*) and COUNT(email) return?",
+   "a": "200 and 169",
+   "section": "F",
+   "w": [
+    "200 and 200",
+    "169 and 169",
+    "231 and 200"
+   ]
+  },
+  {
+   "q": "Which aggregate counts every row, including rows that contain NULLs?",
+   "a": "COUNT(*)",
+   "section": "F",
+   "w": [
+    "COUNT(col)",
+    "COUNT(DISTINCT col)",
+    "SUM(col)"
+   ]
+  },
+  {
+   "q": "What is the golden rule of GROUP BY?",
+   "a": "Every SELECT column must be inside an aggregate function or included in GROUP BY",
+   "section": "F",
+   "w": [
+    "GROUP BY must always come before FROM",
+    "Only one column can be grouped at a time",
+    "GROUP BY must be used with HAVING"
+   ]
+  },
+  {
+   "q": "At which steps of the logical execution order do WHERE and HAVING run?",
+   "a": "WHERE at step 3, before grouping; HAVING at step 5, after grouping",
+   "section": "F",
+   "w": [
+    "Both at step 3",
+    "HAVING at step 3; WHERE at step 5",
+    "Both after SELECT"
+   ]
   }
  ],
  "qa2": [
   {
    "q": "Which of the following best describes “SQL”?",
    "o": [
-    "Supplies a safe value automatically when an insert does not give one.",
     "Structured Query Language: the global standard used to define, store and ask questions of relational databases.",
-    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
-    "Matches any value in a list, replacing chained OR conditions on one column."
+    "AND is evaluated before OR. Wrap OR groups in parentheses or use IN.",
+    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
+    "Always run a SELECT with your exact WHERE clause first. Forgetting WHERE changes or deletes every row permanently."
    ],
-   "a": 1,
+   "a": 0,
    "section": "A"
   },
   {
@@ -5954,7 +5956,7 @@
    "o": [
     "SQL",
     "PostgreSQL",
-    "Three-valued logic",
+    "Case-sensitive equality",
     "Fee revenue"
    ],
    "a": 1,
@@ -5963,32 +5965,32 @@
   {
    "q": "Which of the following best describes “PostgreSQL server”?",
    "o": [
-    "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL.",
-    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
-    "Matches any value in a list, replacing chained OR conditions on one column.",
-    "Rounds a date or timestamp down to the first day of its month."
+    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
+    "PostgreSQL text comparison is case-sensitive: segment = 'corporate' silently returns 0 rows when the data says 'Corporate'.",
+    "Agreeing exact metric definitions before writing SQL, so two teams never report the same metric differently.",
+    "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL."
    ],
-   "a": 0,
+   "a": 3,
    "section": "A"
   },
   {
    "q": "Which term matches this description: “The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid.”",
    "o": [
-    "Integer division",
-    "Port 5432",
+    "Column alias (AS)",
     "pgAdmin 4",
-    "SUM(CASE WHEN …)"
+    "DATE_TRUNC('month', ts)",
+    "Messages tab"
    ],
-   "a": 2,
+   "a": 1,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Port 5432”?",
    "o": [
-    "AND is evaluated before OR. Wrap OR groups in parentheses or use IN.",
+    "A clean output name for a column, e.g. current_balance AS ngn_balance. Created at SELECT, so it fails in WHERE but works in ORDER BY.",
     "The network port the PostgreSQL server listens on continuously.",
-    "Look one word before the caret. When the error points at FROM, you left a trailing comma after the last column or forgot a comma between columns.",
-    "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery."
+    "Matches any value in a list, replacing chained OR conditions on one column.",
+    "AND is evaluated before OR. Wrap OR groups in parentheses or use IN."
    ],
    "a": 1,
    "section": "A"
@@ -5997,9 +5999,9 @@
    "q": "Which term matches this description: “Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).”",
    "o": [
     "PostgreSQL hierarchy",
-    "Messages tab",
-    "DATE_TRUNC('month', ts)",
-    "pgAdmin 4"
+    "SUM(CASE WHEN …)",
+    "Integer division",
+    "CHECK"
    ],
    "a": 0,
    "section": "A"
@@ -6007,10 +6009,10 @@
   {
    "q": "Which of the following best describes “Database”?",
    "o": [
-    "Conditional counting in a single pass, e.g. SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END).",
+    "SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN.",
     "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
-    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
-    "A transaction with status = 'Successful'. Only these affect balances or count toward fee revenue."
+    "What one single row of a table represents. Name it before summing any Naira column.",
+    "Matches any value in a list, replacing chained OR conditions on one column."
    ],
    "a": 1,
    "section": "A"
@@ -6018,10 +6020,10 @@
   {
    "q": "Which term matches this description: “A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).”",
    "o": [
-    "PostgreSQL",
+    "Case-sensitive equality",
     "Schema",
-    "DATE vs TIMESTAMP",
-    "Case-sensitive equality"
+    "Successful transaction",
+    "IS NULL / IS NOT NULL"
    ],
    "a": 1,
    "section": "A"
@@ -6029,42 +6031,42 @@
   {
    "q": "Which term matches this description: “Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.”",
    "o": [
-    "Golden rule of UPDATE/DELETE",
-    "Auto-commit",
-    "IN",
-    "Golden connection rule"
-   ],
-   "a": 3,
-   "section": "A"
-  },
-  {
-   "q": "Which of the following best describes “F5 (Execute)”?",
-   "o": [
-    "PostgreSQL text comparison is case-sensitive: segment = 'corporate' silently returns 0 rows when the data says 'Corporate'.",
-    "AND is evaluated before OR. Wrap OR groups in parentheses or use IN.",
-    "Runs the entire editor if nothing is highlighted, or only the highlighted SQL if a block is selected.",
-    "LIMIT takes the top N rows; OFFSET skips rows for paging. LIMIT 5 OFFSET 5 returns rows 6 to 10."
+    "NPL",
+    "CHECK",
+    "Golden connection rule",
+    "PostgreSQL hierarchy"
    ],
    "a": 2,
    "section": "A"
   },
   {
+   "q": "Which of the following best describes “F5 (Execute)”?",
+   "o": [
+    "Runs the entire editor if nothing is highlighted, or only the highlighted SQL if a block is selected.",
+    "The correct way to test whether a value is missing or present.",
+    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
+    "A clean output name for a column, e.g. current_balance AS ngn_balance. Created at SELECT, so it fails in WHERE but works in ORDER BY."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
    "q": "Which term matches this description: “pgAdmin commits every statement automatically by default, so an UPDATE or DELETE without WHERE is permanent.”",
    "o": [
-    "PostgreSQL",
+    "Caret (^) in an error",
     "SQL",
-    "Integer division",
-    "Auto-commit"
+    "Auto-commit",
+    "DATE_TRUNC('month', ts)"
    ],
-   "a": 3,
+   "a": 2,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Messages tab”?",
    "o": [
-    "Runs the entire editor if nothing is highlighted, or only the highlighted SQL if a block is selected.",
-    "Matches any value in a list, replacing chained OR conditions on one column.",
-    "AND is evaluated before OR. Wrap OR groups in parentheses or use IN.",
+    "Formats a date as text. Always include YYYY so two different years never merge.",
+    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
+    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
     "The pgAdmin panel that shows row counts, timings and the exact line numbers of PostgreSQL errors. Data Output shows the result grid."
    ],
    "a": 3,
@@ -6074,8 +6076,8 @@
    "q": "Which term matches this description: “Look one word before the caret. When the error points at FROM, you left a trailing comma after the last column or forgot a comma between columns.”",
    "o": [
     "Caret (^) in an error",
-    "CHECK",
-    "Golden rule of UPDATE/DELETE",
+    "Table grain",
+    "Database",
     "Auto-commit"
    ],
    "a": 0,
@@ -6084,43 +6086,32 @@
   {
    "q": "Which term matches this description: “DATE holds a calendar date (YYYY-MM-DD); TIMESTAMP holds the exact date and time (YYYY-MM-DD HH:MM:SS).”",
    "o": [
-    "Table grain",
-    "CHECK",
-    "LIMIT and OFFSET",
-    "DATE vs TIMESTAMP"
+    "CBN delinquency tiers",
+    "TO_CHAR(date, 'YYYY-MM')",
+    "DATE vs TIMESTAMP",
+    "LIMIT and OFFSET"
    ],
-   "a": 3,
+   "a": 2,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “CHECK”?",
    "o": [
-    "Runs the entire editor if nothing is highlighted, or only the highlighted SQL if a block is selected.",
+    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
+    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
     "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
-    "DATE minus DATE returns exact tenure in whole days.",
-    "Matches any value in a list, replacing chained OR conditions on one column."
+    "The pgAdmin panel that shows row counts, timings and the exact line numbers of PostgreSQL errors. Data Output shows the result grid."
    ],
-   "a": 1,
-   "section": "A"
-  },
-  {
-   "q": "Which term matches this description: “Supplies a safe value automatically when an insert does not give one.”",
-   "o": [
-    "F5 (Execute)",
-    "DEFAULT",
-    "Successful transaction",
-    "Column alias (AS)"
-   ],
-   "a": 1,
+   "a": 2,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Golden rule of UPDATE/DELETE”?",
    "o": [
     "Always run a SELECT with your exact WHERE clause first. Forgetting WHERE changes or deletes every row permanently.",
-    "pgAdmin commits every statement automatically by default, so an UPDATE or DELETE without WHERE is permanent.",
-    "Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.",
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views)."
+    "Structured Query Language: the global standard used to define, store and ask questions of relational databases.",
+    "SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN.",
+    "Runs the entire editor if nothing is highlighted, or only the highlighted SQL if a block is selected."
    ],
    "a": 0,
    "section": "A"
@@ -6128,10 +6119,10 @@
   {
    "q": "Which term matches this description: “What one single row of a table represents. Name it before summing any Naira column.”",
    "o": [
-    "Digital channels",
+    "SQL",
     "Table grain",
-    "Fee revenue",
-    "Auto-commit"
+    "DATE_TRUNC('month', ts)",
+    "Database"
    ],
    "a": 1,
    "section": "A"
@@ -6139,9 +6130,9 @@
   {
    "q": "Which of the following best describes “Metric governance”?",
    "o": [
-    "Matches any value in a list, replacing chained OR conditions on one column.",
-    "Pattern matching with the % wildcard. Case-sensitive.",
-    "DATE minus DATE returns exact tenure in whole days.",
+    "Days past due: how late a loan repayment is.",
+    "Formats a date as text. Always include YYYY so two different years never merge.",
+    "The correct way to test whether a value is missing or present.",
     "Agreeing exact metric definitions before writing SQL, so two teams never report the same metric differently."
    ],
    "a": 3,
@@ -6150,98 +6141,98 @@
   {
    "q": "Which term matches this description: “A transaction with status = 'Successful'. Only these affect balances or count toward fee revenue.”",
    "o": [
-    "F5 (Execute)",
     "Successful transaction",
-    "IS NULL / IS NOT NULL",
-    "Port 5432"
+    "SUM(CASE WHEN …)",
+    "PostgreSQL server",
+    "Metric governance"
    ],
-   "a": 1,
+   "a": 0,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Fee revenue”?",
    "o": [
-    "Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.",
-    "SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN.",
-    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
-    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox)."
+    "Days past due: how late a loan repayment is.",
+    "The pgAdmin panel that shows row counts, timings and the exact line numbers of PostgreSQL errors. Data Output shows the result grid.",
+    "Formats a date as text. Always include YYYY so two different years never merge.",
+    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count."
    ],
-   "a": 2,
+   "a": 3,
    "section": "A"
   },
   {
    "q": "Which term matches this description: “The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.”",
    "o": [
-    "WHERE",
-    "DPD",
-    "SQL",
-    "Digital channels"
+    "Digital channels",
+    "Golden rule of UPDATE/DELETE",
+    "Caret (^) in an error",
+    "Three-valued logic"
    ],
-   "a": 3,
+   "a": 0,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “CBN delinquency tiers”?",
    "o": [
-    "Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.",
-    "Conditional counting in a single pass, e.g. SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END).",
-    "Supplies a safe value automatically when an insert does not give one.",
-    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan."
+    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
+    "Days past due: how late a loan repayment is.",
+    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
+    "SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN."
    ],
-   "a": 3,
+   "a": 0,
    "section": "A"
   },
   {
    "q": "Which term matches this description: “Days past due: how late a loan repayment is.”",
    "o": [
-    "Schema",
-    "Successful transaction",
     "DPD",
-    "BETWEEN"
+    "SQL",
+    "SUM(CASE WHEN …)",
+    "Port 5432"
    ],
-   "a": 2,
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “NPL”?",
+   "o": [
+    "Non-Performing Loan: a loan more than 90 days past due.",
+    "What one single row of a table represents. Name it before summing any Naira column.",
+    "Rounds a date or timestamp down to the first day of its month.",
+    "Look one word before the caret. When the error points at FROM, you left a trailing comma after the last column or forgot a comma between columns."
+   ],
+   "a": 0,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Column alias (AS)”?",
    "o": [
-    "A clean output name for a column, e.g. current_balance AS ngn_balance. Created at SELECT, so it fails in WHERE but works in ORDER BY.",
-    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
-    "Conditional counting in a single pass, e.g. SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END).",
-    "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid."
-   ],
-   "a": 0,
-   "section": "A"
-  },
-  {
-   "q": "Which of the following best describes “LIMIT and OFFSET”?",
-   "o": [
     "Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.",
-    "PostgreSQL text comparison is case-sensitive: segment = 'corporate' silently returns 0 rows when the data says 'Corporate'.",
-    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
-    "LIMIT takes the top N rows; OFFSET skips rows for paging. LIMIT 5 OFFSET 5 returns rows 6 to 10."
+    "Always run a SELECT with your exact WHERE clause first. Forgetting WHERE changes or deletes every row permanently.",
+    "The network port the PostgreSQL server listens on continuously.",
+    "A clean output name for a column, e.g. current_balance AS ngn_balance. Created at SELECT, so it fails in WHERE but works in ORDER BY."
    ],
    "a": 3,
    "section": "A"
   },
   {
-   "q": "Which term matches this description: “Keeps only rows whose condition is TRUE. Rows that are FALSE or UNKNOWN are dropped.”",
+   "q": "Which of the following best describes “LIMIT and OFFSET”?",
    "o": [
-    "WHERE",
-    "Caret (^) in an error",
-    "TO_CHAR(date, 'YYYY-MM')",
-    "CBN delinquency tiers"
+    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
+    "INTEGER / INTEGER throws away the remainder: 18 / 40 = 0. Fix with 100.0 * … or ::NUMERIC.",
+    "LIMIT takes the top N rows; OFFSET skips rows for paging. LIMIT 5 OFFSET 5 returns rows 6 to 10.",
+    "Look one word before the caret. When the error points at FROM, you left a trailing comma after the last column or forgot a comma between columns."
    ],
-   "a": 0,
+   "a": 2,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Case-sensitive equality”?",
    "o": [
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).",
+    "The network port the PostgreSQL server listens on continuously.",
     "PostgreSQL text comparison is case-sensitive: segment = 'corporate' silently returns 0 rows when the data says 'Corporate'.",
-    "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery.",
-    "An isolated container inside a server. One PostgreSQL server can host many independent databases."
+    "What one single row of a table represents. Name it before summing any Naira column.",
+    "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery."
    ],
    "a": 1,
    "section": "A"
@@ -6249,10 +6240,10 @@
   {
    "q": "Which term matches this description: “AND is evaluated before OR. Wrap OR groups in parentheses or use IN.”",
    "o": [
-    "Integer division",
-    "Table grain",
+    "Column alias (AS)",
+    "DPD",
     "AND before OR",
-    "Golden connection rule"
+    "CHECK"
    ],
    "a": 2,
    "section": "A"
@@ -6260,43 +6251,21 @@
   {
    "q": "Which of the following best describes “IN”?",
    "o": [
-    "Rounds a date or timestamp down to the first day of its month.",
-    "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid.",
+    "Conditional counting in a single pass, e.g. SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END).",
+    "SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN.",
     "Matches any value in a list, replacing chained OR conditions on one column.",
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views)."
+    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan."
    ],
    "a": 2,
-   "section": "A"
-  },
-  {
-   "q": "Which term matches this description: “An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.”",
-   "o": [
-    "Successful transaction",
-    "Table grain",
-    "DATE vs TIMESTAMP",
-    "BETWEEN"
-   ],
-   "a": 3,
-   "section": "A"
-  },
-  {
-   "q": "Which of the following best describes “LIKE”?",
-   "o": [
-    "INTEGER / INTEGER throws away the remainder: 18 / 40 = 0. Fix with 100.0 * … or ::NUMERIC.",
-    "Pattern matching with the % wildcard. Case-sensitive.",
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).",
-    "Days past due: how late a loan repayment is."
-   ],
-   "a": 1,
    "section": "A"
   },
   {
    "q": "Which term matches this description: “SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN.”",
    "o": [
     "Three-valued logic",
-    "LIMIT and OFFSET",
-    "BETWEEN",
-    "DEFAULT"
+    "SQL",
+    "Schema",
+    "PostgreSQL server"
    ],
    "a": 0,
    "section": "A"
@@ -6304,54 +6273,54 @@
   {
    "q": "Which of the following best describes “IS NULL / IS NOT NULL”?",
    "o": [
-    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
-    "Look one word before the caret. When the error points at FROM, you left a trailing comma after the last column or forgot a comma between columns.",
-    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels.",
-    "The correct way to test whether a value is missing or present."
+    "pgAdmin commits every statement automatically by default, so an UPDATE or DELETE without WHERE is permanent.",
+    "A transaction with status = 'Successful'. Only these affect balances or count toward fee revenue.",
+    "The correct way to test whether a value is missing or present.",
+    "The mobile app, online banking and USSD. Branch, POS and ATM are not digital channels."
    ],
-   "a": 3,
+   "a": 2,
    "section": "A"
   },
   {
    "q": "Which term matches this description: “INTEGER / INTEGER throws away the remainder: 18 / 40 = 0. Fix with 100.0 * … or ::NUMERIC.”",
    "o": [
     "IN",
-    "Fee revenue",
     "Integer division",
-    "Case-sensitive equality"
-   ],
-   "a": 2,
-   "section": "A"
-  },
-  {
-   "q": "Which of the following best describes “DATE_TRUNC('month', ts)”?",
-   "o": [
-    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.",
-    "Rounds a date or timestamp down to the first day of its month.",
-    "PostgreSQL text comparison is case-sensitive: segment = 'corporate' silently returns 0 rows when the data says 'Corporate'.",
-    "Always run a SELECT with your exact WHERE clause first. Forgetting WHERE changes or deletes every row permanently."
+    "Fee revenue",
+    "Successful transaction"
    ],
    "a": 1,
    "section": "A"
   },
   {
-   "q": "Which term matches this description: “Formats a date as text. Always include YYYY so two different years never merge.”",
+   "q": "Which of the following best describes “DATE_TRUNC('month', ts)”?",
    "o": [
-    "Schema",
-    "IN",
-    "TO_CHAR(date, 'YYYY-MM')",
-    "Golden connection rule"
+    "Conditional counting in a single pass, e.g. SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END).",
+    "The correct way to test whether a value is missing or present.",
+    "Rounds a date or timestamp down to the first day of its month.",
+    "PostgreSQL text comparison is case-sensitive: segment = 'corporate' silently returns 0 rows when the data says 'Corporate'."
    ],
    "a": 2,
    "section": "A"
   },
   {
+   "q": "Which term matches this description: “Formats a date as text. Always include YYYY so two different years never merge.”",
+   "o": [
+    "LIMIT and OFFSET",
+    "Port 5432",
+    "Case-sensitive equality",
+    "TO_CHAR(date, 'YYYY-MM')"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
    "q": "Which term matches this description: “DATE minus DATE returns exact tenure in whole days.”",
    "o": [
-    "Auto-commit",
+    "SQL",
     "Date subtraction",
-    "Three-valued logic",
-    "LIKE"
+    "CBN delinquency tiers",
+    "Column alias (AS)"
    ],
    "a": 1,
    "section": "A"
@@ -6359,9 +6328,9 @@
   {
    "q": "Which of the following best describes “SUM(CASE WHEN …)”?",
    "o": [
-    "INTEGER / INTEGER throws away the remainder: 18 / 40 = 0. Fix with 100.0 * … or ::NUMERIC.",
+    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
     "Conditional counting in a single pass, e.g. SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END).",
-    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
+    "AND is evaluated before OR. Wrap OR groups in parentheses or use IN.",
     "SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN."
    ],
    "a": 1,
@@ -6370,9 +6339,9 @@
   {
    "q": "Which term matches this description: “Structured Query Language: the global standard used to define, store and ask questions of relational databases.”",
    "o": [
-    "Successful transaction",
+    "Date subtraction",
     "SQL",
-    "Fee revenue",
+    "CBN delinquency tiers",
     "Table grain"
    ],
    "a": 1,
@@ -6382,9 +6351,9 @@
    "q": "Which of the following best describes “PostgreSQL”?",
    "o": [
     "An enterprise open-source relational database. About 95% of what you write transfers directly to SQL Server, Oracle, Snowflake and BigQuery.",
-    "DATE holds a calendar date (YYYY-MM-DD); TIMESTAMP holds the exact date and time (YYYY-MM-DD HH:MM:SS).",
-    "SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN.",
-    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns."
+    "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid.",
+    "A clean output name for a column, e.g. current_balance AS ngn_balance. Created at SELECT, so it fails in WHERE but works in ORDER BY.",
+    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views)."
    ],
    "a": 0,
    "section": "A"
@@ -6392,76 +6361,76 @@
   {
    "q": "Which term matches this description: “The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL.”",
    "o": [
-    "CHECK",
-    "PostgreSQL server",
+    "TO_CHAR(date, 'YYYY-MM')",
     "Messages tab",
-    "Date subtraction"
+    "Schema",
+    "PostgreSQL server"
    ],
-   "a": 1,
+   "a": 3,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “pgAdmin 4”?",
    "o": [
-    "The background database engine: listens on port 5432, stores tables on disk, enforces primary and foreign key constraints and executes SQL.",
-    "AND is evaluated before OR. Wrap OR groups in parentheses or use IN.",
+    "Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.",
     "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid.",
-    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0."
+    "What one single row of a table represents. Name it before summing any Naira column.",
+    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan."
    ],
-   "a": 2,
+   "a": 1,
    "section": "A"
   },
   {
    "q": "Which term matches this description: “The network port the PostgreSQL server listens on continuously.”",
    "o": [
-    "AND before OR",
-    "IN",
-    "PostgreSQL",
-    "Port 5432"
+    "LIMIT and OFFSET",
+    "Schema",
+    "Port 5432",
+    "Fee revenue"
    ],
-   "a": 3,
+   "a": 2,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “PostgreSQL hierarchy”?",
    "o": [
-    "Matches any value in a list, replacing chained OR conditions on one column.",
-    "A transaction with status = 'Successful'. Only these affect balances or count toward fee revenue.",
     "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).",
-    "Rounds a date or timestamp down to the first day of its month."
+    "Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.",
+    "INTEGER / INTEGER throws away the remainder: 18 / 40 = 0. Fix with 100.0 * … or ::NUMERIC.",
+    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count."
    ],
-   "a": 2,
+   "a": 0,
    "section": "A"
   },
   {
    "q": "Which term matches this description: “An isolated container inside a server. One PostgreSQL server can host many independent databases.”",
    "o": [
-    "SUM(CASE WHEN …)",
-    "DPD",
-    "LIKE",
-    "Database"
+    "Database",
+    "Three-valued logic",
+    "F5 (Execute)",
+    "NPL"
    ],
-   "a": 3,
+   "a": 0,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Schema”?",
    "o": [
-    "Always run a SELECT with your exact WHERE clause first. Forgetting WHERE changes or deletes every row permanently.",
-    "Four levels: Server → Database → Schema → Objects (tables, columns, constraints, views).",
+    "Conditional counting in a single pass, e.g. SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END).",
     "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
-    "Rounds a date or timestamp down to the first day of its month."
+    "Always run a SELECT with your exact WHERE clause first. Forgetting WHERE changes or deletes every row permanently.",
+    "Look one word before the caret. When the error points at FROM, you left a trailing comma after the last column or forgot a comma between columns."
    ],
-   "a": 2,
+   "a": 1,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Golden connection rule”?",
    "o": [
-    "Formats a date as text. Always include YYYY so two different years never merge.",
+    "The network port the PostgreSQL server listens on continuously.",
     "Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.",
-    "Matches any value in a list, replacing chained OR conditions on one column.",
-    "DATE minus DATE returns exact tenure in whole days."
+    "A logical folder or namespace inside a database, separating governed data (public) from experiments (sandbox).",
+    "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid."
    ],
    "a": 1,
    "section": "A"
@@ -6469,31 +6438,31 @@
   {
    "q": "Which term matches this description: “Runs the entire editor if nothing is highlighted, or only the highlighted SQL if a block is selected.”",
    "o": [
-    "Messages tab",
-    "CBN delinquency tiers",
+    "IS NULL / IS NOT NULL",
     "F5 (Execute)",
-    "IN"
+    "DATE_TRUNC('month', ts)",
+    "TO_CHAR(date, 'YYYY-MM')"
    ],
-   "a": 2,
+   "a": 1,
    "section": "A"
   },
   {
    "q": "Which of the following best describes “Auto-commit”?",
    "o": [
-    "Enforces a valid domain of values, e.g. segment IN ('Retail','Elite','SME','Corporate') or opening_deposit >= 0.",
-    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.",
-    "pgAdmin commits every statement automatically by default, so an UPDATE or DELETE without WHERE is permanent.",
-    "Matches any value in a list, replacing chained OR conditions on one column."
+    "A clean output name for a column, e.g. current_balance AS ngn_balance. Created at SELECT, so it fails in WHERE but works in ORDER BY.",
+    "DATE minus DATE returns exact tenure in whole days.",
+    "A transaction with status = 'Successful'. Only these affect balances or count toward fee revenue.",
+    "pgAdmin commits every statement automatically by default, so an UPDATE or DELETE without WHERE is permanent."
    ],
-   "a": 2,
+   "a": 3,
    "section": "A"
   },
   {
    "q": "Which term matches this description: “The pgAdmin panel that shows row counts, timings and the exact line numbers of PostgreSQL errors. Data Output shows the result grid.”",
    "o": [
-    "IN",
-    "DEFAULT",
-    "Metric governance",
+    "CHECK",
+    "IS NULL / IS NOT NULL",
+    "Three-valued logic",
     "Messages tab"
    ],
    "a": 3,
@@ -6502,54 +6471,54 @@
   {
    "q": "Which of the following best describes “Caret (^) in an error”?",
    "o": [
-    "Conditional counting in a single pass, e.g. SUM(CASE WHEN status = 'Failed' THEN 1 ELSE 0 END).",
+    "A transaction with status = 'Successful'. Only these affect balances or count toward fee revenue.",
+    "Always run a SELECT with your exact WHERE clause first. Forgetting WHERE changes or deletes every row permanently.",
     "Look one word before the caret. When the error points at FROM, you left a trailing comma after the last column or forgot a comma between columns.",
-    "An isolated container inside a server. One PostgreSQL server can host many independent databases.",
-    "PostgreSQL text comparison is case-sensitive: segment = 'corporate' silently returns 0 rows when the data says 'Corporate'."
-   ],
-   "a": 1,
-   "section": "A"
-  },
-  {
-   "q": "Which of the following best describes “DATE vs TIMESTAMP”?",
-   "o": [
-    "AND is evaluated before OR. Wrap OR groups in parentheses or use IN.",
-    "0 days past due = Performing or Paid Off; 1–30 = Watchlist; 31–90 = Substandard; more than 90 = Non-Performing Loan.",
-    "DATE holds a calendar date (YYYY-MM-DD); TIMESTAMP holds the exact date and time (YYYY-MM-DD HH:MM:SS).",
-    "The graphical client (analyst cockpit) that connects to the PostgreSQL server over port 5432, sends your SQL text and shows the returned rows as a grid."
+    "SQL conditions evaluate to TRUE, FALSE or UNKNOWN; anything compared with NULL using = is UNKNOWN."
    ],
    "a": 2,
    "section": "A"
   },
   {
-   "q": "Which of the following best describes “search_path”?",
+   "q": "Which of the following best describes “DATE vs TIMESTAMP”?",
    "o": [
-    "Removes specific rows and supports a WHERE filter.",
-    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
-    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
-    "Instantly empties all rows while keeping the table structure."
+    "Always confirm which database your Query Tool tab is connected to (the training database, not postgres) before pressing F5.",
+    "DATE holds a calendar date (YYYY-MM-DD); TIMESTAMP holds the exact date and time (YYYY-MM-DD HH:MM:SS).",
+    "Formats a date as text. Always include YYYY so two different years never merge.",
+    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count."
    ],
    "a": 1,
-   "section": "B"
+   "section": "A"
   },
   {
-   "q": "Which term matches this description: “The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.”",
+   "q": "Which of the following best describes “search_path”?",
    "o": [
-    "public schema",
-    "PRIMARY KEY",
-    "sandbox schema",
-    "JSONB"
+    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
+    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
+    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
+    "Permanently deletes both the data and the table definition."
    ],
    "a": 0,
    "section": "B"
   },
   {
+   "q": "Which term matches this description: “The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.”",
+   "o": [
+    "INTEGER / IDENTITY",
+    "public schema",
+    "DQL",
+    "TRUNCATE"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
    "q": "Which of the following best describes “sandbox schema”?",
    "o": [
-    "Exact whole numbers, including auto-incrementing IDs such as customer_id and days_past_due.",
     "Removes specific rows and supports a WHERE filter.",
+    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
     "An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers.",
-    "A structured binary JSON payload, e.g. channel metadata such as device, app version and error code."
+    "Supplies a safe value automatically when an insert does not give one."
    ],
    "a": 2,
    "section": "B"
@@ -6557,65 +6526,65 @@
   {
    "q": "Which term matches this description: “Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.”",
    "o": [
-    "JSONB",
     "NUMERIC(15,2)",
     "NOT NULL",
-    "FOREIGN KEY"
+    "FOREIGN KEY",
+    "JSONB"
    ],
-   "a": 1,
+   "a": 0,
    "section": "B"
   },
   {
    "q": "Which of the following best describes “INTEGER / IDENTITY”?",
    "o": [
-    "Unknown. Not zero and not an empty string.",
     "Exact whole numbers, including auto-incrementing IDs such as customer_id and days_past_due.",
-    "Permanently deletes both the data and the table definition.",
+    "Uniquely identifies every row and blocks duplicates or NULLs.",
+    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
     "Instantly empties all rows while keeping the table structure."
    ],
-   "a": 1,
+   "a": 0,
    "section": "B"
   },
   {
    "q": "Which of the following best describes “BOOLEAN”?",
    "o": [
     "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
+    "Permanently deletes both the data and the table definition.",
     "A strict TRUE or FALSE value, e.g. bvn_verified.",
-    "Silent row multiplication when a join increases the row count, inflating bank-wide totals.",
-    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures."
+    "Guarantees a mandatory attribute, such as full_name, can never be left blank."
    ],
-   "a": 1,
+   "a": 2,
    "section": "B"
   },
   {
    "q": "Which term matches this description: “A structured binary JSON payload, e.g. channel metadata such as device, app version and error code.”",
    "o": [
-    "ERD",
     "JSONB",
-    "search_path",
-    "DDL"
+    "DEFAULT",
+    "DML",
+    "ERD"
    ],
-   "a": 1,
+   "a": 0,
    "section": "B"
   },
   {
    "q": "Which of the following best describes “PRIMARY KEY”?",
    "o": [
-    "Uniquely identifies every row and blocks duplicates or NULLs.",
-    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
-    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures.",
-    "Silent row multiplication when a join increases the row count, inflating bank-wide totals."
+    "Silent row multiplication when a join increases the row count, inflating bank-wide totals.",
+    "Permanently deletes both the data and the table definition.",
+    "Removes specific rows and supports a WHERE filter.",
+    "Uniquely identifies every row and blocks duplicates or NULLs."
    ],
-   "a": 0,
+   "a": 3,
    "section": "B"
   },
   {
    "q": "Which term matches this description: “Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number.”",
    "o": [
     "UNIQUE",
-    "INTEGER / IDENTITY",
-    "PRIMARY KEY",
-    "ERD"
+    "search_path",
+    "ERD",
+    "BOOLEAN"
    ],
    "a": 0,
    "section": "B"
@@ -6623,76 +6592,87 @@
   {
    "q": "Which of the following best describes “FOREIGN KEY”?",
    "o": [
-    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
-    "A strict TRUE or FALSE value, e.g. bvn_verified.",
-    "Instantly empties all rows while keeping the table structure.",
-    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records."
-   ],
-   "a": 3,
-   "section": "B"
-  },
-  {
-   "q": "Which term matches this description: “Guarantees a mandatory attribute, such as full_name, can never be left blank.”",
-   "o": [
-    "FOREIGN KEY",
-    "NOT NULL",
-    "DELETE",
-    "public schema"
+    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
+    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
+    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
+    "Silent row multiplication when a join increases the row count, inflating bank-wide totals."
    ],
    "a": 1,
    "section": "B"
   },
   {
-   "q": "Which of the following best describes “DQL”?",
+   "q": "Which term matches this description: “Guarantees a mandatory attribute, such as full_name, can never be left blank.”",
    "o": [
-    "A strict TRUE or FALSE value, e.g. bvn_verified.",
-    "A structured binary JSON payload, e.g. channel metadata such as device, app version and error code.",
-    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work.",
-    "Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number."
-   ],
-   "a": 2,
-   "section": "B"
-  },
-  {
-   "q": "Which term matches this description: “Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures.”",
-   "o": [
-    "DDL",
-    "DQL",
-    "ERD",
-    "FOREIGN KEY"
+    "NOT NULL",
+    "DELETE",
+    "Join fan-out",
+    "JSONB"
    ],
    "a": 0,
    "section": "B"
   },
   {
-   "q": "Which of the following best describes “DML”?",
+   "q": "Which term matches this description: “Supplies a safe value automatically when an insert does not give one.”",
    "o": [
-    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
-    "Permanently deletes both the data and the table definition.",
-    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
-    "Guarantees a mandatory attribute, such as full_name, can never be left blank."
+    "TRUNCATE",
+    "BOOLEAN",
+    "DEFAULT",
+    "DELETE"
    ],
    "a": 2,
    "section": "B"
   },
   {
-   "q": "Which term matches this description: “Removes specific rows and supports a WHERE filter.”",
+   "q": "Which of the following best describes “DQL”?",
    "o": [
-    "sandbox schema",
-    "public schema",
-    "Join fan-out",
-    "DELETE"
+    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work.",
+    "Exact whole numbers, including auto-incrementing IDs such as customer_id and days_past_due.",
+    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
+    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures.”",
+   "o": [
+    "DROP",
+    "DELETE",
+    "JSONB",
+    "DDL"
    ],
    "a": 3,
    "section": "B"
   },
   {
+   "q": "Which of the following best describes “DML”?",
+   "o": [
+    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
+    "Silent row multiplication when a join increases the row count, inflating bank-wide totals.",
+    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
+    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Removes specific rows and supports a WHERE filter.”",
+   "o": [
+    "Join fan-out",
+    "DELETE",
+    "public schema",
+    "PRIMARY KEY"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
    "q": "Which of the following best describes “TRUNCATE”?",
    "o": [
-    "Enforces valid parent-child links (REFERENCES a parent key) and blocks orphan records.",
-    "Exact whole numbers, including auto-incrementing IDs such as customer_id and days_past_due.",
+    "A structured binary JSON payload, e.g. channel metadata such as device, app version and error code.",
+    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
     "Instantly empties all rows while keeping the table structure.",
-    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables."
+    "Guarantees a mandatory attribute, such as full_name, can never be left blank."
    ],
    "a": 2,
    "section": "B"
@@ -6700,21 +6680,21 @@
   {
    "q": "Which term matches this description: “Permanently deletes both the data and the table definition.”",
    "o": [
-    "DML",
-    "DQL",
-    "NULL",
-    "DROP"
+    "UNIQUE",
+    "DELETE",
+    "DROP",
+    "INTEGER / IDENTITY"
    ],
-   "a": 3,
+   "a": 2,
    "section": "B"
   },
   {
    "q": "Which of the following best describes “Join fan-out”?",
    "o": [
-    "Permanently deletes both the data and the table definition.",
+    "Supplies a safe value automatically when an insert does not give one.",
     "Silent row multiplication when a join increases the row count, inflating bank-wide totals.",
-    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
-    "Prevents duplicate business identifiers such as a branch code or a 10-digit NUBAN account number."
+    "Instantly empties all rows while keeping the table structure.",
+    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures."
    ],
    "a": 1,
    "section": "B"
@@ -6722,76 +6702,76 @@
   {
    "q": "Which term matches this description: “Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).”",
    "o": [
-    "NUMERIC(15,2)",
-    "DQL",
+    "UNIQUE",
     "ERD",
-    "FOREIGN KEY"
+    "DROP",
+    "NUMERIC(15,2)"
    ],
-   "a": 2,
+   "a": 1,
    "section": "B"
   },
   {
    "q": "Which of the following best describes “NULL”?",
    "o": [
-    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
-    "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables.",
     "Unknown. Not zero and not an empty string.",
-    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database)."
-   ],
-   "a": 2,
-   "section": "B"
-  },
-  {
-   "q": "Which term matches this description: “The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.”",
-   "o": [
-    "search_path",
-    "PRIMARY KEY",
-    "ERD",
-    "TRUNCATE"
+    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work.",
+    "An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers.",
+    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures."
    ],
    "a": 0,
    "section": "B"
   },
   {
+   "q": "Which term matches this description: “The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.”",
+   "o": [
+    "NULL",
+    "search_path",
+    "DQL",
+    "TRUNCATE"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
    "q": "Which of the following best describes “public schema”?",
    "o": [
-    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
-    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work.",
-    "The setting PostgreSQL uses to decide which schema to look in when a table name has no schema prefix.",
-    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches."
-   ],
-   "a": 3,
-   "section": "B"
-  },
-  {
-   "q": "Which term matches this description: “An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers.”",
-   "o": [
-    "DROP",
-    "BOOLEAN",
-    "NULL",
-    "sandbox schema"
-   ],
-   "a": 3,
-   "section": "B"
-  },
-  {
-   "q": "Which of the following best describes “NUMERIC(15,2)”?",
-   "o": [
-    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT.",
-    "Data Query Language: SELECT. Read-only analysis, about 95% of a bank analyst's day-to-day work.",
-    "Entity-relationship diagram: a visual map of tables and their key relationships (in pgAdmin: ERD For Database).",
+    "The schema holding governed production tables. It is on the default search_path, so FROM branches resolves to public.branches.",
+    "Exact whole numbers, including auto-incrementing IDs such as customer_id and days_past_due.",
+    "A structured binary JSON payload, e.g. channel metadata such as device, app version and error code.",
     "Data Manipulation Language: INSERT, UPDATE, DELETE. Adds, changes or removes rows inside existing tables."
    ],
    "a": 0,
    "section": "B"
   },
   {
+   "q": "Which term matches this description: “An isolated analyst workspace for DDL and DML drills. Its objects need an explicit prefix, e.g. sandbox.customers.”",
+   "o": [
+    "sandbox schema",
+    "DELETE",
+    "DROP",
+    "NOT NULL"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “NUMERIC(15,2)”?",
+   "o": [
+    "Permanently deletes both the data and the table definition.",
+    "Instantly empties all rows while keeping the table structure.",
+    "Data Definition Language: CREATE, ALTER, DROP, TRUNCATE. Defines, changes or removes database objects and table structures.",
+    "Exact fixed-point decimal: up to 15 digits with 2 decimal places and zero binary rounding drift. Used for Naira; never FLOAT."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
    "q": "Which term matches this description: “Exact whole numbers, including auto-incrementing IDs such as customer_id and days_past_due.”",
    "o": [
     "INTEGER / IDENTITY",
-    "NULL",
+    "DELETE",
     "DQL",
-    "BOOLEAN"
+    "ERD"
    ],
    "a": 0,
    "section": "B"
@@ -6799,150 +6779,161 @@
   {
    "q": "Which term matches this description: “A strict TRUE or FALSE value, e.g. bvn_verified.”",
    "o": [
-    "UNIQUE",
+    "search_path",
+    "NULL",
     "BOOLEAN",
-    "DROP",
-    "DML"
+    "public schema"
    ],
-   "a": 1,
+   "a": 2,
    "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.”",
+   "o": [
+    "DISTINCT",
+    "Tie-breaker",
+    "NULLS LAST",
+    "Logical execution order"
+   ],
+   "a": 3,
+   "section": "C"
   },
   {
    "q": "Which term matches this description: “Removes duplicate rows or combinations from the output.”",
    "o": [
-    "NULLS LAST",
-    "HAVING",
     "DISTINCT",
-    "GROUP BY"
+    "NULLS LAST",
+    "Logical execution order",
+    "Tie-breaker"
    ],
-   "a": 2,
+   "a": 0,
    "section": "C"
   },
   {
    "q": "Which of the following best describes “NULLS LAST”?",
    "o": [
-    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
-    "An extra ORDER BY column, such as account_id, that makes the sort order deterministic.",
     "Places NULLs at the end of a sort. By default PostgreSQL puts NULLs last in ASC and first in DESC.",
-    "Removes duplicate rows or combinations from the output."
+    "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.",
+    "Removes duplicate rows or combinations from the output.",
+    "An extra ORDER BY column, such as account_id, that makes the sort order deterministic."
    ],
-   "a": 2,
+   "a": 0,
    "section": "C"
   },
   {
    "q": "Which term matches this description: “An extra ORDER BY column, such as account_id, that makes the sort order deterministic.”",
    "o": [
-    "HAVING",
-    "DISTINCT",
     "Tie-breaker",
-    "GROUP BY"
-   ],
-   "a": 2,
-   "section": "C"
-  },
-  {
-   "q": "Which of the following best describes “GROUP BY”?",
-   "o": [
-    "An extra ORDER BY column, such as account_id, that makes the sort order deterministic.",
-    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
-    "Places NULLs at the end of a sort. By default PostgreSQL puts NULLs last in ASC and first in DESC.",
-    "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG."
-   ],
-   "a": 1,
-   "section": "C"
-  },
-  {
-   "q": "Which term matches this description: “Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG.”",
-   "o": [
     "DISTINCT",
-    "Tie-breaker",
-    "HAVING",
-    "NULLS LAST"
+    "NULLS LAST",
+    "Logical execution order"
    ],
-   "a": 2,
+   "a": 0,
    "section": "C"
   },
   {
    "q": "Which of the following best describes “Straight quotes”?",
    "o": [
     "SQL text literals need straight single quotes ('like this'). Curly quotes pasted from Word or email break the query.",
-    "Supplies a safe value automatically when an insert does not give one.",
-    "SUM(fee_amount) across transactions where status = 'Successful'. Failed and Reversed transactions never count.",
-    "PostgreSQL case-insensitive pattern matching."
+    "Pattern matching with the % wildcard. Case-sensitive.",
+    "PostgreSQL case-insensitive pattern matching.",
+    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns."
    ],
    "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Keeps only rows whose condition is TRUE. Rows that are FALSE or UNKNOWN are dropped.”",
+   "o": [
+    "BETWEEN",
+    "Straight quotes",
+    "ILIKE",
+    "WHERE"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.”",
+   "o": [
+    "LIKE",
+    "BETWEEN",
+    "Straight quotes",
+    "ILIKE"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “LIKE”?",
+   "o": [
+    "An inclusive range that includes both endpoints. Dangerous on TIMESTAMP columns.",
+    "Pattern matching with the % wildcard. Case-sensitive.",
+    "Keeps only rows whose condition is TRUE. Rows that are FALSE or UNKNOWN are dropped.",
+    "SQL text literals need straight single quotes ('like this'). Curly quotes pasted from Word or email break the query."
+   ],
+   "a": 1,
    "section": "D"
   },
   {
    "q": "Which term matches this description: “PostgreSQL case-insensitive pattern matching.”",
    "o": [
+    "BETWEEN",
+    "LIKE",
     "ILIKE",
-    "DEFAULT",
-    "Straight quotes",
-    "CBN delinquency tiers"
-   ],
-   "a": 0,
-   "section": "D"
-  },
-  {
-   "q": "Which term matches this description: “SQL text literals need straight single quotes ('like this'). Curly quotes pasted from Word or email break the query.”",
-   "o": [
-    "ILIKE",
-    "Join fan-out",
-    "Straight quotes",
-    "JSONB"
+    "WHERE"
    ],
    "a": 2,
    "section": "D"
   },
   {
-   "q": "Which of the following best describes “NPL”?",
+   "q": "Which term matches this description: “SQL text literals need straight single quotes ('like this'). Curly quotes pasted from Word or email break the query.”",
    "o": [
-    "Non-Performing Loan: a loan more than 90 days past due.",
+    "BETWEEN",
+    "Straight quotes",
+    "ILIKE",
+    "WHERE"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “::NUMERIC”?",
+   "o": [
+    "A cast that converts a value to NUMERIC, e.g. 18::NUMERIC / 40.",
+    "Rounds a value to two decimal places for executive reporting.",
     "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW.",
-    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
-    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero."
+    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File')."
    ],
    "a": 0,
    "section": "E"
   },
   {
-   "q": "Which of the following best describes “::NUMERIC”?",
+   "q": "Which term matches this description: “Rounds a value to two decimal places for executive reporting.”",
    "o": [
-    "Non-Performing Loan: a loan more than 90 days past due.",
-    "A cast that converts a value to NUMERIC, e.g. 18::NUMERIC / 40.",
-    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero.",
-    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW."
+    "::NUMERIC",
+    "ROUND(x, 2)",
+    "EXTRACT",
+    "NULLIF(x, 0)"
    ],
    "a": 1,
    "section": "E"
   },
   {
-   "q": "Which term matches this description: “Rounds a value to two decimal places for executive reporting.”",
-   "o": [
-    "Half-open range",
-    "EXTRACT",
-    "NULLIF(x, 0)",
-    "ROUND(x, 2)"
-   ],
-   "a": 3,
-   "section": "E"
-  },
-  {
    "q": "Which of the following best describes “NULLIF(x, 0)”?",
    "o": [
-    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW.",
     "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
-    "Non-Performing Loan: a loan more than 90 days past due.",
-    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero."
+    ">= start AND < next period start. The safe way to filter a TIMESTAMP.",
+    "Returns NULL when x is 0, otherwise x. Guards a ratio against division by zero.",
+    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW."
    ],
-   "a": 3,
+   "a": 2,
    "section": "E"
   },
   {
    "q": "Which term matches this description: “Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').”",
    "o": [
-    "EXTRACT",
+    "Half-open range",
     "::NUMERIC",
     "ROUND(x, 2)",
     "COALESCE"
@@ -6953,10 +6944,10 @@
   {
    "q": "Which term matches this description: “>= start AND < next period start. The safe way to filter a TIMESTAMP.”",
    "o": [
-    "EXTRACT",
-    "COALESCE",
+    "ROUND(x, 2)",
+    "NULLIF(x, 0)",
     "Half-open range",
-    "NPL"
+    "COALESCE"
    ],
    "a": 2,
    "section": "E"
@@ -6964,76 +6955,87 @@
   {
    "q": "Which of the following best describes “EXTRACT”?",
    "o": [
-    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW.",
-    "Non-Performing Loan: a loan more than 90 days past due.",
-    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File').",
-    "Rounds a value to two decimal places for executive reporting."
+    "Rounds a value to two decimal places for executive reporting.",
+    "A cast that converts a value to NUMERIC, e.g. 18::NUMERIC / 40.",
+    ">= start AND < next period start. The safe way to filter a TIMESTAMP.",
+    "Pulls an integer part out of a date: YEAR, MONTH, DAY or DOW."
    ],
-   "a": 0,
+   "a": 3,
    "section": "E"
-  },
-  {
-   "q": "Which term matches this description: “FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.”",
-   "o": [
-    "COUNT(DISTINCT col)",
-    "COUNT(col)",
-    "Logical execution order",
-    "COUNT(*)"
-   ],
-   "a": 2,
-   "section": "F"
   },
   {
    "q": "Which of the following best describes “CASE WHEN”?",
    "o": [
-    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
+    "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG.",
     "Counts every row, including rows with NULL values.",
-    "Checks conditions top to bottom and stops at the first match; close with ELSE … END AS alias.",
-    "Counts only non-NULL values in a column, which reveals data completeness."
-   ],
-   "a": 2,
-   "section": "F"
-  },
-  {
-   "q": "Which of the following best describes “Aggregate function”?",
-   "o": [
     "Counts only non-NULL values in a column, which reveals data completeness.",
-    "Checks conditions top to bottom and stops at the first match; close with ELSE … END AS alias.",
-    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
-    "Counts every row, including rows with NULL values."
-   ],
-   "a": 2,
-   "section": "F"
-  },
-  {
-   "q": "Which term matches this description: “Counts every row, including rows with NULL values.”",
-   "o": [
-    "Aggregate function",
-    "Logical execution order",
-    "COUNT(DISTINCT col)",
-    "COUNT(*)"
+    "Checks conditions top to bottom and stops at the first match; close with ELSE … END AS alias."
    ],
    "a": 3,
    "section": "F"
   },
   {
+   "q": "Which of the following best describes “Aggregate function”?",
+   "o": [
+    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
+    "Checks conditions top to bottom and stops at the first match; close with ELSE … END AS alias.",
+    "Counts unique entities, such as unique accounts or borrowers, preventing double counting.",
+    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Counts every row, including rows with NULL values.”",
+   "o": [
+    "GROUP BY",
+    "COUNT(DISTINCT col)",
+    "COUNT(*)",
+    "Aggregate function"
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
    "q": "Which of the following best describes “COUNT(col)”?",
    "o": [
-    "Counts only non-NULL values in a column, which reveals data completeness.",
-    "Counts unique entities, such as unique accounts or borrowers, preventing double counting.",
-    "Checks conditions top to bottom and stops at the first match; close with ELSE … END AS alias.",
-    "Counts every row, including rows with NULL values."
+    "Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG.",
+    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
+    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
+    "Counts only non-NULL values in a column, which reveals data completeness."
    ],
-   "a": 0,
+   "a": 3,
    "section": "F"
   },
   {
    "q": "Which term matches this description: “Counts unique entities, such as unique accounts or borrowers, preventing double counting.”",
    "o": [
-    "Logical execution order",
     "COUNT(DISTINCT col)",
-    "COUNT(*)",
-    "CASE WHEN"
+    "GROUP BY",
+    "Aggregate function",
+    "HAVING"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “GROUP BY”?",
+   "o": [
+    "Splits rows into buckets and runs each aggregate inside every bucket separately.",
+    "Counts only non-NULL values in a column, which reveals data completeness.",
+    "Collapses many rows into one summary number: COUNT, SUM, AVG, MIN, MAX.",
+    "Checks conditions top to bottom and stops at the first match; close with ELSE … END AS alias."
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Filters summary buckets after aggregation, so it can use COUNT, SUM or AVG.”",
+   "o": [
+    "GROUP BY",
+    "HAVING",
+    "CASE WHEN",
+    "Aggregate function"
    ],
    "a": 1,
    "section": "F"
