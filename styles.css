@@ -962,3 +962,71 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .cat-pill { font-size: .86rem; padding: 6px 12px; color: var(--ink); }
 .cat-tag:hover, .cat-pill:hover { border-color: var(--course); color: var(--course); }
 .cat-path { scroll-margin-top: 90px; }
+/* Forecast designed slides (16:9 lecture style) */
+.fs-frame { position: relative; container-type: inline-size; border-radius: 18px; overflow: hidden; border: 2px solid var(--line); background: var(--card); box-shadow: 0 10px 30px rgba(40, 20, 120, .08); }
+.fs-num { position: absolute; right: 14px; bottom: 10px; font-size: .75rem; font-weight: 800; color: var(--muted); z-index: 2; font-variant-numeric: tabular-nums; }
+.fs { aspect-ratio: 16 / 9; display: flex; flex-direction: column; padding: clamp(18px, 4cqw, 44px) clamp(18px, 5cqw, 56px) clamp(28px, 4.5cqw, 48px); font-size: clamp(.9rem, 1.9cqw, 1.12rem); line-height: 1.5; }
+.fs h1, .fs h2 { font-family: var(--display); letter-spacing: -.01em; margin: 0; }
+.fs h2 { font-size: clamp(1.25rem, 3.4cqw, 2rem); line-height: 1.15; padding-bottom: clamp(10px, 1.6cqw, 16px); margin-bottom: clamp(12px, 2cqw, 20px); border-bottom: 3px solid var(--brand-soft); }
+.fs-kick { font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--brand); margin-bottom: 6px; }
+.fs-body { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.fs-body > :first-child { margin-top: 0; }
+.fs-body ul, .fs-body ol { margin: 0; padding-left: 1.2em; display: grid; gap: .45em; }
+.fs-body li::marker { color: var(--brand); font-weight: 800; }
+.fs-body p { margin: 0; }
+.fs-body h3 { font-family: var(--display); font-size: 1.1em; margin: 0 0 8px; color: var(--brand); }
+.fs-body strong { color: var(--ink); }
+.fs-body table { width: 100%; border-collapse: collapse; font-size: .9em; }
+.fs-body th { text-align: left; background: var(--brand); color: #fff; padding: 8px 10px; font-weight: 800; }
+.fs-body th:first-child { border-top-left-radius: 8px; } .fs-body th:last-child { border-top-right-radius: 8px; }
+.fs-body td { padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.fs-body tr:nth-child(even) td { background: var(--brand-soft); }
+.fs-body pre { background: #1d1b33; color: #f2f0ff; border-radius: 10px; padding: 14px; overflow: auto; font-size: .85em; margin: 0; }
+.fs-call, .fs-body blockquote { margin: auto 0 0; padding: 12px 16px; border-radius: 12px; background: color-mix(in srgb, var(--gold) 16%, var(--card)); border-left: 5px solid var(--gold); color: var(--ink); }
+.fs-call p, .fs-body blockquote p { margin: 0; }
+.fs-body blockquote { margin-top: auto; }
+/* cover and section */
+.fs-cover { justify-content: center; background: linear-gradient(135deg, var(--brand) 0%, #3b22b8 100%); color: #fff; }
+.fs-cover .fs-kick { color: #ffd76a; }
+.fs-cover h1 { font-size: clamp(1.7rem, 5.6cqw, 3.2rem); line-height: 1.05; max-width: 16em; }
+.fs-cover .fs-sub { font-size: 1.15em; opacity: .9; margin: 12px 0 18px; }
+.fs-cover .fs-meta { opacity: .85; font-size: .95em; } .fs-cover .fs-meta p { margin: 4px 0; } .fs-cover strong { color: #fff; }
+.fs-sec { justify-content: center; background: var(--brand-soft); }
+.fs-sec .fs-big { font-family: var(--display); font-weight: 700; color: var(--brand); font-size: clamp(1rem, 2.6cqw, 1.4rem); text-transform: uppercase; letter-spacing: .08em; }
+.fs-sec h1 { font-size: clamp(1.6rem, 5cqw, 2.9rem); margin: 6px 0 10px; }
+.fs-sec .fs-sub { color: var(--muted); font-size: 1.1em; } .fs-sec .fs-sub p { margin: 0; }
+/* definition */
+.fs-def { font-size: 1.15em; line-height: 1.45; padding: 14px 18px; border-radius: 12px; background: var(--brand-soft); border-left: 5px solid var(--brand); }
+/* columns */
+.fs-cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 2.4cqw, 24px); }
+.fs-col { padding: clamp(12px, 2cqw, 20px); border-radius: 14px; border: 2px solid var(--line); background: var(--bg, transparent); }
+.fs-cols.vs .fs-col:first-child { border-color: var(--brand); } .fs-cols.vs .fs-col:last-child { border-color: var(--good); }
+.fs-cols.vs .fs-col:last-child h3 { color: var(--good); }
+.fs-col ul { padding-left: 1.1em; }
+/* steps */
+.fs-steps { list-style: none; padding: 0 !important; gap: 10px !important; }
+.fs-steps li { display: flex; gap: 12px; align-items: flex-start; }
+.fs-steps .n { flex: none; width: 1.9em; height: 1.9em; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: .9em; }
+.fs-steps li::marker { content: none; }
+/* grid cards */
+.fs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; }
+.fs-card { padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); display: flex; flex-direction: column; gap: 2px; font-size: .92em; }
+.fs-card b { color: var(--brand); font-family: var(--display); font-size: 1.05em; }
+/* check */
+.fsl-check { background: linear-gradient(180deg, var(--card), var(--brand-soft)); }
+.fs-qq { font-weight: 700; font-size: 1.08em; }
+.fs-opts { list-style: none; padding: 0 !important; gap: 8px !important; }
+.fs-opts li { display: flex; gap: 10px; align-items: center; padding: 8px 12px; border: 2px solid var(--line); border-radius: 10px; background: var(--card); }
+.fs-opts li::marker { content: none; }
+.fs-opts span { flex: none; width: 1.7em; height: 1.7em; border-radius: 8px; background: var(--brand-soft); color: var(--brand); display: grid; place-items: center; font-weight: 800; }
+.fs-ans summary { cursor: pointer; font-weight: 800; color: var(--brand); }
+.fs-ans[open] ~ * {} .fsl-check:has(.fs-ans[open]) .fs-opts li.ok { border-color: var(--good); background: var(--good-soft); }
+.fsl-summary { background: linear-gradient(180deg, var(--card), var(--good-soft)); }
+.fs-jump { flex: 1; min-width: 0; max-width: 420px; padding: 8px 10px; border-radius: 10px; border: 2px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-weight: 700; }
+@container (max-width: 560px) {
+  .fs { aspect-ratio: auto; min-height: 420px; }
+  .fs-cols { grid-template-columns: 1fr; }
+  .fs-grid { grid-template-columns: 1fr 1fr; }
+  .fs-body table { font-size: .82em; } .fs-body td, .fs-body th { padding: 6px; }
+}
+.fs-call blockquote { margin: 0; padding: 0; border: 0; background: none; }

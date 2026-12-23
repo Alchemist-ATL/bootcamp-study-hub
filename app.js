@@ -1405,12 +1405,14 @@
     if (sv === 'practical') { el.innerHTML = top + '<div class="doc fc-doc fc-prac">' + s.practical + '</div>'; return; }
     var i = 0, n = s.slides.length;
     function drawS() {
-      $('#fcSl').innerHTML = '<div class="fc-slide doc fc-doc"><div class="fc-sn">Forecast slide ' + (i + 1) + ' / ' + n + '</div>' + s.slides[i] + '</div>' +
-        '<div class="fc-snav"><button class="btn" id="fsP"' + (i ? '' : ' disabled') + '>← Previous</button><div class="fc-dots">' + s.slides.map(function (_, k) { return '<button data-fs="' + k + '" class="' + (k === i ? 'on' : '') + '" aria-label="Slide ' + (k + 1) + '"></button>'; }).join('') + '</div>' +
+      var sl = s.slides[i], rich = typeof sl === 'object' && sl.k !== 'old';
+      $('#fcSl').innerHTML = (rich ? '<div class="fs-frame"><div class="fs-num">' + (i + 1) + ' / ' + n + '</div>' + sl.h + '</div>' : '<div class="fc-slide doc fc-doc"><div class="fc-sn">Forecast slide ' + (i + 1) + ' / ' + n + '</div>' + (typeof sl === 'object' ? sl.h : sl) + '</div>') +
+        '<div class="fc-snav"><button class="btn" id="fsP"' + (i ? '' : ' disabled') + '>← Previous</button>' + (n > 14 ? '<select class="fs-jump" aria-label="Jump to slide">' + s.slides.map(function (x, k) { return '<option value="' + k + '"' + (k === i ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(typeof x === 'object' ? (x.k === 'section' ? '· ' + x.t + ' ·' : x.t) : '') + '</option>'; }).join('') + '</select>' : '<div class="fc-dots">' + s.slides.map(function (_, k) { return '<button data-fs="' + k + '" class="' + (k === i ? 'on' : '') + '" aria-label="Slide ' + (k + 1) + '"></button>'; }).join('') + '</div>') +
         (i < n - 1 ? '<button class="btn btn-ink" id="fsN">Next →</button>' : '<a class="btn btn-ink" href="#/forecast/quiz?s=' + s.id + '">Practise ' + ARROW + '</a>') + '</div>';
     }
     el.innerHTML = top + '<div id="fcSl"></div>';
     drawS();
+    app.onchange = function (e) { if (e.target.classList.contains('fs-jump')) { i = +e.target.value; drawS(); } };
     app.onclick = function (e) {
       var d = e.target.closest('[data-fs]');
       if (d) { i = +d.getAttribute('data-fs'); drawS(); return; }
