@@ -503,7 +503,7 @@
     if (path[0] === 'tips') return tips();
     if (path[0] === 'timetable') return timetable(q);
     if (path[0] === 'search') return search(q.get('q') || '');
-    if (path[0] === 'forecast') return forecast(path[1] || 'overview', q);
+    if (path[0] === 'forecast') return forecast(path[1] || 'overview', q, path[2], path[3]);
     view('<div class="empty">' + mascot('sad', 'sm') + '<p class="h2">Page not found</p><a class="link" href="#/">Back to the dashboard</a></div>');
   }
   function go(h) { if (location.hash === h) route(); else location.hash = h; }
@@ -1260,13 +1260,16 @@
   /* ---------------- Forecast (Harold, 23 Dec): read-ahead notes and practice questions for the classes still to come.
      Preparation from general knowledge, not slides: kept out of every course bank, stats and the dashboard. ---------------- */
   var FC = null, FCQ = null;
-  function forecast(tab, q) {
+  function forecast(tab, q, sid, sv) {
     if (!FC) { view('<p class="loading">Loading…</p>'); getJSON('data/forecast.json').then(function (d) { FC = d; route(); }, function () { view('<div class="empty"><p class="h2">The forecast could not load</p><a class="link" href="#/">Back to the dashboard</a></div>'); }); return; }
     var weeks = FC.weeks, all = [];
     weeks.forEach(function (w) { w.sessions.forEach(function (s) { s.questions.forEach(function (x) { all.push({ q: x, s: s, w: w }); }); }); });
     var tabs = [['overview', 'Overview'], ['tools', 'Tools to install']].concat(weeks.map(function (w) { return ['week' + w.week, 'Week ' + w.week]; })).concat([['quiz', 'Forecast quiz']]);
-    if (!tabs.some(function (t) { return t[0] === tab; })) tab = 'overview';
-    var quiz = tab === 'quiz', note = FC.note.replace(/^Preparation, not class content\.\s*/, '');
+    var S1 = null, W1 = null;
+    if (tab === 'session') weeks.forEach(function (w) { w.sessions.forEach(function (s) { if (s.id === sid) { S1 = s; W1 = w; } }); });
+    if (S1) tab = 'week' + W1.week;
+    else if (!tabs.some(function (t) { return t[0] === tab; })) tab = 'overview';
+    var quiz = tab === 'quiz' || !!S1, note = FC.note.replace(/^Preparation, not class content\.\s*/, '');
     var head = '<div style="' + tint('#6d28d9') + '"><div class="eyebrow">Forecast · 6 January to 24 February</div>' + (quiz ? '' : '<h1 class="display">What is <em>coming</em>.</h1>' +
       '<p class="lede">Read ahead for every class still to come, with the tools to install and objective practice questions.</p>') +
       '<div class="note warn fc-flag"><span class="lab">Preparation, not class content</span>' + (quiz ? 'From general knowledge, not slides. Not part of any course quiz or your scores.' : esc(note) + ' These questions are not part of any course quiz or your scores.') + '</div>' +
@@ -1276,16 +1279,21 @@
     var el = $('#fct');
     if (tab === 'overview') { el.innerHTML = '<div class="doc fc-doc">' + FC.start + '</div>'; return; }
     if (tab === 'tools') { el.innerHTML = '<div class="doc fc-doc">' + FC.tools + '</div>'; return; }
+    if (S1) return fcSession(el, S1, W1, sv);
     if (tab.indexOf('week') === 0) {
       var w = weeks.filter(function (x) { return 'week' + x.week === tab; })[0], nq = 0;
       w.sessions.forEach(function (s) { nq += s.questions.length; });
       el.innerHTML = '<div class="doc fc-doc">' + w.intro + (nq ? '<div class="row" style="margin-top:14px"><a class="btn btn-ink" href="#/forecast/quiz?w=' + w.week + '">Practise Week ' + w.week + ' · ' + nq + ' questions ' + ARROW + '</a></div>' : '') +
-        (w.sessions.length > 1 ? '<div class="fc-toc">' + w.sessions.map(function (s) { return '<a href="#" data-fcj="' + s.id + '">' + esc(s.title) + '</a>'; }).join('') + '</div>' : '') + '</div>' +
-        w.sessions.map(function (s) {
-          return '<section class="doc fc-doc fc-sess" id="' + s.id + '"><h2>' + esc(s.title) + '</h2>' + s.html +
-            (s.questions.length ? '<div class="row" style="margin-top:16px"><a class="btn btn-sm btn-ink" href="#/forecast/quiz?s=' + s.id + '">Practise this session · ' + s.questions.length + ' questions</a></div>' : '') + '</section>';
-        }).join('');
-      app.onclick = function (e) { var j = e.target.closest('[data-fcj]'); if (j) { e.preventDefault(); var t = document.getElementById(j.getAttribute('data-fcj')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } };
+        '</div>' +
+        '<div class="fc-cards">' + w.sessions.map(function (s) {
+          var hs = s.slides && s.slides.length;
+          return '<article class="fc-card"><div class="eyebrow">' + esc((s.title.split(':')[0] || '')) + '</div><h3 class="h3"><a href="#/forecast/session/' + s.id + '/' + (hs ? 'slides' : 'notes') + '">' + esc(s.title.indexOf(':') > 0 ? s.title.slice(s.title.indexOf(':') + 1).trim() : s.title) + '</a></h3>' +
+            (s.lead ? '<p class="small muted">Lead: ' + esc(s.lead) + '</p>' : '') + (s.line ? '<p>' + esc(s.line) + '</p>' : '') +
+            '<div class="row">' + (hs ? '<a class="btn btn-sm btn-ink" href="#/forecast/session/' + s.id + '/slides">Forecast slides · ' + s.slides.length + '</a>' : '') +
+            '<a class="btn btn-sm" href="#/forecast/session/' + s.id + '/notes">Notes</a>' +
+            (s.practical ? '<a class="btn btn-sm" href="#/forecast/session/' + s.id + '/practical">Practical</a>' : '') +
+            (s.questions.length ? '<a class="btn btn-sm" href="#/forecast/quiz?s=' + s.id + '">' + s.questions.length + ' questions</a>' : '') + '</div></article>';
+        }).join('') + '</div>';
       return;
     }
     // Quiz
@@ -1339,6 +1347,34 @@
       if (e.target.closest('#fcAgain')) { FCQ = { key: FCQ.key, items: shuffle(pool()).slice(0, FCQ.items.length).map(function (x) { return { x: x, picked: null }; }), pos: 0 }; draw(); return; }
       if (e.target.closest('#fcMiss')) { FCQ = { key: FCQ.key, items: shuffle(FCQ.items.filter(function (i) { return i.picked !== i.x.q.a; })).map(function (i) { return { x: i.x, picked: null }; }), pos: 0 }; draw(); }
     };
+  }
+
+
+  function fcSession(el, s, w, sv) {
+    var views = [['slides', 'Forecast slides', s.slides && s.slides.length], ['notes', 'Notes', 1], ['practical', 'Practical for ' + (s.title.indexOf(':') > 0 ? s.title.slice(s.title.indexOf(':') + 1).trim() : s.title), s.practical]].filter(function (v) { return v[2]; });
+    if (!views.some(function (v) { return v[0] === sv; })) sv = views[0][0];
+    var base = '#/forecast/session/' + s.id + '/';
+    var top = '<div class="crumbs"><a href="#/forecast/week' + w.week + '">← Week ' + w.week + '</a></div><h2 class="h2 fc-st">' + esc(s.title) + '</h2>' + (s.lead ? '<p class="small muted">Lead: ' + esc(s.lead) + '</p>' : '') +
+      '<div class="row fc-views">' + views.map(function (v) { return '<a class="btn btn-sm' + (v[0] === sv ? ' btn-ink' : '') + '" href="' + base + v[0] + '">' + esc(v[1]) + '</a>'; }).join('') +
+      (s.questions.length ? '<a class="btn btn-sm" href="#/forecast/quiz?s=' + s.id + '">Practise · ' + s.questions.length + ' questions</a>' : '') + '</div>';
+    if (sv === 'notes') { el.innerHTML = top + '<div class="doc fc-doc">' + s.html + '</div>'; return; }
+    if (sv === 'practical') { el.innerHTML = top + '<div class="doc fc-doc fc-prac">' + s.practical + '</div>'; return; }
+    var i = 0, n = s.slides.length;
+    function drawS() {
+      $('#fcSl').innerHTML = '<div class="fc-slide doc fc-doc"><div class="fc-sn">Forecast slide ' + (i + 1) + ' / ' + n + '</div>' + s.slides[i] + '</div>' +
+        '<div class="fc-snav"><button class="btn" id="fsP"' + (i ? '' : ' disabled') + '>← Previous</button><div class="fc-dots">' + s.slides.map(function (_, k) { return '<button data-fs="' + k + '" class="' + (k === i ? 'on' : '') + '" aria-label="Slide ' + (k + 1) + '"></button>'; }).join('') + '</div>' +
+        (i < n - 1 ? '<button class="btn btn-ink" id="fsN">Next →</button>' : '<a class="btn btn-ink" href="#/forecast/quiz?s=' + s.id + '">Practise ' + ARROW + '</a>') + '</div>';
+    }
+    el.innerHTML = top + '<div id="fcSl"></div>';
+    drawS();
+    app.onclick = function (e) {
+      var d = e.target.closest('[data-fs]');
+      if (d) { i = +d.getAttribute('data-fs'); drawS(); return; }
+      if (e.target.closest('#fsP') && i) { i--; drawS(); return; }
+      if (e.target.closest('#fsN') && i < n - 1) { i++; drawS(); }
+    };
+    function key(e) { if (/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return; if (e.key === 'ArrowRight' && i < n - 1) { i++; drawS(); } if (e.key === 'ArrowLeft' && i) { i--; drawS(); } }
+    document.addEventListener('keydown', key); cleanup = function () { document.removeEventListener('keydown', key); };
   }
 
   /* ---------------- Search ---------------- */
