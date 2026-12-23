@@ -1409,6 +1409,15 @@
       $('#fcSl').innerHTML = (rich ? '<div class="fs-frame"><div class="fs-num">' + (i + 1) + ' / ' + n + '</div>' + sl.h + '</div>' : '<div class="fc-slide doc fc-doc"><div class="fc-sn">Forecast slide ' + (i + 1) + ' / ' + n + '</div>' + (typeof sl === 'object' ? sl.h : sl) + '</div>') +
         '<div class="fc-snav"><button class="btn" id="fsP"' + (i ? '' : ' disabled') + '>← Previous</button>' + (n > 14 ? '<select class="fs-jump" aria-label="Jump to slide">' + s.slides.map(function (x, k) { return '<option value="' + k + '"' + (k === i ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(typeof x === 'object' ? (x.k === 'section' ? '· ' + x.t + ' ·' : x.t) : '') + '</option>'; }).join('') + '</select>' : '<div class="fc-dots">' + s.slides.map(function (_, k) { return '<button data-fs="' + k + '" class="' + (k === i ? 'on' : '') + '" aria-label="Slide ' + (k + 1) + '"></button>'; }).join('') + '</div>') +
         (i < n - 1 ? '<button class="btn btn-ink" id="fsN">Next →</button>' : '<a class="btn btn-ink" href="#/forecast/quiz?s=' + s.id + '">Practise ' + ARROW + '</a>') + '</div>';
+      fitS();
+    }
+    // Light slides get bigger text so the 16:9 frame is filled, like a real lecture slide.
+    function fitS() {
+      var f = $('#fcSl .fs'); if (!f || f.offsetWidth < 600 || /fs-cover|fs-sec/.test(f.className)) return;
+      var base = parseFloat(getComputedStyle(f).fontSize), k = 1;
+      function over() { return f.offsetHeight > f.offsetWidth * 9 / 16 + 2; }
+      if (over()) return;
+      while (k < 1.4) { f.style.fontSize = (base * (k + 0.05)) + 'px'; if (over()) { f.style.fontSize = (base * k) + 'px'; break; } k += 0.05; }
     }
     el.innerHTML = top + '<div id="fcSl"></div>';
     drawS();
