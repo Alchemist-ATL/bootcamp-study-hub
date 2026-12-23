@@ -1010,6 +1010,8 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .fs-steps li::marker { content: none; }
 /* grid cards */
 .fs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; }
+.fs-grid.n3, .fs-grid.n5, .fs-grid.n6, .fs-grid.n9 { grid-template-columns: repeat(3, 1fr); }
+.fs-grid.n4, .fs-grid.n7, .fs-grid.n8 { grid-template-columns: repeat(4, 1fr); }
 .fs-card { padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); display: flex; flex-direction: column; gap: 2px; font-size: .92em; }
 .fs-card b { color: var(--brand); font-family: var(--display); font-size: 1.05em; }
 /* check */
@@ -1026,7 +1028,7 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 @container (max-width: 560px) {
   .fs { aspect-ratio: auto; min-height: 420px; }
   .fs-cols { grid-template-columns: 1fr; }
-  .fs-grid { grid-template-columns: 1fr 1fr; }
+  .fs .fs-grid[class] { grid-template-columns: 1fr 1fr; }
   .fs-body pre { white-space: pre; font-size: .74em; }
   .fs-body table { font-size: .82em; } .fs-body td, .fs-body th { padding: 6px; }
 }
