@@ -1033,3 +1033,4 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
   .fs-body table { font-size: .82em; } .fs-body td, .fs-body th { padding: 6px; }
 }
 .fs-call blockquote { margin: 0; padding: 0; border: 0; background: none; }
+.fsl-code .fs-body pre, .fsl-two .fs-body pre { font-size: .76em; line-height: 1.42; }
