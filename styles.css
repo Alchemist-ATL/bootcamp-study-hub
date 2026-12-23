@@ -999,7 +999,7 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .fs-def { font-size: 1.15em; line-height: 1.45; padding: 14px 18px; border-radius: 12px; background: var(--brand-soft); border-left: 5px solid var(--brand); }
 /* columns */
 .fs-cols { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 2.4cqw, 24px); }
-.fs-col { padding: clamp(12px, 2cqw, 20px); border-radius: 14px; border: 2px solid var(--line); background: var(--bg, transparent); }
+.fs-col { min-width: 0; padding: clamp(12px, 2cqw, 20px); border-radius: 14px; border: 2px solid var(--line); background: var(--bg, transparent); }
 .fs-cols.vs .fs-col:first-child { border-color: var(--brand); } .fs-cols.vs .fs-col:last-child { border-color: var(--good); }
 .fs-cols.vs .fs-col:last-child h3 { color: var(--good); }
 .fs-col ul { padding-left: 1.1em; }
