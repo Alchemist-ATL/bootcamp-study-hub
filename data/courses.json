@@ -122,6 +122,118 @@
         "general": 94
       },
       "slides": "data/slides/sql-day6.json"
+    },
+    {
+      "id": "net-day9",
+      "day": 9,
+      "title": "Networking Fundamentals",
+      "short": "NET",
+      "subtitle": "Transmission media, topologies, network types, the OSI model and Ethernet cabling.",
+      "facilitator": "Yinka Ajayi",
+      "color": "#2e7d32",
+      "file": "data/courses/net-day9.json",
+      "counts": {
+        "flashcards": 49,
+        "questions": 108,
+        "general": 36
+      },
+      "slides": "data/slides/net-day9.json"
+    },
+    {
+      "id": "win-day11",
+      "day": 11,
+      "title": "Windows OS and Virtualization",
+      "short": "WIN",
+      "subtitle": "Windows architecture and administration, then hypervisors, VMs and Hyper-V.",
+      "facilitator": "Munachi Umeh",
+      "color": "#0067b8",
+      "file": "data/courses/win-day11.json",
+      "counts": {
+        "flashcards": 69,
+        "questions": 116,
+        "general": 30
+      },
+      "slides": "data/slides/win-day11.json"
+    },
+    {
+      "id": "sql2-day12",
+      "day": 12,
+      "title": "SQL Query Practice (SQL Day 2)",
+      "short": "SQL2",
+      "subtitle": "Financial math, joins and anti-joins, join fan-out, subqueries, NOT EXISTS and CTEs on PostgreSQL.",
+      "facilitator": "Counsel Ediomoabasi Udoaka",
+      "color": "#1e5bb8",
+      "file": "data/courses/sql2-day12.json",
+      "counts": {
+        "flashcards": 37,
+        "questions": 79,
+        "general": 23
+      },
+      "slides": "data/slides/sql2-day12.json"
+    },
+    {
+      "id": "cloud-day13",
+      "day": 13,
+      "title": "Cloud Computing",
+      "short": "CLOUD",
+      "subtitle": "Cloud foundations, service and deployment models, AWS regions, security groups, shared responsibility and cost.",
+      "facilitator": "Ibrahim Qomorudeen",
+      "color": "#ff9900",
+      "file": "data/courses/cloud-day13.json",
+      "counts": {
+        "flashcards": 57,
+        "questions": 108,
+        "general": 24
+      },
+      "slides": "data/slides/cloud-day13.json"
+    },
+    {
+      "id": "cyb1-day14",
+      "day": 14,
+      "title": "Threats & Attacks I: Social Engineering",
+      "short": "SE",
+      "subtitle": "Phishing, vishing, smishing, pretexting and physical tricks, and how to be the human firewall.",
+      "facilitator": "Munachi Umeh",
+      "color": "#c62828",
+      "file": "data/courses/cyb1-day14.json",
+      "counts": {
+        "flashcards": 33,
+        "questions": 77,
+        "general": 14
+      },
+      "slides": "data/slides/cyb1-day14.json"
+    },
+    {
+      "id": "cyb2-day14",
+      "day": 14,
+      "title": "Threats & Attacks II: Technical Attack Types",
+      "short": "TA2",
+      "subtitle": "Threat vs attack, internal and external threats, threats by domain, APTs, backdoors, rootkits and threat intelligence.",
+      "facilitator": "Abimbolu Olufemi",
+      "color": "#6a1b9a",
+      "file": "data/courses/cyb2-day14.json",
+      "counts": {
+        "flashcards": 36,
+        "questions": 72,
+        "general": 14
+      },
+      "slides": "data/slides/cyb2-day14.json"
+    },
+    {
+      "id": "agile-day15",
+      "day": 15,
+      "title": "Agile & Scrum",
+      "short": "Agile",
+      "subtitle": "Delivering software in small, fast, feedback-driven steps: 16 concepts, Scrum roles, events and artifacts, estimation, velocity and burndown.",
+      "facilitator": "Leonard Emelieze",
+      "color": "#00897b",
+      "file": "data/courses/agile-day15.json",
+      "counts": {
+        "flashcards": 26,
+        "questions": 87,
+        "general": 23
+      },
+      "slides": "data/slides/agile-day15.json"
     }
   ]
 }

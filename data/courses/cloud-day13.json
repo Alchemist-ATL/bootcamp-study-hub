@@ -1,0 +1,5133 @@
+{
+ "id": "cloud-day13",
+ "day": 13,
+ "title": "Cloud Computing",
+ "short": "CLOUD",
+ "subtitle": "Cloud foundations, service and deployment models, AWS regions, security groups, shared responsibility and cost.",
+ "facilitator": "Ibrahim Qomorudeen",
+ "color": "#ff9900",
+ "icon": "☁️",
+ "sections": {
+  "A": "Cloud foundations: why cloud, definition and the five characteristics",
+  "B": "Service models (IaaS, PaaS, SaaS) and deployment models",
+  "C": "Advantages, AWS regions, availability zones and the big three providers",
+  "D": "Building blocks, EC2 security groups, ports and user data",
+  "E": "Containers, deployment options and elasticity",
+  "F": "Shared responsibility, pricing and best practice"
+ },
+ "notes": [
+  {
+   "type": "p",
+   "text": "These notes cover **Cloud Computing**: foundations, service and deployment models, AWS regions and availability zones, core building blocks and EC2 security groups, deploying on AWS, scaling, the shared responsibility model and cost."
+  },
+  {
+   "type": "h1",
+   "text": "1. Cloud foundations"
+  },
+  {
+   "type": "p",
+   "text": "Every application depends on **computing resources**: servers or computing power, storage, databases, networking and security. A website needs a server to run its code, storage for files, a database for information and a network so users can reach it. Traditionally organisations bought and maintained these themselves. Cloud computing lets you **access them over the internet whenever you need them**, without owning the physical infrastructure."
+  },
+  {
+   "type": "b",
+   "items": [
+    "Clients and servers talk over a network; both have **IP addresses**.",
+    "A **server** is made of compute (CPU), memory (RAM), storage (data), a database (structured data) and network (routers, switch, DNS server).",
+    "**Network**: cables, routers and servers connected. **Router**: forwards packets between networks and knows where to send them on the internet. **Switch**: sends a packet to the correct server or client on your network."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Infrastructure traditionally grew from a home or garage, to an office, to a data centre. **Problems**: paying rent for the data centre; paying for power, cooling and maintenance; adding and replacing hardware takes time; scaling is limited; a 24/7 team must monitor it; and disasters (earthquake, power shutdown, fire). Can we externalise all this? That is the cloud."
+  },
+  {
+   "type": "p",
+   "text": "You already use cloud services: **Gmail** (pay only for your e-mails stored, no infrastructure), **Dropbox** (cloud storage, originally built on AWS), **Netflix** (built on AWS, video on demand)."
+  },
+  {
+   "type": "h2",
+   "text": "Definition and the five characteristics (NIST)"
+  },
+  {
+   "type": "p",
+   "text": "**Cloud computing** is the on-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware. 'You rent a fully staffed, elastic data centre by the minute.' Before the cloud, teams bought servers, waited weeks and over-provisioned for peaks that rarely came."
+  },
+  {
+   "type": "n",
+   "items": [
+    "**On-demand self-service**: provision resources yourself with no human interaction from the provider.",
+    "**Broad network access**: available over the network from any device or client platform.",
+    "**Resource pooling (multi-tenancy)**: many customers share the same infrastructure, with security and privacy.",
+    "**Rapid elasticity and scalability**: scale up or down automatically, in minutes.",
+    "**Measured service**: usage is metered; you pay for what you use."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "2. Service and deployment models"
+  },
+  {
+   "type": "p",
+   "text": "The higher you go, the less infrastructure you manage, and the less control you have."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Model",
+    "What you get",
+    "You manage",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "IaaS",
+     "Building blocks: networking, computers, storage, load balancers",
+     "OS, runtime, apps, data",
+     "EC2, Azure VMs, Compute Engine"
+    ],
+    [
+     "PaaS",
+     "App deployment, databases, auto-scaling; no infrastructure to manage",
+     "Your code and data only",
+     "Elastic Beanstalk, App Engine, Heroku"
+    ],
+    [
+     "SaaS",
+     "Ready-to-use, multi-tenant, vendor-managed, subscription",
+     "Nothing but your data",
+     "Gmail, Salesforce, Slack (also Dropbox, Zoom)"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "IaaS is an easy parallel with traditional on-premises IT. Other IaaS providers include GCP, Azure, Rackspace, Digital Ocean and Linode."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Deployment model",
+    "Meaning",
+    "Trade-off"
+   ],
+   "rows": [
+    [
+     "Public",
+     "Shared infrastructure owned and operated by a third party (AWS, Azure, GCP), delivered over the internet",
+     "Lowest cost, fastest to start"
+    ],
+    [
+     "Private",
+     "Dedicated to a single organisation, on-prem or hosted, not exposed to the public",
+     "Complete control and security for sensitive apps; higher cost"
+    ],
+    [
+     "Hybrid",
+     "Some servers on premises, some capabilities extended to the cloud, connected",
+     "Control over sensitive assets plus public-cloud flexibility and cost"
+    ],
+    [
+     "Multi-cloud",
+     "More than one public cloud provider at once",
+     "Avoids lock-in, best-of-breed services"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**DevOps lifecycle**: what happens to software from idea to production. **Cloud computing**: where and how computing resources are provided. **AWS, Azure and GCP** are cloud providers. **CloudFormation**: predictable, controlled changes."
+  },
+  {
+   "type": "h1",
+   "text": "3. Advantages, regions and providers"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Trade capital expense for operational expense**: pay on demand, don't own hardware.",
+    "**Benefit from massive economies of scale**: prices fall because AWS is more efficient at scale.",
+    "**Stop guessing capacity**: scale on actual measured usage.",
+    "**Increase speed and agility**.",
+    "**Stop spending money running and maintaining data centres**.",
+    "**Go global in minutes** using the AWS global infrastructure."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Problems solved by cloud: flexibility (change resource types), cost-effectiveness (pay as you go), scalability (stronger hardware or more nodes), elasticity (scale out and in), high availability and fault tolerance (build across data centres), agility (develop, test and launch fast)."
+  },
+  {
+   "type": "h2",
+   "text": "AWS regions and availability zones"
+  },
+  {
+   "type": "p",
+   "text": "AWS has regions all around the world (e.g. us-east-1 N. Virginia, eu-west-2 London, af-south-1 Cape Town). A **region is a cluster of data centres**; most AWS services are region-scoped."
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Choosing a region**: compliance with data governance and legal requirements (data never leaves a region without your permission); proximity to customers (lower latency); services available in that region (not every service or feature is everywhere); pricing (varies by region).",
+    "**Availability Zones**: each region has many, usually 3 (minimum 3, maximum 6), e.g. ap-southeast-2a, 2b, 2c. Each AZ is one or more discrete data centres with redundant power, networking and connectivity, separate from the others so they are isolated from disasters, and connected by high-bandwidth, ultra-low-latency networking."
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Capability",
+    "AWS",
+    "Azure",
+    "Google Cloud"
+   ],
+   "rows": [
+    [
+     "Virtual machines",
+     "EC2",
+     "Virtual Machines",
+     "Compute Engine"
+    ],
+    [
+     "Object storage",
+     "S3",
+     "Blob Storage",
+     "Cloud Storage"
+    ],
+    [
+     "Managed relational DB",
+     "RDS",
+     "Azure SQL Database",
+     "Cloud SQL"
+    ],
+    [
+     "Serverless functions",
+     "Lambda",
+     "Azure Functions",
+     "Cloud Functions"
+    ],
+    [
+     "Container orchestration",
+     "EKS",
+     "AKS",
+     "GKE"
+    ],
+    [
+     "Identity & access",
+     "IAM",
+     "Entra ID",
+     "Cloud IAM"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Concepts transfer between providers; naming and console layout do not."
+  },
+  {
+   "type": "h1",
+   "text": "4. Building blocks and EC2 security groups"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Block",
+    "What it covers"
+   ],
+   "rows": [
+    [
+     "Compute",
+     "VMs, containers and serverless functions that run your code"
+    ],
+    [
+     "Storage",
+     "Object (files), block (VM disks), file (shared access)"
+    ],
+    [
+     "Networking",
+     "Virtual networks, subnets, load balancers, firewalls"
+    ],
+    [
+     "Databases",
+     "Managed relational, NoSQL and caching; no patching or backups to babysit"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Security groups** are the fundamental of network security in AWS: a firewall on EC2 instances controlling traffic in and out. They regulate access to ports, authorised IPv4 and IPv6 ranges, inbound traffic (others to the instance) and outbound traffic (instance to others)."
+  },
+  {
+   "type": "b",
+   "items": [
+    "Rules can reference IP addresses, and security groups **only contain allow rules**.",
+    "**All inbound traffic is blocked by default; all outbound traffic is authorised by default.**",
+    "A security group can be attached to multiple instances and is locked to a region/VPC combination.",
+    "It lives **outside** the instance: blocked traffic never reaches it.",
+    "Keep one separate security group for SSH access.",
+    "Application **times out** → security group issue. **'Connection refused'** → application error."
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Port",
+    "Protocol",
+    "Use"
+   ],
+   "rows": [
+    [
+     "22",
+     "SSH",
+     "Log into a Linux instance"
+    ],
+    [
+     "21",
+     "FTP",
+     "Upload files into a file share"
+    ],
+    [
+     "22",
+     "SFTP",
+     "Upload files using SSH"
+    ],
+    [
+     "80",
+     "HTTP",
+     "Access unsecured websites"
+    ],
+    [
+     "443",
+     "HTTPS",
+     "Access secured websites"
+    ],
+    [
+     "3389",
+     "RDP",
+     "Log into a Windows instance"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**EC2 user data** bootstraps an instance (launches commands when it starts). The script runs **only once, at the instance's first start**, to automate boot tasks: installing updates, installing software, downloading common files."
+  },
+  {
+   "type": "h1",
+   "text": "5. Containers, deploying on AWS and elasticity"
+  },
+  {
+   "type": "p",
+   "text": "**VMs** ship a full guest OS on a hypervisor: heavier, minutes to boot, strongly isolated. **Containers** share the host kernel through a container runtime: lightweight, boot in seconds, more workloads per server."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Option",
+    "Best for"
+   ],
+   "rows": [
+    [
+     "Amplify",
+     "Frontend and full-stack apps (React/Vue/Next.js) wanting CI/CD included; provisions S3 + CloudFront for you"
+    ],
+    [
+     "S3 + CloudFront",
+     "Pure static HTML/CSS/JS, maximum cost control; typically cheapest"
+    ],
+    [
+     "EC2",
+     "Backend APIs needing full OS control and a persistent server"
+    ],
+    [
+     "App Runner / ECS",
+     "Containerised apps (already have a Dockerfile)"
+    ]
+   ]
+  },
+  {
+   "type": "b",
+   "items": [
+    "The options are not ranked best to worst: ask 'what does my app actually need?'",
+    "Amplify: build (npm run build), connect the repository, confirm build settings (amplify.yml), deploy to an *.amplifyapp.com URL, then push a change to confirm CI/CD.",
+    "S3 + CloudFront: create the bucket, sync the site, put CloudFront in front (redirect HTTP → HTTPS), and **invalidate the CloudFront cache after every redeploy** or visitors may see the old version.",
+    "EC2: launch (e.g. t2.micro Ubuntu) with a key pair and SSH restricted to your IP, connect, install Node.js and git, clone, then **PM2** keeps the app running after SSH closes or a reboot. Full control = full responsibility.",
+    "App Runner (simplest: a few clicks, no cluster, public HTTPS endpoint) vs ECS + Fargate (cluster, task definition, service; full VPC, subnet and load balancer control). EKS: you manage full Kubernetes.",
+    "Provisioning more than once? Use **CloudFormation** (infrastructure as code) instead of clicking through the console."
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Scaling",
+    "How",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Vertical (scale UP)",
+     "More CPU/RAM on one machine",
+     "Simple, hard ceiling, usually needs a restart"
+    ],
+    [
+     "Horizontal (scale OUT)",
+     "More machines behind a load balancer",
+     "Near-limitless; the cloud-native default"
+    ],
+    [
+     "Auto Scaling",
+     "Adds/removes instances by load",
+     "Pay-as-you-go: no idle capacity"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "6. Shared responsibility, cost and best practice"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Provider secures OF the cloud",
+    "You secure IN the cloud"
+   ],
+   "rows": [
+    [
+     "Physical data centres",
+     "Your data and encryption"
+    ],
+    [
+     "Host infrastructure and hypervisor",
+     "Identity and access management"
+    ],
+    [
+     "Network infrastructure",
+     "OS patching and app configuration"
+    ],
+    [
+     "Global regions and AZs",
+     "Network and firewall (security group) rules"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "For EC2: AWS handles infrastructure (global network security), isolation on physical hosts, replacing faulty hardware and compliance validation. You handle security group rules, OS patches and updates, software installed on the instance, IAM roles and user access, and data security on the instance."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Pricing",
+    "How it works",
+    "Trade-off"
+   ],
+   "rows": [
+    [
+     "On-Demand",
+     "Pay by the second/hour, no commitment",
+     "Most flexible, most expensive per unit"
+    ],
+    [
+     "Reserved / Savings Plans",
+     "Commit to 1–3 years",
+     "Steep discount, up to ~70%"
+    ],
+    [
+     "Spot / Preemptible",
+     "Bid on spare capacity",
+     "Deep discount, can be reclaimed at short notice"
+    ]
+   ]
+  },
+  {
+   "type": "n",
+   "items": [
+    "Tag every resource by owner/project.",
+    "Set budget alerts before month-end.",
+    "Shut down idle dev/test resources.",
+    "Right-size instances using real metrics.",
+    "Review the cost dashboard weekly."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Best-practice checklist:** least privilege; automate everything (infrastructure as code); design for failure (redundancy across zones); monitor and alert; encrypt by default (at rest and in transit); tag and track cost."
+  }
+ ],
+ "flashcards": [
+  {
+   "term": "Cloud computing",
+   "meaning": "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware."
+  },
+  {
+   "term": "Computing resources",
+   "meaning": "What every application depends on: servers or computing power, storage, databases, networking and security."
+  },
+  {
+   "term": "Server components",
+   "meaning": "Compute (CPU), memory (RAM), storage (data), a database (structured data) and network (routers, switch, DNS server)."
+  },
+  {
+   "term": "Router",
+   "meaning": "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet."
+  },
+  {
+   "term": "Switch",
+   "meaning": "Takes a packet and sends it to the correct server or client on your network."
+  },
+  {
+   "term": "Problems with traditional IT",
+   "meaning": "Data-centre rent, power, cooling and maintenance; slow hardware changes; limited scaling; a 24/7 monitoring team; and disaster risk."
+  },
+  {
+   "term": "On-demand self-service",
+   "meaning": "Users provision resources themselves, with no human interaction from the provider."
+  },
+  {
+   "term": "Broad network access",
+   "meaning": "Resources are available over the network from any device or client platform."
+  },
+  {
+   "term": "Resource pooling (multi-tenancy)",
+   "meaning": "The provider serves many customers from the same shared physical infrastructure, with security and privacy."
+  },
+  {
+   "term": "Rapid elasticity",
+   "meaning": "Scale up or down automatically, in minutes."
+  },
+  {
+   "term": "Measured service",
+   "meaning": "Usage is metered; you pay for what you consume."
+  },
+  {
+   "term": "NIST",
+   "meaning": "The body whose five essential characteristics define cloud computing."
+  },
+  {
+   "term": "IaaS",
+   "meaning": "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine."
+  },
+  {
+   "term": "PaaS",
+   "meaning": "Platform as a Service: removes the need to manage the underlying infrastructure; you manage only your code and data. e.g. Elastic Beanstalk, App Engine, Heroku."
+  },
+  {
+   "term": "SaaS",
+   "meaning": "Software as a Service: ready-to-use, multi-tenant, vendor-managed apps with subscription pricing; you manage only your data. e.g. Gmail, Salesforce, Slack."
+  },
+  {
+   "term": "Service-model rule",
+   "meaning": "The higher you go (IaaS → PaaS → SaaS), the less infrastructure you manage and the less control you have."
+  },
+  {
+   "term": "Public cloud",
+   "meaning": "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start."
+  },
+  {
+   "term": "Private cloud",
+   "meaning": "Dedicated infrastructure for a single organisation, on-prem or hosted, not exposed to the public; maximum control, higher cost."
+  },
+  {
+   "term": "Hybrid cloud",
+   "meaning": "A mix of on-premises/private and public cloud, connected so workloads move between them; control of sensitive assets plus public-cloud flexibility."
+  },
+  {
+   "term": "Multi-cloud",
+   "meaning": "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services."
+  },
+  {
+   "term": "CapEx to OpEx",
+   "meaning": "Cloud trades capital expense for operational expense: pay on demand instead of owning hardware."
+  },
+  {
+   "term": "Economies of scale",
+   "meaning": "Providers like AWS run at massive scale, so prices fall."
+  },
+  {
+   "term": "Stop guessing capacity",
+   "meaning": "Scale based on actual measured usage instead of over-provisioning for peaks."
+  },
+  {
+   "term": "AWS region",
+   "meaning": "A cluster of data centres in one part of the world; most AWS services are region-scoped."
+  },
+  {
+   "term": "Choosing a region",
+   "meaning": "Four factors: compliance with data governance and law, proximity to customers (latency), services available in the region, and pricing."
+  },
+  {
+   "term": "Availability Zone (AZ)",
+   "meaning": "One or more discrete data centres with redundant power, networking and connectivity. A region has usually 3 (min 3, max 6), isolated from each other's disasters but linked by high-bandwidth, low-latency networking."
+  },
+  {
+   "term": "EC2",
+   "meaning": "AWS virtual machines (Elastic Compute Cloud). Azure: Virtual Machines. GCP: Compute Engine."
+  },
+  {
+   "term": "S3",
+   "meaning": "AWS object storage. Azure: Blob Storage. GCP: Cloud Storage."
+  },
+  {
+   "term": "RDS",
+   "meaning": "AWS managed relational database. Azure: Azure SQL Database. GCP: Cloud SQL."
+  },
+  {
+   "term": "Lambda",
+   "meaning": "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions."
+  },
+  {
+   "term": "EKS / AKS / GKE",
+   "meaning": "Managed container orchestration on AWS, Azure and Google Cloud."
+  },
+  {
+   "term": "IAM",
+   "meaning": "Identity and access management. AWS IAM, Azure Entra ID, Google Cloud IAM."
+  },
+  {
+   "term": "Four core building blocks",
+   "meaning": "Compute (VMs, containers, serverless), storage (object, block, file), networking (virtual networks, subnets, load balancers, firewalls) and databases (managed relational, NoSQL, caching)."
+  },
+  {
+   "term": "Security group",
+   "meaning": "A firewall on EC2 instances: controls inbound and outbound traffic by port and IP range. Contains only allow rules; inbound blocked and outbound allowed by default."
+  },
+  {
+   "term": "Security group timeout vs refused",
+   "meaning": "A timeout means a security group issue; 'connection refused' means an application error."
+  },
+  {
+   "term": "EC2 user data",
+   "meaning": "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files."
+  },
+  {
+   "term": "Port 22",
+   "meaning": "SSH (Secure Shell) to log into a Linux instance; also SFTP, uploading files using SSH."
+  },
+  {
+   "term": "Port 21",
+   "meaning": "FTP (File Transfer Protocol): upload files into a file share."
+  },
+  {
+   "term": "Port 80 / 443",
+   "meaning": "HTTP (unsecured websites) / HTTPS (secured websites)."
+  },
+  {
+   "term": "Port 3389",
+   "meaning": "RDP (Remote Desktop Protocol): log into a Windows instance."
+  },
+  {
+   "term": "VM vs container",
+   "meaning": "A VM ships a full guest OS (heavier, minutes to boot, strongly isolated); containers share the host kernel (lightweight, seconds to boot, more per server)."
+  },
+  {
+   "term": "Amplify",
+   "meaning": "AWS option for frontend and full-stack apps (React, Vue, Next.js) with CI/CD included; provisions S3 + CloudFront underneath."
+  },
+  {
+   "term": "S3 + CloudFront",
+   "meaning": "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy."
+  },
+  {
+   "term": "CloudFront invalidation",
+   "meaning": "Clearing cached copies at edge locations after a deploy so visitors do not keep seeing the old version."
+  },
+  {
+   "term": "EC2 deploy",
+   "meaning": "For backend APIs needing full OS control; PM2 keeps a Node.js app running after SSH closes or the server reboots. Full control = full responsibility."
+  },
+  {
+   "term": "App Runner",
+   "meaning": "Simplest managed deploy for containerised apps: a few clicks, no cluster, public HTTPS endpoint."
+  },
+  {
+   "term": "ECS + Fargate",
+   "meaning": "Production-scale container orchestration with full VPC, subnet and load balancer control; AWS manages servers, you manage orchestration."
+  },
+  {
+   "term": "CloudFormation",
+   "meaning": "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console."
+  },
+  {
+   "term": "Vertical scaling",
+   "meaning": "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart."
+  },
+  {
+   "term": "Horizontal scaling",
+   "meaning": "Scale OUT: add more machines behind a load balancer. Near-limitless and the cloud-native default."
+  },
+  {
+   "term": "Auto Scaling",
+   "meaning": "Adds and removes instances automatically based on load."
+  },
+  {
+   "term": "Shared responsibility model",
+   "meaning": "The provider secures OF the cloud (data centres, hosts, hypervisor, network, regions and AZs); you secure IN the cloud (data, encryption, IAM, OS patching, app config, firewall rules)."
+  },
+  {
+   "term": "On-Demand pricing",
+   "meaning": "Pay by the second or hour with no commitment: most flexible, most expensive per unit."
+  },
+  {
+   "term": "Reserved / Savings Plans",
+   "meaning": "Commit to 1–3 years of usage for a steep discount (up to about 70%)."
+  },
+  {
+   "term": "Spot / Preemptible",
+   "meaning": "Bid on spare capacity at deep discounts; it can be reclaimed at short notice."
+  },
+  {
+   "term": "Cost habits",
+   "meaning": "Tag every resource by owner/project, set budget alerts, shut down idle dev/test resources, right-size with real metrics, review the cost dashboard weekly."
+  },
+  {
+   "term": "Cloud best practices",
+   "meaning": "Least privilege, automate everything (infrastructure as code), design for failure across zones, monitor and alert, encrypt by default, tag and track cost."
+  }
+ ],
+ "examples": [
+  {
+   "type": "p",
+   "text": "Scenarios that apply the cloud ideas."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Situation",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Static marketing site, lowest cost",
+     "S3 + CloudFront"
+    ],
+    [
+     "React app with automatic builds on every push",
+     "Amplify"
+    ],
+    [
+     "Node.js API needing custom OS packages",
+     "EC2 (PM2 to keep it running)"
+    ],
+    [
+     "Container, simplest managed deploy",
+     "App Runner"
+    ],
+    [
+     "Many containers with fine-grained scaling",
+     "ECS + Fargate (or EKS)"
+    ],
+    [
+     "App times out from the internet",
+     "Check the security group"
+    ],
+    [
+     "App says 'connection refused'",
+     "Application error"
+    ],
+    [
+     "Steady workload for 3 years",
+     "Reserved / Savings Plan"
+    ],
+    [
+     "Batch job that can be interrupted",
+     "Spot"
+    ],
+    [
+     "Who patches the EC2 guest OS?",
+     "You (IN the cloud)"
+    ],
+    [
+     "Who replaces faulty hardware?",
+     "AWS (OF the cloud)"
+    ]
+   ]
+  }
+ ],
+ "cheatsheet": [
+  {
+   "type": "h2",
+   "text": "Cloud Computing: one page"
+  },
+  {
+   "type": "p",
+   "text": "**NIST 5:** on-demand self-service · broad network access · resource pooling · rapid elasticity · measured service."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Model",
+    "You manage"
+   ],
+   "rows": [
+    [
+     "IaaS",
+     "OS, runtime, apps, data"
+    ],
+    [
+     "PaaS",
+     "Code and data"
+    ],
+    [
+     "SaaS",
+     "Only your data"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "AWS",
+    "Azure",
+    "GCP"
+   ],
+   "rows": [
+    [
+     "EC2",
+     "Virtual Machines",
+     "Compute Engine"
+    ],
+    [
+     "S3",
+     "Blob Storage",
+     "Cloud Storage"
+    ],
+    [
+     "RDS",
+     "Azure SQL Database",
+     "Cloud SQL"
+    ],
+    [
+     "Lambda",
+     "Azure Functions",
+     "Cloud Functions"
+    ],
+    [
+     "EKS",
+     "AKS",
+     "GKE"
+    ],
+    [
+     "IAM",
+     "Entra ID",
+     "Cloud IAM"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Port",
+    "Use"
+   ],
+   "rows": [
+    [
+     "22 SSH",
+     "Log into a Linux instance"
+    ],
+    [
+     "21 FTP",
+     "Upload files into a file share"
+    ],
+    [
+     "22 SFTP",
+     "Upload files using SSH"
+    ],
+    [
+     "80 HTTP",
+     "Access unsecured websites"
+    ],
+    [
+     "443 HTTPS",
+     "Access secured websites"
+    ],
+    [
+     "3389 RDP",
+     "Log into a Windows instance"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Security groups:** allow rules only · inbound blocked, outbound allowed by default · timeout = SG, refused = app. **Region** = cluster of data centres; **AZ** = isolated data centre(s), usually 3 per region."
+  },
+  {
+   "type": "p",
+   "text": "**Pricing:** On-Demand (flexible) · Reserved/Savings (1–3 yrs, up to ~70% off) · Spot (cheap, reclaimable). **Shared responsibility:** provider OF the cloud, you IN the cloud."
+  }
+ ],
+ "infographics": [
+  {
+   "kind": "grid",
+   "title": "Five essential characteristics",
+   "sub": "The NIST definition",
+   "items": [
+    {
+     "t": "On-demand self-service",
+     "d": "No human in the loop"
+    },
+    {
+     "t": "Broad network access",
+     "d": "Any device, over the internet"
+    },
+    {
+     "t": "Resource pooling",
+     "d": "Many customers, shared infrastructure"
+    },
+    {
+     "t": "Rapid elasticity",
+     "d": "Scale in minutes"
+    },
+    {
+     "t": "Measured service",
+     "d": "Pay for what you use"
+    }
+   ],
+   "slide": 10
+  },
+  {
+   "kind": "pyramid",
+   "title": "IaaS, PaaS, SaaS",
+   "sub": "Higher = less to manage, less control",
+   "levels": [
+    {
+     "t": "SaaS",
+     "d": "You manage only your data (Gmail, Salesforce, Slack)"
+    },
+    {
+     "t": "PaaS",
+     "d": "You manage code and data (Elastic Beanstalk, App Engine, Heroku)"
+    },
+    {
+     "t": "IaaS",
+     "d": "You manage OS, runtime, apps, data (EC2, Azure VMs)"
+    }
+   ],
+   "keys": [
+    "▲ Least control",
+    "▼ Most control"
+   ],
+   "slide": 11
+  },
+  {
+   "kind": "grid",
+   "title": "Deployment models",
+   "sub": "Where the infrastructure lives",
+   "items": [
+    {
+     "t": "Public",
+     "d": "Third-party, lowest cost, fastest"
+    },
+    {
+     "t": "Private",
+     "d": "One organisation, maximum control"
+    },
+    {
+     "t": "Hybrid",
+     "d": "Mix; workloads move between"
+    },
+    {
+     "t": "Multi-cloud",
+     "d": "More than one provider; avoid lock-in"
+    }
+   ],
+   "slide": 15
+  },
+  {
+   "kind": "flow",
+   "title": "Region to availability zone",
+   "sub": "How AWS is laid out",
+   "steps": [
+    {
+     "t": "Region",
+     "d": "Cluster of data centres, e.g. ap-southeast-2"
+    },
+    {
+     "t": "Availability Zones",
+     "d": "Usually 3 (min 3, max 6)"
+    },
+    {
+     "t": "Data centres",
+     "d": "Redundant power, networking, connectivity"
+    }
+   ],
+   "note": "AZs are isolated from each other's disasters but linked by low-latency networking.",
+   "slide": 21
+  },
+  {
+   "kind": "compare",
+   "title": "The big three",
+   "sub": "Same concepts, different names",
+   "cols": [
+    {
+     "t": "AWS",
+     "items": [
+      "EC2",
+      "S3",
+      "RDS",
+      "Lambda",
+      "EKS",
+      "IAM"
+     ]
+    },
+    {
+     "t": "Azure",
+     "items": [
+      "Virtual Machines",
+      "Blob Storage",
+      "Azure SQL Database",
+      "Azure Functions",
+      "AKS",
+      "Entra ID"
+     ]
+    },
+    {
+     "t": "Google Cloud",
+     "items": [
+      "Compute Engine",
+      "Cloud Storage",
+      "Cloud SQL",
+      "Cloud Functions",
+      "GKE",
+      "Cloud IAM"
+     ]
+    }
+   ],
+   "slide": 22
+  },
+  {
+   "kind": "grid",
+   "title": "Ports to know",
+   "sub": "Security group rules",
+   "items": [
+    {
+     "t": "22 SSH / SFTP",
+     "d": "Linux login; files over SSH"
+    },
+    {
+     "t": "21 FTP",
+     "d": "Upload to a file share"
+    },
+    {
+     "t": "80 HTTP",
+     "d": "Unsecured websites"
+    },
+    {
+     "t": "443 HTTPS",
+     "d": "Secured websites"
+    },
+    {
+     "t": "3389 RDP",
+     "d": "Windows login"
+    }
+   ],
+   "slide": 27
+  },
+  {
+   "kind": "compare",
+   "title": "Shared responsibility",
+   "sub": "OF the cloud vs IN the cloud",
+   "cols": [
+    {
+     "t": "Provider (OF)",
+     "items": [
+      "Physical data centres",
+      "Hosts and hypervisor",
+      "Network infrastructure",
+      "Regions and AZs"
+     ]
+    },
+    {
+     "t": "You (IN)",
+     "tone": "good",
+     "items": [
+      "Data and encryption",
+      "IAM",
+      "OS patching, app config",
+      "Firewall / security group rules"
+     ]
+    }
+   ],
+   "slide": 37
+  },
+  {
+   "kind": "compare",
+   "title": "Pricing models",
+   "sub": "Commitment vs discount",
+   "cols": [
+    {
+     "t": "On-Demand",
+     "items": [
+      "No commitment",
+      "Most flexible",
+      "Highest unit price"
+     ]
+    },
+    {
+     "t": "Reserved / Savings",
+     "tone": "good",
+     "items": [
+      "1–3 year commitment",
+      "Up to ~70% off"
+     ]
+    },
+    {
+     "t": "Spot",
+     "tone": "warn",
+     "items": [
+      "Spare capacity",
+      "Deep discount",
+      "Can be reclaimed"
+     ]
+    }
+   ],
+   "slide": 38
+  },
+  {
+   "kind": "compare",
+   "title": "Scale up vs scale out",
+   "sub": "Elasticity and scalability",
+   "cols": [
+    {
+     "t": "Vertical (up)",
+     "items": [
+      "More CPU/RAM on one machine",
+      "Hard ceiling",
+      "Usually needs a restart"
+     ]
+    },
+    {
+     "t": "Horizontal (out)",
+     "tone": "good",
+     "items": [
+      "More machines behind a load balancer",
+      "Near-limitless",
+      "Cloud-native default"
+     ]
+    }
+   ],
+   "slide": 35
+  },
+  {
+   "kind": "grid",
+   "title": "Four ways to deploy on AWS",
+   "sub": "Pick by what the app needs",
+   "items": [
+    {
+     "t": "Amplify",
+     "d": "Frontend + CI/CD"
+    },
+    {
+     "t": "S3 + CloudFront",
+     "d": "Static, cheapest"
+    },
+    {
+     "t": "EC2",
+     "d": "Full OS control"
+    },
+    {
+     "t": "App Runner / ECS",
+     "d": "Containers"
+    }
+   ],
+   "slide": 32
+  }
+ ],
+ "questions": [
+  {
+   "id": "cld13-001",
+   "section": "A",
+   "q": "What is cloud computing?",
+   "answer": "On-demand delivery of computing power, storage and applications over the internet, paid as you use",
+   "wrong": [
+    "Buying servers and keeping them in an office",
+    "A type of network cable",
+    "Storing files only on a USB drive"
+   ],
+   "why": "Rent, don't own.",
+   "level": 1
+  },
+  {
+   "id": "cld13-002",
+   "section": "A",
+   "q": "Every application depends on computing resources such as:",
+   "answer": "Servers, storage, databases, networking and security",
+   "wrong": [
+    "Printers, scanners and fax machines",
+    "Only a keyboard",
+    "Only a monitor"
+   ],
+   "why": "The resources a website needs.",
+   "level": 1
+  },
+  {
+   "id": "cld13-003",
+   "section": "A",
+   "q": "A server is composed of:",
+   "answer": "Compute (CPU), memory (RAM), storage, a database and network",
+   "wrong": [
+    "Only a monitor and keyboard",
+    "Only a printer",
+    "Only a power supply"
+   ],
+   "why": "CPU, RAM, storage, database, network.",
+   "level": 1
+  },
+  {
+   "id": "cld13-004",
+   "section": "A",
+   "q": "In IT terminology, what does a router do?",
+   "answer": "Forwards data packets between computer networks",
+   "wrong": [
+    "Stores data in a structured way",
+    "Runs the CPU",
+    "Encrypts e-mails"
+   ],
+   "why": "Routers know where to send packets on the internet.",
+   "level": 1
+  },
+  {
+   "id": "cld13-005",
+   "section": "A",
+   "q": "In IT terminology, what does a switch do?",
+   "answer": "Sends a packet to the correct server or client on your network",
+   "wrong": [
+    "Forwards packets across the internet between networks",
+    "Stores files",
+    "Generates electricity"
+   ],
+   "why": "Switches deliver within your network.",
+   "level": 1
+  },
+  {
+   "id": "cld13-006",
+   "section": "A",
+   "q": "Which is a problem with the traditional IT approach?",
+   "answer": "Scaling is limited",
+   "wrong": [
+    "Pay only for what you use",
+    "Go global in minutes",
+    "No hardware to replace"
+   ],
+   "why": "Rent, power, cooling, slow hardware, limited scaling, 24/7 staff, disasters.",
+   "level": 2
+  },
+  {
+   "id": "cld13-007",
+   "section": "A",
+   "q": "Which of these is NOT a problem with traditional IT?",
+   "answer": "Paying only for the e-mails you store",
+   "wrong": [
+    "Paying rent for the data center",
+    "Hiring a 24/7 team to monitor infrastructure",
+    "Adding and replacing hardware takes time"
+   ],
+   "why": "Paying only for what you use is a cloud benefit.",
+   "level": 2
+  },
+  {
+   "id": "cld13-008",
+   "section": "A",
+   "q": "Gmail is an example of:",
+   "answer": "A cloud e-mail service",
+   "wrong": [
+    "A private data center",
+    "A network cable",
+    "A hypervisor"
+   ],
+   "why": "You pay only for your e-mails stored, with no infrastructure.",
+   "level": 1
+  },
+  {
+   "id": "cld13-009",
+   "section": "A",
+   "q": "Which service was originally built on AWS as a cloud storage service?",
+   "answer": "Dropbox",
+   "wrong": [
+    "Gmail",
+    "Salesforce",
+    "Slack"
+   ],
+   "why": "Dropbox: cloud storage, originally built on AWS.",
+   "level": 2
+  },
+  {
+   "id": "cld13-010",
+   "section": "A",
+   "q": "How many essential characteristics of cloud computing does NIST define?",
+   "answer": "5",
+   "wrong": [
+    "3",
+    "4",
+    "7"
+   ],
+   "why": "The 5 essential characteristics (NIST).",
+   "level": 1
+  },
+  {
+   "id": "cld13-011",
+   "section": "A",
+   "q": "Provisioning resources yourself with no human in the loop is:",
+   "answer": "On-demand self-service",
+   "wrong": [
+    "Measured service",
+    "Resource pooling",
+    "Broad network access"
+   ],
+   "why": "On-demand self-service.",
+   "level": 1
+  },
+  {
+   "id": "cld13-012",
+   "section": "A",
+   "q": "Cloud resources being available over the internet from any device is:",
+   "answer": "Broad network access",
+   "wrong": [
+    "Rapid elasticity",
+    "Measured service",
+    "Resource pooling"
+   ],
+   "why": "Broad network access.",
+   "level": 1
+  },
+  {
+   "id": "cld13-013",
+   "section": "A",
+   "q": "A provider serving many customers from shared infrastructure is:",
+   "answer": "Resource pooling",
+   "wrong": [
+    "On-demand self-service",
+    "Measured service",
+    "Vertical scaling"
+   ],
+   "why": "Resource pooling, also multi-tenancy.",
+   "level": 1
+  },
+  {
+   "id": "cld13-014",
+   "section": "A",
+   "q": "Scaling up or down automatically in minutes is:",
+   "answer": "Rapid elasticity",
+   "wrong": [
+    "Measured service",
+    "Broad network access",
+    "Resource pooling"
+   ],
+   "why": "Rapid elasticity.",
+   "level": 1
+  },
+  {
+   "id": "cld13-015",
+   "section": "A",
+   "q": "Usage being metered so you pay for what you consume is:",
+   "answer": "Measured service",
+   "wrong": [
+    "Rapid elasticity",
+    "Resource pooling",
+    "On-demand self-service"
+   ],
+   "why": "Measured service.",
+   "level": 1
+  },
+  {
+   "id": "cld13-016",
+   "section": "A",
+   "q": "Which is NOT one of the five essential characteristics?",
+   "answer": "Mandatory three-year contracts",
+   "wrong": [
+    "On-demand self-service",
+    "Rapid elasticity",
+    "Measured service"
+   ],
+   "why": "Commitment is a pricing option, not a characteristic.",
+   "level": 2
+  },
+  {
+   "id": "cld13-017",
+   "section": "B",
+   "q": "What does IaaS stand for?",
+   "answer": "Infrastructure as a Service",
+   "wrong": [
+    "Internet as a Service",
+    "Integration as a Service",
+    "Information as a Service"
+   ],
+   "why": "IaaS: Infrastructure as a Service.",
+   "level": 1
+  },
+  {
+   "id": "cld13-018",
+   "section": "B",
+   "q": "What does PaaS stand for?",
+   "answer": "Platform as a Service",
+   "wrong": [
+    "Payment as a Service",
+    "Process as a Service",
+    "Program as a Service"
+   ],
+   "why": "PaaS: Platform as a Service.",
+   "level": 1
+  },
+  {
+   "id": "cld13-019",
+   "section": "B",
+   "q": "What does SaaS stand for?",
+   "answer": "Software as a Service",
+   "wrong": [
+    "Storage as a Service",
+    "Security as a Service",
+    "Server as a Service"
+   ],
+   "why": "SaaS: Software as a Service.",
+   "level": 1
+  },
+  {
+   "id": "cld13-020",
+   "section": "B",
+   "q": "Amazon EC2 is an example of:",
+   "answer": "IaaS",
+   "wrong": [
+    "PaaS",
+    "SaaS",
+    "On-premises"
+   ],
+   "why": "EC2, Azure VMs and Compute Engine are IaaS.",
+   "level": 1
+  },
+  {
+   "id": "cld13-021",
+   "section": "B",
+   "q": "Heroku and Elastic Beanstalk are examples of:",
+   "answer": "PaaS",
+   "wrong": [
+    "IaaS",
+    "SaaS",
+    "Private cloud"
+   ],
+   "why": "PaaS examples.",
+   "level": 1
+  },
+  {
+   "id": "cld13-022",
+   "section": "B",
+   "q": "Gmail, Salesforce and Slack are examples of:",
+   "answer": "SaaS",
+   "wrong": [
+    "IaaS",
+    "PaaS",
+    "Hybrid cloud"
+   ],
+   "why": "Ready-to-use SaaS apps.",
+   "level": 1
+  },
+  {
+   "id": "cld13-023",
+   "section": "B",
+   "q": "In IaaS, the customer manages:",
+   "answer": "The OS, runtime, apps and data",
+   "wrong": [
+    "Nothing but their data",
+    "Only their code and data",
+    "The physical data centre"
+   ],
+   "why": "IaaS: you manage OS, runtime, apps, data.",
+   "level": 2
+  },
+  {
+   "id": "cld13-024",
+   "section": "B",
+   "q": "In PaaS, the customer manages:",
+   "answer": "Only their code and data",
+   "wrong": [
+    "The OS and runtime",
+    "The physical servers",
+    "Nothing at all"
+   ],
+   "why": "PaaS removes the infrastructure.",
+   "level": 2
+  },
+  {
+   "id": "cld13-025",
+   "section": "B",
+   "q": "In SaaS, the customer manages:",
+   "answer": "Nothing but their data",
+   "wrong": [
+    "The OS and runtime",
+    "Their code and the OS",
+    "The hypervisor"
+   ],
+   "why": "SaaS is vendor-managed everything.",
+   "level": 2
+  },
+  {
+   "id": "cld13-026",
+   "section": "B",
+   "q": "Moving from IaaS to PaaS to SaaS, you:",
+   "answer": "Manage less infrastructure and have less control",
+   "wrong": [
+    "Manage more infrastructure",
+    "Gain more control",
+    "Pay nothing"
+   ],
+   "why": "The higher you go, the less you manage and control.",
+   "level": 2
+  },
+  {
+   "id": "cld13-027",
+   "section": "B",
+   "q": "Which service model is an easy parallel with traditional on-premises IT?",
+   "answer": "IaaS",
+   "wrong": [
+    "SaaS",
+    "PaaS",
+    "Multi-cloud"
+   ],
+   "why": "IaaS provides the familiar building blocks.",
+   "level": 2
+  },
+  {
+   "id": "cld13-028",
+   "section": "B",
+   "q": "Cloud resources owned and operated by a third-party provider and delivered over the internet are a:",
+   "answer": "Public cloud",
+   "wrong": [
+    "Private cloud",
+    "Hybrid cloud",
+    "Data center"
+   ],
+   "why": "Public cloud.",
+   "level": 1
+  },
+  {
+   "id": "cld13-029",
+   "section": "B",
+   "q": "Cloud services used by a single organisation and not exposed to the public are a:",
+   "answer": "Private cloud",
+   "wrong": [
+    "Public cloud",
+    "Multi-cloud",
+    "SaaS"
+   ],
+   "why": "Private cloud.",
+   "level": 1
+  },
+  {
+   "id": "cld13-030",
+   "section": "B",
+   "q": "Keeping some servers on premises and extending some capabilities to the cloud is a:",
+   "answer": "Hybrid cloud",
+   "wrong": [
+    "Public cloud",
+    "Private cloud",
+    "SaaS"
+   ],
+   "why": "Hybrid cloud.",
+   "level": 1
+  },
+  {
+   "id": "cld13-031",
+   "section": "B",
+   "q": "Using more than one public cloud provider at once is:",
+   "answer": "Multi-cloud",
+   "wrong": [
+    "Hybrid cloud",
+    "Private cloud",
+    "IaaS"
+   ],
+   "why": "Multi-cloud, often to avoid lock-in.",
+   "level": 1
+  },
+  {
+   "id": "cld13-032",
+   "section": "B",
+   "q": "Which deployment model has the lowest cost and is fastest to start?",
+   "answer": "Public cloud",
+   "wrong": [
+    "Private cloud",
+    "On-premises data centre",
+    "Hybrid cloud"
+   ],
+   "why": "Public: lowest cost, fastest.",
+   "level": 2
+  },
+  {
+   "id": "cld13-033",
+   "section": "B",
+   "q": "Which deployment model gives maximum control at a higher cost?",
+   "answer": "Private cloud",
+   "wrong": [
+    "Public cloud",
+    "SaaS",
+    "Multi-cloud"
+   ],
+   "why": "Private: maximum control, higher cost.",
+   "level": 2
+  },
+  {
+   "id": "cld13-034",
+   "section": "B",
+   "q": "A common reason for multi-cloud is to:",
+   "answer": "Avoid vendor lock-in",
+   "wrong": [
+    "Remove all security",
+    "Use only one provider",
+    "Avoid the internet"
+   ],
+   "why": "Avoid lock-in or use best-of-breed services.",
+   "level": 2
+  },
+  {
+   "id": "cld13-035",
+   "section": "B",
+   "q": "AWS, Azure and GCP are:",
+   "answer": "Cloud providers",
+   "wrong": [
+    "Programming languages",
+    "Network cables",
+    "Databases"
+   ],
+   "why": "They are cloud providers.",
+   "level": 1
+  },
+  {
+   "id": "cld13-036",
+   "section": "B",
+   "q": "CloudFormation provides:",
+   "answer": "Predictable, controlled changes through infrastructure as code",
+   "wrong": [
+    "E-mail hosting",
+    "A video streaming service",
+    "Physical servers"
+   ],
+   "why": "Provision as code instead of clicking.",
+   "level": 2
+  },
+  {
+   "id": "cld13-037",
+   "section": "C",
+   "q": "'Trade capital expense for operational expense' means:",
+   "answer": "Pay on demand instead of owning hardware",
+   "wrong": [
+    "Buy more servers up front",
+    "Pay staff more",
+    "Avoid paying for anything"
+   ],
+   "why": "Don't own hardware.",
+   "level": 2
+  },
+  {
+   "id": "cld13-038",
+   "section": "C",
+   "q": "Which is one of the six advantages of cloud computing?",
+   "answer": "Go global in minutes",
+   "wrong": [
+    "Guess capacity in advance",
+    "Run your own data centre",
+    "Pay for idle servers"
+   ],
+   "why": "Leverage the global infrastructure.",
+   "level": 1
+  },
+  {
+   "id": "cld13-039",
+   "section": "C",
+   "q": "'Stop guessing capacity' means:",
+   "answer": "Scale based on actual measured usage",
+   "wrong": [
+    "Buy for the busiest day ever",
+    "Never scale",
+    "Guess every month"
+   ],
+   "why": "Measured usage replaces guesswork.",
+   "level": 2
+  },
+  {
+   "id": "cld13-040",
+   "section": "C",
+   "q": "Why can large providers like AWS reduce prices?",
+   "answer": "Massive economies of scale",
+   "wrong": [
+    "They own no data centres",
+    "They have no customers",
+    "They do not pay for power"
+   ],
+   "why": "Efficiency at scale lowers prices.",
+   "level": 2
+  },
+  {
+   "id": "cld13-041",
+   "section": "C",
+   "q": "An AWS region is:",
+   "answer": "A cluster of data centres",
+   "wrong": [
+    "A single server",
+    "A security group",
+    "A pricing plan"
+   ],
+   "why": "A region is a cluster of data centres.",
+   "level": 1
+  },
+  {
+   "id": "cld13-042",
+   "section": "C",
+   "q": "Most AWS services are:",
+   "answer": "Region-scoped",
+   "wrong": [
+    "Global only",
+    "Zone-free",
+    "On-premises only"
+   ],
+   "why": "Most services are region-scoped.",
+   "level": 2
+  },
+  {
+   "id": "cld13-043",
+   "section": "C",
+   "q": "Which is a factor in choosing an AWS region?",
+   "answer": "Proximity to customers for reduced latency",
+   "wrong": [
+    "The colour of the console",
+    "The number of employees",
+    "The type of keyboard"
+   ],
+   "why": "Compliance, proximity, available services, pricing.",
+   "level": 2
+  },
+  {
+   "id": "cld13-044",
+   "section": "C",
+   "q": "Which of these is NOT a factor in choosing an AWS region?",
+   "answer": "The brand of the customer's laptop",
+   "wrong": [
+    "Compliance with data governance",
+    "Available services in the region",
+    "Pricing"
+   ],
+   "why": "Four factors only.",
+   "level": 2
+  },
+  {
+   "id": "cld13-045",
+   "section": "C",
+   "q": "Why might a new AWS feature not be available to you?",
+   "answer": "New services and features are not available in every region",
+   "wrong": [
+    "Features only work on weekends",
+    "Regions never change",
+    "All features are global"
+   ],
+   "why": "Check the region's services.",
+   "level": 2
+  },
+  {
+   "id": "cld13-046",
+   "section": "C",
+   "q": "How many availability zones does an AWS region usually have?",
+   "answer": "3",
+   "wrong": [
+    "1",
+    "10",
+    "12"
+   ],
+   "why": "Usually 3; minimum 3, maximum 6.",
+   "level": 1
+  },
+  {
+   "id": "cld13-047",
+   "section": "C",
+   "q": "What is the maximum number of availability zones in a region?",
+   "answer": "6",
+   "wrong": [
+    "3",
+    "2",
+    "12"
+   ],
+   "why": "Min 3, max 6.",
+   "level": 2
+  },
+  {
+   "id": "cld13-048",
+   "section": "C",
+   "q": "An Availability Zone is:",
+   "answer": "One or more discrete data centres with redundant power, networking and connectivity",
+   "wrong": [
+    "A pricing tier",
+    "A security group",
+    "A single rack"
+   ],
+   "why": "AZs are isolated data centres.",
+   "level": 1
+  },
+  {
+   "id": "cld13-049",
+   "section": "C",
+   "q": "Why are availability zones separate from each other?",
+   "answer": "So they are isolated from disasters",
+   "wrong": [
+    "To increase latency",
+    "To reduce bandwidth",
+    "To avoid networking"
+   ],
+   "why": "Separate yet linked by low-latency networks.",
+   "level": 2
+  },
+  {
+   "id": "cld13-050",
+   "section": "C",
+   "q": "What does AZ stand for?",
+   "answer": "Availability Zone",
+   "wrong": [
+    "Amazon Zone",
+    "Access Zone",
+    "Automatic Zone"
+   ],
+   "why": "AZ: Availability Zone.",
+   "level": 1
+  },
+  {
+   "id": "cld13-051",
+   "section": "C",
+   "q": "What is the AWS equivalent of Azure Virtual Machines?",
+   "answer": "EC2",
+   "wrong": [
+    "S3",
+    "Lambda",
+    "RDS"
+   ],
+   "why": "EC2 = virtual machines.",
+   "level": 1
+  },
+  {
+   "id": "cld13-052",
+   "section": "C",
+   "q": "Which is AWS's object storage service?",
+   "answer": "S3",
+   "wrong": [
+    "EC2",
+    "IAM",
+    "EKS"
+   ],
+   "why": "S3; Azure Blob Storage; GCP Cloud Storage.",
+   "level": 1
+  },
+  {
+   "id": "cld13-053",
+   "section": "C",
+   "q": "Azure Blob Storage is equivalent to which AWS service?",
+   "answer": "S3",
+   "wrong": [
+    "RDS",
+    "Lambda",
+    "EC2"
+   ],
+   "why": "Object storage.",
+   "level": 2
+  },
+  {
+   "id": "cld13-054",
+   "section": "C",
+   "q": "AWS Lambda provides:",
+   "answer": "Serverless functions",
+   "wrong": [
+    "Object storage",
+    "Virtual machines",
+    "Identity management"
+   ],
+   "why": "Lambda, Azure Functions, Cloud Functions.",
+   "level": 1
+  },
+  {
+   "id": "cld13-055",
+   "section": "C",
+   "q": "Which is AWS's managed relational database service?",
+   "answer": "RDS",
+   "wrong": [
+    "S3",
+    "EKS",
+    "IAM"
+   ],
+   "why": "RDS; Azure SQL Database; Cloud SQL.",
+   "level": 2
+  },
+  {
+   "id": "cld13-056",
+   "section": "C",
+   "q": "EKS, AKS and GKE are all:",
+   "answer": "Container orchestration services",
+   "wrong": [
+    "Object storage services",
+    "Serverless functions",
+    "Pricing plans"
+   ],
+   "why": "Managed Kubernetes on each cloud.",
+   "level": 2
+  },
+  {
+   "id": "cld13-057",
+   "section": "C",
+   "q": "What is Azure's identity and access service called?",
+   "answer": "Entra ID",
+   "wrong": [
+    "Blob Storage",
+    "AKS",
+    "Cloud IAM"
+   ],
+   "why": "AWS IAM, Azure Entra ID, Google Cloud IAM.",
+   "level": 2
+  },
+  {
+   "id": "cld13-058",
+   "section": "C",
+   "q": "Google Cloud's virtual machine service is:",
+   "answer": "Compute Engine",
+   "wrong": [
+    "App Engine",
+    "Cloud SQL",
+    "GKE"
+   ],
+   "why": "Compute Engine.",
+   "level": 1
+  },
+  {
+   "id": "cld13-059",
+   "section": "D",
+   "q": "Which are the four core cloud building blocks?",
+   "answer": "Compute, storage, networking and databases",
+   "wrong": [
+    "Keyboard, mouse, screen and printer",
+    "IaaS, PaaS, SaaS and FaaS",
+    "Regions, zones, racks and cables"
+   ],
+   "why": "The four core building blocks.",
+   "level": 1
+  },
+  {
+   "id": "cld13-060",
+   "section": "D",
+   "q": "Block storage in the cloud is used for:",
+   "answer": "VM disks",
+   "wrong": [
+    "Shared office printers",
+    "E-mail only",
+    "DNS"
+   ],
+   "why": "Object for files, block for VM disks, file for shared access.",
+   "level": 2
+  },
+  {
+   "id": "cld13-061",
+   "section": "D",
+   "q": "Security groups act as a:",
+   "answer": "Firewall on EC2 instances",
+   "wrong": [
+    "Database",
+    "Load balancer",
+    "Billing tool"
+   ],
+   "why": "They control traffic in and out of instances.",
+   "level": 1
+  },
+  {
+   "id": "cld13-062",
+   "section": "D",
+   "q": "Security groups contain only:",
+   "answer": "Allow rules",
+   "wrong": [
+    "Deny rules",
+    "Allow and deny rules",
+    "Billing rules"
+   ],
+   "why": "Security groups only contain allow rules.",
+   "level": 1
+  },
+  {
+   "id": "cld13-063",
+   "section": "D",
+   "q": "By default, a security group blocks all:",
+   "answer": "Inbound traffic",
+   "wrong": [
+    "Outbound traffic",
+    "Inbound and outbound traffic",
+    "Billing traffic"
+   ],
+   "why": "Inbound blocked; outbound allowed.",
+   "level": 1
+  },
+  {
+   "id": "cld13-064",
+   "section": "D",
+   "q": "By default, outbound traffic from a security group is:",
+   "answer": "Authorised",
+   "wrong": [
+    "Blocked",
+    "Logged and blocked",
+    "Encrypted only"
+   ],
+   "why": "All outbound traffic is authorised by default.",
+   "level": 1
+  },
+  {
+   "id": "cld13-065",
+   "section": "D",
+   "q": "If your application times out, it is most likely:",
+   "answer": "A security group issue",
+   "wrong": [
+    "An application error",
+    "A pricing issue",
+    "A region issue"
+   ],
+   "why": "Timeout = security group.",
+   "level": 2
+  },
+  {
+   "id": "cld13-066",
+   "section": "D",
+   "q": "If your application gives 'connection refused', it is:",
+   "answer": "An application error",
+   "wrong": [
+    "A security group issue",
+    "A billing problem",
+    "A DNS outage"
+   ],
+   "why": "The traffic reached the instance.",
+   "level": 2
+  },
+  {
+   "id": "cld13-067",
+   "section": "D",
+   "q": "Where does a security group live relative to an EC2 instance?",
+   "answer": "Outside the instance; blocked traffic never reaches it",
+   "wrong": [
+    "Inside the guest OS",
+    "Inside the database",
+    "On the user's laptop"
+   ],
+   "why": "It lives outside the EC2.",
+   "level": 2
+  },
+  {
+   "id": "cld13-068",
+   "section": "D",
+   "q": "A security group is locked down to:",
+   "answer": "A region/VPC combination",
+   "wrong": [
+    "A single port",
+    "One user",
+    "The whole world"
+   ],
+   "why": "Region/VPC combination.",
+   "level": 2
+  },
+  {
+   "id": "cld13-069",
+   "section": "D",
+   "q": "Can one security group be attached to multiple instances?",
+   "answer": "Yes",
+   "wrong": [
+    "No, only one instance",
+    "Only to databases",
+    "Only in one AZ and never more"
+   ],
+   "why": "Security groups can be attached to multiple instances.",
+   "level": 2
+  },
+  {
+   "id": "cld13-070",
+   "section": "D",
+   "q": "Which port is used for SSH to log into a Linux instance?",
+   "answer": "22",
+   "wrong": [
+    "21",
+    "80",
+    "3389"
+   ],
+   "why": "22 = SSH.",
+   "level": 1
+  },
+  {
+   "id": "cld13-071",
+   "section": "D",
+   "q": "Which port is used for RDP to log into a Windows instance?",
+   "answer": "3389",
+   "wrong": [
+    "22",
+    "443",
+    "21"
+   ],
+   "why": "3389 = RDP.",
+   "level": 1
+  },
+  {
+   "id": "cld13-072",
+   "section": "D",
+   "q": "Port 80 is used for:",
+   "answer": "HTTP",
+   "wrong": [
+    "HTTPS",
+    "SSH",
+    "FTP"
+   ],
+   "why": "80 = HTTP.",
+   "level": 1
+  },
+  {
+   "id": "cld13-073",
+   "section": "D",
+   "q": "Port 443 is used for:",
+   "answer": "HTTPS",
+   "wrong": [
+    "HTTP",
+    "RDP",
+    "FTP"
+   ],
+   "why": "443 = HTTPS.",
+   "level": 1
+  },
+  {
+   "id": "cld13-074",
+   "section": "D",
+   "q": "Port 21 is used for:",
+   "answer": "FTP",
+   "wrong": [
+    "SSH",
+    "HTTP",
+    "RDP"
+   ],
+   "why": "21 = FTP.",
+   "level": 1
+  },
+  {
+   "id": "cld13-075",
+   "section": "D",
+   "q": "SFTP uploads files using SSH on port:",
+   "answer": "22",
+   "wrong": [
+    "21",
+    "80",
+    "443"
+   ],
+   "why": "SFTP uses SSH on 22.",
+   "level": 2
+  },
+  {
+   "id": "cld13-076",
+   "section": "D",
+   "q": "What does RDP stand for?",
+   "answer": "Remote Desktop Protocol",
+   "wrong": [
+    "Remote Data Port",
+    "Regional Data Plan",
+    "Router Delivery Protocol"
+   ],
+   "why": "RDP: Remote Desktop Protocol.",
+   "level": 1
+  },
+  {
+   "id": "cld13-077",
+   "section": "D",
+   "q": "EC2 user data is used to:",
+   "answer": "Bootstrap an instance by running a script at launch",
+   "wrong": [
+    "Store customer data",
+    "Bill the customer",
+    "Delete the instance"
+   ],
+   "why": "Bootstrapping means launching commands when a machine starts.",
+   "level": 2
+  },
+  {
+   "id": "cld13-078",
+   "section": "D",
+   "q": "How often does an EC2 user data script run?",
+   "answer": "Only once, at the instance's first start",
+   "wrong": [
+    "Every minute",
+    "At every login",
+    "Never"
+   ],
+   "why": "Only at first start.",
+   "level": 2
+  },
+  {
+   "id": "cld13-079",
+   "section": "E",
+   "q": "Compared with a VM, a container:",
+   "answer": "Shares the host kernel and boots in seconds",
+   "wrong": [
+    "Ships a full guest OS",
+    "Takes minutes to boot",
+    "Is heavier"
+   ],
+   "why": "Containers are lightweight.",
+   "level": 2
+  },
+  {
+   "id": "cld13-080",
+   "section": "E",
+   "q": "Each VM ships:",
+   "answer": "A full guest OS",
+   "wrong": [
+    "No OS",
+    "Only an app",
+    "Only a kernel module"
+   ],
+   "why": "Heavier and strongly isolated.",
+   "level": 2
+  },
+  {
+   "id": "cld13-081",
+   "section": "E",
+   "q": "Scaling UP by adding CPU and RAM to an existing machine is:",
+   "answer": "Vertical scaling",
+   "wrong": [
+    "Horizontal scaling",
+    "Auto Scaling",
+    "Spot pricing"
+   ],
+   "why": "Vertical = up.",
+   "level": 1
+  },
+  {
+   "id": "cld13-082",
+   "section": "E",
+   "q": "Scaling OUT by adding more machines behind a load balancer is:",
+   "answer": "Horizontal scaling",
+   "wrong": [
+    "Vertical scaling",
+    "Reserved pricing",
+    "Self-service"
+   ],
+   "why": "Horizontal = out.",
+   "level": 1
+  },
+  {
+   "id": "cld13-083",
+   "section": "E",
+   "q": "Which scaling type is the cloud-native default?",
+   "answer": "Horizontal",
+   "wrong": [
+    "Vertical",
+    "Neither",
+    "Manual"
+   ],
+   "why": "Near-limitless and cloud-native.",
+   "level": 2
+  },
+  {
+   "id": "cld13-084",
+   "section": "E",
+   "q": "Vertical scaling has a hard ceiling and usually needs:",
+   "answer": "A restart",
+   "wrong": [
+    "A new region",
+    "A new provider",
+    "No changes at all"
+   ],
+   "why": "Simple, but limited.",
+   "level": 2
+  },
+  {
+   "id": "cld13-085",
+   "section": "E",
+   "q": "What adds or removes instances automatically based on load?",
+   "answer": "Auto Scaling",
+   "wrong": [
+    "Security groups",
+    "CloudFront",
+    "IAM"
+   ],
+   "why": "Auto Scaling.",
+   "level": 1
+  },
+  {
+   "id": "cld13-086",
+   "section": "E",
+   "q": "Which AWS option suits a pure static HTML/CSS/JS site at maximum cost control?",
+   "answer": "S3 + CloudFront",
+   "wrong": [
+    "EC2",
+    "ECS + Fargate",
+    "RDS"
+   ],
+   "why": "Typically the cheapest.",
+   "level": 2
+  },
+  {
+   "id": "cld13-087",
+   "section": "E",
+   "q": "Which AWS option suits a React app that wants CI/CD included?",
+   "answer": "Amplify",
+   "wrong": [
+    "EC2",
+    "RDS",
+    "Spot"
+   ],
+   "why": "Amplify: frontend and full-stack with CI/CD.",
+   "level": 2
+  },
+  {
+   "id": "cld13-088",
+   "section": "E",
+   "q": "Which AWS option suits a backend API needing full OS control?",
+   "answer": "EC2",
+   "wrong": [
+    "Amplify",
+    "S3 + CloudFront",
+    "SaaS"
+   ],
+   "why": "EC2: full control, full responsibility.",
+   "level": 2
+  },
+  {
+   "id": "cld13-089",
+   "section": "E",
+   "q": "Which is the simplest managed way to deploy a containerised app on AWS?",
+   "answer": "App Runner",
+   "wrong": [
+    "ECS + Fargate",
+    "EKS",
+    "EC2 with SSH"
+   ],
+   "why": "A few clicks, no cluster.",
+   "level": 2
+  },
+  {
+   "id": "cld13-090",
+   "section": "E",
+   "q": "After redeploying a site behind CloudFront, you should:",
+   "answer": "Invalidate the CloudFront cache",
+   "wrong": [
+    "Delete the S3 bucket",
+    "Restart the region",
+    "Change the security group"
+   ],
+   "why": "Otherwise visitors may see the old cached version.",
+   "level": 2
+  },
+  {
+   "id": "cld13-091",
+   "section": "E",
+   "q": "On EC2, PM2 is used to:",
+   "answer": "Keep a Node.js app running after SSH closes or the server reboots",
+   "wrong": [
+    "Encrypt the disk",
+    "Create a security group",
+    "Bill the account"
+   ],
+   "why": "PM2 keeps the app running.",
+   "level": 2
+  },
+  {
+   "id": "cld13-092",
+   "section": "E",
+   "q": "Once you provision the same infrastructure more than once, you should use:",
+   "answer": "CloudFormation (infrastructure as code)",
+   "wrong": [
+    "The console by hand every time",
+    "E-mail instructions",
+    "Spot instances"
+   ],
+   "why": "Stop clicking through the console.",
+   "level": 2
+  },
+  {
+   "id": "cld13-093",
+   "section": "F",
+   "q": "Under the shared responsibility model, the provider secures:",
+   "answer": "Security OF the cloud",
+   "wrong": [
+    "Security IN the cloud",
+    "Your data",
+    "Your IAM users"
+   ],
+   "why": "Provider: OF the cloud.",
+   "level": 1
+  },
+  {
+   "id": "cld13-094",
+   "section": "F",
+   "q": "Under the shared responsibility model, the customer secures:",
+   "answer": "Security IN the cloud",
+   "wrong": [
+    "Security OF the cloud",
+    "Physical data centres",
+    "The hypervisor"
+   ],
+   "why": "Customer: IN the cloud.",
+   "level": 1
+  },
+  {
+   "id": "cld13-095",
+   "section": "F",
+   "q": "Who is responsible for physical data centres?",
+   "answer": "The cloud provider",
+   "wrong": [
+    "The customer",
+    "The end user",
+    "Nobody"
+   ],
+   "why": "Part of security OF the cloud.",
+   "level": 2
+  },
+  {
+   "id": "cld13-096",
+   "section": "F",
+   "q": "Who is responsible for patching the OS on an EC2 instance?",
+   "answer": "The customer",
+   "wrong": [
+    "AWS",
+    "The hardware vendor",
+    "Nobody"
+   ],
+   "why": "OS patching is IN the cloud.",
+   "level": 2
+  },
+  {
+   "id": "cld13-097",
+   "section": "F",
+   "q": "Who is responsible for security group rules?",
+   "answer": "The customer",
+   "wrong": [
+    "AWS",
+    "The ISP",
+    "The region"
+   ],
+   "why": "You define network and firewall rules.",
+   "level": 2
+  },
+  {
+   "id": "cld13-098",
+   "section": "F",
+   "q": "Replacing faulty hardware under EC2 is the responsibility of:",
+   "answer": "AWS",
+   "wrong": [
+    "The customer",
+    "The application developer",
+    "The end user"
+   ],
+   "why": "AWS replaces faulty hardware.",
+   "level": 2
+  },
+  {
+   "id": "cld13-099",
+   "section": "F",
+   "q": "Which is part of the customer's responsibility?",
+   "answer": "Data and encryption",
+   "wrong": [
+    "The hypervisor",
+    "Global regions",
+    "Physical security of data centres"
+   ],
+   "why": "Your data and encryption.",
+   "level": 2
+  },
+  {
+   "id": "cld13-100",
+   "section": "F",
+   "q": "Which pricing model has no commitment and is the most flexible?",
+   "answer": "On-Demand",
+   "wrong": [
+    "Reserved",
+    "Spot",
+    "Savings Plan"
+   ],
+   "why": "Most flexible, most expensive per unit.",
+   "level": 1
+  },
+  {
+   "id": "cld13-101",
+   "section": "F",
+   "q": "Reserved instances or Savings Plans need a commitment of:",
+   "answer": "1–3 years",
+   "wrong": [
+    "1 hour",
+    "1 week",
+    "10 years"
+   ],
+   "why": "For up to ~70% off.",
+   "level": 2
+  },
+  {
+   "id": "cld13-102",
+   "section": "F",
+   "q": "Reserved instances or Savings Plans give a discount of up to about:",
+   "answer": "70%",
+   "wrong": [
+    "10%",
+    "100%",
+    "5%"
+   ],
+   "why": "Steep discount up to ~70%.",
+   "level": 2
+  },
+  {
+   "id": "cld13-103",
+   "section": "F",
+   "q": "Which pricing model can be reclaimed by the provider at short notice?",
+   "answer": "Spot / Preemptible",
+   "wrong": [
+    "On-Demand",
+    "Reserved",
+    "Savings Plan"
+   ],
+   "why": "Spare capacity at deep discounts.",
+   "level": 2
+  },
+  {
+   "id": "cld13-104",
+   "section": "F",
+   "q": "Which is a cost-control habit?",
+   "answer": "Tag every resource by owner or project",
+   "wrong": [
+    "Leave dev resources running overnight",
+    "Never review the bill",
+    "Give every instance maximum size"
+   ],
+   "why": "Tag, alert, shut down idle, right-size, review weekly.",
+   "level": 2
+  },
+  {
+   "id": "cld13-105",
+   "section": "F",
+   "q": "How often should the cost dashboard be reviewed?",
+   "answer": "Weekly",
+   "wrong": [
+    "Never",
+    "Once every five years",
+    "Only after an outage"
+   ],
+   "why": "Review the cost dashboard weekly.",
+   "level": 2
+  },
+  {
+   "id": "cld13-106",
+   "section": "F",
+   "q": "Which best-practice means granting only the access a person or service needs?",
+   "answer": "Least privilege",
+   "wrong": [
+    "Design for failure",
+    "Encrypt by default",
+    "Tag and track cost"
+   ],
+   "why": "Least privilege.",
+   "level": 2
+  },
+  {
+   "id": "cld13-107",
+   "section": "F",
+   "q": "'Design for failure' means:",
+   "answer": "Assume any component can fail and build redundancy across zones",
+   "wrong": [
+    "Never test anything",
+    "Use a single server",
+    "Avoid monitoring"
+   ],
+   "why": "Redundancy across zones.",
+   "level": 2
+  },
+  {
+   "id": "cld13-108",
+   "section": "F",
+   "q": "'Encrypt by default' applies to data:",
+   "answer": "At rest and in transit",
+   "wrong": [
+    "Only at rest",
+    "Only in transit",
+    "Only in backups"
+   ],
+   "why": "Make encryption the default.",
+   "level": 2
+  }
+ ],
+ "general": [
+  {
+   "id": "cld13g-001",
+   "section": "A",
+   "q": "A start-up keeps buying servers for its busiest week of the year, and most sit idle the rest of the time. Which cloud idea solves this?",
+   "answer": "Rapid elasticity with pay-as-you-go",
+   "wrong": [
+    "Private cloud",
+    "On-premises data centre",
+    "Vertical scaling only"
+   ],
+   "why": "Scale with demand and pay for what you use.",
+   "level": 2
+  },
+  {
+   "id": "cld13g-002",
+   "section": "A",
+   "q": "A developer creates a new server from the console at midnight without calling anyone. Which characteristic is this?",
+   "answer": "On-demand self-service",
+   "wrong": [
+    "Measured service",
+    "Broad network access",
+    "Resource pooling"
+   ],
+   "why": "No human interaction from the provider.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-003",
+   "section": "A",
+   "q": "Ten banks' workloads run on the same provider hardware, kept separate and private. Which characteristic is this?",
+   "answer": "Resource pooling (multi-tenancy)",
+   "wrong": [
+    "Rapid elasticity",
+    "On-demand self-service",
+    "Measured service"
+   ],
+   "why": "Shared infrastructure with security and privacy.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-004",
+   "section": "B",
+   "q": "A team wants to deploy its code without managing servers, OS or runtime. Which model fits?",
+   "answer": "PaaS",
+   "wrong": [
+    "IaaS",
+    "On-premises",
+    "SaaS customised at OS level"
+   ],
+   "why": "PaaS: you manage code and data only.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-005",
+   "section": "B",
+   "q": "A bank needs full control of the OS on its cloud servers. Which model fits?",
+   "answer": "IaaS",
+   "wrong": [
+    "SaaS",
+    "PaaS",
+    "None: cloud cannot do this"
+   ],
+   "why": "IaaS leaves OS, runtime, apps and data to you.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-006",
+   "section": "B",
+   "q": "A bank keeps its core customer data on premises but runs its marketing site on a public cloud. Which model is this?",
+   "answer": "Hybrid cloud",
+   "wrong": [
+    "Public cloud",
+    "Multi-cloud",
+    "Private cloud"
+   ],
+   "why": "Mix of on-prem/private and public.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-007",
+   "section": "B",
+   "q": "A company uses AWS for storage and Google Cloud for analytics. Which model is this?",
+   "answer": "Multi-cloud",
+   "wrong": [
+    "Hybrid cloud",
+    "Private cloud",
+    "SaaS"
+   ],
+   "why": "More than one public provider.",
+   "level": 2
+  },
+  {
+   "id": "cld13g-008",
+   "section": "B",
+   "q": "Comparing IaaS and SaaS, which is correct?",
+   "answer": "IaaS gives more control and more to manage; SaaS gives least control and least to manage",
+   "wrong": [
+    "SaaS gives more control than IaaS",
+    "Both have identical responsibilities",
+    "IaaS manages nothing"
+   ],
+   "why": "The higher you go, the less you manage and control.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-009",
+   "section": "C",
+   "q": "A Nigerian bank must keep customer data within an approved jurisdiction. Which region factor matters most?",
+   "answer": "Compliance with data governance and legal requirements",
+   "wrong": [
+    "Pricing",
+    "Console layout",
+    "Number of AZs"
+   ],
+   "why": "Data never leaves a region without permission.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-010",
+   "section": "C",
+   "q": "Customers in Lagos complain of slow responses from a US region. Which region factor applies?",
+   "answer": "Proximity to customers for reduced latency",
+   "wrong": [
+    "Compliance",
+    "Pricing",
+    "Available services"
+   ],
+   "why": "Closer regions reduce latency.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-011",
+   "section": "C",
+   "q": "An app runs in three AZs and one AZ loses power. What happens?",
+   "answer": "The app keeps running in the other AZs because they are isolated",
+   "wrong": [
+    "The whole region fails",
+    "All data is lost",
+    "Nothing runs until power returns"
+   ],
+   "why": "AZs are isolated from each other's disasters.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-012",
+   "section": "C",
+   "q": "A team trained on AWS moves to Azure. What transfers and what changes?",
+   "answer": "The concepts transfer; the names and console layout change",
+   "wrong": [
+    "Nothing transfers",
+    "Everything is identical",
+    "Only the names transfer"
+   ],
+   "why": "Concepts transfer between providers.",
+   "level": 2
+  },
+  {
+   "id": "cld13g-013",
+   "section": "D",
+   "q": "A new EC2 web server cannot be reached on port 443 from the internet. What should be checked first?",
+   "answer": "The security group's inbound rules",
+   "wrong": [
+    "The outbound rules",
+    "The pricing plan",
+    "The region's AZ count"
+   ],
+   "why": "Inbound traffic is blocked by default.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-014",
+   "section": "D",
+   "q": "An admin needs to log into a Windows EC2 instance and a Linux one. Which ports must be allowed?",
+   "answer": "3389 for Windows (RDP) and 22 for Linux (SSH)",
+   "wrong": [
+    "80 and 443",
+    "21 and 80",
+    "22 for Windows and 3389 for Linux"
+   ],
+   "why": "RDP 3389, SSH 22.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-015",
+   "section": "D",
+   "q": "Every new EC2 instance must install updates and an agent when it first starts. What should be used?",
+   "answer": "EC2 user data script",
+   "wrong": [
+    "A security group",
+    "Spot pricing",
+    "CloudFront invalidation"
+   ],
+   "why": "User data bootstraps the first start.",
+   "level": 2
+  },
+  {
+   "id": "cld13g-016",
+   "section": "D",
+   "q": "Why keep a separate security group just for SSH access?",
+   "answer": "So SSH access can be controlled and restricted on its own",
+   "wrong": [
+    "SSH needs no rules",
+    "It makes the bill cheaper",
+    "It enables Auto Scaling"
+   ],
+   "why": "Good practice for tight control.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-017",
+   "section": "E",
+   "q": "A shopping site's traffic triples every Friday evening. Which approach fits best?",
+   "answer": "Horizontal scaling with Auto Scaling",
+   "wrong": [
+    "Vertical scaling with a restart every Friday",
+    "A bigger private data centre",
+    "Spot instances that may be reclaimed"
+   ],
+   "why": "Scale out automatically by load.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-018",
+   "section": "E",
+   "q": "After a deploy to S3 + CloudFront, some users still see the old page. Why?",
+   "answer": "CloudFront is still serving cached copies; invalidate the cache",
+   "wrong": [
+    "The S3 bucket is deleted",
+    "The security group blocks HTTP",
+    "The region is down"
+   ],
+   "why": "Edge locations cache the old version.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-019",
+   "section": "E",
+   "q": "A team needs a single containerised service online quickly with HTTPS and no cluster to manage. Which option?",
+   "answer": "App Runner",
+   "wrong": [
+    "EKS",
+    "EC2 with manual PM2",
+    "S3 + CloudFront"
+   ],
+   "why": "Lowest setup complexity.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-020",
+   "section": "E",
+   "q": "Why does EC2 mean 'full control = full responsibility'?",
+   "answer": "You must SSH in, update, pull code and restart the app yourself unless you build CI/CD",
+   "wrong": [
+    "AWS updates your app for you",
+    "EC2 has no OS",
+    "EC2 cannot run Node.js"
+   ],
+   "why": "Control comes with manual upkeep.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-021",
+   "section": "F",
+   "q": "A breach happens because an S3 bucket was left public. Who was responsible?",
+   "answer": "The customer, because access configuration is IN the cloud",
+   "wrong": [
+    "AWS, because it owns the data centre",
+    "Nobody",
+    "The ISP"
+   ],
+   "why": "Customers secure data and access.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-022",
+   "section": "F",
+   "q": "A nightly reporting job can be restarted if stopped. Which pricing gives the deepest discount?",
+   "answer": "Spot",
+   "wrong": [
+    "On-Demand",
+    "Reserved for 3 years",
+    "Savings Plan for 1 year"
+   ],
+   "why": "Spot suits interruptible work.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-023",
+   "section": "F",
+   "q": "A core banking API will run 24/7 for three years. Which pricing fits?",
+   "answer": "Reserved / Savings Plan",
+   "wrong": [
+    "Spot",
+    "On-Demand only",
+    "Free tier"
+   ],
+   "why": "Commit for up to ~70% off.",
+   "level": 3
+  },
+  {
+   "id": "cld13g-024",
+   "section": "F",
+   "q": "The month's cloud bill is double the budget, and nobody knows which team owns which servers. Which habit was missing?",
+   "answer": "Tagging every resource by owner or project",
+   "wrong": [
+    "Encrypting by default",
+    "Designing for failure",
+    "Using HTTPS"
+   ],
+   "why": "Tag and track cost.",
+   "level": 2
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "Why cloud",
+   "remember": "Rent, don't own.",
+   "points": [
+    "Every app needs compute, storage, databases, networking and security.",
+    "Traditional IT: rent, power, cooling, slow hardware, limited scaling, 24/7 staff, disaster risk.",
+    "Cloud: on-demand delivery over the internet, pay as you go: 'rent a fully staffed, elastic data centre by the minute'."
+   ]
+  },
+  {
+   "title": "Five NIST characteristics",
+   "remember": "Self-service, network access, pooling, elasticity, measured.",
+   "points": [
+    "On-demand self-service (no human in the loop); broad network access; resource pooling / multi-tenancy; rapid elasticity; measured service (pay for what you use)."
+   ]
+  },
+  {
+   "title": "Service models",
+   "remember": "Higher = less to manage, less control.",
+   "points": [
+    "**IaaS**: you manage OS, runtime, apps, data (EC2).",
+    "**PaaS**: you manage code and data (Elastic Beanstalk, App Engine, Heroku).",
+    "**SaaS**: you manage only data (Gmail, Salesforce, Slack)."
+   ]
+  },
+  {
+   "title": "Deployment models",
+   "remember": "Public, private, hybrid, multi-cloud.",
+   "points": [
+    "Public: third-party, lowest cost, fastest. Private: single organisation, maximum control, higher cost. Hybrid: mix, workloads move. Multi-cloud: more than one public provider, avoid lock-in."
+   ]
+  },
+  {
+   "title": "Six advantages",
+   "remember": "CapEx → OpEx and more.",
+   "points": [
+    "Trade capital for operational expense; economies of scale; stop guessing capacity; increase speed and agility; stop running data centres; go global in minutes."
+   ]
+  },
+  {
+   "title": "Regions and AZs",
+   "remember": "Region = cluster of data centres; AZ = isolated data centres.",
+   "points": [
+    "Pick a region by compliance, proximity (latency), available services, pricing.",
+    "Usually 3 AZs per region (min 3, max 6), each with redundant power and networking, isolated from each other's disasters."
+   ]
+  },
+  {
+   "title": "Security groups",
+   "remember": "Allow rules only; inbound blocked by default.",
+   "points": [
+    "Firewall on EC2: ports, IP ranges, inbound and outbound.",
+    "Can attach to many instances; locked to a region/VPC; lives outside the instance.",
+    "Timeout = security group issue; connection refused = application error.",
+    "Ports: 22 SSH/SFTP, 21 FTP, 80 HTTP, 443 HTTPS, 3389 RDP."
+   ]
+  },
+  {
+   "title": "Deploying on AWS",
+   "remember": "Pick by what the app needs.",
+   "points": [
+    "Amplify (frontend + CI/CD), S3 + CloudFront (static, cheapest), EC2 (full OS control), App Runner / ECS (containers).",
+    "Once you provision more than once, use CloudFormation (infrastructure as code)."
+   ]
+  },
+  {
+   "title": "Scaling",
+   "remember": "Up vs out.",
+   "points": [
+    "Vertical: bigger machine, hard ceiling, restart. Horizontal: more machines behind a load balancer, cloud-native default. Auto Scaling does it by load."
+   ]
+  },
+  {
+   "title": "Shared responsibility",
+   "remember": "OF the cloud vs IN the cloud.",
+   "points": [
+    "Provider: data centres, hosts and hypervisor, network, regions and AZs.",
+    "You: data and encryption, IAM, OS patching and app config, firewall (security group) rules."
+   ]
+  },
+  {
+   "title": "Cost",
+   "remember": "On-Demand, Reserved, Spot.",
+   "points": [
+    "On-Demand: flexible, priciest per unit. Reserved/Savings Plans: 1–3 years, up to ~70% off. Spot: deep discount, can be reclaimed.",
+    "Tag, budget alerts, shut down idle, right-size, weekly review."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "id": "c1",
+   "module": "Security groups",
+   "title": "Timeout or refused?",
+   "problem": "Users get a timeout reaching an EC2 web app on port 80. After a rule change they get 'connection refused'.",
+   "ask": "What does each error point to?",
+   "input": null,
+   "steps": [
+    "Timeout: traffic never reached the instance → **security group** (inbound blocked by default).",
+    "After allowing port 80, 'connection refused' means traffic arrives but nothing answers → **application error**."
+   ],
+   "answer": "First a security group issue, then an application error.",
+   "why": "Timeout = security group; connection refused = application."
+  },
+  {
+   "id": "c2",
+   "module": "Shared responsibility",
+   "title": "Who fixes it?",
+   "problem": "Three issues on an EC2 instance: an unpatched OS, a failed disk in the AWS data centre, and an over-open security group.",
+   "ask": "Who owns each?",
+   "input": null,
+   "steps": [
+    "Unpatched guest OS → **you** (IN the cloud).",
+    "Faulty physical hardware → **AWS** (OF the cloud).",
+    "Security group rules → **you**."
+   ],
+   "answer": "You, AWS, you.",
+   "why": "Provider secures the infrastructure; you secure what you put on it."
+  },
+  {
+   "id": "c3",
+   "module": "Pricing",
+   "title": "Pick the pricing model",
+   "problem": "A core API runs 24/7 for the next 3 years; a nightly report can be restarted if interrupted; a new test app runs for two weeks.",
+   "ask": "Which pricing model fits each?",
+   "input": null,
+   "steps": [
+    "Steady 3-year load → **Reserved / Savings Plan** (up to ~70% off).",
+    "Interruptible batch → **Spot**.",
+    "Short, uncertain test → **On-Demand**."
+   ],
+   "answer": "Reserved, Spot, On-Demand.",
+   "why": "Match commitment and interruption tolerance to the discount."
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is meant by **Cloud computing**?",
+   "a": "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware.",
+   "section": "A",
+   "w": [
+    "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.",
+    "What every application depends on: servers or computing power, storage, databases, networking and security.",
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet."
+   ]
+  },
+  {
+   "q": "What is meant by **Computing resources**?",
+   "a": "What every application depends on: servers or computing power, storage, databases, networking and security.",
+   "section": "A",
+   "w": [
+    "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.",
+    "AWS virtual machines (Elastic Compute Cloud). Azure: Virtual Machines. GCP: Compute Engine.",
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet."
+   ]
+  },
+  {
+   "q": "What is meant by **Router**?",
+   "a": "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+   "section": "A",
+   "w": [
+    "Software as a Service: ready-to-use, multi-tenant, vendor-managed apps with subscription pricing; you manage only your data. e.g. Gmail, Salesforce, Slack.",
+    "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.",
+    "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files."
+   ]
+  },
+  {
+   "q": "What is meant by **Switch**?",
+   "a": "Takes a packet and sends it to the correct server or client on your network.",
+   "section": "A",
+   "w": [
+    "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware.",
+    "What every application depends on: servers or computing power, storage, databases, networking and security.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services."
+   ]
+  },
+  {
+   "q": "What is meant by **NIST**?",
+   "a": "The body whose five essential characteristics define cloud computing.",
+   "section": "A",
+   "w": [
+    "Scale based on actual measured usage instead of over-provisioning for peaks.",
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+    "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware."
+   ]
+  },
+  {
+   "q": "Every application depends on computing resources such as:",
+   "a": "Servers, storage, databases, networking and security",
+   "section": "A",
+   "w": [
+    "Printers, scanners and fax machines",
+    "Only a keyboard",
+    "Only a monitor"
+   ]
+  },
+  {
+   "q": "In IT terminology, what does a router do?",
+   "a": "Forwards data packets between computer networks",
+   "section": "A",
+   "w": [
+    "Stores data in a structured way",
+    "Runs the CPU",
+    "Encrypts e-mails"
+   ]
+  },
+  {
+   "q": "In IT terminology, what does a switch do?",
+   "a": "Sends a packet to the correct server or client on your network",
+   "section": "A",
+   "w": [
+    "Forwards packets across the internet between networks",
+    "Stores files",
+    "Generates electricity"
+   ]
+  },
+  {
+   "q": "Gmail is an example of:",
+   "a": "A cloud e-mail service",
+   "section": "A",
+   "w": [
+    "A private data center",
+    "A network cable",
+    "A hypervisor"
+   ]
+  },
+  {
+   "q": "Which service was originally built on AWS as a cloud storage service?",
+   "a": "Dropbox",
+   "section": "A",
+   "w": [
+    "Gmail",
+    "Salesforce",
+    "Slack"
+   ]
+  },
+  {
+   "q": "How many essential characteristics of cloud computing does NIST define?",
+   "a": "5",
+   "section": "A",
+   "w": [
+    "3",
+    "4",
+    "7"
+   ]
+  },
+  {
+   "q": "Provisioning resources yourself with no human in the loop is:",
+   "a": "On-demand self-service",
+   "section": "A",
+   "w": [
+    "Measured service",
+    "Resource pooling",
+    "Broad network access"
+   ]
+  },
+  {
+   "q": "Cloud resources being available over the internet from any device is:",
+   "a": "Broad network access",
+   "section": "A",
+   "w": [
+    "Rapid elasticity",
+    "Measured service",
+    "Resource pooling"
+   ]
+  },
+  {
+   "q": "Scaling up or down automatically in minutes is:",
+   "a": "Rapid elasticity",
+   "section": "A",
+   "w": [
+    "Measured service",
+    "Broad network access",
+    "Resource pooling"
+   ]
+  },
+  {
+   "q": "Usage being metered so you pay for what you consume is:",
+   "a": "Measured service",
+   "section": "A",
+   "w": [
+    "Rapid elasticity",
+    "Resource pooling",
+    "On-demand self-service"
+   ]
+  },
+  {
+   "q": "What is meant by **IaaS**?",
+   "a": "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine.",
+   "section": "B",
+   "w": [
+    "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart.",
+    "Platform as a Service: removes the need to manage the underlying infrastructure; you manage only your code and data. e.g. Elastic Beanstalk, App Engine, Heroku.",
+    "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console."
+   ]
+  },
+  {
+   "q": "What is meant by **PaaS**?",
+   "a": "Platform as a Service: removes the need to manage the underlying infrastructure; you manage only your code and data. e.g. Elastic Beanstalk, App Engine, Heroku.",
+   "section": "B",
+   "w": [
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.",
+    "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware.",
+    "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart."
+   ]
+  },
+  {
+   "q": "What is meant by **SaaS**?",
+   "a": "Software as a Service: ready-to-use, multi-tenant, vendor-managed apps with subscription pricing; you manage only your data. e.g. Gmail, Salesforce, Slack.",
+   "section": "B",
+   "w": [
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services."
+   ]
+  },
+  {
+   "q": "What is meant by **Public cloud**?",
+   "a": "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+   "section": "B",
+   "w": [
+    "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine.",
+    "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.",
+    "AWS virtual machines (Elastic Compute Cloud). Azure: Virtual Machines. GCP: Compute Engine."
+   ]
+  },
+  {
+   "q": "What is meant by **Multi-cloud**?",
+   "a": "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.",
+   "section": "B",
+   "w": [
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "What every application depends on: servers or computing power, storage, databases, networking and security.",
+    "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files."
+   ]
+  },
+  {
+   "q": "What is meant by **EC2**?",
+   "a": "AWS virtual machines (Elastic Compute Cloud). Azure: Virtual Machines. GCP: Compute Engine.",
+   "section": "B",
+   "w": [
+    "Scale based on actual measured usage instead of over-provisioning for peaks.",
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services."
+   ]
+  },
+  {
+   "q": "What is meant by **CloudFormation**?",
+   "a": "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console.",
+   "section": "B",
+   "w": [
+    "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine.",
+    "Scale based on actual measured usage instead of over-provisioning for peaks.",
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start."
+   ]
+  },
+  {
+   "q": "What does IaaS stand for?",
+   "a": "Infrastructure as a Service",
+   "section": "B",
+   "w": [
+    "Internet as a Service",
+    "Integration as a Service",
+    "Information as a Service"
+   ]
+  },
+  {
+   "q": "What does PaaS stand for?",
+   "a": "Platform as a Service",
+   "section": "B",
+   "w": [
+    "Payment as a Service",
+    "Process as a Service",
+    "Program as a Service"
+   ]
+  },
+  {
+   "q": "What does SaaS stand for?",
+   "a": "Software as a Service",
+   "section": "B",
+   "w": [
+    "Storage as a Service",
+    "Security as a Service",
+    "Server as a Service"
+   ]
+  },
+  {
+   "q": "Amazon EC2 is an example of:",
+   "a": "IaaS",
+   "section": "B",
+   "w": [
+    "PaaS",
+    "SaaS",
+    "On-premises"
+   ]
+  },
+  {
+   "q": "Heroku and Elastic Beanstalk are examples of:",
+   "a": "PaaS",
+   "section": "B",
+   "w": [
+    "IaaS",
+    "SaaS",
+    "Private cloud"
+   ]
+  },
+  {
+   "q": "Gmail, Salesforce and Slack are examples of:",
+   "a": "SaaS",
+   "section": "B",
+   "w": [
+    "IaaS",
+    "PaaS",
+    "Hybrid cloud"
+   ]
+  },
+  {
+   "q": "In IaaS, the customer manages:",
+   "a": "The OS, runtime, apps and data",
+   "section": "B",
+   "w": [
+    "Nothing but their data",
+    "Only their code and data",
+    "The physical data centre"
+   ]
+  },
+  {
+   "q": "In PaaS, the customer manages:",
+   "a": "Only their code and data",
+   "section": "B",
+   "w": [
+    "The OS and runtime",
+    "The physical servers",
+    "Nothing at all"
+   ]
+  },
+  {
+   "q": "In SaaS, the customer manages:",
+   "a": "Nothing but their data",
+   "section": "B",
+   "w": [
+    "The OS and runtime",
+    "Their code and the OS",
+    "The hypervisor"
+   ]
+  },
+  {
+   "q": "Moving from IaaS to PaaS to SaaS, you:",
+   "a": "Manage less infrastructure and have less control",
+   "section": "B",
+   "w": [
+    "Manage more infrastructure",
+    "Gain more control",
+    "Pay nothing"
+   ]
+  },
+  {
+   "q": "Cloud resources owned and operated by a third-party provider and delivered over the internet are a:",
+   "a": "Public cloud",
+   "section": "B",
+   "w": [
+    "Private cloud",
+    "Hybrid cloud",
+    "Data center"
+   ]
+  },
+  {
+   "q": "Cloud services used by a single organisation and not exposed to the public are a:",
+   "a": "Private cloud",
+   "section": "B",
+   "w": [
+    "Public cloud",
+    "Multi-cloud",
+    "SaaS"
+   ]
+  },
+  {
+   "q": "Keeping some servers on premises and extending some capabilities to the cloud is a:",
+   "a": "Hybrid cloud",
+   "section": "B",
+   "w": [
+    "Public cloud",
+    "Private cloud",
+    "SaaS"
+   ]
+  },
+  {
+   "q": "AWS, Azure and GCP are:",
+   "a": "Cloud providers",
+   "section": "B",
+   "w": [
+    "Programming languages",
+    "Network cables",
+    "Databases"
+   ]
+  },
+  {
+   "q": "CloudFormation provides:",
+   "a": "Predictable, controlled changes through infrastructure as code",
+   "section": "B",
+   "w": [
+    "E-mail hosting",
+    "A video streaming service",
+    "Physical servers"
+   ]
+  },
+  {
+   "q": "What is meant by **Stop guessing capacity**?",
+   "a": "Scale based on actual measured usage instead of over-provisioning for peaks.",
+   "section": "C",
+   "w": [
+    "The body whose five essential characteristics define cloud computing.",
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services."
+   ]
+  },
+  {
+   "q": "What is meant by **AWS region**?",
+   "a": "A cluster of data centres in one part of the world; most AWS services are region-scoped.",
+   "section": "C",
+   "w": [
+    "What every application depends on: servers or computing power, storage, databases, networking and security.",
+    "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions.",
+    "The body whose five essential characteristics define cloud computing."
+   ]
+  },
+  {
+   "q": "What is meant by **Lambda**?",
+   "a": "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions.",
+   "section": "C",
+   "w": [
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.",
+    "Scale based on actual measured usage instead of over-provisioning for peaks.",
+    "A cluster of data centres in one part of the world; most AWS services are region-scoped."
+   ]
+  },
+  {
+   "q": "'Trade capital expense for operational expense' means:",
+   "a": "Pay on demand instead of owning hardware",
+   "section": "C",
+   "w": [
+    "Buy more servers up front",
+    "Pay staff more",
+    "Avoid paying for anything"
+   ]
+  },
+  {
+   "q": "'Stop guessing capacity' means:",
+   "a": "Scale based on actual measured usage",
+   "section": "C",
+   "w": [
+    "Buy for the busiest day ever",
+    "Never scale",
+    "Guess every month"
+   ]
+  },
+  {
+   "q": "Why can large providers like AWS reduce prices?",
+   "a": "Massive economies of scale",
+   "section": "C",
+   "w": [
+    "They own no data centres",
+    "They have no customers",
+    "They do not pay for power"
+   ]
+  },
+  {
+   "q": "Most AWS services are:",
+   "a": "Region-scoped",
+   "section": "C",
+   "w": [
+    "Global only",
+    "Zone-free",
+    "On-premises only"
+   ]
+  },
+  {
+   "q": "Why might a new AWS feature not be available to you?",
+   "a": "New services and features are not available in every region",
+   "section": "C",
+   "w": [
+    "Features only work on weekends",
+    "Regions never change",
+    "All features are global"
+   ]
+  },
+  {
+   "q": "How many availability zones does an AWS region usually have?",
+   "a": "3",
+   "section": "C",
+   "w": [
+    "1",
+    "10",
+    "12"
+   ]
+  },
+  {
+   "q": "What is the maximum number of availability zones in a region?",
+   "a": "6",
+   "section": "C",
+   "w": [
+    "3",
+    "2",
+    "12"
+   ]
+  },
+  {
+   "q": "Why are availability zones separate from each other?",
+   "a": "So they are isolated from disasters",
+   "section": "C",
+   "w": [
+    "To increase latency",
+    "To reduce bandwidth",
+    "To avoid networking"
+   ]
+  },
+  {
+   "q": "What does AZ stand for?",
+   "a": "Availability Zone",
+   "section": "C",
+   "w": [
+    "Amazon Zone",
+    "Access Zone",
+    "Automatic Zone"
+   ]
+  },
+  {
+   "q": "What is the AWS equivalent of Azure Virtual Machines?",
+   "a": "EC2",
+   "section": "C",
+   "w": [
+    "S3",
+    "Lambda",
+    "RDS"
+   ]
+  },
+  {
+   "q": "Which is AWS's object storage service?",
+   "a": "S3",
+   "section": "C",
+   "w": [
+    "EC2",
+    "IAM",
+    "EKS"
+   ]
+  },
+  {
+   "q": "AWS Lambda provides:",
+   "a": "Serverless functions",
+   "section": "C",
+   "w": [
+    "Object storage",
+    "Virtual machines",
+    "Identity management"
+   ]
+  },
+  {
+   "q": "Which is AWS's managed relational database service?",
+   "a": "RDS",
+   "section": "C",
+   "w": [
+    "S3",
+    "EKS",
+    "IAM"
+   ]
+  },
+  {
+   "q": "EKS, AKS and GKE are all:",
+   "a": "Container orchestration services",
+   "section": "C",
+   "w": [
+    "Object storage services",
+    "Serverless functions",
+    "Pricing plans"
+   ]
+  },
+  {
+   "q": "What is Azure's identity and access service called?",
+   "a": "Entra ID",
+   "section": "C",
+   "w": [
+    "Blob Storage",
+    "AKS",
+    "Cloud IAM"
+   ]
+  },
+  {
+   "q": "Google Cloud's virtual machine service is:",
+   "a": "Compute Engine",
+   "section": "C",
+   "w": [
+    "App Engine",
+    "Cloud SQL",
+    "GKE"
+   ]
+  },
+  {
+   "q": "What is meant by **Security group**?",
+   "a": "A firewall on EC2 instances: controls inbound and outbound traffic by port and IP range. Contains only allow rules; inbound blocked and outbound allowed by default.",
+   "section": "D",
+   "w": [
+    "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine.",
+    "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware.",
+    "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files."
+   ]
+  },
+  {
+   "q": "What is meant by **EC2 user data**?",
+   "a": "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files.",
+   "section": "D",
+   "w": [
+    "A firewall on EC2 instances: controls inbound and outbound traffic by port and IP range. Contains only allow rules; inbound blocked and outbound allowed by default.",
+    "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console.",
+    "Platform as a Service: removes the need to manage the underlying infrastructure; you manage only your code and data. e.g. Elastic Beanstalk, App Engine, Heroku."
+   ]
+  },
+  {
+   "q": "What is meant by **Port 21**?",
+   "a": "FTP (File Transfer Protocol): upload files into a file share.",
+   "section": "D",
+   "w": [
+    "AWS virtual machines (Elastic Compute Cloud). Azure: Virtual Machines. GCP: Compute Engine.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.",
+    "Scale based on actual measured usage instead of over-provisioning for peaks."
+   ]
+  },
+  {
+   "q": "Which are the four core cloud building blocks?",
+   "a": "Compute, storage, networking and databases",
+   "section": "D",
+   "w": [
+    "Keyboard, mouse, screen and printer",
+    "IaaS, PaaS, SaaS and FaaS",
+    "Regions, zones, racks and cables"
+   ]
+  },
+  {
+   "q": "Block storage in the cloud is used for:",
+   "a": "VM disks",
+   "section": "D",
+   "w": [
+    "Shared office printers",
+    "E-mail only",
+    "DNS"
+   ]
+  },
+  {
+   "q": "Security groups act as a:",
+   "a": "Firewall on EC2 instances",
+   "section": "D",
+   "w": [
+    "Database",
+    "Load balancer",
+    "Billing tool"
+   ]
+  },
+  {
+   "q": "Security groups contain only:",
+   "a": "Allow rules",
+   "section": "D",
+   "w": [
+    "Deny rules",
+    "Allow and deny rules",
+    "Billing rules"
+   ]
+  },
+  {
+   "q": "By default, a security group blocks all:",
+   "a": "Inbound traffic",
+   "section": "D",
+   "w": [
+    "Outbound traffic",
+    "Inbound and outbound traffic",
+    "Billing traffic"
+   ]
+  },
+  {
+   "q": "By default, outbound traffic from a security group is:",
+   "a": "Authorised",
+   "section": "D",
+   "w": [
+    "Blocked",
+    "Logged and blocked",
+    "Encrypted only"
+   ]
+  },
+  {
+   "q": "Where does a security group live relative to an EC2 instance?",
+   "a": "Outside the instance; blocked traffic never reaches it",
+   "section": "D",
+   "w": [
+    "Inside the guest OS",
+    "Inside the database",
+    "On the user's laptop"
+   ]
+  },
+  {
+   "q": "Can one security group be attached to multiple instances?",
+   "a": "Yes",
+   "section": "D",
+   "w": [
+    "No, only one instance",
+    "Only to databases",
+    "Only in one AZ and never more"
+   ]
+  },
+  {
+   "q": "Which port is used for SSH to log into a Linux instance?",
+   "a": "22",
+   "section": "D",
+   "w": [
+    "21",
+    "80",
+    "3389"
+   ]
+  },
+  {
+   "q": "Which port is used for RDP to log into a Windows instance?",
+   "a": "3389",
+   "section": "D",
+   "w": [
+    "22",
+    "443",
+    "21"
+   ]
+  },
+  {
+   "q": "Port 80 is used for:",
+   "a": "HTTP",
+   "section": "D",
+   "w": [
+    "HTTPS",
+    "SSH",
+    "FTP"
+   ]
+  },
+  {
+   "q": "Port 443 is used for:",
+   "a": "HTTPS",
+   "section": "D",
+   "w": [
+    "HTTP",
+    "RDP",
+    "FTP"
+   ]
+  },
+  {
+   "q": "Port 21 is used for:",
+   "a": "FTP",
+   "section": "D",
+   "w": [
+    "SSH",
+    "HTTP",
+    "RDP"
+   ]
+  },
+  {
+   "q": "What does RDP stand for?",
+   "a": "Remote Desktop Protocol",
+   "section": "D",
+   "w": [
+    "Remote Data Port",
+    "Regional Data Plan",
+    "Router Delivery Protocol"
+   ]
+  },
+  {
+   "q": "EC2 user data is used to:",
+   "a": "Bootstrap an instance by running a script at launch",
+   "section": "D",
+   "w": [
+    "Store customer data",
+    "Bill the customer",
+    "Delete the instance"
+   ]
+  },
+  {
+   "q": "How often does an EC2 user data script run?",
+   "a": "Only once, at the instance's first start",
+   "section": "D",
+   "w": [
+    "Every minute",
+    "At every login",
+    "Never"
+   ]
+  },
+  {
+   "q": "Every new EC2 instance must install updates and an agent when it first starts. What should be used?",
+   "a": "EC2 user data script",
+   "section": "D",
+   "w": [
+    "A security group",
+    "Spot pricing",
+    "CloudFront invalidation"
+   ]
+  },
+  {
+   "q": "What is meant by **S3**?",
+   "a": "AWS object storage. Azure: Blob Storage. GCP: Cloud Storage.",
+   "section": "E",
+   "w": [
+    "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart.",
+    "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions.",
+    "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console."
+   ]
+  },
+  {
+   "q": "What is meant by **S3 + CloudFront**?",
+   "a": "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.",
+   "section": "E",
+   "w": [
+    "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files.",
+    "AWS virtual machines (Elastic Compute Cloud). Azure: Virtual Machines. GCP: Compute Engine.",
+    "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware."
+   ]
+  },
+  {
+   "q": "What is meant by **Vertical scaling**?",
+   "a": "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart.",
+   "section": "E",
+   "w": [
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+    "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions.",
+    "Takes a packet and sends it to the correct server or client on your network."
+   ]
+  },
+  {
+   "q": "Compared with a VM, a container:",
+   "a": "Shares the host kernel and boots in seconds",
+   "section": "E",
+   "w": [
+    "Ships a full guest OS",
+    "Takes minutes to boot",
+    "Is heavier"
+   ]
+  },
+  {
+   "q": "Each VM ships:",
+   "a": "A full guest OS",
+   "section": "E",
+   "w": [
+    "No OS",
+    "Only an app",
+    "Only a kernel module"
+   ]
+  },
+  {
+   "q": "Scaling UP by adding CPU and RAM to an existing machine is:",
+   "a": "Vertical scaling",
+   "section": "E",
+   "w": [
+    "Horizontal scaling",
+    "Auto Scaling",
+    "Spot pricing"
+   ]
+  },
+  {
+   "q": "Scaling OUT by adding more machines behind a load balancer is:",
+   "a": "Horizontal scaling",
+   "section": "E",
+   "w": [
+    "Vertical scaling",
+    "Reserved pricing",
+    "Self-service"
+   ]
+  },
+  {
+   "q": "Which scaling type is the cloud-native default?",
+   "a": "Horizontal",
+   "section": "E",
+   "w": [
+    "Vertical",
+    "Neither",
+    "Manual"
+   ]
+  },
+  {
+   "q": "Vertical scaling has a hard ceiling and usually needs:",
+   "a": "A restart",
+   "section": "E",
+   "w": [
+    "A new region",
+    "A new provider",
+    "No changes at all"
+   ]
+  },
+  {
+   "q": "What adds or removes instances automatically based on load?",
+   "a": "Auto Scaling",
+   "section": "E",
+   "w": [
+    "Security groups",
+    "CloudFront",
+    "IAM"
+   ]
+  },
+  {
+   "q": "Which AWS option suits a pure static HTML/CSS/JS site at maximum cost control?",
+   "a": "S3 + CloudFront",
+   "section": "E",
+   "w": [
+    "EC2",
+    "ECS + Fargate",
+    "RDS"
+   ]
+  },
+  {
+   "q": "Which AWS option suits a React app that wants CI/CD included?",
+   "a": "Amplify",
+   "section": "E",
+   "w": [
+    "EC2",
+    "RDS",
+    "Spot"
+   ]
+  },
+  {
+   "q": "On EC2, PM2 is used to:",
+   "a": "Keep a Node.js app running after SSH closes or the server reboots",
+   "section": "E",
+   "w": [
+    "Encrypt the disk",
+    "Create a security group",
+    "Bill the account"
+   ]
+  },
+  {
+   "q": "Once you provision the same infrastructure more than once, you should use:",
+   "a": "CloudFormation (infrastructure as code)",
+   "section": "E",
+   "w": [
+    "The console by hand every time",
+    "E-mail instructions",
+    "Spot instances"
+   ]
+  },
+  {
+   "q": "Under the shared responsibility model, the provider secures:",
+   "a": "Security OF the cloud",
+   "section": "F",
+   "w": [
+    "Security IN the cloud",
+    "Your data",
+    "Your IAM users"
+   ]
+  },
+  {
+   "q": "Under the shared responsibility model, the customer secures:",
+   "a": "Security IN the cloud",
+   "section": "F",
+   "w": [
+    "Security OF the cloud",
+    "Physical data centres",
+    "The hypervisor"
+   ]
+  },
+  {
+   "q": "Who is responsible for physical data centres?",
+   "a": "The cloud provider",
+   "section": "F",
+   "w": [
+    "The customer",
+    "The end user",
+    "Nobody"
+   ]
+  },
+  {
+   "q": "Who is responsible for patching the OS on an EC2 instance?",
+   "a": "The customer",
+   "section": "F",
+   "w": [
+    "AWS",
+    "The hardware vendor",
+    "Nobody"
+   ]
+  },
+  {
+   "q": "Replacing faulty hardware under EC2 is the responsibility of:",
+   "a": "AWS",
+   "section": "F",
+   "w": [
+    "The customer",
+    "The application developer",
+    "The end user"
+   ]
+  },
+  {
+   "q": "Which is part of the customer's responsibility?",
+   "a": "Data and encryption",
+   "section": "F",
+   "w": [
+    "The hypervisor",
+    "Global regions",
+    "Physical security of data centres"
+   ]
+  },
+  {
+   "q": "Which pricing model has no commitment and is the most flexible?",
+   "a": "On-Demand",
+   "section": "F",
+   "w": [
+    "Reserved",
+    "Spot",
+    "Savings Plan"
+   ]
+  },
+  {
+   "q": "Reserved instances or Savings Plans need a commitment of:",
+   "a": "1–3 years",
+   "section": "F",
+   "w": [
+    "1 hour",
+    "1 week",
+    "10 years"
+   ]
+  },
+  {
+   "q": "Reserved instances or Savings Plans give a discount of up to about:",
+   "a": "70%",
+   "section": "F",
+   "w": [
+    "10%",
+    "100%",
+    "5%"
+   ]
+  },
+  {
+   "q": "Which pricing model can be reclaimed by the provider at short notice?",
+   "a": "Spot / Preemptible",
+   "section": "F",
+   "w": [
+    "On-Demand",
+    "Reserved",
+    "Savings Plan"
+   ]
+  },
+  {
+   "q": "How often should the cost dashboard be reviewed?",
+   "a": "Weekly",
+   "section": "F",
+   "w": [
+    "Never",
+    "Once every five years",
+    "Only after an outage"
+   ]
+  },
+  {
+   "q": "'Design for failure' means:",
+   "a": "Assume any component can fail and build redundancy across zones",
+   "section": "F",
+   "w": [
+    "Never test anything",
+    "Use a single server",
+    "Avoid monitoring"
+   ]
+  },
+  {
+   "q": "'Encrypt by default' applies to data:",
+   "a": "At rest and in transit",
+   "section": "F",
+   "w": [
+    "Only at rest",
+    "Only in transit",
+    "Only in backups"
+   ]
+  },
+  {
+   "q": "The month's cloud bill is double the budget, and nobody knows which team owns which servers. Which habit was missing?",
+   "a": "Tagging every resource by owner or project",
+   "section": "F",
+   "w": [
+    "Encrypting by default",
+    "Designing for failure",
+    "Using HTTPS"
+   ]
+  }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Cloud computing”?",
+   "o": [
+    "A VM ships a full guest OS (heavier, minutes to boot, strongly isolated); containers share the host kernel (lightweight, seconds to boot, more per server).",
+    "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware.",
+    "Clearing cached copies at edge locations after a deploy so visitors do not keep seeing the old version.",
+    "Identity and access management. AWS IAM, Azure Entra ID, Google Cloud IAM."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “What every application depends on: servers or computing power, storage, databases, networking and security.”",
+   "o": [
+    "RDS",
+    "Computing resources",
+    "NIST",
+    "Service-model rule"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Server components”?",
+   "o": [
+    "Compute (CPU), memory (RAM), storage (data), a database (structured data) and network (routers, switch, DNS server).",
+    "Pay by the second or hour with no commitment: most flexible, most expensive per unit.",
+    "Takes a packet and sends it to the correct server or client on your network.",
+    "Tag every resource by owner/project, set budget alerts, shut down idle dev/test resources, right-size with real metrics, review the cost dashboard weekly."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.”",
+   "o": [
+    "Computing resources",
+    "Cost habits",
+    "EC2 deploy",
+    "Router"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Switch”?",
+   "o": [
+    "Takes a packet and sends it to the correct server or client on your network.",
+    "AWS managed relational database. Azure: Azure SQL Database. GCP: Cloud SQL.",
+    "Least privilege, automate everything (infrastructure as code), design for failure across zones, monitor and alert, encrypt by default, tag and track cost.",
+    "Identity and access management. AWS IAM, Azure Entra ID, Google Cloud IAM."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Data-centre rent, power, cooling and maintenance; slow hardware changes; limited scaling; a 24/7 monitoring team; and disaster risk.”",
+   "o": [
+    "CapEx to OpEx",
+    "Port 3389",
+    "Service-model rule",
+    "Problems with traditional IT"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “On-demand self-service”?",
+   "o": [
+    "Identity and access management. AWS IAM, Azure Entra ID, Google Cloud IAM.",
+    "Commit to 1–3 years of usage for a steep discount (up to about 70%).",
+    "Users provision resources themselves, with no human interaction from the provider.",
+    "RDP (Remote Desktop Protocol): log into a Windows instance."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Resources are available over the network from any device or client platform.”",
+   "o": [
+    "Broad network access",
+    "Security group timeout vs refused",
+    "On-Demand pricing",
+    "Port 22"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Resource pooling (multi-tenancy)”?",
+   "o": [
+    "The provider serves many customers from the same shared physical infrastructure, with security and privacy.",
+    "Tag every resource by owner/project, set budget alerts, shut down idle dev/test resources, right-size with real metrics, review the cost dashboard weekly.",
+    "AWS managed relational database. Azure: Azure SQL Database. GCP: Cloud SQL.",
+    "SSH (Secure Shell) to log into a Linux instance; also SFTP, uploading files using SSH."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Scale up or down automatically, in minutes.”",
+   "o": [
+    "ECS + Fargate",
+    "Reserved / Savings Plans",
+    "Rapid elasticity",
+    "Router"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Measured service”?",
+   "o": [
+    "Usage is metered; you pay for what you consume.",
+    "The higher you go (IaaS → PaaS → SaaS), the less infrastructure you manage and the less control you have.",
+    "A VM ships a full guest OS (heavier, minutes to boot, strongly isolated); containers share the host kernel (lightweight, seconds to boot, more per server).",
+    "Cloud trades capital expense for operational expense: pay on demand instead of owning hardware."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The body whose five essential characteristics define cloud computing.”",
+   "o": [
+    "CloudFront invalidation",
+    "NIST",
+    "Broad network access",
+    "RDS"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The higher you go (IaaS → PaaS → SaaS), the less infrastructure you manage and the less control you have.”",
+   "o": [
+    "Service-model rule",
+    "On-demand self-service",
+    "Resource pooling (multi-tenancy)",
+    "Switch"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “CapEx to OpEx”?",
+   "o": [
+    "A timeout means a security group issue; 'connection refused' means an application error.",
+    "Pay by the second or hour with no commitment: most flexible, most expensive per unit.",
+    "Users provision resources themselves, with no human interaction from the provider.",
+    "Cloud trades capital expense for operational expense: pay on demand instead of owning hardware."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Choosing a region”?",
+   "o": [
+    "The higher you go (IaaS → PaaS → SaaS), the less infrastructure you manage and the less control you have.",
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+    "Four factors: compliance with data governance and law, proximity to customers (latency), services available in the region, and pricing.",
+    "Commit to 1–3 years of usage for a steep discount (up to about 70%)."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “AWS managed relational database. Azure: Azure SQL Database. GCP: Cloud SQL.”",
+   "o": [
+    "Rapid elasticity",
+    "On-demand self-service",
+    "RDS",
+    "Measured service"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Managed container orchestration on AWS, Azure and Google Cloud.”",
+   "o": [
+    "EKS / AKS / GKE",
+    "CapEx to OpEx",
+    "Rapid elasticity",
+    "Measured service"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “IAM”?",
+   "o": [
+    "Resources are available over the network from any device or client platform.",
+    "Usage is metered; you pay for what you consume.",
+    "Identity and access management. AWS IAM, Azure Entra ID, Google Cloud IAM.",
+    "Scale up or down automatically, in minutes."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Security group timeout vs refused”?",
+   "o": [
+    "SSH (Secure Shell) to log into a Linux instance; also SFTP, uploading files using SSH.",
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+    "A timeout means a security group issue; 'connection refused' means an application error.",
+    "The body whose five essential characteristics define cloud computing."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Port 22”?",
+   "o": [
+    "Cloud trades capital expense for operational expense: pay on demand instead of owning hardware.",
+    "Scale up or down automatically, in minutes.",
+    "SSH (Secure Shell) to log into a Linux instance; also SFTP, uploading files using SSH.",
+    "Tag every resource by owner/project, set budget alerts, shut down idle dev/test resources, right-size with real metrics, review the cost dashboard weekly."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Port 80 / 443”?",
+   "o": [
+    "HTTP (unsecured websites) / HTTPS (secured websites).",
+    "Identity and access management. AWS IAM, Azure Entra ID, Google Cloud IAM.",
+    "Four factors: compliance with data governance and law, proximity to customers (latency), services available in the region, and pricing.",
+    "Scale up or down automatically, in minutes."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “RDP (Remote Desktop Protocol): log into a Windows instance.”",
+   "o": [
+    "IAM",
+    "EC2 deploy",
+    "Port 3389",
+    "NIST"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “VM vs container”?",
+   "o": [
+    "A VM ships a full guest OS (heavier, minutes to boot, strongly isolated); containers share the host kernel (lightweight, seconds to boot, more per server).",
+    "Resources are available over the network from any device or client platform.",
+    "Users provision resources themselves, with no human interaction from the provider.",
+    "Least privilege, automate everything (infrastructure as code), design for failure across zones, monitor and alert, encrypt by default, tag and track cost."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Clearing cached copies at edge locations after a deploy so visitors do not keep seeing the old version.”",
+   "o": [
+    "CloudFront invalidation",
+    "Router",
+    "Resource pooling (multi-tenancy)",
+    "RDS"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “EC2 deploy”?",
+   "o": [
+    "Managed container orchestration on AWS, Azure and Google Cloud.",
+    "For backend APIs needing full OS control; PM2 keeps a Node.js app running after SSH closes or the server reboots. Full control = full responsibility.",
+    "The provider serves many customers from the same shared physical infrastructure, with security and privacy.",
+    "What every application depends on: servers or computing power, storage, databases, networking and security."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “ECS + Fargate”?",
+   "o": [
+    "Commit to 1–3 years of usage for a steep discount (up to about 70%).",
+    "Scale up or down automatically, in minutes.",
+    "Clearing cached copies at edge locations after a deploy so visitors do not keep seeing the old version.",
+    "Production-scale container orchestration with full VPC, subnet and load balancer control; AWS manages servers, you manage orchestration."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Pay by the second or hour with no commitment: most flexible, most expensive per unit.”",
+   "o": [
+    "Port 80 / 443",
+    "EKS / AKS / GKE",
+    "On-Demand pricing",
+    "Switch"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Reserved / Savings Plans”?",
+   "o": [
+    "HTTP (unsecured websites) / HTTPS (secured websites).",
+    "Commit to 1–3 years of usage for a steep discount (up to about 70%).",
+    "Users provision resources themselves, with no human interaction from the provider.",
+    "What every application depends on: servers or computing power, storage, databases, networking and security."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Cost habits”?",
+   "o": [
+    "Pay by the second or hour with no commitment: most flexible, most expensive per unit.",
+    "Tag every resource by owner/project, set budget alerts, shut down idle dev/test resources, right-size with real metrics, review the cost dashboard weekly.",
+    "Cloud trades capital expense for operational expense: pay on demand instead of owning hardware.",
+    "The body whose five essential characteristics define cloud computing."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Least privilege, automate everything (infrastructure as code), design for failure across zones, monitor and alert, encrypt by default, tag and track cost.”",
+   "o": [
+    "Cloud best practices",
+    "ECS + Fargate",
+    "Port 80 / 443",
+    "Security group timeout vs refused"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware.”",
+   "o": [
+    "Cloud computing",
+    "VM vs container",
+    "Router",
+    "Choosing a region"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Computing resources”?",
+   "o": [
+    "Pay by the second or hour with no commitment: most flexible, most expensive per unit.",
+    "SSH (Secure Shell) to log into a Linux instance; also SFTP, uploading files using SSH.",
+    "What every application depends on: servers or computing power, storage, databases, networking and security.",
+    "Commit to 1–3 years of usage for a steep discount (up to about 70%)."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Compute (CPU), memory (RAM), storage (data), a database (structured data) and network (routers, switch, DNS server).”",
+   "o": [
+    "Computing resources",
+    "EC2 deploy",
+    "Server components",
+    "On-demand self-service"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Router”?",
+   "o": [
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+    "Data-centre rent, power, cooling and maintenance; slow hardware changes; limited scaling; a 24/7 monitoring team; and disaster risk.",
+    "The body whose five essential characteristics define cloud computing.",
+    "Least privilege, automate everything (infrastructure as code), design for failure across zones, monitor and alert, encrypt by default, tag and track cost."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Takes a packet and sends it to the correct server or client on your network.”",
+   "o": [
+    "Cost habits",
+    "Switch",
+    "Server components",
+    "Choosing a region"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Problems with traditional IT”?",
+   "o": [
+    "SSH (Secure Shell) to log into a Linux instance; also SFTP, uploading files using SSH.",
+    "Data-centre rent, power, cooling and maintenance; slow hardware changes; limited scaling; a 24/7 monitoring team; and disaster risk.",
+    "What every application depends on: servers or computing power, storage, databases, networking and security.",
+    "Commit to 1–3 years of usage for a steep discount (up to about 70%)."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Users provision resources themselves, with no human interaction from the provider.”",
+   "o": [
+    "CloudFront invalidation",
+    "CapEx to OpEx",
+    "On-demand self-service",
+    "Port 80 / 443"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Broad network access”?",
+   "o": [
+    "Commit to 1–3 years of usage for a steep discount (up to about 70%).",
+    "Resources are available over the network from any device or client platform.",
+    "A networking device that forwards data packets between computer networks; it knows where to send packets on the internet.",
+    "Takes a packet and sends it to the correct server or client on your network."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The provider serves many customers from the same shared physical infrastructure, with security and privacy.”",
+   "o": [
+    "Problems with traditional IT",
+    "Resource pooling (multi-tenancy)",
+    "Choosing a region",
+    "Service-model rule"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Rapid elasticity”?",
+   "o": [
+    "Identity and access management. AWS IAM, Azure Entra ID, Google Cloud IAM.",
+    "Scale up or down automatically, in minutes.",
+    "AWS managed relational database. Azure: Azure SQL Database. GCP: Cloud SQL.",
+    "A VM ships a full guest OS (heavier, minutes to boot, strongly isolated); containers share the host kernel (lightweight, seconds to boot, more per server)."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Usage is metered; you pay for what you consume.”",
+   "o": [
+    "IAM",
+    "Rapid elasticity",
+    "Port 3389",
+    "Measured service"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “NIST”?",
+   "o": [
+    "The body whose five essential characteristics define cloud computing.",
+    "Tag every resource by owner/project, set budget alerts, shut down idle dev/test resources, right-size with real metrics, review the cost dashboard weekly.",
+    "Four factors: compliance with data governance and law, proximity to customers (latency), services available in the region, and pricing.",
+    "Production-scale container orchestration with full VPC, subnet and load balancer control; AWS manages servers, you manage orchestration."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Service-model rule”?",
+   "o": [
+    "The provider serves many customers from the same shared physical infrastructure, with security and privacy.",
+    "The higher you go (IaaS → PaaS → SaaS), the less infrastructure you manage and the less control you have.",
+    "Four factors: compliance with data governance and law, proximity to customers (latency), services available in the region, and pricing.",
+    "A timeout means a security group issue; 'connection refused' means an application error."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Cloud trades capital expense for operational expense: pay on demand instead of owning hardware.”",
+   "o": [
+    "CapEx to OpEx",
+    "ECS + Fargate",
+    "Port 22",
+    "Broad network access"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Four factors: compliance with data governance and law, proximity to customers (latency), services available in the region, and pricing.”",
+   "o": [
+    "Choosing a region",
+    "Broad network access",
+    "Server components",
+    "Measured service"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “RDS”?",
+   "o": [
+    "Cloud trades capital expense for operational expense: pay on demand instead of owning hardware.",
+    "AWS managed relational database. Azure: Azure SQL Database. GCP: Cloud SQL.",
+    "RDP (Remote Desktop Protocol): log into a Windows instance.",
+    "The body whose five essential characteristics define cloud computing."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “EKS / AKS / GKE”?",
+   "o": [
+    "Resources are available over the network from any device or client platform.",
+    "Managed container orchestration on AWS, Azure and Google Cloud.",
+    "The body whose five essential characteristics define cloud computing.",
+    "The provider serves many customers from the same shared physical infrastructure, with security and privacy."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Identity and access management. AWS IAM, Azure Entra ID, Google Cloud IAM.”",
+   "o": [
+    "RDS",
+    "Reserved / Savings Plans",
+    "Cloud computing",
+    "IAM"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A timeout means a security group issue; 'connection refused' means an application error.”",
+   "o": [
+    "Security group timeout vs refused",
+    "Choosing a region",
+    "Computing resources",
+    "ECS + Fargate"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “SSH (Secure Shell) to log into a Linux instance; also SFTP, uploading files using SSH.”",
+   "o": [
+    "Switch",
+    "On-Demand pricing",
+    "Port 22",
+    "Reserved / Savings Plans"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “HTTP (unsecured websites) / HTTPS (secured websites).”",
+   "o": [
+    "Security group timeout vs refused",
+    "Port 80 / 443",
+    "Broad network access",
+    "Server components"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Port 3389”?",
+   "o": [
+    "The higher you go (IaaS → PaaS → SaaS), the less infrastructure you manage and the less control you have.",
+    "On-demand delivery of computing power, storage and applications over the internet, paid for as you use them, instead of owned and run on your own hardware.",
+    "RDP (Remote Desktop Protocol): log into a Windows instance.",
+    "The body whose five essential characteristics define cloud computing."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A VM ships a full guest OS (heavier, minutes to boot, strongly isolated); containers share the host kernel (lightweight, seconds to boot, more per server).”",
+   "o": [
+    "NIST",
+    "CloudFront invalidation",
+    "VM vs container",
+    "On-Demand pricing"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “CloudFront invalidation”?",
+   "o": [
+    "Scale up or down automatically, in minutes.",
+    "AWS managed relational database. Azure: Azure SQL Database. GCP: Cloud SQL.",
+    "Clearing cached copies at edge locations after a deploy so visitors do not keep seeing the old version.",
+    "A VM ships a full guest OS (heavier, minutes to boot, strongly isolated); containers share the host kernel (lightweight, seconds to boot, more per server)."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “For backend APIs needing full OS control; PM2 keeps a Node.js app running after SSH closes or the server reboots. Full control = full responsibility.”",
+   "o": [
+    "NIST",
+    "Server components",
+    "Rapid elasticity",
+    "EC2 deploy"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Production-scale container orchestration with full VPC, subnet and load balancer control; AWS manages servers, you manage orchestration.”",
+   "o": [
+    "Port 3389",
+    "EC2 deploy",
+    "ECS + Fargate",
+    "Computing resources"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “IaaS”?",
+   "o": [
+    "Platform as a Service: removes the need to manage the underlying infrastructure; you manage only your code and data. e.g. Elastic Beanstalk, App Engine, Heroku.",
+    "Software as a Service: ready-to-use, multi-tenant, vendor-managed apps with subscription pricing; you manage only your data. e.g. Gmail, Salesforce, Slack.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.",
+    "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Platform as a Service: removes the need to manage the underlying infrastructure; you manage only your code and data. e.g. Elastic Beanstalk, App Engine, Heroku.”",
+   "o": [
+    "PaaS",
+    "Hybrid cloud",
+    "Private cloud",
+    "SaaS"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “SaaS”?",
+   "o": [
+    "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console.",
+    "Software as a Service: ready-to-use, multi-tenant, vendor-managed apps with subscription pricing; you manage only your data. e.g. Gmail, Salesforce, Slack.",
+    "Dedicated infrastructure for a single organisation, on-prem or hosted, not exposed to the public; maximum control, higher cost.",
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Public cloud”?",
+   "o": [
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "Software as a Service: ready-to-use, multi-tenant, vendor-managed apps with subscription pricing; you manage only your data. e.g. Gmail, Salesforce, Slack.",
+    "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine.",
+    "A mix of on-premises/private and public cloud, connected so workloads move between them; control of sensitive assets plus public-cloud flexibility."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Dedicated infrastructure for a single organisation, on-prem or hosted, not exposed to the public; maximum control, higher cost.”",
+   "o": [
+    "Multi-cloud",
+    "Private cloud",
+    "IaaS",
+    "EC2"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Hybrid cloud”?",
+   "o": [
+    "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console.",
+    "A mix of on-premises/private and public cloud, connected so workloads move between them; control of sensitive assets plus public-cloud flexibility.",
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.”",
+   "o": [
+    "IaaS",
+    "Multi-cloud",
+    "Hybrid cloud",
+    "Public cloud"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “AWS virtual machines (Elastic Compute Cloud). Azure: Virtual Machines. GCP: Compute Engine.”",
+   "o": [
+    "EC2",
+    "CloudFormation",
+    "IaaS",
+    "SaaS"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console.”",
+   "o": [
+    "IaaS",
+    "EC2",
+    "CloudFormation",
+    "Hybrid cloud"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine.”",
+   "o": [
+    "PaaS",
+    "Private cloud",
+    "EC2",
+    "IaaS"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “PaaS”?",
+   "o": [
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console.",
+    "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine.",
+    "Platform as a Service: removes the need to manage the underlying infrastructure; you manage only your code and data. e.g. Elastic Beanstalk, App Engine, Heroku."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Software as a Service: ready-to-use, multi-tenant, vendor-managed apps with subscription pricing; you manage only your data. e.g. Gmail, Salesforce, Slack.”",
+   "o": [
+    "PaaS",
+    "SaaS",
+    "Hybrid cloud",
+    "IaaS"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.”",
+   "o": [
+    "Hybrid cloud",
+    "SaaS",
+    "PaaS",
+    "Public cloud"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Private cloud”?",
+   "o": [
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.",
+    "Dedicated infrastructure for a single organisation, on-prem or hosted, not exposed to the public; maximum control, higher cost.",
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "Software as a Service: ready-to-use, multi-tenant, vendor-managed apps with subscription pricing; you manage only your data. e.g. Gmail, Salesforce, Slack."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A mix of on-premises/private and public cloud, connected so workloads move between them; control of sensitive assets plus public-cloud flexibility.”",
+   "o": [
+    "Hybrid cloud",
+    "PaaS",
+    "Public cloud",
+    "IaaS"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Multi-cloud”?",
+   "o": [
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.",
+    "Platform as a Service: removes the need to manage the underlying infrastructure; you manage only your code and data. e.g. Elastic Beanstalk, App Engine, Heroku.",
+    "Dedicated infrastructure for a single organisation, on-prem or hosted, not exposed to the public; maximum control, higher cost."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “EC2”?",
+   "o": [
+    "AWS virtual machines (Elastic Compute Cloud). Azure: Virtual Machines. GCP: Compute Engine.",
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console.",
+    "Dedicated infrastructure for a single organisation, on-prem or hosted, not exposed to the public; maximum control, higher cost."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “CloudFormation”?",
+   "o": [
+    "A mix of on-premises/private and public cloud, connected so workloads move between them; control of sensitive assets plus public-cloud flexibility.",
+    "Shared infrastructure owned and operated by a third-party provider (AWS, Azure, GCP) over the internet; lowest cost, fastest to start.",
+    "Using more than one public cloud provider at once, often to avoid lock-in or use best-of-breed services.",
+    "Infrastructure as code on AWS: predictable, controlled changes instead of clicking through the console."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Providers like AWS run at massive scale, so prices fall.”",
+   "o": [
+    "Economies of scale",
+    "Stop guessing capacity",
+    "Lambda",
+    "S3"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Stop guessing capacity”?",
+   "o": [
+    "AWS object storage. Azure: Blob Storage. GCP: Cloud Storage.",
+    "A cluster of data centres in one part of the world; most AWS services are region-scoped.",
+    "Scale based on actual measured usage instead of over-provisioning for peaks.",
+    "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A cluster of data centres in one part of the world; most AWS services are region-scoped.”",
+   "o": [
+    "AWS region",
+    "Lambda",
+    "Stop guessing capacity",
+    "S3"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “S3”?",
+   "o": [
+    "Providers like AWS run at massive scale, so prices fall.",
+    "AWS object storage. Azure: Blob Storage. GCP: Cloud Storage.",
+    "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions.",
+    "A cluster of data centres in one part of the world; most AWS services are region-scoped."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Lambda”?",
+   "o": [
+    "Scale based on actual measured usage instead of over-provisioning for peaks.",
+    "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions.",
+    "A cluster of data centres in one part of the world; most AWS services are region-scoped.",
+    "Providers like AWS run at massive scale, so prices fall."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Economies of scale”?",
+   "o": [
+    "AWS object storage. Azure: Blob Storage. GCP: Cloud Storage.",
+    "Scale based on actual measured usage instead of over-provisioning for peaks.",
+    "A cluster of data centres in one part of the world; most AWS services are region-scoped.",
+    "Providers like AWS run at massive scale, so prices fall."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Scale based on actual measured usage instead of over-provisioning for peaks.”",
+   "o": [
+    "Lambda",
+    "S3",
+    "Economies of scale",
+    "Stop guessing capacity"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “AWS region”?",
+   "o": [
+    "AWS object storage. Azure: Blob Storage. GCP: Cloud Storage.",
+    "A cluster of data centres in one part of the world; most AWS services are region-scoped.",
+    "Providers like AWS run at massive scale, so prices fall.",
+    "AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “AWS object storage. Azure: Blob Storage. GCP: Cloud Storage.”",
+   "o": [
+    "Stop guessing capacity",
+    "AWS region",
+    "Economies of scale",
+    "S3"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “AWS serverless functions. Azure: Azure Functions. GCP: Cloud Functions.”",
+   "o": [
+    "Economies of scale",
+    "Lambda",
+    "AWS region",
+    "Stop guessing capacity"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A firewall on EC2 instances: controls inbound and outbound traffic by port and IP range. Contains only allow rules; inbound blocked and outbound allowed by default.”",
+   "o": [
+    "Port 21",
+    "Port 3389",
+    "EC2 user data",
+    "Security group"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files.”",
+   "o": [
+    "Security group",
+    "Private cloud",
+    "Port 21",
+    "EC2 user data"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “FTP (File Transfer Protocol): upload files into a file share.”",
+   "o": [
+    "Port 21",
+    "EC2 user data",
+    "Security group",
+    "Reserved / Savings Plans"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Security group”?",
+   "o": [
+    "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files.",
+    "FTP (File Transfer Protocol): upload files into a file share.",
+    "Scale OUT: add more machines behind a load balancer. Near-limitless and the cloud-native default.",
+    "A firewall on EC2 instances: controls inbound and outbound traffic by port and IP range. Contains only allow rules; inbound blocked and outbound allowed by default."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “EC2 user data”?",
+   "o": [
+    "Infrastructure as a Service: networking, computers and storage as building blocks; you manage the OS, runtime, apps and data. e.g. EC2, Azure VMs, Compute Engine.",
+    "FTP (File Transfer Protocol): upload files into a file share.",
+    "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files.",
+    "A firewall on EC2 instances: controls inbound and outbound traffic by port and IP range. Contains only allow rules; inbound blocked and outbound allowed by default."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Port 21”?",
+   "o": [
+    "A timeout means a security group issue; 'connection refused' means an application error.",
+    "A script that bootstraps an instance, run only once at its first start, to install updates, install software or download files.",
+    "A firewall on EC2 instances: controls inbound and outbound traffic by port and IP range. Contains only allow rules; inbound blocked and outbound allowed by default.",
+    "FTP (File Transfer Protocol): upload files into a file share."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “AWS option for frontend and full-stack apps (React, Vue, Next.js) with CI/CD included; provisions S3 + CloudFront underneath.”",
+   "o": [
+    "Amplify",
+    "Horizontal scaling",
+    "App Runner",
+    "Auto Scaling"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “S3 + CloudFront”?",
+   "o": [
+    "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.",
+    "Scale OUT: add more machines behind a load balancer. Near-limitless and the cloud-native default.",
+    "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart.",
+    "AWS option for frontend and full-stack apps (React, Vue, Next.js) with CI/CD included; provisions S3 + CloudFront underneath."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Simplest managed deploy for containerised apps: a few clicks, no cluster, public HTTPS endpoint.”",
+   "o": [
+    "Amplify",
+    "Auto Scaling",
+    "App Runner",
+    "Vertical scaling"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Vertical scaling”?",
+   "o": [
+    "Scale OUT: add more machines behind a load balancer. Near-limitless and the cloud-native default.",
+    "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.",
+    "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart.",
+    "AWS option for frontend and full-stack apps (React, Vue, Next.js) with CI/CD included; provisions S3 + CloudFront underneath."
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Scale OUT: add more machines behind a load balancer. Near-limitless and the cloud-native default.”",
+   "o": [
+    "Auto Scaling",
+    "Vertical scaling",
+    "S3 + CloudFront",
+    "Horizontal scaling"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Auto Scaling”?",
+   "o": [
+    "Simplest managed deploy for containerised apps: a few clicks, no cluster, public HTTPS endpoint.",
+    "Scale OUT: add more machines behind a load balancer. Near-limitless and the cloud-native default.",
+    "Adds and removes instances automatically based on load.",
+    "AWS option for frontend and full-stack apps (React, Vue, Next.js) with CI/CD included; provisions S3 + CloudFront underneath."
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Amplify”?",
+   "o": [
+    "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.",
+    "AWS option for frontend and full-stack apps (React, Vue, Next.js) with CI/CD included; provisions S3 + CloudFront underneath.",
+    "Scale OUT: add more machines behind a load balancer. Near-limitless and the cloud-native default.",
+    "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy.”",
+   "o": [
+    "Auto Scaling",
+    "S3 + CloudFront",
+    "Vertical scaling",
+    "Amplify"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “App Runner”?",
+   "o": [
+    "AWS option for frontend and full-stack apps (React, Vue, Next.js) with CI/CD included; provisions S3 + CloudFront underneath.",
+    "Simplest managed deploy for containerised apps: a few clicks, no cluster, public HTTPS endpoint.",
+    "Scale UP: add CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart.",
+    "AWS option for pure static HTML/CSS/JS sites with maximum cost control; invalidate the CloudFront cache after each redeploy."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Bid on spare capacity at deep discounts; it can be reclaimed at short notice.”",
+   "o": [
+    "Spot / Preemptible",
+    "AWS region",
+    "Auto Scaling",
+    "SaaS"
+   ],
+   "a": 0,
+   "section": "F"
+  }
+ ]
+}

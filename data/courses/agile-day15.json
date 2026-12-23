@@ -1,0 +1,3442 @@
+{
+ "id": "agile-day15",
+ "day": 15,
+ "title": "Agile & Scrum",
+ "short": "Agile",
+ "subtitle": "Delivering software in small, fast, feedback-driven steps: 16 concepts, Scrum roles, events and artifacts, estimation, velocity and burndown.",
+ "facilitator": "Leonard Emelieze",
+ "color": "#00897b",
+ "icon": "🔁",
+ "sections": {
+  "A": "Agile, Scrum and the sprint",
+  "B": "Scrum roles: Product Owner, Scrum Master, Developers",
+  "C": "Scrum events: planning, Daily Scrum, review, retrospective",
+  "D": "Backlog, user stories, Definition of Done, increment, velocity and Kanban",
+  "E": "Boards, estimation, capacity and burndown"
+ },
+ "notes": [
+  {
+   "type": "p",
+   "text": "These notes cover **Agile & Scrum**: delivering software in small, fast, feedback-driven steps. There are 16 concepts in four parts, plus practical techniques for boards, estimation, capacity planning, burndown charts, reviews and retrospectives."
+  },
+  {
+   "type": "key",
+   "text": "Agile is the mindset; Scrum is a framework for putting it into practice with **3 roles, 5 events and 3 artifacts**."
+  },
+  {
+   "type": "h1",
+   "text": "1. The 16 concepts"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Concept",
+    "Definition",
+    "How it works",
+    "Think of it like"
+   ],
+   "rows": [
+    [
+     "Agile",
+     "A mindset of iterative delivery, customer collaboration and fast response to change.",
+     "Values people, working software, collaboration and change; Work in small steps with frequent feedback; Plans are updated as you learn",
+     "Cooking a new dish: taste after every spoonful and adjust."
+    ],
+    [
+     "Scrum",
+     "A lightweight framework where a small team delivers work in fixed-length sprints.",
+     "Three roles: Product Owner, Scrum Master, Developers; Five events: Sprint, Planning, Daily Scrum, Review, Retrospective; Three artifacts: Product Backlog, Sprint Backlog, Increment",
+     "A football team: fixed positions, a set match length, a coach and regular team talks."
+    ],
+    [
+     "Sprint",
+     "A time-box of one to four weeks that produces a usable product increment.",
+     "The length stays fixed; The team commits to a Sprint Goal; Ends with a usable increment, never half-finished work",
+     "A school term: fixed length, a goal and a result at the end."
+    ],
+    [
+     "Product Backlog",
+     "The ordered list of everything the product might need, owned by the Product Owner.",
+     "One list with one owner, always ordered; Items are refined until they are small and clear; The top items are ready for the next sprint",
+     "A shopping list kept in priority order and updated as needs change."
+    ],
+    [
+     "Product Owner",
+     "Maximises product value and decides the order of the backlog.",
+     "Talks to customers and stakeholders; Orders the backlog by value and risk; Accepts or rejects work against the Definition of Done",
+     "A restaurant owner who decides what goes on the menu."
+    ],
+    [
+     "Scrum Master",
+     "Coaches the team on Scrum and removes obstacles that block progress.",
+     "Teaches Scrum to the team and the organisation; Removes blockers and protects focus; Does not assign tasks or act as a boss",
+     "A coach or referee who protects the rules and clears the pitch."
+    ],
+    [
+     "Developers",
+     "The cross-functional people who build the increment during each sprint.",
+     "Cross-functional: code, design, test, security; Self-organise to meet the Sprint Goal; Own the quality of the increment",
+     "A mixed kitchen crew delivering one meal together."
+    ],
+    [
+     "Sprint Planning",
+     "The event where the team chooses what it can deliver and how to do it.",
+     "Part 1: why this sprint matters (the goal); Part 2: which items fit the team's capacity; Part 3: how to build them (tasks)",
+     "Packing for a trip: choose what fits in the bag."
+    ],
+    [
+     "Daily Scrum",
+     "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+     "15 minutes, same time and place every day; Each person shares progress, plan and blockers; Problems are solved after the meeting, not during it",
+     "A sports huddle: quick, standing and about the next play."
+    ],
+    [
+     "Sprint Review",
+     "An event to inspect the increment with stakeholders and gather feedback.",
+     "Show working software, not slides; Stakeholders give feedback live; The backlog is updated from what you learn",
+     "A chef serving a tasting plate and asking diners what they think."
+    ],
+    [
+     "Sprint Retrospective",
+     "A team event to inspect how it worked and agree improvements.",
+     "Look at people, process and tools; Pick one or two improvements; Add them to the next sprint",
+     "A team watching match video to play better next week."
+    ],
+    [
+     "User Story",
+     "A short requirement written from the user's view: As a..., I want..., so that...",
+     "Format: As a..., I want..., so that...; Add acceptance criteria to make it testable; Keep it small enough to finish in one sprint",
+     "A postcard: short, from the customer, saying what they need and why."
+    ],
+    [
+     "Definition of Done",
+     "A shared checklist that says when an item is complete and releasable.",
+     "A shared list agreed by the whole team; Covers code, tests, security and documentation; Nothing is Done until every item is ticked",
+     "A kitchen checklist before a plate leaves: hot, garnished, correct."
+    ],
+    [
+     "Velocity",
+     "The amount of work a team typically completes in one sprint, used for forecasting.",
+     "Add up the points finished each sprint; Use the average of the last three sprints; Use it to forecast, never to compare teams",
+     "A runner who knows their average pace and can predict race time."
+    ],
+    [
+     "Kanban",
+     "A flow method that visualises work on a board and limits work in progress.",
+     "Columns show the flow: To Do, Doing, Done; Limit work in progress in each column; Fix bottlenecks where cards pile up",
+     "A restaurant ticket rail: too many open tickets slow the whole kitchen."
+    ],
+    [
+     "Increment",
+     "The sum of all completed backlog items, usable at the end of every sprint.",
+     "Everything completed so far, combined; Must meet the Definition of Done; Can be released if the Product Owner chooses",
+     "Opening one more finished room of a house each month."
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "2. Scrum at a glance"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Roles (3)",
+    "Events (5)",
+    "Artifacts (3)"
+   ],
+   "rows": [
+    [
+     "Product Owner",
+     "Sprint",
+     "Product Backlog"
+    ],
+    [
+     "Scrum Master",
+     "Sprint Planning",
+     "Sprint Backlog"
+    ],
+    [
+     "Developers",
+     "Daily Scrum",
+     "Increment"
+    ],
+    [
+     "",
+     "Sprint Review",
+     ""
+    ],
+    [
+     "",
+     "Sprint Retrospective",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How it all fits together"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**1. Backlog**: the Product Owner orders ideas by value.",
+    "**2. Plan**: the team commits to a Sprint Goal.",
+    "**3. Build**: daily work and the Daily Scrum.",
+    "**4. Review**: customers inspect the increment.",
+    "**5. Improve**: the Retrospective feeds the next sprint."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "3. Practical techniques"
+  },
+  {
+   "type": "h2",
+   "text": "A Scrum board"
+  },
+  {
+   "type": "p",
+   "text": "Trello shows work as **cards in lists**, mirroring a physical Scrum board; each board is one product or sprint, and the whole team is invited so it is shared. Lists in order: **Product Backlog | Sprint Backlog | In Progress (max 3) | Review and Test | Done**. The limit of 3 is a **WIP limit** from Kanban. Labels **Must (red), Should (yellow), Could (green)** help the Product Owner order by priority."
+  },
+  {
+   "type": "h2",
+   "text": "Writing good user stories"
+  },
+  {
+   "type": "p",
+   "text": "Example: *As a borrower, I want to see my loan limit instantly, so that I can decide before visiting a branch.* Acceptance criteria: limit shows within 3 seconds; clear message when not eligible; works on Android and iOS. The As a / I want / so that format keeps the story about the customer. If a story cannot finish in a few days, **split it**; replace vague words like 'fast' with a number."
+  },
+  {
+   "type": "h2",
+   "text": "Planning poker"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Everyone has cards **1, 2, 3, 5, 8**. The Product Owner reads a story and answers questions.",
+    "Everyone shows a card **at the same time**, which stops the first speaker influencing others.",
+    "If numbers differ, the **highest and lowest explain**, then vote again; limit to two rounds, then take the higher number.",
+    "Points measure **effort and uncertainty, not hours**. The discussion matters more than the number."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Capacity planning with velocity"
+  },
+  {
+   "type": "p",
+   "text": "Last three sprints: 20, 24, 22 points. `=AVERAGE(B2:B4)` gives **22**. Choose backlog items until the total is close to 22 (e.g. 5 + 5 + 8 + 3 = 21). **Do not plan more than the average**: protect quality. If the total exceeds capacity, remove the lowest-priority card. Write the Sprint Goal as one customer outcome, e.g. *Customers can check eligibility and apply online.*"
+  },
+  {
+   "type": "h2",
+   "text": "Burndown chart"
+  },
+  {
+   "type": "p",
+   "text": "Columns: Day (0 to 10), Ideal, Actual. Ideal for 24 points over 10 days: `=24-24/10*A2`, a steady line to zero. **Actual above ideal means behind; below means ahead.** A **flat stretch** is a signal to ask what blocked the team. Adding scope mid-sprint pushes the actual line up."
+  },
+  {
+   "type": "h2",
+   "text": "Review and retrospective"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Sprint Review**: Developers demo the Done cards; the Product Owner turns feedback into new backlog cards and reorders.",
+    "**Retrospective**: lists **Start, Stop, Continue**; everyone adds cards silently, the team groups and votes (3 votes each), then picks the **top 2 improvements with an owner and due date** and copies them into the next Sprint Backlog.",
+    "The Review inspects the **product**; the Retrospective inspects the **team**. If a retro turns into blame, bring it back to process and tools."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "4. Myth vs fact"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Myth",
+    "Fact"
+   ],
+   "rows": [
+    [
+     "Agile means no planning",
+     "Agile plans continuously, in small steps, with a clear goal every sprint"
+    ],
+    [
+     "The Scrum Master is the team boss",
+     "The Scrum Master serves the team, which organises its own work"
+    ],
+    [
+     "Faster delivery means lower quality",
+     "A Definition of Done and constant testing keep quality high"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "5. Key takeaways"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Small, frequent releases reduce risk and speed up feedback.",
+    "Scrum roles, events and artifacts give the team a predictable rhythm.",
+    "Continuous inspection and adaptation drive better banking products."
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "term": "Agile",
+   "meaning": "A mindset of iterative delivery, customer collaboration and fast response to change."
+  },
+  {
+   "term": "Scrum",
+   "meaning": "A lightweight framework where a small team delivers work in fixed-length sprints."
+  },
+  {
+   "term": "Sprint",
+   "meaning": "A time-box of one to four weeks that produces a usable product increment."
+  },
+  {
+   "term": "Product Backlog",
+   "meaning": "The ordered list of everything the product might need, owned by the Product Owner."
+  },
+  {
+   "term": "Product Owner",
+   "meaning": "Maximises product value and decides the order of the backlog."
+  },
+  {
+   "term": "Scrum Master",
+   "meaning": "Coaches the team on Scrum and removes obstacles that block progress."
+  },
+  {
+   "term": "Developers",
+   "meaning": "The cross-functional people who build the increment during each sprint."
+  },
+  {
+   "term": "Sprint Planning",
+   "meaning": "The event where the team chooses what it can deliver and how to do it."
+  },
+  {
+   "term": "Daily Scrum",
+   "meaning": "A 15-minute daily check where developers align on progress toward the Sprint Goal."
+  },
+  {
+   "term": "Sprint Review",
+   "meaning": "An event to inspect the increment with stakeholders and gather feedback."
+  },
+  {
+   "term": "Sprint Retrospective",
+   "meaning": "A team event to inspect how it worked and agree improvements."
+  },
+  {
+   "term": "User Story",
+   "meaning": "A short requirement written from the user's view: As a..., I want..., so that..."
+  },
+  {
+   "term": "Definition of Done",
+   "meaning": "A shared checklist that says when an item is complete and releasable."
+  },
+  {
+   "term": "Velocity",
+   "meaning": "The amount of work a team typically completes in one sprint, used for forecasting."
+  },
+  {
+   "term": "Kanban",
+   "meaning": "A flow method that visualises work on a board and limits work in progress."
+  },
+  {
+   "term": "Increment",
+   "meaning": "The sum of all completed backlog items, usable at the end of every sprint."
+  },
+  {
+   "term": "Sprint Goal",
+   "meaning": "The one outcome the team commits to for the sprint; it gives the team one reason to work together and should be written as a customer outcome, not a list of tasks."
+  },
+  {
+   "term": "Acceptance criteria",
+   "meaning": "Testable points added to a user story; the story is done only when all are ticked. Use numbers (e.g. 3 seconds) rather than vague words like 'fast'."
+  },
+  {
+   "term": "Sprint Backlog",
+   "meaning": "The items chosen for the current sprint, plus the plan (tasks) for building them; one of Scrum's three artifacts."
+  },
+  {
+   "term": "WIP limit",
+   "meaning": "A Kanban limit on work in progress (e.g. no more than 3 cards in In Progress); it stops half-finished work piling up."
+  },
+  {
+   "term": "Must / Should / Could",
+   "meaning": "Priority labels that help the Product Owner order the backlog."
+  },
+  {
+   "term": "Story points",
+   "meaning": "Measure effort and uncertainty, not hours."
+  },
+  {
+   "term": "Planning poker",
+   "meaning": "Team estimation: everyone shows a card (1, 2, 3, 5, 8) at the same time; if numbers differ, the highest and lowest explain and the team votes again."
+  },
+  {
+   "term": "Burndown chart",
+   "meaning": "Plots work remaining day by day against an ideal line to zero. Actual above ideal = behind; below = ahead; a flat stretch signals a blocker."
+  },
+  {
+   "term": "Start / Stop / Continue",
+   "meaning": "A retrospective format: cards are added silently, grouped, voted on, and the top two improvements get an owner and a due date."
+  },
+  {
+   "term": "Review vs Retrospective",
+   "meaning": "The Sprint Review inspects the product; the Sprint Retrospective inspects the team and how it works."
+  }
+ ],
+ "examples": [
+  {
+   "type": "p",
+   "text": "Name the concept."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Situation",
+    "Concept"
+   ],
+   "rows": [
+    [
+     "A 15-minute stand-up on progress, plan and blockers",
+     "Daily Scrum"
+    ],
+    [
+     "Customers try the new screen and give feedback",
+     "Sprint Review"
+    ],
+    [
+     "The team agrees to shorten meetings next sprint",
+     "Sprint Retrospective"
+    ],
+    [
+     "'As a borrower, I want…, so that…'",
+     "User Story"
+    ],
+    [
+     "Coded, tested, secure and documented before it counts",
+     "Definition of Done"
+    ],
+    [
+     "The team averages 24 points a sprint",
+     "Velocity"
+    ],
+    [
+     "No more than 3 cards in progress",
+     "Kanban WIP limit"
+    ],
+    [
+     "Someone gets IT to fix slow test environments",
+     "Scrum Master removing a blocker"
+    ],
+    [
+     "Deciding eligibility check ships before reminders",
+     "Product Owner ordering by value"
+    ]
+   ]
+  }
+ ],
+ "cheatsheet": [
+  {
+   "type": "h2",
+   "text": "Agile & Scrum: one page"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Concept",
+    "One line"
+   ],
+   "rows": [
+    [
+     "Agile",
+     "A mindset of iterative delivery, customer collaboration and fast response to change."
+    ],
+    [
+     "Scrum",
+     "A lightweight framework where a small team delivers work in fixed-length sprints."
+    ],
+    [
+     "Sprint",
+     "A time-box of one to four weeks that produces a usable product increment."
+    ],
+    [
+     "Product Backlog",
+     "The ordered list of everything the product might need, owned by the Product Owner."
+    ],
+    [
+     "Product Owner",
+     "Maximises product value and decides the order of the backlog."
+    ],
+    [
+     "Scrum Master",
+     "Coaches the team on Scrum and removes obstacles that block progress."
+    ],
+    [
+     "Developers",
+     "The cross-functional people who build the increment during each sprint."
+    ],
+    [
+     "Sprint Planning",
+     "The event where the team chooses what it can deliver and how to do it."
+    ],
+    [
+     "Daily Scrum",
+     "A 15-minute daily check where developers align on progress toward the Sprint Goal."
+    ],
+    [
+     "Sprint Review",
+     "An event to inspect the increment with stakeholders and gather feedback."
+    ],
+    [
+     "Sprint Retrospective",
+     "A team event to inspect how it worked and agree improvements."
+    ],
+    [
+     "User Story",
+     "A short requirement written from the user's view: As a..., I want..., so that..."
+    ],
+    [
+     "Definition of Done",
+     "A shared checklist that says when an item is complete and releasable."
+    ],
+    [
+     "Velocity",
+     "The amount of work a team typically completes in one sprint, used for forecasting."
+    ],
+    [
+     "Kanban",
+     "A flow method that visualises work on a board and limits work in progress."
+    ],
+    [
+     "Increment",
+     "The sum of all completed backlog items, usable at the end of every sprint."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**3 roles** PO, SM, Developers · **5 events** Sprint, Planning, Daily Scrum, Review, Retro · **3 artifacts** Product Backlog, Sprint Backlog, Increment."
+  },
+  {
+   "type": "p",
+   "text": "Poker cards 1, 2, 3, 5, 8 · points = effort and uncertainty · velocity = average of last 3 sprints · burndown actual above ideal = behind."
+  }
+ ],
+ "infographics": [
+  {
+   "kind": "grid",
+   "title": "Scrum: 3-5-3",
+   "sub": "Roles, events, artifacts",
+   "items": [
+    {
+     "t": "3 roles",
+     "d": "Product Owner, Scrum Master, Developers"
+    },
+    {
+     "t": "5 events",
+     "d": "Sprint, Planning, Daily Scrum, Review, Retrospective"
+    },
+    {
+     "t": "3 artifacts",
+     "d": "Product Backlog, Sprint Backlog, Increment"
+    }
+   ],
+   "slide": 6
+  },
+  {
+   "kind": "flow",
+   "title": "How it all fits together",
+   "sub": "One sprint loop",
+   "steps": [
+    {
+     "t": "Backlog",
+     "d": "PO orders ideas by value"
+    },
+    {
+     "t": "Plan",
+     "d": "Commit to a Sprint Goal"
+    },
+    {
+     "t": "Build",
+     "d": "Daily work and Daily Scrum"
+    },
+    {
+     "t": "Review",
+     "d": "Customers inspect the increment"
+    },
+    {
+     "t": "Improve",
+     "d": "Retro feeds the next sprint"
+    }
+   ],
+   "slide": 32
+  },
+  {
+   "kind": "grid",
+   "title": "The three roles",
+   "sub": "Who does what",
+   "items": [
+    {
+     "t": "Product Owner",
+     "d": "Maximises value; orders the backlog"
+    },
+    {
+     "t": "Scrum Master",
+     "d": "Coaches Scrum; removes blockers; not a boss"
+    },
+    {
+     "t": "Developers",
+     "d": "Cross-functional; self-organise; own quality"
+    }
+   ],
+   "slide": 10
+  },
+  {
+   "kind": "compare",
+   "title": "Sprint Review vs Retrospective",
+   "sub": "Product vs team",
+   "cols": [
+    {
+     "t": "Sprint Review",
+     "items": [
+      "Inspects the increment (product)",
+      "Stakeholders give feedback live",
+      "Backlog is updated"
+     ]
+    },
+    {
+     "t": "Retrospective",
+     "items": [
+      "Inspects how the team worked",
+      "People, process and tools",
+      "1 or 2 improvements for next sprint"
+     ]
+    }
+   ],
+   "slide": 19
+  },
+  {
+   "kind": "flow",
+   "title": "Sprint Planning in three parts",
+   "sub": "Why, what, how",
+   "steps": [
+    {
+     "t": "Why",
+     "d": "The Sprint Goal"
+    },
+    {
+     "t": "What",
+     "d": "Items that fit capacity"
+    },
+    {
+     "t": "How",
+     "d": "Break into tasks"
+    }
+   ],
+   "slide": 13
+  },
+  {
+   "kind": "grid",
+   "title": "Myth vs fact",
+   "sub": "Common misunderstandings",
+   "items": [
+    {
+     "t": "Agile means no planning",
+     "d": "Fact: plans continuously, a goal every sprint"
+    },
+    {
+     "t": "Scrum Master is the boss",
+     "d": "Fact: serves the team, which self-organises"
+    },
+    {
+     "t": "Faster = lower quality",
+     "d": "Fact: DoD and constant testing keep quality high"
+    }
+   ],
+   "slide": 33
+  },
+  {
+   "kind": "flow",
+   "title": "Planning poker",
+   "sub": "Estimate together",
+   "steps": [
+    {
+     "t": "Read",
+     "d": "PO reads the story"
+    },
+    {
+     "t": "Reveal",
+     "d": "All show 1, 2, 3, 5 or 8 at once"
+    },
+    {
+     "t": "Discuss",
+     "d": "Highest and lowest explain"
+    },
+    {
+     "t": "Re-vote",
+     "d": "Max two rounds, then take the higher"
+    }
+   ],
+   "slide": 28
+  }
+ ],
+ "questions": [
+  {
+   "id": "agl15-001",
+   "section": "A",
+   "q": "What is Agile?",
+   "answer": "A mindset of iterative delivery, customer collaboration and fast response to change",
+   "wrong": [
+    "A fixed 200-page project plan",
+    "A type of database",
+    "A single meeting held once a year"
+   ],
+   "why": "Agile is a mindset.",
+   "level": 1
+  },
+  {
+   "id": "agl15-002",
+   "section": "A",
+   "q": "Which of these does Agile value?",
+   "answer": "People, working software, collaboration and change",
+   "wrong": [
+    "Heavy documentation over working software",
+    "Following the plan whatever happens",
+    "Contracts over customers"
+   ],
+   "why": "Agile values people, working software, collaboration and change.",
+   "level": 2
+  },
+  {
+   "id": "agl15-003",
+   "section": "A",
+   "q": "In Agile, plans are:",
+   "answer": "Updated as you learn",
+   "wrong": [
+    "Fixed at the start and never changed",
+    "Written only at the end",
+    "Not needed at all"
+   ],
+   "why": "Plans adapt.",
+   "level": 2
+  },
+  {
+   "id": "agl15-004",
+   "section": "A",
+   "q": "Agile work is delivered:",
+   "answer": "In small steps with frequent feedback",
+   "wrong": [
+    "In one big release at the end",
+    "Without customer feedback",
+    "Only after 18 months"
+   ],
+   "why": "Small steps, frequent feedback.",
+   "level": 1
+  },
+  {
+   "id": "agl15-005",
+   "section": "A",
+   "q": "What is Scrum?",
+   "answer": "A lightweight framework where a small team delivers work in fixed-length sprints",
+   "wrong": [
+    "A mindset with no structure",
+    "A testing tool",
+    "A project budget"
+   ],
+   "why": "Scrum is a framework.",
+   "level": 1
+  },
+  {
+   "id": "agl15-006",
+   "section": "A",
+   "q": "How many roles does Scrum have?",
+   "answer": "Three",
+   "wrong": [
+    "Two",
+    "Four",
+    "Five"
+   ],
+   "why": "Product Owner, Scrum Master, Developers.",
+   "level": 1
+  },
+  {
+   "id": "agl15-007",
+   "section": "A",
+   "q": "How many events does Scrum have?",
+   "answer": "Five",
+   "wrong": [
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "why": "Sprint, Planning, Daily Scrum, Review, Retrospective.",
+   "level": 1
+  },
+  {
+   "id": "agl15-008",
+   "section": "A",
+   "q": "How many artifacts does Scrum have?",
+   "answer": "Three",
+   "wrong": [
+    "Two",
+    "Five",
+    "Sixteen"
+   ],
+   "why": "Product Backlog, Sprint Backlog, Increment.",
+   "level": 1
+  },
+  {
+   "id": "agl15-009",
+   "section": "A",
+   "q": "Which of these is NOT a Scrum role?",
+   "answer": "Project Manager",
+   "wrong": [
+    "Product Owner",
+    "Scrum Master",
+    "Developers"
+   ],
+   "why": "The three roles are PO, SM and Developers.",
+   "level": 2
+  },
+  {
+   "id": "agl15-010",
+   "section": "A",
+   "q": "Which of these is NOT a Scrum event?",
+   "answer": "Velocity",
+   "wrong": [
+    "Sprint Review",
+    "Daily Scrum",
+    "Sprint Retrospective"
+   ],
+   "why": "Velocity is a measure, not an event.",
+   "level": 2
+  },
+  {
+   "id": "agl15-011",
+   "section": "A",
+   "q": "Which of these is NOT a Scrum artifact?",
+   "answer": "Daily Scrum",
+   "wrong": [
+    "Product Backlog",
+    "Sprint Backlog",
+    "Increment"
+   ],
+   "why": "The Daily Scrum is an event.",
+   "level": 2
+  },
+  {
+   "id": "agl15-012",
+   "section": "A",
+   "q": "What is a Sprint?",
+   "answer": "A time-box of one to four weeks that produces a usable product increment",
+   "wrong": [
+    "A 15-minute daily meeting",
+    "An ordered list of features",
+    "A team coach"
+   ],
+   "why": "Sprint definition.",
+   "level": 1
+  },
+  {
+   "id": "agl15-013",
+   "section": "A",
+   "q": "How long can a Sprint be?",
+   "answer": "One to four weeks",
+   "wrong": [
+    "One day",
+    "Three to six months",
+    "One year"
+   ],
+   "why": "A time-box of one to four weeks.",
+   "level": 1
+  },
+  {
+   "id": "agl15-014",
+   "section": "A",
+   "q": "Once set, the length of a Sprint:",
+   "answer": "Stays fixed",
+   "wrong": [
+    "Changes every week",
+    "Grows until the work is finished",
+    "Is decided by the customer each day"
+   ],
+   "why": "The length stays fixed.",
+   "level": 2
+  },
+  {
+   "id": "agl15-015",
+   "section": "A",
+   "q": "During a Sprint the team commits to a:",
+   "answer": "Sprint Goal",
+   "wrong": [
+    "Annual budget",
+    "Job title",
+    "Velocity target for other teams"
+   ],
+   "why": "The Sprint Goal.",
+   "level": 2
+  },
+  {
+   "id": "agl15-016",
+   "section": "A",
+   "q": "A Sprint should end with:",
+   "answer": "A usable increment, never half-finished work",
+   "wrong": [
+    "Half-finished work",
+    "Only documents",
+    "A new Scrum Master"
+   ],
+   "why": "Ends with a usable increment.",
+   "level": 2
+  },
+  {
+   "id": "agl15-017",
+   "section": "A",
+   "q": "Which is a fact about Agile and planning?",
+   "answer": "Agile plans continuously, in small steps, with a clear goal every sprint",
+   "wrong": [
+    "Agile means no planning",
+    "Agile plans once at the start",
+    "Agile plans only after release"
+   ],
+   "why": "Myth vs fact.",
+   "level": 2
+  },
+  {
+   "id": "agl15-018",
+   "section": "A",
+   "q": "Which statement about Agile and quality is true?",
+   "answer": "A Definition of Done and constant testing keep quality high",
+   "wrong": [
+    "Faster delivery always means lower quality",
+    "Testing is skipped in Agile",
+    "Quality is checked only once a year"
+   ],
+   "why": "Myth: faster means lower quality.",
+   "level": 2
+  },
+  {
+   "id": "agl15-019",
+   "section": "A",
+   "q": "Small, frequent releases:",
+   "answer": "Reduce risk and speed up feedback",
+   "wrong": [
+    "Increase risk",
+    "Slow down feedback",
+    "Remove the need for customers"
+   ],
+   "why": "Key takeaway.",
+   "level": 2
+  },
+  {
+   "id": "agl15-020",
+   "section": "A",
+   "q": "What gives a Scrum team a predictable rhythm?",
+   "answer": "Its roles, events and artifacts",
+   "wrong": [
+    "Long annual plans",
+    "Random meetings",
+    "A single release"
+   ],
+   "why": "Key takeaway.",
+   "level": 2
+  },
+  {
+   "id": "agl15-021",
+   "section": "B",
+   "q": "Who maximises product value and decides the order of the backlog?",
+   "answer": "Product Owner",
+   "wrong": [
+    "Scrum Master",
+    "Developers",
+    "Stakeholders"
+   ],
+   "why": "Product Owner.",
+   "level": 1
+  },
+  {
+   "id": "agl15-022",
+   "section": "B",
+   "q": "Who owns the Product Backlog?",
+   "answer": "The Product Owner",
+   "wrong": [
+    "The Scrum Master",
+    "The Developers",
+    "The customer"
+   ],
+   "why": "One list, one owner.",
+   "level": 1
+  },
+  {
+   "id": "agl15-023",
+   "section": "B",
+   "q": "The Product Owner orders the backlog by:",
+   "answer": "Value and risk",
+   "wrong": [
+    "Alphabetical order",
+    "Who shouts loudest",
+    "Date the item was written"
+   ],
+   "why": "By value and risk.",
+   "level": 2
+  },
+  {
+   "id": "agl15-024",
+   "section": "B",
+   "q": "Who accepts or rejects work against the Definition of Done?",
+   "answer": "The Product Owner",
+   "wrong": [
+    "The Scrum Master",
+    "Any stakeholder",
+    "Nobody"
+   ],
+   "why": "PO accepts or rejects work.",
+   "level": 2
+  },
+  {
+   "id": "agl15-025",
+   "section": "B",
+   "q": "The Product Owner talks regularly to:",
+   "answer": "Customers and stakeholders",
+   "wrong": [
+    "Only the Scrum Master",
+    "No one outside the team",
+    "Only auditors"
+   ],
+   "why": "PO engages customers and stakeholders.",
+   "level": 2
+  },
+  {
+   "id": "agl15-026",
+   "section": "B",
+   "q": "Who coaches the team on Scrum and removes obstacles that block progress?",
+   "answer": "Scrum Master",
+   "wrong": [
+    "Product Owner",
+    "Developers",
+    "Stakeholders"
+   ],
+   "why": "Scrum Master.",
+   "level": 1
+  },
+  {
+   "id": "agl15-027",
+   "section": "B",
+   "q": "Which of these does a Scrum Master NOT do?",
+   "answer": "Assign tasks or act as the team's boss",
+   "wrong": [
+    "Teach Scrum to the team",
+    "Remove blockers",
+    "Protect the team's focus"
+   ],
+   "why": "The SM is not a boss.",
+   "level": 2
+  },
+  {
+   "id": "agl15-028",
+   "section": "B",
+   "q": "Which is a fact about the Scrum Master?",
+   "answer": "The Scrum Master serves the team, which organises its own work",
+   "wrong": [
+    "The Scrum Master is the team boss",
+    "The Scrum Master writes all the code",
+    "The Scrum Master owns the backlog"
+   ],
+   "why": "Myth vs fact.",
+   "level": 2
+  },
+  {
+   "id": "agl15-029",
+   "section": "B",
+   "q": "The Scrum Master teaches Scrum to:",
+   "answer": "The team and the organisation",
+   "wrong": [
+    "Only the Product Owner",
+    "Only customers",
+    "Only new hires"
+   ],
+   "why": "Team and organisation.",
+   "level": 2
+  },
+  {
+   "id": "agl15-030",
+   "section": "B",
+   "q": "Who builds the increment during each sprint?",
+   "answer": "Developers",
+   "wrong": [
+    "Product Owner",
+    "Scrum Master",
+    "Stakeholders"
+   ],
+   "why": "Developers.",
+   "level": 1
+  },
+  {
+   "id": "agl15-031",
+   "section": "B",
+   "q": "Scrum Developers are described as:",
+   "answer": "Cross-functional: code, design, test and security",
+   "wrong": [
+    "Coders only",
+    "Managers only",
+    "Testers only"
+   ],
+   "why": "Cross-functional.",
+   "level": 2
+  },
+  {
+   "id": "agl15-032",
+   "section": "B",
+   "q": "How do Developers decide how to meet the Sprint Goal?",
+   "answer": "They self-organise",
+   "wrong": [
+    "The Scrum Master assigns tasks",
+    "The customer decides",
+    "A manager outside the team decides"
+   ],
+   "why": "Self-organising.",
+   "level": 2
+  },
+  {
+   "id": "agl15-033",
+   "section": "B",
+   "q": "Who owns the quality of the increment?",
+   "answer": "The Developers",
+   "wrong": [
+    "The customer",
+    "Only the Scrum Master",
+    "Nobody"
+   ],
+   "why": "Developers own quality.",
+   "level": 2
+  },
+  {
+   "id": "agl15-034",
+   "section": "C",
+   "q": "Which event is where the team chooses what it can deliver and how to do it?",
+   "answer": "Sprint Planning",
+   "wrong": [
+    "Sprint Review",
+    "Daily Scrum",
+    "Sprint Retrospective"
+   ],
+   "why": "Sprint Planning.",
+   "level": 1
+  },
+  {
+   "id": "agl15-035",
+   "section": "C",
+   "q": "The three parts of Sprint Planning are:",
+   "answer": "Why (the goal), what (items that fit capacity) and how (tasks)",
+   "wrong": [
+    "Who, when and where",
+    "Design, code and test",
+    "Start, stop and continue"
+   ],
+   "why": "Why, what, how.",
+   "level": 2
+  },
+  {
+   "id": "agl15-036",
+   "section": "C",
+   "q": "In Sprint Planning, which items are chosen for the sprint?",
+   "answer": "Those that fit the team's capacity",
+   "wrong": [
+    "Every item in the backlog",
+    "Only the cheapest items",
+    "Items chosen at random"
+   ],
+   "why": "Part 2: what fits capacity.",
+   "level": 2
+  },
+  {
+   "id": "agl15-037",
+   "section": "C",
+   "q": "How long is the Daily Scrum?",
+   "answer": "15 minutes",
+   "wrong": [
+    "1 hour",
+    "5 minutes",
+    "Half a day"
+   ],
+   "why": "15 minutes.",
+   "level": 1
+  },
+  {
+   "id": "agl15-038",
+   "section": "C",
+   "q": "What is the Daily Scrum?",
+   "answer": "A 15-minute daily check where developers align on progress toward the Sprint Goal",
+   "wrong": [
+    "A monthly report to management",
+    "The event to demo the product",
+    "A review of the year's work"
+   ],
+   "why": "Daily Scrum.",
+   "level": 1
+  },
+  {
+   "id": "agl15-039",
+   "section": "C",
+   "q": "The Daily Scrum is held:",
+   "answer": "At the same time and place every day",
+   "wrong": [
+    "Whenever someone remembers",
+    "Only on Fridays",
+    "At the end of the sprint"
+   ],
+   "why": "Same time, same place.",
+   "level": 2
+  },
+  {
+   "id": "agl15-040",
+   "section": "C",
+   "q": "In the Daily Scrum each person shares:",
+   "answer": "Progress, plan and blockers",
+   "wrong": [
+    "Salary and job title",
+    "Only finished work",
+    "Customer complaints only"
+   ],
+   "why": "Progress, plan, blockers.",
+   "level": 2
+  },
+  {
+   "id": "agl15-041",
+   "section": "C",
+   "q": "Problems raised in the Daily Scrum are:",
+   "answer": "Solved after the meeting, not during it",
+   "wrong": [
+    "Solved during the meeting, however long it takes",
+    "Ignored",
+    "Sent to the customer"
+   ],
+   "why": "Keep it short.",
+   "level": 2
+  },
+  {
+   "id": "agl15-042",
+   "section": "C",
+   "q": "Which event inspects the increment with stakeholders and gathers feedback?",
+   "answer": "Sprint Review",
+   "wrong": [
+    "Sprint Retrospective",
+    "Sprint Planning",
+    "Daily Scrum"
+   ],
+   "why": "Sprint Review.",
+   "level": 1
+  },
+  {
+   "id": "agl15-043",
+   "section": "C",
+   "q": "In a Sprint Review the team shows:",
+   "answer": "Working software, not a presentation",
+   "wrong": [
+    "A presentation only",
+    "Budget reports",
+    "Job descriptions"
+   ],
+   "why": "Working software.",
+   "level": 2
+  },
+  {
+   "id": "agl15-044",
+   "section": "C",
+   "q": "After a Sprint Review, the backlog is:",
+   "answer": "Updated from what was learned",
+   "wrong": [
+    "Deleted",
+    "Frozen for a year",
+    "Handed to another team"
+   ],
+   "why": "Feedback goes onto the backlog.",
+   "level": 2
+  },
+  {
+   "id": "agl15-045",
+   "section": "C",
+   "q": "Which event is where the team inspects how it worked and agrees improvements?",
+   "answer": "Sprint Retrospective",
+   "wrong": [
+    "Sprint Review",
+    "Sprint Planning",
+    "Daily Scrum"
+   ],
+   "why": "Sprint Retrospective.",
+   "level": 1
+  },
+  {
+   "id": "agl15-046",
+   "section": "C",
+   "q": "A Sprint Retrospective looks at:",
+   "answer": "People, process and tools",
+   "wrong": [
+    "Only the code",
+    "Only the customer",
+    "Only the budget"
+   ],
+   "why": "People, process and tools.",
+   "level": 2
+  },
+  {
+   "id": "agl15-047",
+   "section": "C",
+   "q": "How many improvements should a team pick in a retrospective?",
+   "answer": "One or two",
+   "wrong": [
+    "Ten or more",
+    "None",
+    "Every idea raised"
+   ],
+   "why": "Pick one or two.",
+   "level": 2
+  },
+  {
+   "id": "agl15-048",
+   "section": "C",
+   "q": "Improvements agreed in a retrospective are:",
+   "answer": "Added to the next sprint",
+   "wrong": [
+    "Filed and forgotten",
+    "Sent to HR",
+    "Saved for next year"
+   ],
+   "why": "Add them to the next sprint.",
+   "level": 2
+  },
+  {
+   "id": "agl15-049",
+   "section": "C",
+   "q": "What is the difference between the Sprint Review and the Retrospective?",
+   "answer": "The Review inspects the product; the Retrospective inspects the team",
+   "wrong": [
+    "They are the same event",
+    "The Review inspects the team; the Retro inspects the product",
+    "Neither involves inspection"
+   ],
+   "why": "Product vs team.",
+   "level": 2
+  },
+  {
+   "id": "agl15-050",
+   "section": "D",
+   "q": "What is the Product Backlog?",
+   "answer": "The ordered list of everything the product might need, owned by the Product Owner",
+   "wrong": [
+    "A list of finished work only",
+    "A daily meeting",
+    "A burndown chart"
+   ],
+   "why": "Product Backlog.",
+   "level": 1
+  },
+  {
+   "id": "agl15-051",
+   "section": "D",
+   "q": "Product Backlog items are refined until they are:",
+   "answer": "Small and clear",
+   "wrong": [
+    "Large and vague",
+    "Finished",
+    "Deleted"
+   ],
+   "why": "Refined until small and clear.",
+   "level": 2
+  },
+  {
+   "id": "agl15-052",
+   "section": "D",
+   "q": "Which Product Backlog items are ready for the next sprint?",
+   "answer": "The top items",
+   "wrong": [
+    "The bottom items",
+    "Every item equally",
+    "Only items with no owner"
+   ],
+   "why": "The top items are ready.",
+   "level": 2
+  },
+  {
+   "id": "agl15-053",
+   "section": "D",
+   "q": "What is a User Story?",
+   "answer": "A short requirement written from the user's view: As a..., I want..., so that...",
+   "wrong": [
+    "A long technical specification",
+    "A bug report from testers",
+    "A team's velocity"
+   ],
+   "why": "User Story.",
+   "level": 1
+  },
+  {
+   "id": "agl15-054",
+   "section": "D",
+   "q": "The User Story format is:",
+   "answer": "As a..., I want..., so that...",
+   "wrong": [
+    "Given, when, then",
+    "Who, what, when",
+    "Start, stop, continue"
+   ],
+   "why": "As a / I want / so that.",
+   "level": 1
+  },
+  {
+   "id": "agl15-055",
+   "section": "D",
+   "q": "What makes a User Story testable?",
+   "answer": "Acceptance criteria",
+   "wrong": [
+    "A long title",
+    "A burndown chart",
+    "A WIP limit"
+   ],
+   "why": "Add acceptance criteria.",
+   "level": 2
+  },
+  {
+   "id": "agl15-056",
+   "section": "D",
+   "q": "A User Story should be small enough to:",
+   "answer": "Finish in one sprint",
+   "wrong": [
+    "Take a year",
+    "Need three teams",
+    "Never be finished"
+   ],
+   "why": "Keep it small.",
+   "level": 2
+  },
+  {
+   "id": "agl15-057",
+   "section": "D",
+   "q": "A User Story is done only when:",
+   "answer": "All its acceptance criteria are ticked",
+   "wrong": [
+    "The title is written",
+    "The Scrum Master says so",
+    "It is added to the backlog"
+   ],
+   "why": "Criteria are the tests.",
+   "level": 2
+  },
+  {
+   "id": "agl15-058",
+   "section": "D",
+   "q": "What is the Definition of Done?",
+   "answer": "A shared checklist that says when an item is complete and releasable",
+   "wrong": [
+    "A list of future features",
+    "A daily meeting",
+    "The product's launch date"
+   ],
+   "why": "DoD.",
+   "level": 1
+  },
+  {
+   "id": "agl15-059",
+   "section": "D",
+   "q": "The Definition of Done is agreed by:",
+   "answer": "The whole team",
+   "wrong": [
+    "Only the Product Owner",
+    "Only the customer",
+    "An outside auditor"
+   ],
+   "why": "Shared and agreed by the team.",
+   "level": 2
+  },
+  {
+   "id": "agl15-060",
+   "section": "D",
+   "q": "The Definition of Done covers:",
+   "answer": "Code, tests, security and documentation",
+   "wrong": [
+    "Only the user interface",
+    "Only the budget",
+    "Only marketing"
+   ],
+   "why": "Code, tests, security, documentation.",
+   "level": 2
+  },
+  {
+   "id": "agl15-061",
+   "section": "D",
+   "q": "What is Velocity?",
+   "answer": "The amount of work a team typically completes in one sprint, used for forecasting",
+   "wrong": [
+    "The speed of the network",
+    "The number of team members",
+    "The length of the Daily Scrum"
+   ],
+   "why": "Velocity.",
+   "level": 1
+  },
+  {
+   "id": "agl15-062",
+   "section": "D",
+   "q": "Velocity is usually calculated as:",
+   "answer": "The average of the last three sprints",
+   "wrong": [
+    "The best sprint ever",
+    "The first sprint only",
+    "The total of all sprints"
+   ],
+   "why": "Average of the last three.",
+   "level": 2
+  },
+  {
+   "id": "agl15-063",
+   "section": "D",
+   "q": "Velocity should be used to:",
+   "answer": "Forecast, never to compare teams",
+   "wrong": [
+    "Compare teams",
+    "Rank developers",
+    "Set salaries"
+   ],
+   "why": "Forecast only.",
+   "level": 2
+  },
+  {
+   "id": "agl15-064",
+   "section": "D",
+   "q": "A team completed 20, 24 and 22 points in its last three sprints. What is its velocity?",
+   "answer": "22",
+   "wrong": [
+    "20",
+    "24",
+    "66"
+   ],
+   "why": "(20 + 24 + 22) / 3 = 22.",
+   "level": 3
+  },
+  {
+   "id": "agl15-065",
+   "section": "D",
+   "q": "What is Kanban?",
+   "answer": "A flow method that visualises work on a board and limits work in progress",
+   "wrong": [
+    "A fixed-length sprint",
+    "A role in Scrum",
+    "A user story format"
+   ],
+   "why": "Kanban.",
+   "level": 1
+  },
+  {
+   "id": "agl15-066",
+   "section": "D",
+   "q": "Kanban columns typically show:",
+   "answer": "To Do, Doing, Done",
+   "wrong": [
+    "Start, Stop, Continue",
+    "Must, Should, Could",
+    "Plan, Review, Retro"
+   ],
+   "why": "Columns show the flow.",
+   "level": 2
+  },
+  {
+   "id": "agl15-067",
+   "section": "D",
+   "q": "In Kanban, where cards pile up there is a:",
+   "answer": "Bottleneck to fix",
+   "wrong": [
+    "Finished product",
+    "New sprint",
+    "Velocity increase"
+   ],
+   "why": "Fix bottlenecks.",
+   "level": 2
+  },
+  {
+   "id": "agl15-068",
+   "section": "D",
+   "q": "What is the Increment?",
+   "answer": "The sum of all completed backlog items, usable at the end of every sprint",
+   "wrong": [
+    "The next item in the backlog",
+    "A daily task list",
+    "The team's average points"
+   ],
+   "why": "Increment.",
+   "level": 1
+  },
+  {
+   "id": "agl15-069",
+   "section": "D",
+   "q": "An Increment must meet the:",
+   "answer": "Definition of Done",
+   "wrong": [
+    "Velocity of other teams",
+    "Annual budget",
+    "Customer's job title"
+   ],
+   "why": "Must meet the DoD.",
+   "level": 2
+  },
+  {
+   "id": "agl15-070",
+   "section": "D",
+   "q": "Who decides whether the Increment is released?",
+   "answer": "The Product Owner",
+   "wrong": [
+    "The Scrum Master",
+    "Any developer",
+    "The customer's manager"
+   ],
+   "why": "Can be released if the PO chooses.",
+   "level": 2
+  },
+  {
+   "id": "agl15-071",
+   "section": "E",
+   "q": "Why does a team set a limit such as 'no more than 3 cards in In Progress'?",
+   "answer": "To stop half-finished work piling up (a Kanban WIP limit)",
+   "wrong": [
+    "To make the board look tidy",
+    "To slow the team down",
+    "To hide work from the PO"
+   ],
+   "why": "WIP limit.",
+   "level": 2
+  },
+  {
+   "id": "agl15-072",
+   "section": "E",
+   "q": "What does WIP stand for?",
+   "answer": "Work in Progress",
+   "wrong": [
+    "Work in Planning",
+    "Weekly Improvement Plan",
+    "Wide Integration Process"
+   ],
+   "why": "Work in Progress.",
+   "level": 2
+  },
+  {
+   "id": "agl15-073",
+   "section": "E",
+   "q": "Must, Should and Could labels help the Product Owner to:",
+   "answer": "Order the backlog by priority",
+   "wrong": [
+    "Estimate hours",
+    "Assign tasks",
+    "Run the retrospective"
+   ],
+   "why": "Priority labels.",
+   "level": 2
+  },
+  {
+   "id": "agl15-074",
+   "section": "E",
+   "q": "Story points measure:",
+   "answer": "Effort and uncertainty, not hours",
+   "wrong": [
+    "Hours worked",
+    "Lines of code",
+    "Number of meetings"
+   ],
+   "why": "Points are not hours.",
+   "level": 2
+  },
+  {
+   "id": "agl15-075",
+   "section": "E",
+   "q": "Which numbers are used on planning poker cards?",
+   "answer": "1, 2, 3, 5, 8",
+   "wrong": [
+    "1, 2, 3, 4, 5",
+    "10, 20, 30, 40",
+    "1, 10, 100"
+   ],
+   "why": "1, 2, 3, 5, 8.",
+   "level": 2
+  },
+  {
+   "id": "agl15-076",
+   "section": "E",
+   "q": "In planning poker, why does everyone show their card at the same time?",
+   "answer": "To avoid the first speaker influencing others",
+   "wrong": [
+    "To save time",
+    "So the Scrum Master can decide",
+    "Because the cards are secret"
+   ],
+   "why": "Avoids anchoring.",
+   "level": 2
+  },
+  {
+   "id": "agl15-077",
+   "section": "E",
+   "q": "In planning poker, if the estimates differ:",
+   "answer": "The highest and lowest explain, then the team votes again",
+   "wrong": [
+    "The lowest number wins",
+    "The Product Owner picks",
+    "The item is deleted"
+   ],
+   "why": "Explain and re-vote.",
+   "level": 2
+  },
+  {
+   "id": "agl15-078",
+   "section": "E",
+   "q": "When choosing work for a sprint, a team should:",
+   "answer": "Not plan more than its average velocity",
+   "wrong": [
+    "Plan double its velocity",
+    "Ignore velocity",
+    "Take every backlog item"
+   ],
+   "why": "Protect quality.",
+   "level": 2
+  },
+  {
+   "id": "agl15-079",
+   "section": "E",
+   "q": "If planned work exceeds the team's capacity, you should:",
+   "answer": "Remove the lowest-priority card",
+   "wrong": [
+    "Remove the highest-priority card",
+    "Extend the sprint",
+    "Work overtime"
+   ],
+   "why": "Drop the lowest priority.",
+   "level": 2
+  },
+  {
+   "id": "agl15-080",
+   "section": "E",
+   "q": "A good Sprint Goal is written as:",
+   "answer": "One customer outcome",
+   "wrong": [
+    "A list of tasks",
+    "A budget figure",
+    "A developer's name"
+   ],
+   "why": "Rewrite task lists as one outcome.",
+   "level": 2
+  },
+  {
+   "id": "agl15-081",
+   "section": "E",
+   "q": "On a burndown chart, an actual line above the ideal line means the team is:",
+   "answer": "Behind",
+   "wrong": [
+    "Ahead",
+    "Finished",
+    "On holiday"
+   ],
+   "why": "Above ideal = behind.",
+   "level": 2
+  },
+  {
+   "id": "agl15-082",
+   "section": "E",
+   "q": "On a burndown chart, an actual line below the ideal line means the team is:",
+   "answer": "Ahead",
+   "wrong": [
+    "Behind",
+    "Blocked",
+    "Over budget"
+   ],
+   "why": "Below ideal = ahead.",
+   "level": 2
+  },
+  {
+   "id": "agl15-083",
+   "section": "E",
+   "q": "A flat stretch on a burndown chart signals:",
+   "answer": "Something blocked the team",
+   "wrong": [
+    "The sprint is finished",
+    "The team is ahead",
+    "Velocity doubled"
+   ],
+   "why": "Ask what blocked the team.",
+   "level": 2
+  },
+  {
+   "id": "agl15-084",
+   "section": "E",
+   "q": "A 24-point sprint lasts 10 days. What is the ideal remaining work on day 5?",
+   "answer": "12",
+   "wrong": [
+    "24",
+    "5",
+    "19"
+   ],
+   "why": "24 − 24/10 × 5 = 12.",
+   "level": 3
+  },
+  {
+   "id": "agl15-085",
+   "section": "E",
+   "q": "A Start / Stop / Continue board is used in the:",
+   "answer": "Sprint Retrospective",
+   "wrong": [
+    "Sprint Planning",
+    "Daily Scrum",
+    "Product Backlog refinement only"
+   ],
+   "why": "Retro format.",
+   "level": 2
+  },
+  {
+   "id": "agl15-086",
+   "section": "E",
+   "q": "Retrospective actions are effective when each has:",
+   "answer": "An owner and a due date",
+   "wrong": [
+    "No owner",
+    "A long report",
+    "A new Scrum Master"
+   ],
+   "why": "Actions with owners make improvement happen.",
+   "level": 2
+  },
+  {
+   "id": "agl15-087",
+   "section": "E",
+   "q": "If a retrospective turns into blame, the team should:",
+   "answer": "Bring the discussion back to process and tools",
+   "wrong": [
+    "End Scrum",
+    "Fire someone",
+    "Skip retrospectives"
+   ],
+   "why": "Focus on process and tools.",
+   "level": 2
+  }
+ ],
+ "general": [
+  {
+   "id": "agl15g-001",
+   "section": "A",
+   "q": "A bank spent 18 months building an app in secret; at launch customers wanted something different. Which Agile idea would have helped most?",
+   "answer": "Delivering in small steps with frequent customer feedback",
+   "wrong": [
+    "Writing a longer plan",
+    "Adding more features before launch",
+    "Skipping testing to go faster"
+   ],
+   "why": "Small, frequent releases reduce risk.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-002",
+   "section": "A",
+   "q": "Which pairing of analogy and concept fits?",
+   "answer": "Tasting after every spoonful – Agile",
+   "wrong": [
+    "A school term – Kanban",
+    "A shopping list – Scrum Master",
+    "A sports huddle – Product Backlog"
+   ],
+   "why": "Cooking analogy for Agile.",
+   "level": 2
+  },
+  {
+   "id": "agl15g-003",
+   "section": "A",
+   "q": "A football team with fixed positions, a set match length and a coach is an analogy for:",
+   "answer": "Scrum",
+   "wrong": [
+    "Velocity",
+    "A User Story",
+    "The Increment"
+   ],
+   "why": "Scrum analogy.",
+   "level": 2
+  },
+  {
+   "id": "agl15g-004",
+   "section": "A",
+   "q": "Put the sprint loop in order:",
+   "answer": "Backlog, Plan, Build, Review, Improve",
+   "wrong": [
+    "Plan, Review, Backlog, Build, Improve",
+    "Build, Plan, Improve, Review, Backlog",
+    "Review, Build, Backlog, Improve, Plan"
+   ],
+   "why": "How it all fits together.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-005",
+   "section": "B",
+   "q": "Testers wait days for test environments, so someone gets IT to fix it. Which role is acting?",
+   "answer": "Scrum Master",
+   "wrong": [
+    "Product Owner",
+    "Stakeholder",
+    "Customer"
+   ],
+   "why": "Removing blockers.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-006",
+   "section": "B",
+   "q": "Someone decides the eligibility check ships before reminders because it unlocks the most value. Which role?",
+   "answer": "Product Owner",
+   "wrong": [
+    "Scrum Master",
+    "Developers",
+    "Auditor"
+   ],
+   "why": "Ordering by value.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-007",
+   "section": "B",
+   "q": "Designers, coders and testers sit together so nothing waits in a hand-off queue. This shows Developers are:",
+   "answer": "Cross-functional",
+   "wrong": [
+    "Managed by the Scrum Master",
+    "Working alone",
+    "Outside the team"
+   ],
+   "why": "Cross-functional team.",
+   "level": 2
+  },
+  {
+   "id": "agl15g-008",
+   "section": "B",
+   "q": "A restaurant owner who decides what goes on the menu is an analogy for the:",
+   "answer": "Product Owner",
+   "wrong": [
+    "Scrum Master",
+    "Developers",
+    "Daily Scrum"
+   ],
+   "why": "PO analogy.",
+   "level": 2
+  },
+  {
+   "id": "agl15g-009",
+   "section": "C",
+   "q": "Each morning the team says what moved yesterday, what is planned next and what is blocking them. Which event?",
+   "answer": "Daily Scrum",
+   "wrong": [
+    "Sprint Review",
+    "Sprint Retrospective",
+    "Sprint Planning"
+   ],
+   "why": "Daily Scrum.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-010",
+   "section": "C",
+   "q": "Customers try the eligibility screen and ask for a simpler form, which goes onto the backlog. Which event?",
+   "answer": "Sprint Review",
+   "wrong": [
+    "Daily Scrum",
+    "Sprint Retrospective",
+    "Sprint Planning"
+   ],
+   "why": "Inspect the increment.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-011",
+   "section": "C",
+   "q": "The team agrees to shorten meetings and add a quick code-review rule. Which event?",
+   "answer": "Sprint Retrospective",
+   "wrong": [
+    "Sprint Review",
+    "Daily Scrum",
+    "Sprint Planning"
+   ],
+   "why": "Improve how the team works.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-012",
+   "section": "C",
+   "q": "On Monday the team picks six items it trusts it can finish and breaks them into tasks. Which event?",
+   "answer": "Sprint Planning",
+   "wrong": [
+    "Daily Scrum",
+    "Sprint Review",
+    "Sprint Retrospective"
+   ],
+   "why": "Planning.",
+   "level": 2
+  },
+  {
+   "id": "agl15g-013",
+   "section": "C",
+   "q": "A team watching match video to play better next week is an analogy for:",
+   "answer": "Sprint Retrospective",
+   "wrong": [
+    "Sprint Review",
+    "Velocity",
+    "Product Backlog"
+   ],
+   "why": "Retro analogy.",
+   "level": 2
+  },
+  {
+   "id": "agl15g-014",
+   "section": "D",
+   "q": "Which is the best-written User Story?",
+   "answer": "As a borrower, I want to see my loan limit instantly, so that I can decide before visiting a branch",
+   "wrong": [
+    "Build the loan limit API",
+    "The app must be fast",
+    "Fix everything in the loan screen"
+   ],
+   "why": "As a / I want / so that.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-015",
+   "section": "D",
+   "q": "Which acceptance criterion is testable?",
+   "answer": "The limit shows within 3 seconds",
+   "wrong": [
+    "The screen is fast",
+    "The app feels nice",
+    "Users like it"
+   ],
+   "why": "Replace vague words with numbers.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-016",
+   "section": "D",
+   "q": "A story is coded and tested but not yet documented, and the team's checklist includes documentation. Is it Done?",
+   "answer": "No, not every Definition of Done item is ticked",
+   "wrong": [
+    "Yes, coding is enough",
+    "Yes, if the PO likes it",
+    "Only if velocity is high"
+   ],
+   "why": "Nothing is Done until every item is ticked.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-017",
+   "section": "D",
+   "q": "A runner who knows their average pace and can predict race time is an analogy for:",
+   "answer": "Velocity",
+   "wrong": [
+    "Kanban",
+    "Increment",
+    "Scrum Master"
+   ],
+   "why": "Velocity analogy.",
+   "level": 2
+  },
+  {
+   "id": "agl15g-018",
+   "section": "D",
+   "q": "A restaurant ticket rail where too many open tickets slow the kitchen is an analogy for:",
+   "answer": "Kanban",
+   "wrong": [
+    "Sprint Planning",
+    "User Story",
+    "Definition of Done"
+   ],
+   "why": "Kanban analogy.",
+   "level": 2
+  },
+  {
+   "id": "agl15g-019",
+   "section": "D",
+   "q": "Manager A wants to rank two teams by their velocity. What is wrong with this?",
+   "answer": "Velocity is for forecasting, never for comparing teams",
+   "wrong": [
+    "Nothing; that is its main use",
+    "Velocity cannot be measured",
+    "Only the Scrum Master may see it"
+   ],
+   "why": "Never compare teams.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-020",
+   "section": "E",
+   "q": "Velocity is 22. Backlog items in order are 5, 5, 8, 3, 3. Which items fit the sprint?",
+   "answer": "The first four (21 points)",
+   "wrong": [
+    "All five (24 points)",
+    "The first two (10 points)",
+    "Only the 8-point item"
+   ],
+   "why": "Stay at or below 22.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-021",
+   "section": "E",
+   "q": "In planning poker the team shows 2, 3, 3 and 8. What happens next?",
+   "answer": "The people who chose 2 and 8 explain, then everyone votes again",
+   "wrong": [
+    "Take the average",
+    "The Scrum Master decides",
+    "Choose 3 because it appears most"
+   ],
+   "why": "Highest and lowest explain.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-022",
+   "section": "E",
+   "q": "On day 6 of a sprint the burndown actual is 16 points and the ideal is 9.6. What does this show?",
+   "answer": "The team is behind",
+   "wrong": [
+    "The team is ahead",
+    "The sprint is finished",
+    "The ideal line is wrong"
+   ],
+   "why": "Actual above ideal.",
+   "level": 3
+  },
+  {
+   "id": "agl15g-023",
+   "section": "E",
+   "q": "A story cannot be finished in a few days. What should you do?",
+   "answer": "Split it into smaller stories",
+   "wrong": [
+    "Make the sprint longer",
+    "Remove its acceptance criteria",
+    "Give it to the Scrum Master"
+   ],
+   "why": "If too big, split it.",
+   "level": 2
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "Agile and Scrum",
+   "remember": "Mindset vs framework.",
+   "points": [
+    "**Agile**: a mindset of iterative delivery, customer collaboration and fast response to change.",
+    "**Scrum**: a lightweight framework: 3 roles, 5 events, 3 artifacts.",
+    "**Sprint**: a fixed time-box of 1 to 4 weeks ending in a usable increment."
+   ]
+  },
+  {
+   "title": "Three roles",
+   "remember": "Who does what.",
+   "points": [
+    "**Product Owner**: maximises value, orders the backlog by value and risk, accepts or rejects work against the DoD.",
+    "**Scrum Master**: coaches Scrum, removes blockers, protects focus; not a boss.",
+    "**Developers**: cross-functional, self-organising, own quality."
+   ]
+  },
+  {
+   "title": "Five events",
+   "remember": "The rhythm.",
+   "points": [
+    "Sprint (the container).",
+    "**Sprint Planning**: why (goal), what (fits capacity), how (tasks).",
+    "**Daily Scrum**: 15 minutes, progress, plan, blockers.",
+    "**Sprint Review**: inspect the increment with stakeholders.",
+    "**Sprint Retrospective**: inspect how the team worked; pick 1 or 2 improvements."
+   ]
+  },
+  {
+   "title": "Three artifacts",
+   "remember": "What is produced.",
+   "points": [
+    "**Product Backlog**: one ordered list, one owner.",
+    "**Sprint Backlog**: what is chosen for this sprint plus the plan.",
+    "**Increment**: all completed items, meeting the DoD, releasable."
+   ]
+  },
+  {
+   "title": "Quality and forecasting",
+   "remember": "Done, velocity, Kanban.",
+   "points": [
+    "**Definition of Done**: shared checklist (code, tests, security, documentation).",
+    "**Velocity**: average points of the last three sprints; forecast, never compare teams.",
+    "**Kanban**: visualise flow, limit WIP, fix bottlenecks."
+   ]
+  },
+  {
+   "title": "Practical techniques",
+   "remember": "Board, poker, capacity, burndown.",
+   "points": [
+    "Board lists: Product Backlog, Sprint Backlog, In Progress (max 3), Review and Test, Done.",
+    "Planning poker: 1, 2, 3, 5, 8; reveal together; points = effort and uncertainty, not hours.",
+    "Do not plan more than average velocity.",
+    "Burndown: actual above ideal = behind."
+   ]
+  },
+  {
+   "title": "Myths vs facts",
+   "remember": "Common misunderstandings.",
+   "points": [
+    "Agile does plan: continuously, in small steps, with a goal every sprint.",
+    "The Scrum Master serves the team; the team organises its own work.",
+    "Faster delivery does not mean lower quality: a DoD and constant testing keep quality high."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "id": "v1",
+   "module": "Velocity",
+   "title": "How much fits in the sprint?",
+   "problem": "A team completed 20, 24 and 22 points in its last three sprints. Backlog items in order: 5, 5, 8, 3, 3, 2.",
+   "ask": "What is the velocity, and which items fit?",
+   "input": null,
+   "steps": [
+    "Velocity = average of the last three sprints = (20 + 24 + 22) / 3 = **22**.",
+    "Take items from the top: 5 + 5 + 8 + 3 = **21**.",
+    "Adding the next 3 makes 24, more than 22, so stop at 21."
+   ],
+   "answer": "Velocity 22; the first four items (21 points).",
+   "why": "Do not plan more than the average velocity."
+  },
+  {
+   "id": "v2",
+   "module": "Burndown",
+   "title": "Read the burndown",
+   "problem": "A 24-point sprint lasts 10 days. On day 5 the ideal line is at 12 and the actual remaining is 16; on day 6 the actual is still 16.",
+   "ask": "Is the team ahead or behind, and what does day 6 signal?",
+   "input": null,
+   "steps": [
+    "Ideal on day 5 = 24 − 24/10 × 5 = **12**.",
+    "Actual 16 is **above** the ideal line, so the team is **behind**.",
+    "No change from day 5 to 6 is a **flat stretch**: ask what blocked the team."
+   ],
+   "answer": "Behind; the flat stretch signals a blocker.",
+   "why": "Actual above ideal = behind."
+  },
+  {
+   "id": "v3",
+   "module": "Planning poker",
+   "title": "Estimates disagree",
+   "problem": "For one story the team shows 2, 3, 3 and 8.",
+   "ask": "What happens next?",
+   "input": null,
+   "steps": [
+    "The highest (8) and lowest (2) explain their assumptions.",
+    "Everyone votes again, showing cards at the same time.",
+    "Limit to two rounds; if still split, take the higher number."
+   ],
+   "answer": "Highest and lowest explain, then re-vote.",
+   "why": "The discussion matters more than the number."
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is meant by **Agile**?",
+   "a": "A mindset of iterative delivery, customer collaboration and fast response to change.",
+   "section": "A",
+   "w": [
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "The cross-functional people who build the increment during each sprint.",
+    "A time-box of one to four weeks that produces a usable product increment."
+   ]
+  },
+  {
+   "q": "What is meant by **Scrum**?",
+   "a": "A lightweight framework where a small team delivers work in fixed-length sprints.",
+   "section": "A",
+   "w": [
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "An event to inspect the increment with stakeholders and gather feedback."
+   ]
+  },
+  {
+   "q": "What is meant by **Sprint**?",
+   "a": "A time-box of one to four weeks that produces a usable product increment.",
+   "section": "A",
+   "w": [
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints."
+   ]
+  },
+  {
+   "q": "Which of these does Agile value?",
+   "a": "People, working software, collaboration and change",
+   "section": "A",
+   "w": [
+    "Heavy documentation over working software",
+    "Following the plan whatever happens",
+    "Contracts over customers"
+   ]
+  },
+  {
+   "q": "In Agile, plans are:",
+   "a": "Updated as you learn",
+   "section": "A",
+   "w": [
+    "Fixed at the start and never changed",
+    "Written only at the end",
+    "Not needed at all"
+   ]
+  },
+  {
+   "q": "Agile work is delivered:",
+   "a": "In small steps with frequent feedback",
+   "section": "A",
+   "w": [
+    "In one big release at the end",
+    "Without customer feedback",
+    "Only after 18 months"
+   ]
+  },
+  {
+   "q": "How many roles does Scrum have?",
+   "a": "Three",
+   "section": "A",
+   "w": [
+    "Two",
+    "Four",
+    "Five"
+   ]
+  },
+  {
+   "q": "How many events does Scrum have?",
+   "a": "Five",
+   "section": "A",
+   "w": [
+    "Three",
+    "Four",
+    "Six"
+   ]
+  },
+  {
+   "q": "How long can a Sprint be?",
+   "a": "One to four weeks",
+   "section": "A",
+   "w": [
+    "One day",
+    "Three to six months",
+    "One year"
+   ]
+  },
+  {
+   "q": "Once set, the length of a Sprint:",
+   "a": "Stays fixed",
+   "section": "A",
+   "w": [
+    "Changes every week",
+    "Grows until the work is finished",
+    "Is decided by the customer each day"
+   ]
+  },
+  {
+   "q": "Small, frequent releases:",
+   "a": "Reduce risk and speed up feedback",
+   "section": "A",
+   "w": [
+    "Increase risk",
+    "Slow down feedback",
+    "Remove the need for customers"
+   ]
+  },
+  {
+   "q": "What gives a Scrum team a predictable rhythm?",
+   "a": "Its roles, events and artifacts",
+   "section": "A",
+   "w": [
+    "Long annual plans",
+    "Random meetings",
+    "A single release"
+   ]
+  },
+  {
+   "q": "What is meant by **Product Backlog**?",
+   "a": "The ordered list of everything the product might need, owned by the Product Owner.",
+   "section": "B",
+   "w": [
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "Coaches the team on Scrum and removes obstacles that block progress.",
+    "The sum of all completed backlog items, usable at the end of every sprint."
+   ]
+  },
+  {
+   "q": "What is meant by **Product Owner**?",
+   "a": "Maximises product value and decides the order of the backlog.",
+   "section": "B",
+   "w": [
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "The ordered list of everything the product might need, owned by the Product Owner."
+   ]
+  },
+  {
+   "q": "What is meant by **Scrum Master**?",
+   "a": "Coaches the team on Scrum and removes obstacles that block progress.",
+   "section": "B",
+   "w": [
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "The cross-functional people who build the increment during each sprint.",
+    "The ordered list of everything the product might need, owned by the Product Owner."
+   ]
+  },
+  {
+   "q": "What is meant by **Developers**?",
+   "a": "The cross-functional people who build the increment during each sprint.",
+   "section": "B",
+   "w": [
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "The event where the team chooses what it can deliver and how to do it."
+   ]
+  },
+  {
+   "q": "What is meant by **Definition of Done**?",
+   "a": "A shared checklist that says when an item is complete and releasable.",
+   "section": "B",
+   "w": [
+    "Coaches the team on Scrum and removes obstacles that block progress.",
+    "A team event to inspect how it worked and agree improvements.",
+    "The sum of all completed backlog items, usable at the end of every sprint."
+   ]
+  },
+  {
+   "q": "What is meant by **Increment**?",
+   "a": "The sum of all completed backlog items, usable at the end of every sprint.",
+   "section": "B",
+   "w": [
+    "A shared checklist that says when an item is complete and releasable.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "The one outcome the team commits to for the sprint; it gives the team one reason to work together and should be written as a customer outcome, not a list of tasks."
+   ]
+  },
+  {
+   "q": "What is meant by **Sprint Goal**?",
+   "a": "The one outcome the team commits to for the sprint; it gives the team one reason to work together and should be written as a customer outcome, not a list of tasks.",
+   "section": "B",
+   "w": [
+    "A flow method that visualises work on a board and limits work in progress.",
+    "Coaches the team on Scrum and removes obstacles that block progress.",
+    "The cross-functional people who build the increment during each sprint."
+   ]
+  },
+  {
+   "q": "Who maximises product value and decides the order of the backlog?",
+   "a": "Product Owner",
+   "section": "B",
+   "w": [
+    "Scrum Master",
+    "Developers",
+    "Stakeholders"
+   ]
+  },
+  {
+   "q": "Who owns the Product Backlog?",
+   "a": "The Product Owner",
+   "section": "B",
+   "w": [
+    "The Scrum Master",
+    "The Developers",
+    "The customer"
+   ]
+  },
+  {
+   "q": "The Product Owner orders the backlog by:",
+   "a": "Value and risk",
+   "section": "B",
+   "w": [
+    "Alphabetical order",
+    "Who shouts loudest",
+    "Date the item was written"
+   ]
+  },
+  {
+   "q": "The Product Owner talks regularly to:",
+   "a": "Customers and stakeholders",
+   "section": "B",
+   "w": [
+    "Only the Scrum Master",
+    "No one outside the team",
+    "Only auditors"
+   ]
+  },
+  {
+   "q": "Who coaches the team on Scrum and removes obstacles that block progress?",
+   "a": "Scrum Master",
+   "section": "B",
+   "w": [
+    "Product Owner",
+    "Developers",
+    "Stakeholders"
+   ]
+  },
+  {
+   "q": "The Scrum Master teaches Scrum to:",
+   "a": "The team and the organisation",
+   "section": "B",
+   "w": [
+    "Only the Product Owner",
+    "Only customers",
+    "Only new hires"
+   ]
+  },
+  {
+   "q": "Who builds the increment during each sprint?",
+   "a": "Developers",
+   "section": "B",
+   "w": [
+    "Product Owner",
+    "Scrum Master",
+    "Stakeholders"
+   ]
+  },
+  {
+   "q": "Scrum Developers are described as:",
+   "a": "Cross-functional: code, design, test and security",
+   "section": "B",
+   "w": [
+    "Coders only",
+    "Managers only",
+    "Testers only"
+   ]
+  },
+  {
+   "q": "How do Developers decide how to meet the Sprint Goal?",
+   "a": "They self-organise",
+   "section": "B",
+   "w": [
+    "The Scrum Master assigns tasks",
+    "The customer decides",
+    "A manager outside the team decides"
+   ]
+  },
+  {
+   "q": "Who owns the quality of the increment?",
+   "a": "The Developers",
+   "section": "B",
+   "w": [
+    "The customer",
+    "Only the Scrum Master",
+    "Nobody"
+   ]
+  },
+  {
+   "q": "Designers, coders and testers sit together so nothing waits in a hand-off queue. This shows Developers are:",
+   "a": "Cross-functional",
+   "section": "B",
+   "w": [
+    "Managed by the Scrum Master",
+    "Working alone",
+    "Outside the team"
+   ]
+  },
+  {
+   "q": "What is meant by **Sprint Planning**?",
+   "a": "The event where the team chooses what it can deliver and how to do it.",
+   "section": "C",
+   "w": [
+    "A team event to inspect how it worked and agree improvements.",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "An event to inspect the increment with stakeholders and gather feedback."
+   ]
+  },
+  {
+   "q": "What is meant by **Daily Scrum**?",
+   "a": "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+   "section": "C",
+   "w": [
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "The amount of work a team typically completes in one sprint, used for forecasting.",
+    "The event where the team chooses what it can deliver and how to do it."
+   ]
+  },
+  {
+   "q": "What is meant by **Sprint Review**?",
+   "a": "An event to inspect the increment with stakeholders and gather feedback.",
+   "section": "C",
+   "w": [
+    "The event where the team chooses what it can deliver and how to do it.",
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal."
+   ]
+  },
+  {
+   "q": "What is meant by **Sprint Retrospective**?",
+   "a": "A team event to inspect how it worked and agree improvements.",
+   "section": "C",
+   "w": [
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "The cross-functional people who build the increment during each sprint.",
+    "Maximises product value and decides the order of the backlog."
+   ]
+  },
+  {
+   "q": "Which event is where the team chooses what it can deliver and how to do it?",
+   "a": "Sprint Planning",
+   "section": "C",
+   "w": [
+    "Sprint Review",
+    "Daily Scrum",
+    "Sprint Retrospective"
+   ]
+  },
+  {
+   "q": "The three parts of Sprint Planning are:",
+   "a": "Why (the goal), what (items that fit capacity) and how (tasks)",
+   "section": "C",
+   "w": [
+    "Who, when and where",
+    "Design, code and test",
+    "Start, stop and continue"
+   ]
+  },
+  {
+   "q": "In Sprint Planning, which items are chosen for the sprint?",
+   "a": "Those that fit the team's capacity",
+   "section": "C",
+   "w": [
+    "Every item in the backlog",
+    "Only the cheapest items",
+    "Items chosen at random"
+   ]
+  },
+  {
+   "q": "How long is the Daily Scrum?",
+   "a": "15 minutes",
+   "section": "C",
+   "w": [
+    "1 hour",
+    "5 minutes",
+    "Half a day"
+   ]
+  },
+  {
+   "q": "The Daily Scrum is held:",
+   "a": "At the same time and place every day",
+   "section": "C",
+   "w": [
+    "Whenever someone remembers",
+    "Only on Fridays",
+    "At the end of the sprint"
+   ]
+  },
+  {
+   "q": "In the Daily Scrum each person shares:",
+   "a": "Progress, plan and blockers",
+   "section": "C",
+   "w": [
+    "Salary and job title",
+    "Only finished work",
+    "Customer complaints only"
+   ]
+  },
+  {
+   "q": "Problems raised in the Daily Scrum are:",
+   "a": "Solved after the meeting, not during it",
+   "section": "C",
+   "w": [
+    "Solved during the meeting, however long it takes",
+    "Ignored",
+    "Sent to the customer"
+   ]
+  },
+  {
+   "q": "Which event is where the team inspects how it worked and agrees improvements?",
+   "a": "Sprint Retrospective",
+   "section": "C",
+   "w": [
+    "Sprint Review",
+    "Sprint Planning",
+    "Daily Scrum"
+   ]
+  },
+  {
+   "q": "How many improvements should a team pick in a retrospective?",
+   "a": "One or two",
+   "section": "C",
+   "w": [
+    "Ten or more",
+    "None",
+    "Every idea raised"
+   ]
+  },
+  {
+   "q": "Improvements agreed in a retrospective are:",
+   "a": "Added to the next sprint",
+   "section": "C",
+   "w": [
+    "Filed and forgotten",
+    "Sent to HR",
+    "Saved for next year"
+   ]
+  },
+  {
+   "q": "What is the difference between the Sprint Review and the Retrospective?",
+   "a": "The Review inspects the product; the Retrospective inspects the team",
+   "section": "C",
+   "w": [
+    "They are the same event",
+    "The Review inspects the team; the Retro inspects the product",
+    "Neither involves inspection"
+   ]
+  },
+  {
+   "q": "What is meant by **Velocity**?",
+   "a": "The amount of work a team typically completes in one sprint, used for forecasting.",
+   "section": "D",
+   "w": [
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "An event to inspect the increment with stakeholders and gather feedback."
+   ]
+  },
+  {
+   "q": "What is meant by **Kanban**?",
+   "a": "A flow method that visualises work on a board and limits work in progress.",
+   "section": "D",
+   "w": [
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "The amount of work a team typically completes in one sprint, used for forecasting.",
+    "The cross-functional people who build the increment during each sprint."
+   ]
+  },
+  {
+   "q": "Product Backlog items are refined until they are:",
+   "a": "Small and clear",
+   "section": "D",
+   "w": [
+    "Large and vague",
+    "Finished",
+    "Deleted"
+   ]
+  },
+  {
+   "q": "Which Product Backlog items are ready for the next sprint?",
+   "a": "The top items",
+   "section": "D",
+   "w": [
+    "The bottom items",
+    "Every item equally",
+    "Only items with no owner"
+   ]
+  },
+  {
+   "q": "The Definition of Done is agreed by:",
+   "a": "The whole team",
+   "section": "D",
+   "w": [
+    "Only the Product Owner",
+    "Only the customer",
+    "An outside auditor"
+   ]
+  },
+  {
+   "q": "The Definition of Done covers:",
+   "a": "Code, tests, security and documentation",
+   "section": "D",
+   "w": [
+    "Only the user interface",
+    "Only the budget",
+    "Only marketing"
+   ]
+  },
+  {
+   "q": "Velocity is usually calculated as:",
+   "a": "The average of the last three sprints",
+   "section": "D",
+   "w": [
+    "The best sprint ever",
+    "The first sprint only",
+    "The total of all sprints"
+   ]
+  },
+  {
+   "q": "Velocity should be used to:",
+   "a": "Forecast, never to compare teams",
+   "section": "D",
+   "w": [
+    "Compare teams",
+    "Rank developers",
+    "Set salaries"
+   ]
+  },
+  {
+   "q": "Kanban columns typically show:",
+   "a": "To Do, Doing, Done",
+   "section": "D",
+   "w": [
+    "Start, Stop, Continue",
+    "Must, Should, Could",
+    "Plan, Review, Retro"
+   ]
+  },
+  {
+   "q": "In Kanban, where cards pile up there is a:",
+   "a": "Bottleneck to fix",
+   "section": "D",
+   "w": [
+    "Finished product",
+    "New sprint",
+    "Velocity increase"
+   ]
+  },
+  {
+   "q": "What is meant by **Planning poker**?",
+   "a": "Team estimation: everyone shows a card (1, 2, 3, 5, 8) at the same time; if numbers differ, the highest and lowest explain and the team votes again.",
+   "section": "E",
+   "w": [
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "The ordered list of everything the product might need, owned by the Product Owner."
+   ]
+  },
+  {
+   "q": "What is meant by **Burndown chart**?",
+   "a": "Plots work remaining day by day against an ideal line to zero. Actual above ideal = behind; below = ahead; a flat stretch signals a blocker.",
+   "section": "E",
+   "w": [
+    "A retrospective format: cards are added silently, grouped, voted on, and the top two improvements get an owner and a due date.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal."
+   ]
+  },
+  {
+   "q": "What is meant by **Start / Stop / Continue**?",
+   "a": "A retrospective format: cards are added silently, grouped, voted on, and the top two improvements get an owner and a due date.",
+   "section": "E",
+   "w": [
+    "The amount of work a team typically completes in one sprint, used for forecasting.",
+    "The one outcome the team commits to for the sprint; it gives the team one reason to work together and should be written as a customer outcome, not a list of tasks.",
+    "The sum of all completed backlog items, usable at the end of every sprint."
+   ]
+  },
+  {
+   "q": "Why does a team set a limit such as 'no more than 3 cards in In Progress'?",
+   "a": "To stop half-finished work piling up (a Kanban WIP limit)",
+   "section": "E",
+   "w": [
+    "To make the board look tidy",
+    "To slow the team down",
+    "To hide work from the PO"
+   ]
+  },
+  {
+   "q": "What does WIP stand for?",
+   "a": "Work in Progress",
+   "section": "E",
+   "w": [
+    "Work in Planning",
+    "Weekly Improvement Plan",
+    "Wide Integration Process"
+   ]
+  },
+  {
+   "q": "Must, Should and Could labels help the Product Owner to:",
+   "a": "Order the backlog by priority",
+   "section": "E",
+   "w": [
+    "Estimate hours",
+    "Assign tasks",
+    "Run the retrospective"
+   ]
+  },
+  {
+   "q": "Which numbers are used on planning poker cards?",
+   "a": "1, 2, 3, 5, 8",
+   "section": "E",
+   "w": [
+    "1, 2, 3, 4, 5",
+    "10, 20, 30, 40",
+    "1, 10, 100"
+   ]
+  },
+  {
+   "q": "In planning poker, why does everyone show their card at the same time?",
+   "a": "To avoid the first speaker influencing others",
+   "section": "E",
+   "w": [
+    "To save time",
+    "So the Scrum Master can decide",
+    "Because the cards are secret"
+   ]
+  },
+  {
+   "q": "In planning poker, if the estimates differ:",
+   "a": "The highest and lowest explain, then the team votes again",
+   "section": "E",
+   "w": [
+    "The lowest number wins",
+    "The Product Owner picks",
+    "The item is deleted"
+   ]
+  },
+  {
+   "q": "On a burndown chart, an actual line above the ideal line means the team is:",
+   "a": "Behind",
+   "section": "E",
+   "w": [
+    "Ahead",
+    "Finished",
+    "On holiday"
+   ]
+  },
+  {
+   "q": "On a burndown chart, an actual line below the ideal line means the team is:",
+   "a": "Ahead",
+   "section": "E",
+   "w": [
+    "Behind",
+    "Blocked",
+    "Over budget"
+   ]
+  },
+  {
+   "q": "Retrospective actions are effective when each has:",
+   "a": "An owner and a due date",
+   "section": "E",
+   "w": [
+    "No owner",
+    "A long report",
+    "A new Scrum Master"
+   ]
+  }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Daily Scrum”?",
+   "o": [
+    "A team event to inspect how it worked and agree improvements.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "A flow method that visualises work on a board and limits work in progress.",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Definition of Done”?",
+   "o": [
+    "A shared checklist that says when an item is complete and releasable.",
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The ordered list of everything the product might need, owned by the Product Owner."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The cross-functional people who build the increment during each sprint.”",
+   "o": [
+    "Sprint Retrospective",
+    "Developers",
+    "Definition of Done",
+    "Scrum"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A short requirement written from the user's view: As a..., I want..., so that...”",
+   "o": [
+    "Product Owner",
+    "Scrum Master",
+    "Product Backlog",
+    "User Story"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “A team event to inspect how it worked and agree improvements.”",
+   "o": [
+    "Increment",
+    "Sprint Review",
+    "Sprint Planning",
+    "Sprint Retrospective"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Agile”?",
+   "o": [
+    "The cross-functional people who build the increment during each sprint.",
+    "The event where the team chooses what it can deliver and how to do it.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The ordered list of everything the product might need, owned by the Product Owner."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Developers”?",
+   "o": [
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "The cross-functional people who build the increment during each sprint.",
+    "The event where the team chooses what it can deliver and how to do it.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The ordered list of everything the product might need, owned by the Product Owner.”",
+   "o": [
+    "Sprint",
+    "Product Backlog",
+    "Sprint Retrospective",
+    "Scrum"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The amount of work a team typically completes in one sprint, used for forecasting.”",
+   "o": [
+    "Product Backlog",
+    "Velocity",
+    "Scrum",
+    "Definition of Done"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Maximises product value and decides the order of the backlog.”",
+   "o": [
+    "Sprint Retrospective",
+    "Product Backlog",
+    "User Story",
+    "Product Owner"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Sprint Planning”?",
+   "o": [
+    "The cross-functional people who build the increment during each sprint.",
+    "The event where the team chooses what it can deliver and how to do it.",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A flow method that visualises work on a board and limits work in progress.”",
+   "o": [
+    "Daily Scrum",
+    "Product Owner",
+    "Sprint Review",
+    "Kanban"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “The sum of all completed backlog items, usable at the end of every sprint.”",
+   "o": [
+    "User Story",
+    "Increment",
+    "Scrum Master",
+    "Sprint Planning"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “User Story”?",
+   "o": [
+    "The cross-functional people who build the increment during each sprint.",
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "A short requirement written from the user's view: As a..., I want..., so that..."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “A 15-minute daily check where developers align on progress toward the Sprint Goal.”",
+   "o": [
+    "Daily Scrum",
+    "Sprint Review",
+    "Sprint Planning",
+    "User Story"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The event where the team chooses what it can deliver and how to do it.”",
+   "o": [
+    "Sprint Retrospective",
+    "Agile",
+    "Product Backlog",
+    "Sprint Planning"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A shared checklist that says when an item is complete and releasable.”",
+   "o": [
+    "Definition of Done",
+    "User Story",
+    "Velocity",
+    "Sprint"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Scrum”?",
+   "o": [
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "A short requirement written from the user's view: As a..., I want..., so that..."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “An event to inspect the increment with stakeholders and gather feedback.”",
+   "o": [
+    "Scrum Master",
+    "Velocity",
+    "Developers",
+    "Sprint Review"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A lightweight framework where a small team delivers work in fixed-length sprints.”",
+   "o": [
+    "Sprint Retrospective",
+    "Sprint",
+    "Scrum",
+    "Sprint Review"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Product Owner”?",
+   "o": [
+    "Maximises product value and decides the order of the backlog.",
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "The sum of all completed backlog items, usable at the end of every sprint."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Sprint Retrospective”?",
+   "o": [
+    "A short requirement written from the user's view: As a..., I want..., so that...",
+    "A team event to inspect how it worked and agree improvements.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "An event to inspect the increment with stakeholders and gather feedback."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Scrum Master”?",
+   "o": [
+    "Coaches the team on Scrum and removes obstacles that block progress.",
+    "The event where the team chooses what it can deliver and how to do it.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Velocity”?",
+   "o": [
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "A flow method that visualises work on a board and limits work in progress.",
+    "The amount of work a team typically completes in one sprint, used for forecasting."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A time-box of one to four weeks that produces a usable product increment.”",
+   "o": [
+    "Scrum Master",
+    "User Story",
+    "Sprint",
+    "Sprint Review"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Product Backlog”?",
+   "o": [
+    "A team event to inspect how it worked and agree improvements.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "The cross-functional people who build the increment during each sprint."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Sprint”?",
+   "o": [
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "A flow method that visualises work on a board and limits work in progress.",
+    "A time-box of one to four weeks that produces a usable product increment."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Coaches the team on Scrum and removes obstacles that block progress.”",
+   "o": [
+    "Sprint Review",
+    "Scrum",
+    "Scrum Master",
+    "Developers"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Sprint Review”?",
+   "o": [
+    "A short requirement written from the user's view: As a..., I want..., so that...",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "The ordered list of everything the product might need, owned by the Product Owner."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Kanban”?",
+   "o": [
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "A flow method that visualises work on a board and limits work in progress.",
+    "Maximises product value and decides the order of the backlog.",
+    "The cross-functional people who build the increment during each sprint."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Increment”?",
+   "o": [
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "A shared checklist that says when an item is complete and releasable.",
+    "The Sprint Review inspects the product; the Sprint Retrospective inspects the team and how it works.",
+    "A time-box of one to four weeks that produces a usable product increment."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The one outcome the team commits to for the sprint; it gives the team one reason to work together and should be written as a customer outcome, not a list of tasks.”",
+   "o": [
+    "Sprint Goal",
+    "Increment",
+    "Review vs Retrospective",
+    "Must / Should / Could"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Sprint Backlog”?",
+   "o": [
+    "The items chosen for the current sprint, plus the plan (tasks) for building them; one of Scrum's three artifacts.",
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Must / Should / Could”?",
+   "o": [
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "Priority labels that help the Product Owner order the backlog.",
+    "The amount of work a team typically completes in one sprint, used for forecasting.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Review vs Retrospective”?",
+   "o": [
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The Sprint Review inspects the product; the Sprint Retrospective inspects the team and how it works.",
+    "The items chosen for the current sprint, plus the plan (tasks) for building them; one of Scrum's three artifacts."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A mindset of iterative delivery, customer collaboration and fast response to change.”",
+   "o": [
+    "Agile",
+    "Increment",
+    "Must / Should / Could",
+    "Definition of Done"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Sprint Goal”?",
+   "o": [
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The Sprint Review inspects the product; the Sprint Retrospective inspects the team and how it works.",
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "The one outcome the team commits to for the sprint; it gives the team one reason to work together and should be written as a customer outcome, not a list of tasks."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The items chosen for the current sprint, plus the plan (tasks) for building them; one of Scrum's three artifacts.”",
+   "o": [
+    "Definition of Done",
+    "Sprint Backlog",
+    "Velocity",
+    "Must / Should / Could"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Priority labels that help the Product Owner order the backlog.”",
+   "o": [
+    "Review vs Retrospective",
+    "Sprint Goal",
+    "Agile",
+    "Must / Should / Could"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The Sprint Review inspects the product; the Sprint Retrospective inspects the team and how it works.”",
+   "o": [
+    "Agile",
+    "Sprint Goal",
+    "Review vs Retrospective",
+    "Scrum"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A Kanban limit on work in progress (e.g. no more than 3 cards in In Progress); it stops half-finished work piling up.”",
+   "o": [
+    "Burndown chart",
+    "Planning poker",
+    "Start / Stop / Continue",
+    "WIP limit"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Team estimation: everyone shows a card (1, 2, 3, 5, 8) at the same time; if numbers differ, the highest and lowest explain and the team votes again.”",
+   "o": [
+    "Planning poker",
+    "Burndown chart",
+    "WIP limit",
+    "Start / Stop / Continue"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Burndown chart”?",
+   "o": [
+    "A Kanban limit on work in progress (e.g. no more than 3 cards in In Progress); it stops half-finished work piling up.",
+    "Plots work remaining day by day against an ideal line to zero. Actual above ideal = behind; below = ahead; a flat stretch signals a blocker.",
+    "Team estimation: everyone shows a card (1, 2, 3, 5, 8) at the same time; if numbers differ, the highest and lowest explain and the team votes again.",
+    "A retrospective format: cards are added silently, grouped, voted on, and the top two improvements get an owner and a due date."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “A retrospective format: cards are added silently, grouped, voted on, and the top two improvements get an owner and a due date.”",
+   "o": [
+    "Start / Stop / Continue",
+    "Planning poker",
+    "WIP limit",
+    "Burndown chart"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “WIP limit”?",
+   "o": [
+    "A Kanban limit on work in progress (e.g. no more than 3 cards in In Progress); it stops half-finished work piling up.",
+    "Plots work remaining day by day against an ideal line to zero. Actual above ideal = behind; below = ahead; a flat stretch signals a blocker.",
+    "Team estimation: everyone shows a card (1, 2, 3, 5, 8) at the same time; if numbers differ, the highest and lowest explain and the team votes again.",
+    "A retrospective format: cards are added silently, grouped, voted on, and the top two improvements get an owner and a due date."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Planning poker”?",
+   "o": [
+    "A Kanban limit on work in progress (e.g. no more than 3 cards in In Progress); it stops half-finished work piling up.",
+    "A retrospective format: cards are added silently, grouped, voted on, and the top two improvements get an owner and a due date.",
+    "Plots work remaining day by day against an ideal line to zero. Actual above ideal = behind; below = ahead; a flat stretch signals a blocker.",
+    "Team estimation: everyone shows a card (1, 2, 3, 5, 8) at the same time; if numbers differ, the highest and lowest explain and the team votes again."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Plots work remaining day by day against an ideal line to zero. Actual above ideal = behind; below = ahead; a flat stretch signals a blocker.”",
+   "o": [
+    "WIP limit",
+    "Start / Stop / Continue",
+    "Planning poker",
+    "Burndown chart"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Start / Stop / Continue”?",
+   "o": [
+    "Team estimation: everyone shows a card (1, 2, 3, 5, 8) at the same time; if numbers differ, the highest and lowest explain and the team votes again.",
+    "Plots work remaining day by day against an ideal line to zero. Actual above ideal = behind; below = ahead; a flat stretch signals a blocker.",
+    "A Kanban limit on work in progress (e.g. no more than 3 cards in In Progress); it stops half-finished work piling up.",
+    "A retrospective format: cards are added silently, grouped, voted on, and the top two improvements get an owner and a due date."
+   ],
+   "a": 3,
+   "section": "E"
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "groups": [
+  {
+   "title": "Title, objectives and why it matters",
+   "from": 1,
+   "to": 3,
+   "section": "A"
+  },
+  {
+   "title": "Understanding social engineering",
+   "from": 4,
+   "to": 7,
+   "section": "A"
+  },
+  {
+   "title": "Common attack techniques",
+   "from": 8,
+   "to": 13,
+   "section": "B"
+  },
+  {
+   "title": "Physical and in-person threats",
+   "from": 14,
+   "to": 17,
+   "section": "C"
+  },
+  {
+   "title": "Recognising and responding",
+   "from": 18,
+   "to": 20,
+   "section": "D"
+  },
+  {
+   "title": "Building a human firewall",
+   "from": 21,
+   "to": 28,
+   "section": "D"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/cyb1-day14/001.jpg",
+   "title": "Social Engineering & Human Threats",
+   "text": [
+    "BANK GRADUATE TRAINEE INTENSIVE",
+    "Recognising Manipulation Before It Reaches the System: From phishing emails to impersonation calls — how attackers target people, and how to hold the line.",
+    "Graduate Cohort",
+    "IT & Operations",
+    "Security Awareness"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/cyb1-day14/002.jpg",
+   "title": "Program Learning Objectives",
+   "text": [
+    "Core Competencies",
+    "Defensive Actions",
+    "Identify the Threat: Explain what social engineering is and why it works.",
+    "Recognize Tactics: Identify phishing, vishing, and smishing attempts.",
+    "Spot Advanced Attacks: Recognise spear phishing, whaling, and BEC scams.",
+    "Detect Manipulation: Recognise the psychological triggers attackers exploit.",
+    "Physical Security: Recognise physical threats like tailgating and shoulder surfing.",
+    "Identify Red Flags: List the common red flags of a social engineering attempt.",
+    "Respond Correctly: Describe the correct steps to take when you suspect an attack.",
+    "Be the Firewall: Explain your role as part of the organisation’s “human firewall”."
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/cyb1-day14/003.jpg",
+   "title": "Why This Matters to You",
+   "text": [
+    "Target",
+    "You are the Goal",
+    "People Are the Real Target",
+    "Most breaches start with a person, not a firewall — attackers find it easier to trick a human than to break encryption.",
+    "Banks are high-value targets. A single reply, click, or approved request can open the door to a much larger attack. You are the last line of defence."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/cyb1-day14/004.jpg",
+   "title": "Understanding Social Engineering",
+   "text": [
+    "MODULE 1",
+    "What it is, why it works, and the psychology attackers rely on."
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/cyb1-day14/005.jpg",
+   "title": "What Is Social Engineering?",
+   "text": [
+    "Manipulation",
+    "The art of manipulating people into breaking normal security procedures or revealing confidential information.",
+    "Human Behaviour",
+    "Targets human behaviour instead of technical vulnerabilities. Relies on trust, urgency, fear, or a desire to be helpful.",
+    "The First Step",
+    "Can happen by email, phone, text, in person, or on social media. Often the first step in a much larger attack."
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/cyb1-day14/006.jpg",
+   "title": "Why Attackers Target People",
+   "text": [
+    "Attacking a System",
+    "Attacking a Person",
+    "Technical Skill: Requires technical skill and tools.",
+    "Blocked by Controls: Often blocked by firewalls, patching, monitoring.",
+    "Leaves Traces: Leaves detectable technical traces.",
+    "Low Barrier: Only requires a believable message or story.",
+    "Bypasses Tech: Bypasses most technical controls entirely.",
+    "Exploits Emotion: Exploits trust, urgency, or helpfulness."
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/cyb1-day14/007.jpg",
+   "title": "The Psychology Behind Social Engineering",
+   "text": [
+    "Psychological Trigger · Example Tactic",
+    "Authority · “This is the branch manager — I need this now.”",
+    "Urgency · “Your account will be locked in 10 minutes.”",
+    "Fear · “Suspicious activity detected on your account.”",
+    "Trust · Impersonating a known colleague or vendor.",
+    "Helpfulness · “Can you just hold the door, my hands are full?”",
+    "Curiosity · An enticing subject line or a “found” USB drive."
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/cyb1-day14/008.jpg",
+   "title": "Common Attack Techniques",
+   "text": [
+    "MODULE 2",
+    "Learning to recognise the messages, calls, and stories attackers use."
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/cyb1-day14/009.jpg",
+   "title": "Phishing: The Most Common Attack",
+   "text": [
+    "Type · How It Works · Typical Goal",
+    "Mass Phishing · Generic emails sent to thousands of people at once. · Steal login credentials at scale.",
+    "Spear Phishing · Targeted at a specific person, using personal details. · Access to one account or system.",
+    "Whaling · Targeted at senior executives specifically. · Large financial transfers or major data.",
+    "Clone Phishing · A copy of a real, previously seen email, altered slightly. · Bypass suspicion by looking familiar."
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/cyb1-day14/010.jpg",
+   "title": "Anatomy of a Phishing Email",
+   "text": [
+    "Red Flags!",
+    "Sender domain looks unofficial!",
+    "Manufactured urgency & threats!",
+    "Generic greeting, not your name!",
+    "Suspicious link language!",
+    "Spelling error (“Securty”)"
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/cyb1-day14/011.jpg",
+   "title": "Spear Phishing, Whaling & BEC",
+   "text": [
+    "Targeted Attacks",
+    "BEC Scenario",
+    "Why it works: authority + urgency + explicitly avoiding verification.",
+    "Spear Phishing: Targeted using details about you or your role.",
+    "Whaling: Spear phishing aimed at senior leaders.",
+    "BEC: Impersonating an executive or vendor to authorise a payment.",
+    "The Fake CFO",
+    "“Hi, this is the CFO. I’m in a closed-door meeting and can’t talk. I need you to process an urgent wire transfer to a new supplier today — please don’t call me, just reply here to confirm once it’s done.”"
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/cyb1-day14/012.jpg",
+   "title": "Vishing & Smishing",
+   "text": [
+    "Vishing (Voice Phishing)",
+    "Smishing (SMS Phishing)",
+    "Mechanism: A phone call from someone claiming to be IT, a bank official, or a regulator.",
+    "Example: “This is IT Security — I need your login to fix a critical issue right now.”",
+    "Mechanism: A text message with a fraudulent link or urgent request.",
+    "Example: “Your card has been blocked. Verify now: bit.ly/bank-verify”"
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/cyb1-day14/013.jpg",
+   "title": "Pretexting & Impersonation",
+   "text": [
+    "The New Vendor",
+    "“We’ve just been onboarded as your payment processor — here are our new bank details.”",
+    "The Panicked Executive",
+    "“I’m travelling and locked out — can you reset my password and email it to me?”",
+    "The IT Technician",
+    "“We’re doing urgent maintenance — I need your login to fix your account.”"
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/cyb1-day14/014.jpg",
+   "title": "Physical & In-Person Threats",
+   "text": [
+    "MODULE 3",
+    "Social engineering doesn’t only happen on screen — it walks through the door too."
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/cyb1-day14/015.jpg",
+   "title": "Tailgating & Physical Security",
+   "text": [
+    "How It Happens",
+    "The Right Response",
+    "Someone carrying boxes asks you to hold the door.",
+    "A person in a delivery uniform walks in behind you.",
+    "Someone claims they “forgot their badge” at a busy entrance.",
+    "Politely ask everyone to badge in individually.",
+    "Direct unbadged visitors to reception, courteously.",
+    "Report repeated tailgating attempts to security."
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/cyb1-day14/016.jpg",
+   "title": "Baiting & Quid Pro Quo",
+   "text": [
+    "Baiting",
+    "Quid Pro Quo",
+    "Mechanism: Leaving something tempting — like a labelled USB drive — for someone to pick up and plug in out of curiosity.",
+    "Example: A USB drive labelled “Layoffs 2026” left in the car park.",
+    "Mechanism: Offering something in exchange for information or access — a “favour for a favour.”",
+    "Example: “I’ll fix your slow laptop — just give me your login first.”"
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/cyb1-day14/017.jpg",
+   "title": "Shoulder Surfing & Dumpster Diving",
+   "text": [
+    "Shoulder Surfing",
+    "Dumpster Diving",
+    "Watching you type a password or PIN in public.",
+    "Reading sensitive information on your screen nearby.",
+    "Common in open-plan offices and on public transport.",
+    "Searching discarded paper for account or personal details.",
+    "Recovering sticky notes with passwords written down.",
+    "Piecing together information from printed reports."
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/cyb1-day14/018.jpg",
+   "title": "Recognising & Responding",
+   "text": [
+    "MODULE 4",
+    "Turning awareness into the right action, every time."
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/cyb1-day14/019.jpg",
+   "title": "Red Flags Checklist",
+   "text": [
+    "Unexpected urgency or pressure to act immediately",
+    "A request to bypass normal procedures or approvals",
+    "Asked to keep the request secret or avoid verifying it",
+    "Sender address or phone number looks slightly “off”",
+    "Unusual request for credentials, codes, or payments",
+    "Emotional pressure — fear, guilt, excitement, or curiosity",
+    "Generic greeting despite claiming a personal relationship",
+    "Spelling, grammar, or formatting that feels inconsistent"
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/cyb1-day14/020.jpg",
+   "title": "What to Do When You Suspect an Attack",
+   "text": [
+    "1. Pause",
+    "Don’t click, reply, transfer, or share — slow down first.",
+    "2. Verify",
+    "Contact the person through a known, separate channel.",
+    "3. Report",
+    "Alert your security or IT team right away.",
+    "4. Don’t Engage",
+    "Avoid replying to or confronting the attacker directly."
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/cyb1-day14/021.jpg",
+   "title": "Building a Human Firewall",
+   "text": [
+    "MODULE 5",
+    "Turning today’s awareness into everyday habits and a stronger security culture."
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/cyb1-day14/022.jpg",
+   "title": "Your Role as the Human Firewall",
+   "text": [
+    "Stay Skeptical, Stay Kind",
+    "Slow Down Under Pressure",
+    "Verify Independently",
+    "Speak Up",
+    "Question unusual requests without becoming paranoid of colleagues.",
+    "Urgency is a tactic — treat it as a reason to verify, not to rush.",
+    "Use contact details you already trust, never ones just given to you.",
+    "A quick question to security costs nothing; a mistake can cost a lot."
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/cyb1-day14/023.jpg",
+   "title": "Security Culture & Reporting",
+   "text": [
+    "Reporting Procedures",
+    "Why Reporting Matters",
+    "Report suspicious emails, calls, or visitors right away.",
+    "Use your organisation’s official reporting channel every time.",
+    "Share what you learn — one caught phish helps protect everyone.",
+    "Helps security teams block the attack for others.",
+    "Builds a record if the same attacker tries again.",
+    "Confirms whether a wider campaign is underway.",
+    "Turns one person’s catch into everyone’s protection."
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/cyb1-day14/024.jpg",
+   "title": "Policies That Protect You",
+   "text": [
+    "Control · How It Helps",
+    "Callback Verification · Confirm unusual requests using a known, pre-saved number.",
+    "Dual Control / Maker-Checker · A second person must independently approve sensitive actions.",
+    "Out-of-Band Confirmation · Verify a request through a different channel than it arrived on.",
+    "Payment Detail Change Rules · Extra verification required whenever bank details are updated.",
+    "Clear Escalation Path · Everyone knows exactly who to contact when something feels wrong."
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/cyb1-day14/025.jpg",
+   "title": "Lab: Spot the Phish",
+   "text": [
+    "The Scenario",
+    "Analysis & Action",
+    "Identify the Threat",
+    "You receive an email from \"HR-Updates@bank-portal-login.com\" stating you must review a mandatory policy update by EOD or face suspension. It contains a link to \"Log in to portal.\"",
+    "Identify three red flags in this scenario.",
+    "Determine the correct immediate action.",
+    "Identify what you should NOT do.",
+    "Red Flag 1: Unofficial sender domain (bank-portal-login.com).",
+    "Red Flag 2: Manufactured urgency and threat of suspension.",
+    "Red Flag 3: Suspicious link to \"log in.\"",
+    "Action: Report via the official phishing button/channel.",
+    "Do NOT: Click the link, reply, or forward to colleagues."
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/cyb1-day14/026.jpg",
+   "title": "Quick Reference: Red Flags Cheat Sheet",
+   "text": [
+    "Communication Channels",
+    "Tactics & Responses",
+    "EMAIL: Urgent tone, odd sender address, unexpected link/attachment.",
+    "PHONE: Caller creates pressure, asks for credentials, refuses to be called back.",
+    "IN PERSON: No visible badge, tailgating at doors, overly familiar stranger.",
+    "REQUESTS: Bypass normal process, secrecy requested, new payment details.",
+    "LANGUAGE: Threats or deadlines, flattery or favours, generic greeting.",
+    "YOUR RESPONSE: Pause and verify, use known contact info, report immediately."
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/cyb1-day14/027.jpg",
+   "title": "Key Takeaways",
+   "text": [
+    "Social engineering targets people, not just technology.",
+    "Urgency, authority, and fear are the attacker’s favourite tools.",
+    "Phishing, vishing, smishing, and pretexting all follow the same patterns.",
+    "Pause and verify independently — never use contact details from the request itself.",
+    "Reporting quickly protects you and everyone else in the organisation."
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/cyb1-day14/028.jpg",
+   "title": "Q&A and Further Resources",
+   "text": [
+    "There are no small questions when the goal is protecting customer trust and money.",
+    "Your organisation’s official phishing-reporting address or button.",
+    "Security awareness portal and past incident bulletins.",
+    "The IT Security / Fraud team’s escalation contact.",
+    "Phishing Reporting",
+    "Security Awareness",
+    "Escalation Contacts"
+   ]
+  }
+ ]
+}

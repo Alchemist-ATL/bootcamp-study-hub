@@ -1,0 +1,5562 @@
+{
+ "id": "win-day11",
+ "day": 11,
+ "title": "Windows OS and Virtualization",
+ "short": "WIN",
+ "subtitle": "Windows architecture and administration, then hypervisors, VMs and Hyper-V.",
+ "facilitator": "Munachi Umeh",
+ "color": "#0067b8",
+ "icon": "🪟",
+ "sections": {
+  "A": "Operating systems, Windows architecture, boot and file systems",
+  "B": "Active Directory, permissions, Registry and services",
+  "C": "Networking, security, mobile apps and patching",
+  "D": "PowerShell, logs, monitoring and server roles",
+  "E": "Virtualization basics, hypervisors and platforms",
+  "F": "Hyper-V, VM operations, availability, security and DR"
+ },
+ "notes": [
+  {
+   "type": "p",
+   "text": "These notes cover **Windows OS and Virtualization**: how Windows is structured, core admin tasks (users, permissions, services, updates and logs), what virtualization is and why the bank runs on it, and Hyper-V and comparable platforms."
+  },
+  {
+   "type": "h1",
+   "text": "Part 1: Windows OS fundamentals"
+  },
+  {
+   "type": "h2",
+   "text": "What is an operating system?"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**The manager of hardware and software**: the OS mediates every request between applications and hardware (CPU time, memory, disk, I/O), so programs never touch hardware directly.",
+    "**The interface users see**: Explorer, the Start menu and the shell are the visible layer; most real work happens beneath it.",
+    "**A platform for everything else**: every app, service and VM runs on top of an OS; Windows is the one you will support most."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Windows Client vs Windows Server"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Windows Client (10 / 11)",
+    "Windows Server (2019 / 2022)"
+   ],
+   "rows": [
+    [
+     "Built for a single interactive user",
+     "Built to host services for many users"
+    ],
+    [
+     "Optimised for desktop apps and UX",
+     "No desktop bloat: roles and features instead"
+    ],
+    [
+     "Limited concurrent network connections",
+     "Runs Active Directory, DNS, DHCP, Hyper-V"
+    ],
+    [
+     "Used on employee workstations",
+     "The backbone of the bank's back office"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Architecture, layer by layer (bottom up)"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Layer",
+    "Role"
+   ],
+   "rows": [
+    [
+     "Hardware",
+     "CPU, memory, disk, network adapters"
+    ],
+    [
+     "HAL",
+     "Hides device differences"
+    ],
+    [
+     "Kernel",
+     "Processes, threads, memory, scheduling"
+    ],
+    [
+     "System services",
+     "svchost, services.exe"
+    ],
+    [
+     "Win32 / APIs",
+     "Interfaces apps call instead of touching hardware"
+    ],
+    [
+     "Applications",
+     "Software users and the bank's systems interact with"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The boot process"
+  },
+  {
+   "type": "n",
+   "items": [
+    "**Firmware (UEFI/BIOS)**: Power-on self test, then hand-off.",
+    "**Boot Manager**: bootmgfw.efi loads the boot loader.",
+    "**winload.exe**: Loads kernel, HAL, boot drivers.",
+    "**Kernel init**: ntoskrnl.exe starts subsystems and session manager.",
+    "**Logon**: Winlogon shows the login screen."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "File systems: NTFS vs ReFS"
+  },
+  {
+   "type": "table",
+   "header": [
+    "NTFS",
+    "ReFS (Resilient File System)"
+   ],
+   "rows": [
+    [
+     "Default for Windows client and most Server volumes",
+     "Built for large-scale, high-availability storage"
+    ],
+    [
+     "Permissions, encryption, compression",
+     "Self-healing: detects and corrects corruption"
+    ],
+    [
+     "Mature, universally compatible",
+     "Used with Storage Spaces and Hyper-V data volumes"
+    ],
+    [
+     "Best default for system and boot drives",
+     "Not bootable: data volumes only"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Active Directory and domains"
+  },
+  {
+   "type": "p",
+   "text": "**Active Directory (AD)** lets Windows Server centrally manage identities and resources. Instead of every server keeping its own user list, machines join a **domain** and trust AD for authentication and policy. At the bank, AD is how access to nearly every internal system is granted, tracked and revoked."
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Domain**: the security boundary.",
+    "**Domain Controller**: hosts AD and authenticates logons.",
+    "**Organizational Units**: organise objects and apply policy.",
+    "**Group Policy**: pushes settings to many machines at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Users, groups and permissions"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**User accounts** represent a person or service and carry logon credentials.",
+    "**Security groups** bundle users so permissions are assigned once, to the group.",
+    "**ACLs** are attached to files and resources and define who can read, write or execute.",
+    "**Role-based access**: least privilege; staff get only what their role requires."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The Registry"
+  },
+  {
+   "type": "p",
+   "text": "A hierarchical settings database of **keys and values**, Windows' central nervous system for settings. The two root hives you touch most are **HKEY_LOCAL_MACHINE** (system-wide) and **HKEY_CURRENT_USER** (per-user). A bad manual edit can stop Windows from booting: back up a key first, and prefer Group Policy or PowerShell."
+  },
+  {
+   "type": "h2",
+   "text": "Windows services"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Background processes that run without a user logged on (print spooler, DNS client, SQL Server).",
+    "The **Service Control Manager (SCM)** starts, stops and monitors every registered service.",
+    "Each runs under its own service account, never with more permission than it needs.",
+    "Managed with **services.msc**, or Get-Service / Set-Service in PowerShell."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Networking basics"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**IP addressing**: every device needs a unique address.",
+    "**DNS** translates names (like intranet.bank) into IP addresses.",
+    "**DHCP** assigns IP addresses automatically as devices join.",
+    "**Windows Firewall** filters inbound and outbound traffic by rule, port and application."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Security essentials"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Built-in protection",
+    "What it does"
+   ],
+   "rows": [
+    [
+     "Microsoft Defender",
+     "Real-time malware protection"
+    ],
+    [
+     "Windows Firewall",
+     "Network traffic filtering"
+    ],
+    [
+     "BitLocker",
+     "Full-disk encryption at rest"
+    ],
+    [
+     "Windows Hello",
+     "Biometric / PIN sign-in"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Why it matters at a bank: customer and financial data demands strong controls; regulators expect documented, enforced policy; endpoint compromise is a top breach vector; security settings are pushed via Group Policy."
+  },
+  {
+   "type": "h2",
+   "text": "Application security (mobile)"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Every app is **untrusted by default**: sandboxing isolates apps; permissions (contacts, camera, storage) must be requested and granted.",
+    "Sensitive data is **encrypted on-device** and only sent over **TLS-secured** connections to the bank's APIs.",
+    "Bank-approved apps are distributed and monitored via **MDM**, with regular review of permissions and third-party libraries."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Patch management"
+  },
+  {
+   "type": "p",
+   "text": "Unpatched systems are one of the most common ways attackers gain a foothold. Windows Update delivers security fixes, feature updates and driver patches, but in a bank patches are tested, scheduled and rolled out in controlled waves."
+  },
+  {
+   "type": "b",
+   "items": [
+    "**WSUS / Intune** distribute approved updates.",
+    "**Patch Tuesday** sets the monthly cadence.",
+    "**Test rings** validate before broad rollout.",
+    "**Compliance reporting** confirms coverage."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "PowerShell"
+  },
+  {
+   "type": "p",
+   "text": "A scripting shell, not just a command line: it works with structured **.NET objects** instead of plain text. Commands (cmdlets) are **Verb-Noun** (Get-Process, Stop-Service, New-ADUser). Bulk user creation, health checks and repetitive admin are scripted rather than clicked."
+  },
+  {
+   "type": "h2",
+   "text": "Event Viewer and monitoring"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Log",
+    "Records"
+   ],
+   "rows": [
+    [
+     "Application",
+     "Events from installed applications and services"
+    ],
+    [
+     "System",
+     "Events from Windows itself and its drivers"
+    ],
+    [
+     "Security",
+     "Logon attempts, privilege use, audit-policy events (investigations)"
+    ],
+    [
+     "Setup",
+     "What happened during OS installation and updates"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Task Manager**: Performance tab shows CPU, memory, disk and network load (first stop when slow); Processes tab isolates what is consuming resources. **Resource Monitor** gives per-process disk and network detail or spots a handle conflict."
+  },
+  {
+   "type": "h2",
+   "text": "Server roles and features"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Role",
+    "Purpose"
+   ],
+   "rows": [
+    [
+     "Active Directory DS",
+     "Identity and authentication for the domain"
+    ],
+    [
+     "DNS Server",
+     "Name resolution"
+    ],
+    [
+     "File & Storage Services",
+     "Shared drives, quotas, storage"
+    ],
+    [
+     "Hyper-V",
+     "Turns the server into a virtualization host"
+    ],
+    [
+     "Web Server (IIS)",
+     "Internal web apps and portals"
+    ],
+    [
+     "Remote Desktop Services",
+     "Desktops and apps delivered remotely"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "Part 2: Virtualization foundations"
+  },
+  {
+   "type": "p",
+   "text": "**Virtualization** uses a layer of software called a **hypervisor** to split one physical server's CPU, memory and storage into several independent **virtual machines**. Each VM runs its own OS and apps, isolated, as if it had the hardware to itself. Many workloads share one box safely instead of one lightly loaded server per application."
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Host**: the hardware where a hypervisor is installed.",
+    "**Guest**: a VM created on a hypervisor; its OS is the guest operating system.",
+    "**Hypervisor**: software or firmware that creates and runs VMs; also called a **Virtual Machine Manager (VMM)**.",
+    "**VMware**: a virtualization provider, the most widely used VM solution; founded **1998**; VMware Workstation **1999**; VMware ESX **2001**."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Why use virtualization:** efficient use of resources, simplified administration, high fault tolerance, rapid provision and lower TCO."
+  },
+  {
+   "type": "p",
+   "text": "**Why it matters for banking:** lower costs (fewer servers to buy, power, cool and maintain), faster provisioning (minutes, not weeks), stronger DR (VMs snapshot and replicate easily), and isolation per application (smaller blast radius)."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Type of virtualization",
+    "What it does"
+   ],
+   "rows": [
+    [
+     "Server",
+     "Many virtual servers on one host: the core of most data centres"
+    ],
+    [
+     "Desktop",
+     "Desktops run centrally, streamed to thin clients or laptops"
+    ],
+    [
+     "Network",
+     "Virtual switches, routers and firewalls decoupled from physical gear"
+    ],
+    [
+     "Storage",
+     "Physical storage pooled and presented as virtual disks"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Type 1: bare metal",
+    "Type 2: hosted"
+   ],
+   "rows": [
+    [
+     "Runs directly on hardware",
+     "Runs as an app on a host OS"
+    ],
+    [
+     "No host OS: better performance",
+     "Simpler to install, more overhead"
+    ],
+    [
+     "Hyper-V, VMware ESXi",
+     "VMware Workstation, VirtualBox"
+    ],
+    [
+     "Standard for production data centres",
+     "Labs, dev and personal testing"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Hyper-V",
+    "VMware vSphere"
+   ],
+   "rows": [
+    [
+     "Built into Windows Server, no extra licensing",
+     "Long-standing enterprise market leader"
+    ],
+    [
+     "Deeply integrated with AD",
+     "Rich clustering and migration"
+    ],
+    [
+     "Hyper-V Manager or PowerShell",
+     "Managed via vCenter Server"
+    ],
+    [
+     "Used across most of the bank's estate",
+     "Common in mixed, multi-vendor environments"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "VMs vs containers"
+  },
+  {
+   "type": "p",
+   "text": "A **VM** virtualizes the hardware and runs a full guest OS: heavier, strongly isolated, boots in minutes. A **container** virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies: lighter, starts in seconds. The bank uses both: VMs for core systems, containers for fast-moving apps."
+  },
+  {
+   "type": "h2",
+   "text": "Hyper-V deep dive"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Component",
+    "Purpose"
+   ],
+   "rows": [
+    [
+     "Hyper-V Manager",
+     "GUI console to create and manage VMs"
+    ],
+    [
+     "Virtual Switch",
+     "Connects VMs to each other and the physical network"
+    ],
+    [
+     "Virtual hard disks (VHDX)",
+     "A VM's disk: portable, resizable"
+    ],
+    [
+     "Checkpoints",
+     "Point-in-time snapshots to revert to"
+    ],
+    [
+     "Replica",
+     "Asynchronous replication to a second site for DR"
+    ],
+    [
+     "PowerShell module",
+     "Scripts everything the GUI can do, at scale"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Anatomy of a VM:** vCPU (cores from the host CPUs), vRAM (from host memory), vDisk (virtual hard disk file) and vNIC (virtual adapter on a virtual switch)."
+  },
+  {
+   "type": "h2",
+   "text": "Checkpoints, availability and networking"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Checkpoint**: captures disk state (and optionally memory); take one before a patch, config change or upgrade test. It lives on the same host storage and chains together: a short-term safety net, **not a substitute for backup**.",
+    "Hosts are **clustered**: **failover clustering** restarts VMs on a surviving host; **Live Migration** moves a running VM with no downtime (patch during business hours); **shared storage** lets any host reach the disk; **quorum** prevents split-brain.",
+    "Virtual networking: **virtual switch**, **VLAN tagging** (logical segmentation without extra cabling), **NAT** (isolated VMs share one address outward), **isolated/private** networks for testing or security."
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "SAN",
+    "Software-defined (e.g. vSAN)"
+   ],
+   "rows": [
+    [
+     "Dedicated high-speed storage network",
+     "Pools local disks across hosts"
+    ],
+    [
+     "Block-level storage to hosts",
+     "No separate SAN hardware"
+    ],
+    [
+     "Backbone for clustered, shared VM storage",
+     "Scales by adding hosts"
+    ],
+    [
+     "Traditional choice for large data centres",
+     "Increasingly common"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Security, backup and best practice"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Isolation is the first line of defence, but misconfiguration can undermine it.",
+    "Patch the hypervisor: a host vulnerability affects every VM on it.",
+    "Hyper-V Manager / vCenter credentials control whole fleets: protect them like crown jewels.",
+    "DR: regular tested VM-level backups, offsite replication, defined **RPO and RTO** per system, periodic failover drills.",
+    "Don't over-allocate CPU/RAM; monitor host and VM health; document what runs where (sprawl is the enemy); patch hosts and guests alike."
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "term": "Operating system",
+   "meaning": "The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly."
+  },
+  {
+   "term": "Windows Client (10 / 11)",
+   "meaning": "Built for a single interactive user and desktop apps, with limited concurrent network connections; used on employee workstations."
+  },
+  {
+   "term": "Windows Server (2019 / 2022)",
+   "meaning": "Built to host services for many users, with roles and features instead of desktop bloat; runs Active Directory, DNS, DHCP and Hyper-V."
+  },
+  {
+   "term": "HAL",
+   "meaning": "Hardware Abstraction Layer: hides device differences from the rest of the OS."
+  },
+  {
+   "term": "Kernel",
+   "meaning": "Manages processes, threads, memory and scheduling at the lowest software level."
+  },
+  {
+   "term": "System services",
+   "meaning": "Background processes (svchost, services.exe) that provide OS functionality."
+  },
+  {
+   "term": "Win32 / APIs",
+   "meaning": "The interfaces applications call instead of talking to hardware directly."
+  },
+  {
+   "term": "UEFI / BIOS",
+   "meaning": "Firmware that runs the power-on self test, then hands off to the boot loader."
+  },
+  {
+   "term": "bootmgfw.efi",
+   "meaning": "The Boot Manager: locates and loads the Windows Boot Loader."
+  },
+  {
+   "term": "winload.exe",
+   "meaning": "The Windows Boot Loader: loads the kernel, HAL and boot-critical drivers into memory."
+  },
+  {
+   "term": "ntoskrnl.exe",
+   "meaning": "The kernel executable: initialises subsystems and starts the session manager."
+  },
+  {
+   "term": "Winlogon",
+   "meaning": "Presents the login screen; the user session begins."
+  },
+  {
+   "term": "NTFS",
+   "meaning": "The default file system for Windows client and most Server volumes; supports permissions, encryption and compression; mature and universally compatible; best for system and boot drives."
+  },
+  {
+   "term": "ReFS",
+   "meaning": "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable."
+  },
+  {
+   "term": "Active Directory (AD)",
+   "meaning": "The directory service that lets Windows Server centrally manage identities and resources; machines join a domain and trust AD for authentication and policy."
+  },
+  {
+   "term": "Domain",
+   "meaning": "The security boundary in Active Directory."
+  },
+  {
+   "term": "Domain Controller",
+   "meaning": "The server that hosts Active Directory and authenticates logons."
+  },
+  {
+   "term": "Organizational Unit (OU)",
+   "meaning": "Organises AD objects and is used to apply policy."
+  },
+  {
+   "term": "Group Policy",
+   "meaning": "Pushes settings to many machines at once, including security settings."
+  },
+  {
+   "term": "Security group",
+   "meaning": "Bundles users so permissions are assigned once, to the group, not to each person."
+  },
+  {
+   "term": "ACL",
+   "meaning": "Access Control List: attached to files and resources; defines which accounts can read, write or execute."
+  },
+  {
+   "term": "Role-based access",
+   "meaning": "Least-privilege model: staff get only the access their role requires."
+  },
+  {
+   "term": "Registry",
+   "meaning": "A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings."
+  },
+  {
+   "term": "HKEY_LOCAL_MACHINE / HKEY_CURRENT_USER",
+   "meaning": "The two root hives touched most: system-wide settings and per-user settings."
+  },
+  {
+   "term": "Windows service",
+   "meaning": "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server."
+  },
+  {
+   "term": "SCM",
+   "meaning": "Service Control Manager: starts, stops and monitors every registered service."
+  },
+  {
+   "term": "services.msc",
+   "meaning": "The console for managing services; Get-Service / Set-Service do the same in PowerShell."
+  },
+  {
+   "term": "DNS",
+   "meaning": "Translates human-readable names (like intranet.bank) into IP addresses."
+  },
+  {
+   "term": "DHCP",
+   "meaning": "Automatically assigns IP addresses to devices as they join the network."
+  },
+  {
+   "term": "Windows Firewall",
+   "meaning": "Filters inbound and outbound traffic by rule, port and application."
+  },
+  {
+   "term": "Microsoft Defender",
+   "meaning": "Built-in real-time malware protection."
+  },
+  {
+   "term": "BitLocker",
+   "meaning": "Built-in full-disk encryption at rest."
+  },
+  {
+   "term": "Windows Hello",
+   "meaning": "Biometric or PIN sign-in."
+  },
+  {
+   "term": "Mobile app sandboxing",
+   "meaning": "Isolates each app from the others; access to contacts, camera, storage and more must be explicitly requested and granted. Every app is untrusted by default."
+  },
+  {
+   "term": "MDM",
+   "meaning": "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries."
+  },
+  {
+   "term": "WSUS / Intune",
+   "meaning": "Tools that distribute approved Windows updates."
+  },
+  {
+   "term": "Patch Tuesday",
+   "meaning": "Sets the monthly patching cadence."
+  },
+  {
+   "term": "Test rings",
+   "meaning": "Groups that validate a patch before broad rollout."
+  },
+  {
+   "term": "PowerShell",
+   "meaning": "A scripting shell that works with structured .NET objects instead of plain text; the backbone of IT automation."
+  },
+  {
+   "term": "Cmdlet",
+   "meaning": "A PowerShell command named Verb-Noun, e.g. Get-Process, Stop-Service, New-ADUser."
+  },
+  {
+   "term": "Security log",
+   "meaning": "Event Viewer log of logon attempts, privilege use and audit-policy events; critical for investigations."
+  },
+  {
+   "term": "Setup log",
+   "meaning": "Event Viewer log of what happened during OS installation and updates."
+  },
+  {
+   "term": "Resource Monitor",
+   "meaning": "Gives per-process disk and network detail and helps spot handle conflicts, beyond Task Manager."
+  },
+  {
+   "term": "IIS",
+   "meaning": "Web Server role in Windows Server: hosts internal web applications and portals."
+  },
+  {
+   "term": "RDS",
+   "meaning": "Remote Desktop Services: delivers desktops and apps to users remotely."
+  },
+  {
+   "term": "Virtualization",
+   "meaning": "Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines."
+  },
+  {
+   "term": "Hypervisor",
+   "meaning": "Software or firmware that creates and runs virtual machines; also known as a Virtual Machine Manager (VMM)."
+  },
+  {
+   "term": "Virtual machine (VM)",
+   "meaning": "A software container that runs its own OS and acts like a standalone computer, using a small portion of the underlying hardware."
+  },
+  {
+   "term": "Host",
+   "meaning": "The hardware where a hypervisor is installed."
+  },
+  {
+   "term": "Guest",
+   "meaning": "A virtual machine created on a hypervisor; its OS is the guest operating system."
+  },
+  {
+   "term": "VMware",
+   "meaning": "A virtualization provider and the most widely used VM solution: founded 1998, VMware Workstation 1999, VMware ESX 2001."
+  },
+  {
+   "term": "Type 1 hypervisor",
+   "meaning": "Bare metal: runs directly on hardware with no host OS, better performance; e.g. Hyper-V, VMware ESXi; the standard for production data centres."
+  },
+  {
+   "term": "Type 2 hypervisor",
+   "meaning": "Hosted: runs as an application on a host OS; simpler but more overhead; e.g. VMware Workstation, VirtualBox; for labs, dev and testing."
+  },
+  {
+   "term": "Hyper-V",
+   "meaning": "Microsoft's hypervisor, built into Windows Server with no extra licensing, integrated with AD, managed by Hyper-V Manager or PowerShell; used across most of the bank's estate."
+  },
+  {
+   "term": "VMware vSphere",
+   "meaning": "Long-standing enterprise market leader with rich clustering and migration features, managed via vCenter Server."
+  },
+  {
+   "term": "Container",
+   "meaning": "Virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies; lightweight, starts in seconds."
+  },
+  {
+   "term": "VHDX",
+   "meaning": "The Hyper-V virtual hard disk file that acts as a VM's disk; portable and resizable."
+  },
+  {
+   "term": "Checkpoint (snapshot)",
+   "meaning": "A point-in-time capture of a VM's disk state (and optionally memory) to revert to; a short-term safety net, not a backup."
+  },
+  {
+   "term": "Hyper-V Replica",
+   "meaning": "Asynchronous replication of a VM to a second site for disaster recovery."
+  },
+  {
+   "term": "vCPU / vRAM / vDisk / vNIC",
+   "meaning": "A VM's virtual processor cores, memory, virtual hard disk file and virtual network adapter, all drawn from the host."
+  },
+  {
+   "term": "Failover clustering",
+   "meaning": "Restarts VMs on a surviving host after a host failure."
+  },
+  {
+   "term": "Live Migration",
+   "meaning": "Moves a running VM from one host to another with zero downtime."
+  },
+  {
+   "term": "Quorum",
+   "meaning": "Prevents a split-brain cluster."
+  },
+  {
+   "term": "VLAN tagging",
+   "meaning": "Segments traffic logically without separate physical cabling."
+  },
+  {
+   "term": "NAT networking",
+   "meaning": "Lets isolated VMs reach external networks through one shared address."
+  },
+  {
+   "term": "SAN (storage)",
+   "meaning": "A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage."
+  },
+  {
+   "term": "Software-defined storage (vSAN)",
+   "meaning": "Pools local disks across hosts into one store, needs no separate SAN hardware and scales by adding hosts."
+  },
+  {
+   "term": "RPO and RTO",
+   "meaning": "Recovery objectives defined per system in a good disaster-recovery plan."
+  },
+  {
+   "term": "VM sprawl",
+   "meaning": "Untracked VMs; they become untracked risk, so document what is running where."
+  }
+ ],
+ "examples": [
+  {
+   "type": "p",
+   "text": "Scenarios that apply the Windows and virtualization ideas."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Situation",
+    "Right tool or answer"
+   ],
+   "rows": [
+    [
+     "Revert a VM if a patch fails",
+     "Take a checkpoint first"
+    ],
+    [
+     "Recover from a whole-site failure",
+     "Backups plus Hyper-V Replica to a second site, not checkpoints"
+    ],
+    [
+     "Patch a host during business hours",
+     "Live Migrate its VMs to another host"
+    ],
+    [
+     "Create 200 AD users",
+     "A PowerShell script (New-ADUser)"
+    ],
+    [
+     "Investigate failed logons",
+     "Security log in Event Viewer"
+    ],
+    [
+     "Give a team read access to a share",
+     "Add them to a security group and grant the group"
+    ],
+    [
+     "Encrypt a stolen laptop's disk",
+     "BitLocker"
+    ],
+    [
+     "Boot volume file system",
+     "NTFS (ReFS is not bootable)"
+    ],
+    [
+     "Hypervisor for a trainee's laptop lab",
+     "Type 2 (VMware Workstation, VirtualBox)"
+    ],
+    [
+     "Production data centre hypervisor",
+     "Type 1 (Hyper-V, ESXi)"
+    ]
+   ]
+  }
+ ],
+ "cheatsheet": [
+  {
+   "type": "h2",
+   "text": "Windows OS and Virtualization: one page"
+  },
+  {
+   "type": "p",
+   "text": "**Layers:** Hardware → HAL → Kernel → System services → Win32/APIs → Applications."
+  },
+  {
+   "type": "p",
+   "text": "**Boot:** UEFI/BIOS → bootmgfw.efi → winload.exe → ntoskrnl.exe → Winlogon."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Term",
+    "One line"
+   ],
+   "rows": [
+    [
+     "NTFS / ReFS",
+     "Default and bootable / self-healing, data only"
+    ],
+    [
+     "Domain / DC / OU / GPO",
+     "Security boundary / authenticates / organises / pushes settings"
+    ],
+    [
+     "ACL",
+     "Who can read, write, execute"
+    ],
+    [
+     "HKLM / HKCU",
+     "System-wide / per-user"
+    ],
+    [
+     "SCM",
+     "Starts, stops, monitors services"
+    ],
+    [
+     "DNS / DHCP",
+     "Name → IP / hands out IPs"
+    ],
+    [
+     "Defender / BitLocker / Hello",
+     "Malware / disk encryption / biometric sign-in"
+    ],
+    [
+     "WSUS, Intune, Patch Tuesday, test rings",
+     "Controlled patching"
+    ],
+    [
+     "Cmdlet",
+     "Verb-Noun"
+    ],
+    [
+     "Security log",
+     "Logons and privilege use"
+    ],
+    [
+     "Hypervisor (VMM)",
+     "Creates and runs VMs"
+    ],
+    [
+     "Host / guest",
+     "Hardware with hypervisor / the VM"
+    ],
+    [
+     "Type 1 / Type 2",
+     "Bare metal (Hyper-V, ESXi) / hosted (Workstation, VirtualBox)"
+    ],
+    [
+     "Checkpoint",
+     "Revert point, not a backup"
+    ],
+    [
+     "Live Migration / quorum",
+     "Zero-downtime move / no split-brain"
+    ],
+    [
+     "VLAN / NAT",
+     "Logical segmentation / shared outbound address"
+    ]
+   ]
+  }
+ ],
+ "infographics": [
+  {
+   "kind": "pyramid",
+   "title": "Windows architecture",
+   "sub": "Applications on top, hardware at the base",
+   "levels": [
+    {
+     "t": "Applications",
+     "d": "Software users and the bank's systems interact with"
+    },
+    {
+     "t": "Win32 / APIs",
+     "d": "Interfaces apps call instead of touching hardware"
+    },
+    {
+     "t": "System services",
+     "d": "svchost, services.exe"
+    },
+    {
+     "t": "Kernel",
+     "d": "Processes, threads, memory, scheduling"
+    },
+    {
+     "t": "HAL",
+     "d": "Hides device differences"
+    },
+    {
+     "t": "Hardware",
+     "d": "CPU, memory, disk, network adapters"
+    }
+   ],
+   "keys": [
+    "▲ What users touch",
+    "▼ The physical layer"
+   ],
+   "slide": 7
+  },
+  {
+   "kind": "flow",
+   "title": "The Windows boot process",
+   "sub": "Power on to logon",
+   "steps": [
+    {
+     "t": "Firmware (UEFI/BIOS)",
+     "d": "Power-on self test, then hand-off"
+    },
+    {
+     "t": "Boot Manager",
+     "d": "bootmgfw.efi loads the boot loader"
+    },
+    {
+     "t": "winload.exe",
+     "d": "Loads kernel, HAL, boot drivers"
+    },
+    {
+     "t": "Kernel init",
+     "d": "ntoskrnl.exe starts subsystems and session manager"
+    },
+    {
+     "t": "Logon",
+     "d": "Winlogon shows the login screen"
+    }
+   ],
+   "note": "POST happens in firmware before the boot manager runs.",
+   "slide": 8
+  },
+  {
+   "kind": "compare",
+   "title": "NTFS vs ReFS",
+   "sub": "Which file system where",
+   "cols": [
+    {
+     "t": "NTFS",
+     "tone": "good",
+     "items": [
+      "Default; system and boot drives",
+      "Permissions, encryption, compression",
+      "Mature, compatible"
+     ]
+    },
+    {
+     "t": "ReFS",
+     "items": [
+      "Large, high-availability storage",
+      "Self-healing",
+      "Storage Spaces, Hyper-V data",
+      "Not bootable"
+     ]
+    }
+   ],
+   "slide": 9
+  },
+  {
+   "kind": "grid",
+   "title": "Active Directory objects",
+   "sub": "Central identity and policy",
+   "items": [
+    {
+     "t": "Domain",
+     "d": "The security boundary"
+    },
+    {
+     "t": "Domain Controller",
+     "d": "Hosts AD, authenticates logons"
+    },
+    {
+     "t": "Organizational Unit",
+     "d": "Organises objects, applies policy"
+    },
+    {
+     "t": "Group Policy",
+     "d": "Pushes settings to many machines"
+    }
+   ],
+   "slide": 10
+  },
+  {
+   "kind": "grid",
+   "title": "Built-in Windows security",
+   "sub": "Four protections",
+   "items": [
+    {
+     "t": "Microsoft Defender",
+     "d": "Real-time malware protection"
+    },
+    {
+     "t": "Windows Firewall",
+     "d": "Filters traffic by rule, port, app"
+    },
+    {
+     "t": "BitLocker",
+     "d": "Full-disk encryption at rest"
+    },
+    {
+     "t": "Windows Hello",
+     "d": "Biometric / PIN sign-in"
+    }
+   ],
+   "slide": 15
+  },
+  {
+   "kind": "grid",
+   "title": "Event Viewer logs",
+   "sub": "Where to look",
+   "items": [
+    {
+     "t": "Application",
+     "d": "Installed apps and services"
+    },
+    {
+     "t": "System",
+     "d": "Windows and drivers"
+    },
+    {
+     "t": "Security",
+     "d": "Logons, privilege use, audit"
+    },
+    {
+     "t": "Setup",
+     "d": "Installation and updates"
+    }
+   ],
+   "slide": 19
+  },
+  {
+   "kind": "compare",
+   "title": "Type 1 vs Type 2 hypervisors",
+   "sub": "Bare metal vs hosted",
+   "cols": [
+    {
+     "t": "Type 1: bare metal",
+     "tone": "good",
+     "items": [
+      "On the hardware, no host OS",
+      "Better performance",
+      "Hyper-V, VMware ESXi",
+      "Production data centres"
+     ]
+    },
+    {
+     "t": "Type 2: hosted",
+     "items": [
+      "App on a host OS",
+      "Simpler, more overhead",
+      "VMware Workstation, VirtualBox",
+      "Labs, dev, testing"
+     ]
+    }
+   ],
+   "slide": 32
+  },
+  {
+   "kind": "compare",
+   "title": "VMs vs containers",
+   "sub": "Isolation at different levels",
+   "cols": [
+    {
+     "t": "Virtual machine",
+     "items": [
+      "Virtualizes hardware",
+      "Full guest OS each",
+      "Strong isolation",
+      "Boots in minutes"
+     ]
+    },
+    {
+     "t": "Container",
+     "tone": "good",
+     "items": [
+      "Virtualizes the OS",
+      "Shares host kernel",
+      "Lightweight",
+      "Starts in seconds"
+     ]
+    }
+   ],
+   "slide": 34
+  },
+  {
+   "kind": "grid",
+   "title": "Why virtualize",
+   "sub": "Five benefits",
+   "items": [
+    {
+     "t": "Efficient use of resources",
+     "d": "Many workloads per box"
+    },
+    {
+     "t": "Simplified administration",
+     "d": "Manage VMs as files"
+    },
+    {
+     "t": "High fault tolerance",
+     "d": "Clustering, migration"
+    },
+    {
+     "t": "Rapid provision",
+     "d": "Minutes, not weeks"
+    },
+    {
+     "t": "Lower TCO",
+     "d": "Fewer servers to buy, power, cool"
+    }
+   ],
+   "slide": 26
+  },
+  {
+   "kind": "grid",
+   "title": "Anatomy of a VM",
+   "sub": "Drawn from the host",
+   "items": [
+    {
+     "t": "vCPU",
+     "d": "Cores from host CPUs"
+    },
+    {
+     "t": "vRAM",
+     "d": "From host memory"
+    },
+    {
+     "t": "vDisk",
+     "d": "Virtual hard disk file (VHDX)"
+    },
+    {
+     "t": "vNIC",
+     "d": "Adapter on a virtual switch"
+    }
+   ],
+   "slide": 36
+  },
+  {
+   "kind": "grid",
+   "title": "High availability",
+   "sub": "Keeping banking VMs up",
+   "items": [
+    {
+     "t": "Failover clustering",
+     "d": "Restart VMs after host failure"
+    },
+    {
+     "t": "Live Migration",
+     "d": "Move running VMs, zero downtime"
+    },
+    {
+     "t": "Shared storage",
+     "d": "Any host reaches the disk"
+    },
+    {
+     "t": "Quorum",
+     "d": "Prevents split-brain"
+    }
+   ],
+   "slide": 38
+  }
+ ],
+ "questions": [
+  {
+   "id": "win11-001",
+   "section": "A",
+   "q": "What is the main job of an operating system?",
+   "answer": "Managing hardware and software by mediating requests between applications and hardware",
+   "wrong": [
+    "Storing customer accounts",
+    "Designing web pages",
+    "Replacing the CPU"
+   ],
+   "why": "The OS mediates every request between apps and hardware.",
+   "level": 1
+  },
+  {
+   "id": "win11-002",
+   "section": "A",
+   "q": "Explorer, the Start menu and the shell are part of the OS's:",
+   "answer": "User interface",
+   "wrong": [
+    "Kernel",
+    "HAL",
+    "Boot loader"
+   ],
+   "why": "They are the visible layer users see.",
+   "level": 1
+  },
+  {
+   "id": "win11-003",
+   "section": "A",
+   "q": "Windows 10 and 11 are examples of:",
+   "answer": "Windows Client",
+   "wrong": [
+    "Windows Server",
+    "Hypervisors",
+    "File systems"
+   ],
+   "why": "Client: 10/11; Server: 2019/2022.",
+   "level": 1
+  },
+  {
+   "id": "win11-004",
+   "section": "A",
+   "q": "Windows Server 2019 and 2022 are built to:",
+   "answer": "Host services for many users",
+   "wrong": [
+    "Serve a single interactive user",
+    "Run only games",
+    "Replace Active Directory"
+   ],
+   "why": "Server hosts services for many users.",
+   "level": 1
+  },
+  {
+   "id": "win11-005",
+   "section": "A",
+   "q": "Which of these is NOT a feature of Windows Client?",
+   "answer": "Runs Active Directory, DNS and DHCP for the organisation",
+   "wrong": [
+    "Built for a single interactive user",
+    "Optimised for desktop apps",
+    "Limited concurrent network connections"
+   ],
+   "why": "AD, DNS, DHCP and Hyper-V run on Windows Server.",
+   "level": 2
+  },
+  {
+   "id": "win11-006",
+   "section": "A",
+   "q": "Instead of desktop bloat, Windows Server uses:",
+   "answer": "Roles and features",
+   "wrong": [
+    "Themes and wallpapers",
+    "Games and widgets",
+    "Only the command prompt"
+   ],
+   "why": "No desktop bloat: roles and features instead.",
+   "level": 2
+  },
+  {
+   "id": "win11-007",
+   "section": "A",
+   "q": "What does HAL stand for?",
+   "answer": "Hardware Abstraction Layer",
+   "wrong": [
+    "High Availability Link",
+    "Host Access List",
+    "Hardware Application Loader"
+   ],
+   "why": "HAL: Hardware Abstraction Layer.",
+   "level": 1
+  },
+  {
+   "id": "win11-008",
+   "section": "A",
+   "q": "The HAL:",
+   "answer": "Hides device differences from the rest of the OS",
+   "wrong": [
+    "Encrypts the disk",
+    "Shows the login screen",
+    "Assigns IP addresses"
+   ],
+   "why": "The HAL hides hardware differences.",
+   "level": 1
+  },
+  {
+   "id": "win11-009",
+   "section": "A",
+   "q": "Which layer manages processes, threads, memory and scheduling at the lowest software level?",
+   "answer": "Kernel",
+   "wrong": [
+    "Applications",
+    "Win32 APIs",
+    "Explorer"
+   ],
+   "why": "That is the kernel.",
+   "level": 1
+  },
+  {
+   "id": "win11-010",
+   "section": "A",
+   "q": "svchost and services.exe belong to which Windows layer?",
+   "answer": "System services",
+   "wrong": [
+    "Hardware",
+    "HAL",
+    "Applications"
+   ],
+   "why": "System services are background processes such as svchost and services.exe.",
+   "level": 2
+  },
+  {
+   "id": "win11-011",
+   "section": "A",
+   "q": "Applications talk to Windows through:",
+   "answer": "Win32 / APIs instead of the hardware directly",
+   "wrong": [
+    "Direct access to the CPU",
+    "The Registry only",
+    "The BIOS"
+   ],
+   "why": "Apps call APIs instead of talking to hardware.",
+   "level": 2
+  },
+  {
+   "id": "win11-012",
+   "section": "A",
+   "q": "What is the first stage of the Windows boot process?",
+   "answer": "Firmware (UEFI/BIOS)",
+   "wrong": [
+    "Winlogon",
+    "Kernel init",
+    "winload.exe"
+   ],
+   "why": "Firmware runs POST, then hands off to the boot loader.",
+   "level": 1
+  },
+  {
+   "id": "win11-013",
+   "section": "A",
+   "q": "Which file is the Windows Boot Manager?",
+   "answer": "bootmgfw.efi",
+   "wrong": [
+    "winload.exe",
+    "ntoskrnl.exe",
+    "services.exe"
+   ],
+   "why": "bootmgfw.efi locates and loads the boot loader.",
+   "level": 2
+  },
+  {
+   "id": "win11-014",
+   "section": "A",
+   "q": "Which file loads the kernel, HAL and boot-critical drivers into memory?",
+   "answer": "winload.exe",
+   "wrong": [
+    "bootmgfw.efi",
+    "Winlogon",
+    "svchost"
+   ],
+   "why": "winload.exe loads them.",
+   "level": 2
+  },
+  {
+   "id": "win11-015",
+   "section": "A",
+   "q": "Which file initialises subsystems and starts the session manager?",
+   "answer": "ntoskrnl.exe",
+   "wrong": [
+    "winload.exe",
+    "bootmgfw.efi",
+    "Explorer.exe"
+   ],
+   "why": "ntoskrnl.exe is kernel init.",
+   "level": 2
+  },
+  {
+   "id": "win11-016",
+   "section": "A",
+   "q": "Which component presents the Windows login screen?",
+   "answer": "Winlogon",
+   "wrong": [
+    "HAL",
+    "SCM",
+    "BitLocker"
+   ],
+   "why": "Winlogon presents the login screen.",
+   "level": 1
+  },
+  {
+   "id": "win11-017",
+   "section": "A",
+   "q": "What is the correct boot order?",
+   "answer": "UEFI/BIOS → bootmgfw.efi → winload.exe → ntoskrnl.exe → Winlogon",
+   "wrong": [
+    "Winlogon → winload.exe → UEFI/BIOS → ntoskrnl.exe → bootmgfw.efi",
+    "bootmgfw.efi → UEFI/BIOS → ntoskrnl.exe → winload.exe → Winlogon",
+    "UEFI/BIOS → winload.exe → bootmgfw.efi → Winlogon → ntoskrnl.exe"
+   ],
+   "why": "Firmware, boot manager, loader, kernel, logon.",
+   "level": 2
+  },
+  {
+   "id": "win11-018",
+   "section": "A",
+   "q": "Which file system is the default for Windows client and most Server volumes?",
+   "answer": "NTFS",
+   "wrong": [
+    "ReFS",
+    "FAT",
+    "VHDX"
+   ],
+   "why": "NTFS is the default.",
+   "level": 1
+  },
+  {
+   "id": "win11-019",
+   "section": "A",
+   "q": "What does ReFS stand for?",
+   "answer": "Resilient File System",
+   "wrong": [
+    "Remote File Service",
+    "Registry File System",
+    "Redundant Fast Storage"
+   ],
+   "why": "ReFS: Resilient File System.",
+   "level": 1
+  },
+  {
+   "id": "win11-020",
+   "section": "A",
+   "q": "Which file system is self-healing, detecting and correcting corruption?",
+   "answer": "ReFS",
+   "wrong": [
+    "NTFS",
+    "FAT32",
+    "ACL"
+   ],
+   "why": "ReFS is self-healing.",
+   "level": 2
+  },
+  {
+   "id": "win11-021",
+   "section": "A",
+   "q": "Which statement about ReFS is true?",
+   "answer": "It is not bootable; it is for data volumes only",
+   "wrong": [
+    "It is the best choice for boot drives",
+    "It is the default for Windows 11 system drives",
+    "It does not support Hyper-V"
+   ],
+   "why": "ReFS is not bootable.",
+   "level": 2
+  },
+  {
+   "id": "win11-022",
+   "section": "A",
+   "q": "Which file system is the best default for system and boot drives?",
+   "answer": "NTFS",
+   "wrong": [
+    "ReFS",
+    "vSAN",
+    "VHDX"
+   ],
+   "why": "NTFS for system and boot drives.",
+   "level": 2
+  },
+  {
+   "id": "win11-023",
+   "section": "B",
+   "q": "What is Active Directory?",
+   "answer": "The directory service that lets Windows Server centrally manage identities and resources",
+   "wrong": [
+    "A file system",
+    "A hypervisor",
+    "A malware scanner"
+   ],
+   "why": "AD centrally manages identities and resources.",
+   "level": 1
+  },
+  {
+   "id": "win11-024",
+   "section": "B",
+   "q": "In Active Directory, the security boundary is the:",
+   "answer": "Domain",
+   "wrong": [
+    "Organizational Unit",
+    "Registry",
+    "Firewall"
+   ],
+   "why": "The domain is the security boundary.",
+   "level": 1
+  },
+  {
+   "id": "win11-025",
+   "section": "B",
+   "q": "Which server hosts Active Directory and authenticates logons?",
+   "answer": "Domain Controller",
+   "wrong": [
+    "File server",
+    "Web server",
+    "DHCP client"
+   ],
+   "why": "The Domain Controller hosts AD and authenticates logons.",
+   "level": 1
+  },
+  {
+   "id": "win11-026",
+   "section": "B",
+   "q": "Organizational Units are used to:",
+   "answer": "Organise objects and apply policy",
+   "wrong": [
+    "Encrypt disks",
+    "Replicate VMs",
+    "Assign IP addresses"
+   ],
+   "why": "OUs organise objects and apply policy.",
+   "level": 1
+  },
+  {
+   "id": "win11-027",
+   "section": "B",
+   "q": "Which feature pushes settings to many machines at once?",
+   "answer": "Group Policy",
+   "wrong": [
+    "Task Manager",
+    "Resource Monitor",
+    "Checkpoints"
+   ],
+   "why": "Group Policy pushes settings.",
+   "level": 1
+  },
+  {
+   "id": "win11-028",
+   "section": "B",
+   "q": "Assigning permissions once to a set of users rather than to each person uses:",
+   "answer": "Security groups",
+   "wrong": [
+    "ACL hives",
+    "Checkpoints",
+    "Service accounts only"
+   ],
+   "why": "Groups bundle users for permissions.",
+   "level": 2
+  },
+  {
+   "id": "win11-029",
+   "section": "B",
+   "q": "What does ACL stand for?",
+   "answer": "Access Control List",
+   "wrong": [
+    "Active Command Line",
+    "Account Credential Log",
+    "Application Control Layer"
+   ],
+   "why": "ACL: Access Control List.",
+   "level": 1
+  },
+  {
+   "id": "win11-030",
+   "section": "B",
+   "q": "Access Control Lists define:",
+   "answer": "Which accounts can read, write or execute a file or resource",
+   "wrong": [
+    "The boot order",
+    "Which VM runs on which host",
+    "The IP address of a device"
+   ],
+   "why": "ACLs set read, write, execute rights.",
+   "level": 2
+  },
+  {
+   "id": "win11-031",
+   "section": "B",
+   "q": "Role-based access follows which model?",
+   "answer": "Least privilege",
+   "wrong": [
+    "Maximum privilege",
+    "Shared passwords",
+    "Open access"
+   ],
+   "why": "Staff get only the access their role requires.",
+   "level": 1
+  },
+  {
+   "id": "win11-032",
+   "section": "B",
+   "q": "The Windows Registry is:",
+   "answer": "A hierarchical settings database of keys and values",
+   "wrong": [
+    "A list of installed printers",
+    "A log of logon attempts",
+    "A type of hypervisor"
+   ],
+   "why": "It stores OS and app configuration as keys and values.",
+   "level": 1
+  },
+  {
+   "id": "win11-033",
+   "section": "B",
+   "q": "Which Registry hive holds system-wide settings?",
+   "answer": "HKEY_LOCAL_MACHINE",
+   "wrong": [
+    "HKEY_CURRENT_USER",
+    "HKEY_GUEST",
+    "HKEY_TEMP"
+   ],
+   "why": "HKLM is system-wide; HKCU is per-user.",
+   "level": 2
+  },
+  {
+   "id": "win11-034",
+   "section": "B",
+   "q": "Which Registry hive holds per-user settings?",
+   "answer": "HKEY_CURRENT_USER",
+   "wrong": [
+    "HKEY_LOCAL_MACHINE",
+    "HKEY_DOMAIN",
+    "HKEY_SERVICE"
+   ],
+   "why": "HKCU is per-user.",
+   "level": 2
+  },
+  {
+   "id": "win11-035",
+   "section": "B",
+   "q": "What should you do before editing a Registry key by hand?",
+   "answer": "Back up the key",
+   "wrong": [
+    "Disable the firewall",
+    "Delete the user's profile",
+    "Restart the domain controller"
+   ],
+   "why": "A bad edit can stop Windows booting; back up first.",
+   "level": 2
+  },
+  {
+   "id": "win11-036",
+   "section": "B",
+   "q": "Windows services are:",
+   "answer": "Background processes that run without a user logged on",
+   "wrong": [
+    "Applications that need a user to click them",
+    "Registry hives",
+    "Event logs"
+   ],
+   "why": "Services run in the background without a logged-on user.",
+   "level": 1
+  },
+  {
+   "id": "win11-037",
+   "section": "B",
+   "q": "Which component starts, stops and monitors every registered service?",
+   "answer": "Service Control Manager (SCM)",
+   "wrong": [
+    "Winlogon",
+    "HAL",
+    "DHCP"
+   ],
+   "why": "The SCM manages services.",
+   "level": 1
+  },
+  {
+   "id": "win11-038",
+   "section": "B",
+   "q": "Which console is used to manage Windows services?",
+   "answer": "services.msc",
+   "wrong": [
+    "regedit only",
+    "bootmgfw.efi",
+    "vCenter"
+   ],
+   "why": "services.msc, or Get-Service / Set-Service in PowerShell.",
+   "level": 2
+  },
+  {
+   "id": "win11-039",
+   "section": "B",
+   "q": "Each Windows service should run with:",
+   "answer": "Its own account and no more permission than it needs",
+   "wrong": [
+    "Domain administrator rights",
+    "The user's personal password",
+    "No account at all"
+   ],
+   "why": "Service accounts follow least privilege.",
+   "level": 2
+  },
+  {
+   "id": "win11-040",
+   "section": "C",
+   "q": "What does DNS do?",
+   "answer": "Translates human-readable names into IP addresses",
+   "wrong": [
+    "Assigns IP addresses automatically",
+    "Encrypts disks",
+    "Filters traffic by port"
+   ],
+   "why": "DNS: names to IP addresses.",
+   "level": 1
+  },
+  {
+   "id": "win11-041",
+   "section": "C",
+   "q": "What does DHCP do?",
+   "answer": "Automatically assigns IP addresses to devices",
+   "wrong": [
+    "Translates names into IP addresses",
+    "Scans for malware",
+    "Stores Registry settings"
+   ],
+   "why": "DHCP hands out IP addresses.",
+   "level": 1
+  },
+  {
+   "id": "win11-042",
+   "section": "C",
+   "q": "Windows Firewall filters traffic by:",
+   "answer": "Rule, port and application",
+   "wrong": [
+    "Colour and size",
+    "User's job title",
+    "Screen resolution"
+   ],
+   "why": "By rule, port and application.",
+   "level": 1
+  },
+  {
+   "id": "win11-043",
+   "section": "C",
+   "q": "Which built-in Windows feature gives real-time malware protection?",
+   "answer": "Microsoft Defender",
+   "wrong": [
+    "BitLocker",
+    "Windows Hello",
+    "WSUS"
+   ],
+   "why": "Defender provides real-time malware protection.",
+   "level": 1
+  },
+  {
+   "id": "win11-044",
+   "section": "C",
+   "q": "BitLocker provides:",
+   "answer": "Full-disk encryption at rest",
+   "wrong": [
+    "Biometric sign-in",
+    "Malware scanning",
+    "IP address assignment"
+   ],
+   "why": "BitLocker encrypts the disk at rest.",
+   "level": 1
+  },
+  {
+   "id": "win11-045",
+   "section": "C",
+   "q": "Windows Hello provides:",
+   "answer": "Biometric or PIN sign-in",
+   "wrong": [
+    "Disk encryption",
+    "Patch distribution",
+    "Virtual switching"
+   ],
+   "why": "Windows Hello is biometric/PIN sign-in.",
+   "level": 1
+  },
+  {
+   "id": "win11-046",
+   "section": "C",
+   "q": "How are security settings pushed to bank machines?",
+   "answer": "Via Group Policy",
+   "wrong": [
+    "By e-mail to each user",
+    "Through the BIOS",
+    "By editing each Registry by hand"
+   ],
+   "why": "Security settings are pushed via Group Policy.",
+   "level": 2
+  },
+  {
+   "id": "win11-047",
+   "section": "C",
+   "q": "Which is a top breach vector?",
+   "answer": "Endpoint compromise",
+   "wrong": [
+    "Too many printers",
+    "Using NTFS",
+    "Using Windows Hello"
+   ],
+   "why": "Endpoint compromise is a top breach vector.",
+   "level": 2
+  },
+  {
+   "id": "win11-048",
+   "section": "C",
+   "q": "On mobile, every app is treated as:",
+   "answer": "Untrusted by default",
+   "wrong": [
+    "Trusted by default",
+    "Part of the kernel",
+    "A domain controller"
+   ],
+   "why": "Every app is untrusted by default; sandboxing isolates it.",
+   "level": 2
+  },
+  {
+   "id": "win11-049",
+   "section": "C",
+   "q": "Mobile OS sandboxing:",
+   "answer": "Isolates each app from the others",
+   "wrong": [
+    "Shares all data between apps",
+    "Removes the need for permissions",
+    "Encrypts the network cable"
+   ],
+   "why": "Sandboxing isolates apps; permissions must be granted.",
+   "level": 2
+  },
+  {
+   "id": "win11-050",
+   "section": "C",
+   "q": "Sensitive mobile data is sent to the bank's APIs only over:",
+   "answer": "TLS-secured connections",
+   "wrong": [
+    "Plain HTTP",
+    "Bluetooth",
+    "SMS"
+   ],
+   "why": "Data in transit uses TLS.",
+   "level": 2
+  },
+  {
+   "id": "win11-051",
+   "section": "C",
+   "q": "What does MDM stand for?",
+   "answer": "Mobile Device Management",
+   "wrong": [
+    "Main Data Module",
+    "Multi-Domain Manager",
+    "Mobile Data Migration"
+   ],
+   "why": "MDM: Mobile Device Management.",
+   "level": 1
+  },
+  {
+   "id": "win11-052",
+   "section": "C",
+   "q": "Unpatched systems are:",
+   "answer": "One of the most common ways attackers gain a foothold",
+   "wrong": [
+    "Faster than patched ones",
+    "Required by regulators",
+    "Immune to malware"
+   ],
+   "why": "Unpatched systems are a common foothold.",
+   "level": 2
+  },
+  {
+   "id": "win11-053",
+   "section": "C",
+   "q": "Which tools distribute approved Windows updates?",
+   "answer": "WSUS and Intune",
+   "wrong": [
+    "BitLocker and Hello",
+    "Hyper-V and vCenter",
+    "DNS and DHCP"
+   ],
+   "why": "WSUS / Intune distribute approved updates.",
+   "level": 2
+  },
+  {
+   "id": "win11-054",
+   "section": "C",
+   "q": "What sets the monthly patching cadence?",
+   "answer": "Patch Tuesday",
+   "wrong": [
+    "Live Migration",
+    "Group Policy",
+    "Quorum"
+   ],
+   "why": "Patch Tuesday sets the monthly cadence.",
+   "level": 1
+  },
+  {
+   "id": "win11-055",
+   "section": "C",
+   "q": "What validates a patch before broad rollout?",
+   "answer": "Test rings",
+   "wrong": [
+    "Checkpoints",
+    "ACLs",
+    "Winlogon"
+   ],
+   "why": "Test rings validate before rollout.",
+   "level": 2
+  },
+  {
+   "id": "win11-056",
+   "section": "C",
+   "q": "In a bank, patches are:",
+   "answer": "Tested, scheduled and rolled out in controlled waves",
+   "wrong": [
+    "Applied blindly as soon as released",
+    "Never applied",
+    "Applied only by users"
+   ],
+   "why": "Never applied blindly.",
+   "level": 2
+  },
+  {
+   "id": "win11-057",
+   "section": "D",
+   "q": "How is PowerShell different from the classic Command Prompt?",
+   "answer": "It works with structured .NET objects instead of plain text",
+   "wrong": [
+    "It only works with plain text",
+    "It cannot run scripts",
+    "It has no commands"
+   ],
+   "why": "PowerShell works with .NET objects.",
+   "level": 2
+  },
+  {
+   "id": "win11-058",
+   "section": "D",
+   "q": "PowerShell commands (cmdlets) follow which naming pattern?",
+   "answer": "Verb-Noun",
+   "wrong": [
+    "Noun-Verb",
+    "Number-Letter",
+    "Verb only"
+   ],
+   "why": "Get-Process, Stop-Service, New-ADUser.",
+   "level": 1
+  },
+  {
+   "id": "win11-059",
+   "section": "D",
+   "q": "Which of these is a PowerShell cmdlet?",
+   "answer": "Get-Process",
+   "wrong": [
+    "services.msc",
+    "winload.exe",
+    "HKEY_CURRENT_USER"
+   ],
+   "why": "Get-Process follows Verb-Noun.",
+   "level": 1
+  },
+  {
+   "id": "win11-060",
+   "section": "D",
+   "q": "Bulk user creation and health checks are best done with:",
+   "answer": "PowerShell scripts",
+   "wrong": [
+    "Clicking through each screen manually",
+    "Task Manager",
+    "Windows Hello"
+   ],
+   "why": "PowerShell is the backbone of IT automation.",
+   "level": 2
+  },
+  {
+   "id": "win11-061",
+   "section": "D",
+   "q": "Which Event Viewer log records logon attempts and privilege use?",
+   "answer": "Security log",
+   "wrong": [
+    "Application log",
+    "System log",
+    "Setup log"
+   ],
+   "why": "Security log; critical for investigations.",
+   "level": 1
+  },
+  {
+   "id": "win11-062",
+   "section": "D",
+   "q": "Which log records events raised by Windows itself and its drivers?",
+   "answer": "System log",
+   "wrong": [
+    "Application log",
+    "Security log",
+    "Setup log"
+   ],
+   "why": "System log: Windows and drivers.",
+   "level": 1
+  },
+  {
+   "id": "win11-063",
+   "section": "D",
+   "q": "Which log records what happened during OS installation and updates?",
+   "answer": "Setup log",
+   "wrong": [
+    "Security log",
+    "Application log",
+    "System log"
+   ],
+   "why": "Setup log.",
+   "level": 1
+  },
+  {
+   "id": "win11-064",
+   "section": "D",
+   "q": "Events raised by installed applications and services go to the:",
+   "answer": "Application log",
+   "wrong": [
+    "Security log",
+    "Setup log",
+    "Boot log"
+   ],
+   "why": "Application log.",
+   "level": 2
+  },
+  {
+   "id": "win11-065",
+   "section": "D",
+   "q": "Your first stop when a Windows machine feels slow is:",
+   "answer": "Task Manager's Performance tab",
+   "wrong": [
+    "The Registry",
+    "BitLocker",
+    "Group Policy"
+   ],
+   "why": "Task Manager shows CPU, memory, disk and network load.",
+   "level": 1
+  },
+  {
+   "id": "win11-066",
+   "section": "D",
+   "q": "For per-process disk and network detail, use:",
+   "answer": "Resource Monitor",
+   "wrong": [
+    "Winlogon",
+    "Windows Hello",
+    "DHCP"
+   ],
+   "why": "Resource Monitor gives finer-grained detail.",
+   "level": 2
+  },
+  {
+   "id": "win11-067",
+   "section": "D",
+   "q": "Which server role turns the server into a virtualization host?",
+   "answer": "Hyper-V",
+   "wrong": [
+    "IIS",
+    "DNS Server",
+    "RDS"
+   ],
+   "why": "Hyper-V turns the server into a virtualization host.",
+   "level": 2
+  },
+  {
+   "id": "win11-068",
+   "section": "D",
+   "q": "Which server role hosts internal web applications and portals?",
+   "answer": "Web Server (IIS)",
+   "wrong": [
+    "Hyper-V",
+    "AD DS",
+    "File & Storage Services"
+   ],
+   "why": "IIS hosts internal web apps.",
+   "level": 2
+  },
+  {
+   "id": "win11-069",
+   "section": "D",
+   "q": "Which server role delivers desktops and apps to users remotely?",
+   "answer": "Remote Desktop Services",
+   "wrong": [
+    "DNS Server",
+    "IIS",
+    "AD DS"
+   ],
+   "why": "RDS delivers desktops and apps remotely.",
+   "level": 2
+  },
+  {
+   "id": "win11-070",
+   "section": "D",
+   "q": "Shared drives and quotas are provided by:",
+   "answer": "File & Storage Services",
+   "wrong": [
+    "Remote Desktop Services",
+    "Hyper-V",
+    "DNS Server"
+   ],
+   "why": "File & Storage Services.",
+   "level": 2
+  },
+  {
+   "id": "win11-071",
+   "section": "E",
+   "q": "What is virtualization?",
+   "answer": "Using software to split one physical server into several independent virtual machines",
+   "wrong": [
+    "Buying one server per application",
+    "Encrypting a hard disk",
+    "Connecting two networks with a router"
+   ],
+   "why": "A hypervisor splits CPU, memory and storage into VMs.",
+   "level": 1
+  },
+  {
+   "id": "win11-072",
+   "section": "E",
+   "q": "What is a hypervisor?",
+   "answer": "Software or firmware that creates and runs virtual machines",
+   "wrong": [
+    "A type of cable",
+    "An Event Viewer log",
+    "A Registry hive"
+   ],
+   "why": "The hypervisor creates and runs VMs.",
+   "level": 1
+  },
+  {
+   "id": "win11-073",
+   "section": "E",
+   "q": "A hypervisor is also known as a:",
+   "answer": "Virtual Machine Manager (VMM)",
+   "wrong": [
+    "Domain Controller",
+    "Service Control Manager",
+    "Mobile Device Manager"
+   ],
+   "why": "Hypervisor aka VMM.",
+   "level": 1
+  },
+  {
+   "id": "win11-074",
+   "section": "E",
+   "q": "In virtualization, the host is:",
+   "answer": "The hardware where a hypervisor is installed",
+   "wrong": [
+    "A VM created on a hypervisor",
+    "A user account",
+    "A container image"
+   ],
+   "why": "Host = hardware with the hypervisor.",
+   "level": 1
+  },
+  {
+   "id": "win11-075",
+   "section": "E",
+   "q": "In virtualization, the guest is:",
+   "answer": "A virtual machine created on a hypervisor",
+   "wrong": [
+    "The physical server",
+    "The hypervisor itself",
+    "The network switch"
+   ],
+   "why": "Guest = the VM.",
+   "level": 1
+  },
+  {
+   "id": "win11-076",
+   "section": "E",
+   "q": "A virtual machine is:",
+   "answer": "Software that runs its own OS and acts like a standalone computer",
+   "wrong": [
+    "A physical server",
+    "A network cable",
+    "A Registry key"
+   ],
+   "why": "A VM runs its own OS like a standalone computer.",
+   "level": 1
+  },
+  {
+   "id": "win11-077",
+   "section": "E",
+   "q": "Which of these is NOT a reason to use virtualization?",
+   "answer": "More physical servers to buy and cool",
+   "wrong": [
+    "Efficient use of resources",
+    "High fault tolerance",
+    "Lower TCO"
+   ],
+   "why": "Virtualization means fewer physical servers.",
+   "level": 2
+  },
+  {
+   "id": "win11-078",
+   "section": "E",
+   "q": "What does TCO stand for?",
+   "answer": "Total Cost of Ownership",
+   "wrong": [
+    "Total Capacity Overload",
+    "Technical Control Office",
+    "Time to Complete Operation"
+   ],
+   "why": "Lower TCO is a benefit of virtualization.",
+   "level": 1
+  },
+  {
+   "id": "win11-079",
+   "section": "E",
+   "q": "In what year was VMware founded?",
+   "answer": "1998",
+   "wrong": [
+    "2001",
+    "1999",
+    "2008"
+   ],
+   "why": "Founded 1998; Workstation 1999; ESX 2001.",
+   "level": 1
+  },
+  {
+   "id": "win11-080",
+   "section": "E",
+   "q": "VMware ESX was released in:",
+   "answer": "2001",
+   "wrong": [
+    "1998",
+    "1999",
+    "2010"
+   ],
+   "why": "VMware ESX (2001).",
+   "level": 2
+  },
+  {
+   "id": "win11-081",
+   "section": "E",
+   "q": "Which is the most widely used VM solution?",
+   "answer": "VMware",
+   "wrong": [
+    "VirtualBox",
+    "Hyper-V Replica",
+    "BitLocker"
+   ],
+   "why": "VMware is the most widely used VM solution.",
+   "level": 1
+  },
+  {
+   "id": "win11-082",
+   "section": "E",
+   "q": "With virtualization, new environments spin up in:",
+   "answer": "Minutes, not weeks",
+   "wrong": [
+    "Months, not weeks",
+    "Years",
+    "Only after buying new servers"
+   ],
+   "why": "Faster provisioning.",
+   "level": 2
+  },
+  {
+   "id": "win11-083",
+   "section": "E",
+   "q": "Running many virtual servers on one physical host is:",
+   "answer": "Server virtualization",
+   "wrong": [
+    "Desktop virtualization",
+    "Network virtualization",
+    "Storage virtualization"
+   ],
+   "why": "Server virtualization: the core of most data centres.",
+   "level": 1
+  },
+  {
+   "id": "win11-084",
+   "section": "E",
+   "q": "User desktops running centrally and streamed to thin clients is:",
+   "answer": "Desktop virtualization",
+   "wrong": [
+    "Server virtualization",
+    "Storage virtualization",
+    "Network virtualization"
+   ],
+   "why": "Desktop virtualization.",
+   "level": 2
+  },
+  {
+   "id": "win11-085",
+   "section": "E",
+   "q": "Pooling physical storage and presenting it as flexible virtual disks is:",
+   "answer": "Storage virtualization",
+   "wrong": [
+    "Desktop virtualization",
+    "Network virtualization",
+    "Server virtualization"
+   ],
+   "why": "Storage virtualization.",
+   "level": 2
+  },
+  {
+   "id": "win11-086",
+   "section": "E",
+   "q": "A Type 1 hypervisor is also called:",
+   "answer": "Bare metal",
+   "wrong": [
+    "Hosted",
+    "Guest",
+    "Container"
+   ],
+   "why": "Type 1 = bare metal; Type 2 = hosted.",
+   "level": 1
+  },
+  {
+   "id": "win11-087",
+   "section": "E",
+   "q": "Which is an example of a Type 1 hypervisor?",
+   "answer": "VMware ESXi",
+   "wrong": [
+    "VirtualBox",
+    "VMware Workstation",
+    "Task Manager"
+   ],
+   "why": "Hyper-V and ESXi are Type 1.",
+   "level": 1
+  },
+  {
+   "id": "win11-088",
+   "section": "E",
+   "q": "Which is an example of a Type 2 hypervisor?",
+   "answer": "VirtualBox",
+   "wrong": [
+    "Hyper-V",
+    "VMware ESXi",
+    "vCenter Server"
+   ],
+   "why": "VMware Workstation and VirtualBox are Type 2.",
+   "level": 1
+  },
+  {
+   "id": "win11-089",
+   "section": "E",
+   "q": "Which hypervisor type is the standard for production data centres?",
+   "answer": "Type 1",
+   "wrong": [
+    "Type 2",
+    "Type 3",
+    "Hosted"
+   ],
+   "why": "Type 1: no host OS, better performance.",
+   "level": 2
+  },
+  {
+   "id": "win11-090",
+   "section": "E",
+   "q": "A Type 2 hypervisor:",
+   "answer": "Runs as an application on a host OS",
+   "wrong": [
+    "Runs directly on the hardware",
+    "Has no overhead",
+    "Is only used in production"
+   ],
+   "why": "Type 2 is hosted on an OS.",
+   "level": 2
+  },
+  {
+   "id": "win11-091",
+   "section": "E",
+   "q": "Which statement about Hyper-V is true?",
+   "answer": "It is built into Windows Server with no extra licensing",
+   "wrong": [
+    "It is a Type 2 hypervisor only",
+    "It cannot be managed with PowerShell",
+    "It is made by VMware"
+   ],
+   "why": "Hyper-V is built into Windows Server.",
+   "level": 2
+  },
+  {
+   "id": "win11-092",
+   "section": "E",
+   "q": "VMware vSphere is managed via:",
+   "answer": "vCenter Server",
+   "wrong": [
+    "Hyper-V Manager",
+    "services.msc",
+    "Task Manager"
+   ],
+   "why": "vSphere is managed via vCenter Server.",
+   "level": 2
+  },
+  {
+   "id": "win11-093",
+   "section": "E",
+   "q": "Which platform is used across most of the bank's estate?",
+   "answer": "Hyper-V",
+   "wrong": [
+    "VirtualBox",
+    "VMware Workstation",
+    "Docker Desktop"
+   ],
+   "why": "Hyper-V is used across most of the bank's estate.",
+   "level": 2
+  },
+  {
+   "id": "win11-094",
+   "section": "E",
+   "q": "A container differs from a VM because it:",
+   "answer": "Shares the host kernel",
+   "wrong": [
+    "Runs a full guest OS",
+    "Takes minutes to boot",
+    "Virtualizes the hardware"
+   ],
+   "why": "Containers virtualize the OS and share the host kernel.",
+   "level": 2
+  },
+  {
+   "id": "win11-095",
+   "section": "E",
+   "q": "Which starts faster?",
+   "answer": "A container: seconds",
+   "wrong": [
+    "A VM: seconds",
+    "Both take hours",
+    "A VM: faster than a container"
+   ],
+   "why": "Containers start in seconds; VMs boot in minutes.",
+   "level": 2
+  },
+  {
+   "id": "win11-096",
+   "section": "F",
+   "q": "Which is the GUI console for creating and managing VMs on a Hyper-V host?",
+   "answer": "Hyper-V Manager",
+   "wrong": [
+    "vCenter Server",
+    "Event Viewer",
+    "Resource Monitor"
+   ],
+   "why": "Hyper-V Manager.",
+   "level": 1
+  },
+  {
+   "id": "win11-097",
+   "section": "F",
+   "q": "What connects VMs to each other and to the physical network?",
+   "answer": "Virtual switch",
+   "wrong": [
+    "Checkpoint",
+    "Quorum",
+    "VHDX"
+   ],
+   "why": "The virtual switch.",
+   "level": 1
+  },
+  {
+   "id": "win11-098",
+   "section": "F",
+   "q": "Which file acts as a Hyper-V VM's disk?",
+   "answer": "VHDX",
+   "wrong": [
+    "NTFS",
+    "ACL",
+    "HKLM"
+   ],
+   "why": "VHDX files are portable, resizable virtual disks.",
+   "level": 1
+  },
+  {
+   "id": "win11-099",
+   "section": "F",
+   "q": "A point-in-time snapshot you can revert a VM to is a:",
+   "answer": "Checkpoint",
+   "wrong": [
+    "Replica",
+    "Quorum",
+    "vNIC"
+   ],
+   "why": "Checkpoints are point-in-time snapshots.",
+   "level": 1
+  },
+  {
+   "id": "win11-100",
+   "section": "F",
+   "q": "Hyper-V Replica provides:",
+   "answer": "Asynchronous replication of a VM to a second site for DR",
+   "wrong": [
+    "Real-time malware scanning",
+    "Biometric sign-in",
+    "Disk encryption"
+   ],
+   "why": "Replica replicates VMs to a second site.",
+   "level": 2
+  },
+  {
+   "id": "win11-101",
+   "section": "F",
+   "q": "A VM's virtual processor cores are called:",
+   "answer": "vCPU",
+   "wrong": [
+    "vRAM",
+    "vNIC",
+    "vDisk"
+   ],
+   "why": "vCPU cores come from the host's physical CPUs.",
+   "level": 1
+  },
+  {
+   "id": "win11-102",
+   "section": "F",
+   "q": "A VM's virtual network adapter is called a:",
+   "answer": "vNIC",
+   "wrong": [
+    "vCPU",
+    "vDisk",
+    "VLAN"
+   ],
+   "why": "vNIC connects to a virtual switch.",
+   "level": 1
+  },
+  {
+   "id": "win11-103",
+   "section": "F",
+   "q": "Which statement about checkpoints is true?",
+   "answer": "They are a short-term safety net, not a substitute for backup",
+   "wrong": [
+    "They replace backups",
+    "They are stored on a separate site",
+    "They cannot be reverted"
+   ],
+   "why": "Checkpoints live on the same host storage and chain together.",
+   "level": 2
+  },
+  {
+   "id": "win11-104",
+   "section": "F",
+   "q": "When should you take a checkpoint?",
+   "answer": "Before a patch, config change or upgrade test",
+   "wrong": [
+    "After a site failure",
+    "Instead of daily backups",
+    "Only when the host is off"
+   ],
+   "why": "Take one before risky changes.",
+   "level": 2
+  },
+  {
+   "id": "win11-105",
+   "section": "F",
+   "q": "Which mechanism restarts VMs on a surviving host after a host failure?",
+   "answer": "Failover clustering",
+   "wrong": [
+    "Live Migration",
+    "NAT",
+    "VLAN tagging"
+   ],
+   "why": "Failover clustering.",
+   "level": 1
+  },
+  {
+   "id": "win11-106",
+   "section": "F",
+   "q": "Which feature moves a running VM to another host with no downtime?",
+   "answer": "Live Migration",
+   "wrong": [
+    "Failover clustering",
+    "Checkpoint",
+    "Quorum"
+   ],
+   "why": "Live Migration: zero-downtime moves.",
+   "level": 1
+  },
+  {
+   "id": "win11-107",
+   "section": "F",
+   "q": "What prevents a split-brain cluster?",
+   "answer": "Quorum",
+   "wrong": [
+    "Shared storage",
+    "Live Migration",
+    "NAT"
+   ],
+   "why": "Quorum prevents split-brain.",
+   "level": 2
+  },
+  {
+   "id": "win11-108",
+   "section": "F",
+   "q": "VLAN tagging:",
+   "answer": "Segments traffic logically without separate physical cabling",
+   "wrong": [
+    "Encrypts VM disks",
+    "Replicates VMs",
+    "Gives each VM a public IP"
+   ],
+   "why": "VLANs segment traffic logically.",
+   "level": 2
+  },
+  {
+   "id": "win11-109",
+   "section": "F",
+   "q": "Which lets isolated VMs reach external networks through one shared address?",
+   "answer": "NAT networking",
+   "wrong": [
+    "VLAN tagging",
+    "Isolated/private networking",
+    "Quorum"
+   ],
+   "why": "NAT shares one address outward.",
+   "level": 2
+  },
+  {
+   "id": "win11-110",
+   "section": "F",
+   "q": "A dedicated high-speed storage network presenting block-level storage to hosts is a:",
+   "answer": "SAN",
+   "wrong": [
+    "vNIC",
+    "VHDX",
+    "NAT"
+   ],
+   "why": "SAN: block-level storage to hosts.",
+   "level": 2
+  },
+  {
+   "id": "win11-111",
+   "section": "F",
+   "q": "Software-defined storage such as vSAN scales by:",
+   "answer": "Adding hosts",
+   "wrong": [
+    "Adding storage arrays only",
+    "Adding printers",
+    "Removing hosts"
+   ],
+   "why": "vSAN pools local disks and scales by adding hosts.",
+   "level": 2
+  },
+  {
+   "id": "win11-112",
+   "section": "F",
+   "q": "Why must the hypervisor itself be patched?",
+   "answer": "A host vulnerability affects every VM running on it",
+   "wrong": [
+    "It cannot be patched",
+    "Only guests need patches",
+    "It speeds up booting"
+   ],
+   "why": "Host patching is as critical as guest patching.",
+   "level": 2
+  },
+  {
+   "id": "win11-113",
+   "section": "F",
+   "q": "Hyper-V Manager and vCenter credentials should be protected because they:",
+   "answer": "Can control entire fleets of VMs",
+   "wrong": [
+    "Only control one printer",
+    "Are public by design",
+    "Expire every hour"
+   ],
+   "why": "Protect them like crown jewels.",
+   "level": 2
+  },
+  {
+   "id": "win11-114",
+   "section": "F",
+   "q": "Which is part of good disaster recovery?",
+   "answer": "Defined RPO and RTO per system",
+   "wrong": [
+    "Relying only on checkpoints",
+    "Never testing failover",
+    "Keeping backups on the same host"
+   ],
+   "why": "Good DR: tested backups, offsite replication, RPO/RTO, failover drills.",
+   "level": 2
+  },
+  {
+   "id": "win11-115",
+   "section": "F",
+   "q": "Which is a virtualization best practice?",
+   "answer": "Size VMs for actual need instead of maximum CPU and RAM",
+   "wrong": [
+    "Give every VM maximum resources",
+    "Never document VMs",
+    "Patch guests but not hosts"
+   ],
+   "why": "Over-allocation starves the host.",
+   "level": 2
+  },
+  {
+   "id": "win11-116",
+   "section": "F",
+   "q": "Why is VM sprawl dangerous?",
+   "answer": "Untracked VMs become untracked risk",
+   "wrong": [
+    "It makes VMs faster",
+    "It reduces licence costs",
+    "It improves backups"
+   ],
+   "why": "Document what's running where.",
+   "level": 2
+  }
+ ],
+ "general": [
+  {
+   "id": "win11g-001",
+   "section": "A",
+   "q": "A helpdesk analyst must choose a file system for a new laptop's system drive. Which should they choose and why?",
+   "answer": "NTFS, because ReFS is not bootable",
+   "wrong": [
+    "ReFS, because it is self-healing and bootable",
+    "VHDX, because it is portable",
+    "FAT, because it supports encryption"
+   ],
+   "why": "NTFS is the default for system and boot drives.",
+   "level": 2
+  },
+  {
+   "id": "win11g-002",
+   "section": "A",
+   "q": "A server passes POST but never loads the kernel and HAL. Which stage is most likely failing?",
+   "answer": "winload.exe loading the kernel, HAL and drivers",
+   "wrong": [
+    "Winlogon showing the login screen",
+    "ntoskrnl.exe starting the session manager",
+    "The Application log"
+   ],
+   "why": "winload.exe loads the kernel, HAL and boot-critical drivers.",
+   "level": 3
+  },
+  {
+   "id": "win11g-003",
+   "section": "A",
+   "q": "Why do programs never touch hardware directly on Windows?",
+   "answer": "The OS mediates every request through APIs, the kernel and the HAL",
+   "wrong": [
+    "Hardware is always switched off",
+    "Programs run only in the Registry",
+    "BitLocker blocks it"
+   ],
+   "why": "The OS mediates every request.",
+   "level": 2
+  },
+  {
+   "id": "win11g-004",
+   "section": "A",
+   "q": "Which pairing of Windows edition and use is correct?",
+   "answer": "Windows 11 on a teller's workstation; Windows Server 2022 running Active Directory",
+   "wrong": [
+    "Windows Server on every workstation; Windows 11 running Hyper-V for the data centre",
+    "Windows 11 as the domain controller",
+    "Windows Server for single-user desktop apps only"
+   ],
+   "why": "Client for workstations; Server for AD, DNS, DHCP, Hyper-V.",
+   "level": 3
+  },
+  {
+   "id": "win11g-005",
+   "section": "B",
+   "q": "A new analyst joins the credit team and needs the same file access as colleagues. What is the right way to grant it?",
+   "answer": "Add them to the credit team's security group",
+   "wrong": [
+    "Copy a colleague's password",
+    "Edit the Registry on every server",
+    "Give them domain admin rights"
+   ],
+   "why": "Assign permissions to groups, following least privilege.",
+   "level": 2
+  },
+  {
+   "id": "win11g-006",
+   "section": "B",
+   "q": "A staff member leaves the bank. Why is Active Directory central to removing their access?",
+   "answer": "AD is how access to nearly every internal system is granted, tracked and revoked",
+   "wrong": [
+    "AD stores their personal photos",
+    "AD controls the building lights",
+    "AD only handles printers"
+   ],
+   "why": "Disabling the AD account revokes access across systems.",
+   "level": 3
+  },
+  {
+   "id": "win11g-007",
+   "section": "B",
+   "q": "An admin wants the same screen-lock setting on 2,000 PCs. What should they use?",
+   "answer": "Group Policy",
+   "wrong": [
+    "Edit each Registry by hand",
+    "Task Manager",
+    "Hyper-V Replica"
+   ],
+   "why": "Group Policy pushes settings to many machines.",
+   "level": 2
+  },
+  {
+   "id": "win11g-008",
+   "section": "B",
+   "q": "A service must keep running overnight with no one logged on. How should it be set up?",
+   "answer": "As a Windows service under its own least-privilege service account",
+   "wrong": [
+    "As a desktop app that a user keeps open",
+    "Under a domain admin account",
+    "As a Registry hive"
+   ],
+   "why": "Services run without a logged-on user, with only the permissions needed.",
+   "level": 3
+  },
+  {
+   "id": "win11g-009",
+   "section": "B",
+   "q": "Why is hand-editing the Registry risky?",
+   "answer": "A bad edit can stop Windows from booting",
+   "wrong": [
+    "It deletes Active Directory",
+    "It turns off DHCP",
+    "It cannot be undone by anyone"
+   ],
+   "why": "Back up keys first and prefer Group Policy or PowerShell.",
+   "level": 2
+  },
+  {
+   "id": "win11g-010",
+   "section": "C",
+   "q": "Users can reach a server by IP address but not by its name. Which service is likely failing?",
+   "answer": "DNS",
+   "wrong": [
+    "DHCP",
+    "BitLocker",
+    "Windows Hello"
+   ],
+   "why": "DNS translates names into IP addresses.",
+   "level": 2
+  },
+  {
+   "id": "win11g-011",
+   "section": "C",
+   "q": "New laptops join the network but get no IP address. Which service is likely failing?",
+   "answer": "DHCP",
+   "wrong": [
+    "DNS",
+    "Defender",
+    "IIS"
+   ],
+   "why": "DHCP assigns IP addresses automatically.",
+   "level": 2
+  },
+  {
+   "id": "win11g-012",
+   "section": "C",
+   "q": "A laptop with customer data is stolen. Which control protects the data on its disk?",
+   "answer": "BitLocker",
+   "wrong": [
+    "Windows Hello",
+    "Windows Firewall",
+    "Event Viewer"
+   ],
+   "why": "BitLocker encrypts the disk at rest.",
+   "level": 2
+  },
+  {
+   "id": "win11g-013",
+   "section": "C",
+   "q": "Why does the bank not apply Windows updates the moment they are released?",
+   "answer": "A bad update could take down production, so patches are tested in rings and rolled out in waves",
+   "wrong": [
+    "Updates are illegal",
+    "Patches slow down Defender",
+    "Updates are only for home users"
+   ],
+   "why": "Patches are tested, scheduled and rolled out in controlled waves.",
+   "level": 3
+  },
+  {
+   "id": "win11g-014",
+   "section": "C",
+   "q": "A mobile banking app needs camera access to scan cheques. How does the mobile OS handle it?",
+   "answer": "The app must explicitly request the permission and the user must grant it",
+   "wrong": [
+    "The app gets every permission automatically",
+    "The camera is shared with all apps by default",
+    "MDM disables the camera permanently"
+   ],
+   "why": "Apps are sandboxed and untrusted by default.",
+   "level": 3
+  },
+  {
+   "id": "win11g-015",
+   "section": "C",
+   "q": "Which pairing is correct?",
+   "answer": "Defender – malware; Firewall – traffic; BitLocker – disk encryption; Hello – sign-in",
+   "wrong": [
+    "Defender – sign-in; Hello – malware",
+    "BitLocker – traffic; Firewall – encryption",
+    "Hello – disk encryption; Defender – traffic"
+   ],
+   "why": "Each built-in protection has one job.",
+   "level": 2
+  },
+  {
+   "id": "win11g-016",
+   "section": "D",
+   "q": "An investigator needs to see failed logon attempts on a server. Where should they look?",
+   "answer": "The Security log in Event Viewer",
+   "wrong": [
+    "The Setup log",
+    "Task Manager's Performance tab",
+    "services.msc"
+   ],
+   "why": "The Security log records logons and privilege use.",
+   "level": 2
+  },
+  {
+   "id": "win11g-017",
+   "section": "D",
+   "q": "A PC suddenly feels slow. What is the first tool to open?",
+   "answer": "Task Manager",
+   "wrong": [
+    "Registry Editor",
+    "Hyper-V Manager",
+    "vCenter"
+   ],
+   "why": "Task Manager's Performance tab is the first stop.",
+   "level": 2
+  },
+  {
+   "id": "win11g-018",
+   "section": "D",
+   "q": "Why is PowerShell better than the Command Prompt for automation?",
+   "answer": "It works with structured .NET objects and predictable Verb-Noun cmdlets",
+   "wrong": [
+    "It only accepts plain text",
+    "It cannot be scripted",
+    "It needs a mouse"
+   ],
+   "why": "Objects and consistent naming make automation easier.",
+   "level": 3
+  },
+  {
+   "id": "win11g-019",
+   "section": "D",
+   "q": "A team needs an internal staff portal hosted on Windows Server. Which role do they add?",
+   "answer": "Web Server (IIS)",
+   "wrong": [
+    "Hyper-V",
+    "DHCP",
+    "Remote Desktop Services"
+   ],
+   "why": "IIS hosts internal web apps and portals.",
+   "level": 2
+  },
+  {
+   "id": "win11g-020",
+   "section": "E",
+   "q": "A bank runs 40 lightly loaded physical servers, one per application. What does virtualization change?",
+   "answer": "Many workloads share fewer physical hosts, cutting power, cooling and cost",
+   "wrong": [
+    "Each app needs two servers",
+    "Applications stop being isolated",
+    "Disaster recovery becomes slower"
+   ],
+   "why": "Virtualization makes far better use of hardware.",
+   "level": 2
+  },
+  {
+   "id": "win11g-021",
+   "section": "E",
+   "q": "A trainee wants VMs on a Windows 11 laptop for practice. Which hypervisor type and example fit?",
+   "answer": "Type 2, such as VirtualBox or VMware Workstation",
+   "wrong": [
+    "Type 1, such as VMware ESXi on the laptop's OS",
+    "Type 1, such as BitLocker",
+    "Type 2, such as Hyper-V Replica"
+   ],
+   "why": "Hosted hypervisors suit labs and personal testing.",
+   "level": 3
+  },
+  {
+   "id": "win11g-022",
+   "section": "E",
+   "q": "Why do production data centres prefer Type 1 hypervisors?",
+   "answer": "No host OS sits in between, so performance is better",
+   "wrong": [
+    "They are simpler to install on a laptop",
+    "They run as an app on Windows 11",
+    "They need more overhead"
+   ],
+   "why": "Bare metal gives better performance.",
+   "level": 3
+  },
+  {
+   "id": "win11g-023",
+   "section": "E",
+   "q": "The bank wants strong isolation for core banking but fast start-up for a new microservice. What fits?",
+   "answer": "VMs for core systems and containers for the fast-moving app",
+   "wrong": [
+    "Containers for everything",
+    "VMs for everything, as containers are insecure",
+    "Neither: use physical servers"
+   ],
+   "why": "The bank uses both, each where it fits.",
+   "level": 3
+  },
+  {
+   "id": "win11g-024",
+   "section": "E",
+   "q": "In a diagram with physical infrastructure, an optional host OS, a hypervisor and three VMs, what are the three VMs called?",
+   "answer": "Guests",
+   "wrong": [
+    "Hosts",
+    "Hypervisors",
+    "Domain controllers"
+   ],
+   "why": "VMs on a hypervisor are guests.",
+   "level": 2
+  },
+  {
+   "id": "win11g-025",
+   "section": "F",
+   "q": "An admin must patch a Hyper-V host during business hours without users noticing. What should they do first?",
+   "answer": "Live Migrate the running VMs to another host",
+   "wrong": [
+    "Take a checkpoint and switch the host off",
+    "Stop the quorum",
+    "Disable failover clustering"
+   ],
+   "why": "Live Migration moves running VMs with no downtime.",
+   "level": 3
+  },
+  {
+   "id": "win11g-026",
+   "section": "F",
+   "q": "An admin keeps a chain of checkpoints as the only protection for a VM. What is wrong?",
+   "answer": "Checkpoints live on the same host storage, so a storage or site failure loses them too",
+   "wrong": [
+    "Nothing: checkpoints are backups",
+    "Checkpoints cannot be reverted",
+    "Checkpoints only save memory"
+   ],
+   "why": "Checkpoints are not a substitute for backup.",
+   "level": 3
+  },
+  {
+   "id": "win11g-027",
+   "section": "F",
+   "q": "A host in a cluster fails at 2 AM. What brings its VMs back?",
+   "answer": "Failover clustering restarts them on a surviving host",
+   "wrong": [
+    "Live Migration, which needs the host running",
+    "A Registry edit",
+    "Windows Hello"
+   ],
+   "why": "Failover clustering restarts VMs after a host failure.",
+   "level": 3
+  },
+  {
+   "id": "win11g-028",
+   "section": "F",
+   "q": "A tester needs a VM whose traffic stays fully contained. Which virtual network type fits?",
+   "answer": "Isolated / private",
+   "wrong": [
+    "NAT",
+    "Bridged to the internet",
+    "VLAN to production"
+   ],
+   "why": "Isolated networks keep traffic contained.",
+   "level": 2
+  },
+  {
+   "id": "win11g-029",
+   "section": "F",
+   "q": "An admin gives every VM the host's maximum CPU and RAM. What happens?",
+   "answer": "The host is starved and VMs contend for resources",
+   "wrong": [
+    "Every VM runs faster",
+    "Licences become free",
+    "Backups shrink"
+   ],
+   "why": "Size VMs for actual need.",
+   "level": 3
+  },
+  {
+   "id": "win11g-030",
+   "section": "F",
+   "q": "Which is a sign of a good DR set-up for virtual machines?",
+   "answer": "Regular tested backups, replication to a second site, defined RPO/RTO and failover drills",
+   "wrong": [
+    "A written plan that is never tested",
+    "Checkpoints only",
+    "Backups stored on the same host"
+   ],
+   "why": "Good DR is tested and offsite.",
+   "level": 3
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "What an OS does",
+   "remember": "Mediates every request between apps and hardware.",
+   "points": [
+    "Manages CPU time, memory, disk and I/O so programs never touch hardware directly.",
+    "The UI (Explorer, Start menu, shell) is the visible layer; most real work happens beneath it.",
+    "Every app, service and VM runs on top of an OS."
+   ]
+  },
+  {
+   "title": "Client vs Server",
+   "remember": "One user vs many users.",
+   "points": [
+    "**Client (10/11)**: single interactive user, desktop apps, limited concurrent connections, workstations.",
+    "**Server (2019/2022)**: services for many users, roles and features, runs AD, DNS, DHCP, Hyper-V; the back-office backbone."
+   ]
+  },
+  {
+   "title": "Architecture and boot",
+   "remember": "Hardware, HAL, kernel, services, APIs, apps.",
+   "points": [
+    "Boot: **UEFI/BIOS** (POST) → **bootmgfw.efi** → **winload.exe** (kernel, HAL, drivers) → **ntoskrnl.exe** (session manager) → **Winlogon**."
+   ]
+  },
+  {
+   "title": "NTFS vs ReFS",
+   "remember": "NTFS boots; ReFS self-heals.",
+   "points": [
+    "**NTFS**: default, permissions, encryption, compression; system and boot drives.",
+    "**ReFS**: large, high-availability storage, self-healing, Storage Spaces and Hyper-V data; **not bootable**."
+   ]
+  },
+  {
+   "title": "Identity and access",
+   "remember": "AD, groups, ACLs, least privilege.",
+   "points": [
+    "**AD** centrally manages identities; machines join a **domain** (security boundary). **Domain Controller** authenticates logons; **OUs** organise; **Group Policy** pushes settings.",
+    "Assign permissions to **groups**; **ACLs** say who can read, write or execute; **role-based access** = least privilege."
+   ]
+  },
+  {
+   "title": "Registry and services",
+   "remember": "Back up before you edit.",
+   "points": [
+    "Registry: tree of keys and values; HKLM (system-wide), HKCU (per-user). A bad edit can stop Windows booting; prefer Group Policy or PowerShell.",
+    "Services run without a logged-on user, under their own accounts; the **SCM** starts, stops and monitors them; manage with services.msc or Get-Service / Set-Service."
+   ]
+  },
+  {
+   "title": "Network and security",
+   "remember": "IP, DNS, DHCP, firewall; Defender, BitLocker, Hello.",
+   "points": [
+    "**DNS** names to IP; **DHCP** hands out IPs; **Firewall** filters by rule, port and app.",
+    "**Defender** (malware), **Firewall**, **BitLocker** (disk encryption at rest), **Windows Hello** (biometric/PIN). Settings pushed by Group Policy.",
+    "Mobile: apps sandboxed and untrusted by default; data encrypted at rest and sent over **TLS**; managed by **MDM**."
+   ]
+  },
+  {
+   "title": "Patching",
+   "remember": "Tested, scheduled, in waves.",
+   "points": [
+    "Unpatched systems are a common foothold. **WSUS / Intune** distribute approved updates; **Patch Tuesday** sets the monthly cadence; **test rings** validate; compliance reporting confirms coverage."
+   ]
+  },
+  {
+   "title": "Admin tools",
+   "remember": "PowerShell, Event Viewer, Task Manager.",
+   "points": [
+    "PowerShell works with **.NET objects**; cmdlets are **Verb-Noun**.",
+    "Event logs: **Application**, **System**, **Security** (logons, privilege use), **Setup**.",
+    "Task Manager first when slow; Resource Monitor for per-process disk and network detail."
+   ]
+  },
+  {
+   "title": "Virtualization",
+   "remember": "One physical machine, many logical ones.",
+   "points": [
+    "A **hypervisor** (VMM) splits CPU, memory and storage into isolated VMs. **Host** = hardware with the hypervisor; **guest** = the VM.",
+    "Why: efficient resources, simplified admin, high fault tolerance, rapid provision, lower TCO. Banking: lower costs, faster provisioning, stronger DR, isolation.",
+    "Types: server, desktop, network, storage."
+   ]
+  },
+  {
+   "title": "Hypervisors and platforms",
+   "remember": "Type 1 bare metal vs Type 2 hosted.",
+   "points": [
+    "**Type 1**: on hardware, better performance (Hyper-V, ESXi), production.",
+    "**Type 2**: app on a host OS, more overhead (VMware Workstation, VirtualBox), labs.",
+    "**Hyper-V**: built into Windows Server, AD-integrated, most of the bank's estate. **vSphere**: market leader, vCenter."
+   ]
+  },
+  {
+   "title": "Running VMs safely",
+   "remember": "Checkpoints are not backups.",
+   "points": [
+    "VMs: full guest OS, strong isolation, minutes to boot. Containers: share host kernel, seconds to start.",
+    "Failover clustering, **Live Migration** (zero downtime), shared storage, **quorum** (no split-brain).",
+    "Patch hosts and guests; protect Hyper-V Manager / vCenter credentials; tested backups, replication, defined RPO/RTO and failover drills; don't over-allocate; document to avoid sprawl."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "id": "w1",
+   "module": "Boot",
+   "title": "Where did boot stop?",
+   "problem": "A server passes its power-on self test but the kernel and HAL are never loaded into memory.",
+   "ask": "Which boot stage failed?",
+   "input": null,
+   "steps": [
+    "Firmware ran (POST passed).",
+    "Boot Manager (bootmgfw.efi) locates the loader.",
+    "**winload.exe** loads the kernel, HAL and boot-critical drivers: this is where it stopped."
+   ],
+   "answer": "The winload.exe stage (or the Boot Manager failing to load it).",
+   "why": "Boot order: UEFI/BIOS → bootmgfw.efi → winload.exe → ntoskrnl.exe → Winlogon."
+  },
+  {
+   "id": "w2",
+   "module": "Hyper-V",
+   "title": "Checkpoint or backup?",
+   "problem": "An admin plans a risky patch on a VM and also wants protection if the host's storage fails.",
+   "ask": "What should they use for each risk?",
+   "input": null,
+   "steps": [
+    "Before the patch: take a **checkpoint**; revert in seconds if it fails.",
+    "Checkpoints live on the same host storage, so they do not protect against storage loss.",
+    "For storage or site failure: tested **VM backups** and **Replica** to a second site."
+   ],
+   "answer": "Checkpoint for the patch; backup and replication for disaster.",
+   "why": "A checkpoint is a short-term safety net, not a DR plan."
+  },
+  {
+   "id": "w3",
+   "module": "Hypervisors",
+   "title": "Pick the hypervisor type",
+   "problem": "A trainee wants VMs on their Windows 11 laptop; the data centre needs maximum performance.",
+   "ask": "Which type suits each?",
+   "input": null,
+   "steps": [
+    "Laptop already has an OS → **Type 2** hosted (VMware Workstation, VirtualBox).",
+    "Data centre → **Type 1** bare metal (Hyper-V, ESXi): no host OS in between."
+   ],
+   "answer": "Type 2 for the laptop; Type 1 for production.",
+   "why": "Type 1 has better performance; Type 2 is simpler but adds overhead."
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is meant by **Operating system**?",
+   "a": "The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly.",
+   "section": "A",
+   "w": [
+    "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries.",
+    "The hardware where a hypervisor is installed",
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute."
+   ]
+  },
+  {
+   "q": "What is meant by **HAL**?",
+   "a": "Hardware Abstraction Layer: hides device differences from the rest of the OS.",
+   "section": "A",
+   "w": [
+    "Manages processes, threads, memory and scheduling at the lowest software level.",
+    "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.",
+    "Translates human-readable names (like intranet.bank) into IP addresses."
+   ]
+  },
+  {
+   "q": "What is meant by **Kernel**?",
+   "a": "Manages processes, threads, memory and scheduling at the lowest software level.",
+   "section": "A",
+   "w": [
+    "Filters inbound and outbound traffic by rule, port and application.",
+    "The hardware where a hypervisor is installed",
+    "Automatically assigns IP addresses to devices as they join the network."
+   ]
+  },
+  {
+   "q": "What is meant by **ReFS**?",
+   "a": "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable.",
+   "section": "A",
+   "w": [
+    "The hardware where a hypervisor is installed",
+    "Bare metal: runs directly on hardware with no host OS, better performance; e.g. Hyper-V, VMware ESXi; the standard for production data centres.",
+    "The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly."
+   ]
+  },
+  {
+   "q": "What is meant by **Host**?",
+   "a": "The hardware where a hypervisor is installed",
+   "section": "A",
+   "w": [
+    "Filters inbound and outbound traffic by rule, port and application.",
+    "Asynchronous replication of a VM to a second site for disaster recovery.",
+    "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable."
+   ]
+  },
+  {
+   "q": "What is the main job of an operating system?",
+   "a": "Managing hardware and software by mediating requests between applications and hardware",
+   "section": "A",
+   "w": [
+    "Storing customer accounts",
+    "Designing web pages",
+    "Replacing the CPU"
+   ]
+  },
+  {
+   "q": "Explorer, the Start menu and the shell are part of the OS's:",
+   "a": "User interface",
+   "section": "A",
+   "w": [
+    "Kernel",
+    "HAL",
+    "Boot loader"
+   ]
+  },
+  {
+   "q": "Windows 10 and 11 are examples of:",
+   "a": "Windows Client",
+   "section": "A",
+   "w": [
+    "Windows Server",
+    "Hypervisors",
+    "File systems"
+   ]
+  },
+  {
+   "q": "Windows Server 2019 and 2022 are built to:",
+   "a": "Host services for many users",
+   "section": "A",
+   "w": [
+    "Serve a single interactive user",
+    "Run only games",
+    "Replace Active Directory"
+   ]
+  },
+  {
+   "q": "Instead of desktop bloat, Windows Server uses:",
+   "a": "Roles and features",
+   "section": "A",
+   "w": [
+    "Themes and wallpapers",
+    "Games and widgets",
+    "Only the command prompt"
+   ]
+  },
+  {
+   "q": "What does HAL stand for?",
+   "a": "Hardware Abstraction Layer",
+   "section": "A",
+   "w": [
+    "High Availability Link",
+    "Host Access List",
+    "Hardware Application Loader"
+   ]
+  },
+  {
+   "q": "The HAL:",
+   "a": "Hides device differences from the rest of the OS",
+   "section": "A",
+   "w": [
+    "Encrypts the disk",
+    "Shows the login screen",
+    "Assigns IP addresses"
+   ]
+  },
+  {
+   "q": "svchost and services.exe belong to which Windows layer?",
+   "a": "System services",
+   "section": "A",
+   "w": [
+    "Hardware",
+    "HAL",
+    "Applications"
+   ]
+  },
+  {
+   "q": "Applications talk to Windows through:",
+   "a": "Win32 / APIs instead of the hardware directly",
+   "section": "A",
+   "w": [
+    "Direct access to the CPU",
+    "The Registry only",
+    "The BIOS"
+   ]
+  },
+  {
+   "q": "What is the first stage of the Windows boot process?",
+   "a": "Firmware (UEFI/BIOS)",
+   "section": "A",
+   "w": [
+    "Winlogon",
+    "Kernel init",
+    "winload.exe"
+   ]
+  },
+  {
+   "q": "Which file is the Windows Boot Manager?",
+   "a": "bootmgfw.efi",
+   "section": "A",
+   "w": [
+    "winload.exe",
+    "ntoskrnl.exe",
+    "services.exe"
+   ]
+  },
+  {
+   "q": "Which file loads the kernel, HAL and boot-critical drivers into memory?",
+   "a": "winload.exe",
+   "section": "A",
+   "w": [
+    "bootmgfw.efi",
+    "Winlogon",
+    "svchost"
+   ]
+  },
+  {
+   "q": "Which file initialises subsystems and starts the session manager?",
+   "a": "ntoskrnl.exe",
+   "section": "A",
+   "w": [
+    "winload.exe",
+    "bootmgfw.efi",
+    "Explorer.exe"
+   ]
+  },
+  {
+   "q": "Which component presents the Windows login screen?",
+   "a": "Winlogon",
+   "section": "A",
+   "w": [
+    "HAL",
+    "SCM",
+    "BitLocker"
+   ]
+  },
+  {
+   "q": "What is the correct boot order?",
+   "a": "UEFI/BIOS → bootmgfw.efi → winload.exe → ntoskrnl.exe → Winlogon",
+   "section": "A",
+   "w": [
+    "Winlogon → winload.exe → UEFI/BIOS → ntoskrnl.exe → bootmgfw.efi",
+    "bootmgfw.efi → UEFI/BIOS → ntoskrnl.exe → winload.exe → Winlogon",
+    "UEFI/BIOS → winload.exe → bootmgfw.efi → Winlogon → ntoskrnl.exe"
+   ]
+  },
+  {
+   "q": "Which file system is the default for Windows client and most Server volumes?",
+   "a": "NTFS",
+   "section": "A",
+   "w": [
+    "ReFS",
+    "FAT",
+    "VHDX"
+   ]
+  },
+  {
+   "q": "What does ReFS stand for?",
+   "a": "Resilient File System",
+   "section": "A",
+   "w": [
+    "Remote File Service",
+    "Registry File System",
+    "Redundant Fast Storage"
+   ]
+  },
+  {
+   "q": "Which file system is self-healing, detecting and correcting corruption?",
+   "a": "ReFS",
+   "section": "A",
+   "w": [
+    "NTFS",
+    "FAT32",
+    "ACL"
+   ]
+  },
+  {
+   "q": "Why do programs never touch hardware directly on Windows?",
+   "a": "The OS mediates every request through APIs, the kernel and the HAL",
+   "section": "A",
+   "w": [
+    "Hardware is always switched off",
+    "Programs run only in the Registry",
+    "BitLocker blocks it"
+   ]
+  },
+  {
+   "q": "What is meant by **ACL**?",
+   "a": "Access Control List: attached to files and resources; defines which accounts can read, write or execute.",
+   "section": "B",
+   "w": [
+    "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.",
+    "Software or firmware that creates and runs virtual machines; also known as a Virtual Machine Manager (VMM).",
+    "A virtual machine created on a hypervisor; its OS is the guest operating system."
+   ]
+  },
+  {
+   "q": "What is meant by **Role-based access**?",
+   "a": "Least-privilege model: staff get only the access their role requires.",
+   "section": "B",
+   "w": [
+    "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.",
+    "The hardware where a hypervisor is installed",
+    "Untracked VMs; they become untracked risk, so document what is running where."
+   ]
+  },
+  {
+   "q": "What is meant by **Registry**?",
+   "a": "A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings.",
+   "section": "B",
+   "w": [
+    "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries.",
+    "Virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies; lightweight, starts in seconds.",
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute."
+   ]
+  },
+  {
+   "q": "What is meant by **Windows service**?",
+   "a": "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.",
+   "section": "B",
+   "w": [
+    "A virtual machine created on a hypervisor; its OS is the guest operating system.",
+    "Untracked VMs; they become untracked risk, so document what is running where.",
+    "A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings."
+   ]
+  },
+  {
+   "q": "What is Active Directory?",
+   "a": "The directory service that lets Windows Server centrally manage identities and resources",
+   "section": "B",
+   "w": [
+    "A file system",
+    "A hypervisor",
+    "A malware scanner"
+   ]
+  },
+  {
+   "q": "In Active Directory, the security boundary is the:",
+   "a": "Domain",
+   "section": "B",
+   "w": [
+    "Organizational Unit",
+    "Registry",
+    "Firewall"
+   ]
+  },
+  {
+   "q": "Which server hosts Active Directory and authenticates logons?",
+   "a": "Domain Controller",
+   "section": "B",
+   "w": [
+    "File server",
+    "Web server",
+    "DHCP client"
+   ]
+  },
+  {
+   "q": "Organizational Units are used to:",
+   "a": "Organise objects and apply policy",
+   "section": "B",
+   "w": [
+    "Encrypt disks",
+    "Replicate VMs",
+    "Assign IP addresses"
+   ]
+  },
+  {
+   "q": "Which feature pushes settings to many machines at once?",
+   "a": "Group Policy",
+   "section": "B",
+   "w": [
+    "Task Manager",
+    "Resource Monitor",
+    "Checkpoints"
+   ]
+  },
+  {
+   "q": "Assigning permissions once to a set of users rather than to each person uses:",
+   "a": "Security groups",
+   "section": "B",
+   "w": [
+    "ACL hives",
+    "Checkpoints",
+    "Service accounts only"
+   ]
+  },
+  {
+   "q": "What does ACL stand for?",
+   "a": "Access Control List",
+   "section": "B",
+   "w": [
+    "Active Command Line",
+    "Account Credential Log",
+    "Application Control Layer"
+   ]
+  },
+  {
+   "q": "Access Control Lists define:",
+   "a": "Which accounts can read, write or execute a file or resource",
+   "section": "B",
+   "w": [
+    "The boot order",
+    "Which VM runs on which host",
+    "The IP address of a device"
+   ]
+  },
+  {
+   "q": "Role-based access follows which model?",
+   "a": "Least privilege",
+   "section": "B",
+   "w": [
+    "Maximum privilege",
+    "Shared passwords",
+    "Open access"
+   ]
+  },
+  {
+   "q": "The Windows Registry is:",
+   "a": "A hierarchical settings database of keys and values",
+   "section": "B",
+   "w": [
+    "A list of installed printers",
+    "A log of logon attempts",
+    "A type of hypervisor"
+   ]
+  },
+  {
+   "q": "Which Registry hive holds system-wide settings?",
+   "a": "HKEY_LOCAL_MACHINE",
+   "section": "B",
+   "w": [
+    "HKEY_CURRENT_USER",
+    "HKEY_GUEST",
+    "HKEY_TEMP"
+   ]
+  },
+  {
+   "q": "Which Registry hive holds per-user settings?",
+   "a": "HKEY_CURRENT_USER",
+   "section": "B",
+   "w": [
+    "HKEY_LOCAL_MACHINE",
+    "HKEY_DOMAIN",
+    "HKEY_SERVICE"
+   ]
+  },
+  {
+   "q": "What should you do before editing a Registry key by hand?",
+   "a": "Back up the key",
+   "section": "B",
+   "w": [
+    "Disable the firewall",
+    "Delete the user's profile",
+    "Restart the domain controller"
+   ]
+  },
+  {
+   "q": "Windows services are:",
+   "a": "Background processes that run without a user logged on",
+   "section": "B",
+   "w": [
+    "Applications that need a user to click them",
+    "Registry hives",
+    "Event logs"
+   ]
+  },
+  {
+   "q": "Which component starts, stops and monitors every registered service?",
+   "a": "Service Control Manager (SCM)",
+   "section": "B",
+   "w": [
+    "Winlogon",
+    "HAL",
+    "DHCP"
+   ]
+  },
+  {
+   "q": "Which console is used to manage Windows services?",
+   "a": "services.msc",
+   "section": "B",
+   "w": [
+    "regedit only",
+    "bootmgfw.efi",
+    "vCenter"
+   ]
+  },
+  {
+   "q": "Each Windows service should run with:",
+   "a": "Its own account and no more permission than it needs",
+   "section": "B",
+   "w": [
+    "Domain administrator rights",
+    "The user's personal password",
+    "No account at all"
+   ]
+  },
+  {
+   "q": "Why is hand-editing the Registry risky?",
+   "a": "A bad edit can stop Windows from booting",
+   "section": "B",
+   "w": [
+    "It deletes Active Directory",
+    "It turns off DHCP",
+    "It cannot be undone by anyone"
+   ]
+  },
+  {
+   "q": "What is meant by **DNS**?",
+   "a": "Translates human-readable names (like intranet.bank) into IP addresses.",
+   "section": "C",
+   "w": [
+    "Biometric or PIN sign-in",
+    "Manages processes, threads, memory and scheduling at the lowest software level.",
+    "Remote Desktop Services: delivers desktops and apps to users remotely."
+   ]
+  },
+  {
+   "q": "What is meant by **DHCP**?",
+   "a": "Automatically assigns IP addresses to devices as they join the network.",
+   "section": "C",
+   "w": [
+    "Filters inbound and outbound traffic by rule, port and application.",
+    "Least-privilege model: staff get only the access their role requires.",
+    "Translates human-readable names (like intranet.bank) into IP addresses."
+   ]
+  },
+  {
+   "q": "What is meant by **Windows Firewall**?",
+   "a": "Filters inbound and outbound traffic by rule, port and application.",
+   "section": "C",
+   "w": [
+    "Automatically assigns IP addresses to devices as they join the network.",
+    "Least-privilege model: staff get only the access their role requires.",
+    "Remote Desktop Services: delivers desktops and apps to users remotely."
+   ]
+  },
+  {
+   "q": "What is meant by **BitLocker**?",
+   "a": "Built-in full-disk encryption at rest",
+   "section": "C",
+   "w": [
+    "Biometric or PIN sign-in",
+    "Segments traffic logically without separate physical cabling.",
+    "Hardware Abstraction Layer: hides device differences from the rest of the OS."
+   ]
+  },
+  {
+   "q": "What is meant by **Windows Hello**?",
+   "a": "Biometric or PIN sign-in",
+   "section": "C",
+   "w": [
+    "Filters inbound and outbound traffic by rule, port and application.",
+    "Built-in full-disk encryption at rest",
+    "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries."
+   ]
+  },
+  {
+   "q": "What is meant by **MDM**?",
+   "a": "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries.",
+   "section": "C",
+   "w": [
+    "The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly.",
+    "Virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies; lightweight, starts in seconds.",
+    "Translates human-readable names (like intranet.bank) into IP addresses."
+   ]
+  },
+  {
+   "q": "What does DNS do?",
+   "a": "Translates human-readable names into IP addresses",
+   "section": "C",
+   "w": [
+    "Assigns IP addresses automatically",
+    "Encrypts disks",
+    "Filters traffic by port"
+   ]
+  },
+  {
+   "q": "What does DHCP do?",
+   "a": "Automatically assigns IP addresses to devices",
+   "section": "C",
+   "w": [
+    "Translates names into IP addresses",
+    "Scans for malware",
+    "Stores Registry settings"
+   ]
+  },
+  {
+   "q": "Windows Firewall filters traffic by:",
+   "a": "Rule, port and application",
+   "section": "C",
+   "w": [
+    "Colour and size",
+    "User's job title",
+    "Screen resolution"
+   ]
+  },
+  {
+   "q": "Which built-in Windows feature gives real-time malware protection?",
+   "a": "Microsoft Defender",
+   "section": "C",
+   "w": [
+    "BitLocker",
+    "Windows Hello",
+    "WSUS"
+   ]
+  },
+  {
+   "q": "BitLocker provides:",
+   "a": "Full-disk encryption at rest",
+   "section": "C",
+   "w": [
+    "Biometric sign-in",
+    "Malware scanning",
+    "IP address assignment"
+   ]
+  },
+  {
+   "q": "How are security settings pushed to bank machines?",
+   "a": "Via Group Policy",
+   "section": "C",
+   "w": [
+    "By e-mail to each user",
+    "Through the BIOS",
+    "By editing each Registry by hand"
+   ]
+  },
+  {
+   "q": "On mobile, every app is treated as:",
+   "a": "Untrusted by default",
+   "section": "C",
+   "w": [
+    "Trusted by default",
+    "Part of the kernel",
+    "A domain controller"
+   ]
+  },
+  {
+   "q": "Mobile OS sandboxing:",
+   "a": "Isolates each app from the others",
+   "section": "C",
+   "w": [
+    "Shares all data between apps",
+    "Removes the need for permissions",
+    "Encrypts the network cable"
+   ]
+  },
+  {
+   "q": "Sensitive mobile data is sent to the bank's APIs only over:",
+   "a": "TLS-secured connections",
+   "section": "C",
+   "w": [
+    "Plain HTTP",
+    "Bluetooth",
+    "SMS"
+   ]
+  },
+  {
+   "q": "What does MDM stand for?",
+   "a": "Mobile Device Management",
+   "section": "C",
+   "w": [
+    "Main Data Module",
+    "Multi-Domain Manager",
+    "Mobile Data Migration"
+   ]
+  },
+  {
+   "q": "Unpatched systems are:",
+   "a": "One of the most common ways attackers gain a foothold",
+   "section": "C",
+   "w": [
+    "Faster than patched ones",
+    "Required by regulators",
+    "Immune to malware"
+   ]
+  },
+  {
+   "q": "Which tools distribute approved Windows updates?",
+   "a": "WSUS and Intune",
+   "section": "C",
+   "w": [
+    "BitLocker and Hello",
+    "Hyper-V and vCenter",
+    "DNS and DHCP"
+   ]
+  },
+  {
+   "q": "What sets the monthly patching cadence?",
+   "a": "Patch Tuesday",
+   "section": "C",
+   "w": [
+    "Live Migration",
+    "Group Policy",
+    "Quorum"
+   ]
+  },
+  {
+   "q": "What validates a patch before broad rollout?",
+   "a": "Test rings",
+   "section": "C",
+   "w": [
+    "Checkpoints",
+    "ACLs",
+    "Winlogon"
+   ]
+  },
+  {
+   "q": "Users can reach a server by IP address but not by its name. Which service is likely failing?",
+   "a": "DNS",
+   "section": "C",
+   "w": [
+    "DHCP",
+    "BitLocker",
+    "Windows Hello"
+   ]
+  },
+  {
+   "q": "New laptops join the network but get no IP address. Which service is likely failing?",
+   "a": "DHCP",
+   "section": "C",
+   "w": [
+    "DNS",
+    "Defender",
+    "IIS"
+   ]
+  },
+  {
+   "q": "What is meant by **PowerShell**?",
+   "a": "A scripting shell that works with structured .NET objects instead of plain text; the backbone of IT automation.",
+   "section": "D",
+   "w": [
+    "A virtualization provider and the most widely used VM solution: founded 1998, VMware Workstation 1999, VMware ESX 2001.",
+    "Manages processes, threads, memory and scheduling at the lowest software level.",
+    "Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines."
+   ]
+  },
+  {
+   "q": "What is meant by **RDS**?",
+   "a": "Remote Desktop Services: delivers desktops and apps to users remotely.",
+   "section": "D",
+   "w": [
+    "Translates human-readable names (like intranet.bank) into IP addresses.",
+    "A scripting shell that works with structured .NET objects instead of plain text; the backbone of IT automation.",
+    "Hardware Abstraction Layer: hides device differences from the rest of the OS."
+   ]
+  },
+  {
+   "q": "What is meant by **Virtualization**?",
+   "a": "Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines.",
+   "section": "D",
+   "w": [
+    "A scripting shell that works with structured .NET objects instead of plain text; the backbone of IT automation.",
+    "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable.",
+    "A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings."
+   ]
+  },
+  {
+   "q": "How is PowerShell different from the classic Command Prompt?",
+   "a": "It works with structured .NET objects instead of plain text",
+   "section": "D",
+   "w": [
+    "It only works with plain text",
+    "It cannot run scripts",
+    "It has no commands"
+   ]
+  },
+  {
+   "q": "PowerShell commands (cmdlets) follow which naming pattern?",
+   "a": "Verb-Noun",
+   "section": "D",
+   "w": [
+    "Noun-Verb",
+    "Number-Letter",
+    "Verb only"
+   ]
+  },
+  {
+   "q": "Which Event Viewer log records logon attempts and privilege use?",
+   "a": "Security log",
+   "section": "D",
+   "w": [
+    "Application log",
+    "System log",
+    "Setup log"
+   ]
+  },
+  {
+   "q": "Which log records events raised by Windows itself and its drivers?",
+   "a": "System log",
+   "section": "D",
+   "w": [
+    "Application log",
+    "Security log",
+    "Setup log"
+   ]
+  },
+  {
+   "q": "Which log records what happened during OS installation and updates?",
+   "a": "Setup log",
+   "section": "D",
+   "w": [
+    "Security log",
+    "Application log",
+    "System log"
+   ]
+  },
+  {
+   "q": "Events raised by installed applications and services go to the:",
+   "a": "Application log",
+   "section": "D",
+   "w": [
+    "Security log",
+    "Setup log",
+    "Boot log"
+   ]
+  },
+  {
+   "q": "For per-process disk and network detail, use:",
+   "a": "Resource Monitor",
+   "section": "D",
+   "w": [
+    "Winlogon",
+    "Windows Hello",
+    "DHCP"
+   ]
+  },
+  {
+   "q": "Which server role turns the server into a virtualization host?",
+   "a": "Hyper-V",
+   "section": "D",
+   "w": [
+    "IIS",
+    "DNS Server",
+    "RDS"
+   ]
+  },
+  {
+   "q": "Which server role hosts internal web applications and portals?",
+   "a": "Web Server (IIS)",
+   "section": "D",
+   "w": [
+    "Hyper-V",
+    "AD DS",
+    "File & Storage Services"
+   ]
+  },
+  {
+   "q": "Which server role delivers desktops and apps to users remotely?",
+   "a": "Remote Desktop Services",
+   "section": "D",
+   "w": [
+    "DNS Server",
+    "IIS",
+    "AD DS"
+   ]
+  },
+  {
+   "q": "Shared drives and quotas are provided by:",
+   "a": "File & Storage Services",
+   "section": "D",
+   "w": [
+    "Remote Desktop Services",
+    "Hyper-V",
+    "DNS Server"
+   ]
+  },
+  {
+   "q": "What is meant by **Hypervisor**?",
+   "a": "Software or firmware that creates and runs virtual machines; also known as a Virtual Machine Manager (VMM).",
+   "section": "E",
+   "w": [
+    "Bare metal: runs directly on hardware with no host OS, better performance; e.g. Hyper-V, VMware ESXi; the standard for production data centres.",
+    "Long-standing enterprise market leader with rich clustering and migration features, managed via vCenter Server.",
+    "A virtual machine created on a hypervisor; its OS is the guest operating system."
+   ]
+  },
+  {
+   "q": "What is meant by **Guest**?",
+   "a": "A virtual machine created on a hypervisor; its OS is the guest operating system.",
+   "section": "E",
+   "w": [
+    "Segments traffic logically without separate physical cabling.",
+    "Virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies; lightweight, starts in seconds.",
+    "Bare metal: runs directly on hardware with no host OS, better performance; e.g. Hyper-V, VMware ESXi; the standard for production data centres."
+   ]
+  },
+  {
+   "q": "What is meant by **VMware**?",
+   "a": "A virtualization provider and the most widely used VM solution: founded 1998, VMware Workstation 1999, VMware ESX 2001.",
+   "section": "E",
+   "w": [
+    "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable.",
+    "Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines.",
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute."
+   ]
+  },
+  {
+   "q": "What is meant by **Type 1 hypervisor**?",
+   "a": "Bare metal: runs directly on hardware with no host OS, better performance; e.g. Hyper-V, VMware ESXi; the standard for production data centres.",
+   "section": "E",
+   "w": [
+    "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries.",
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute.",
+    "Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines."
+   ]
+  },
+  {
+   "q": "What is meant by **VMware vSphere**?",
+   "a": "Long-standing enterprise market leader with rich clustering and migration features, managed via vCenter Server.",
+   "section": "E",
+   "w": [
+    "A virtual machine created on a hypervisor; its OS is the guest operating system.",
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute.",
+    "A virtualization provider and the most widely used VM solution: founded 1998, VMware Workstation 1999, VMware ESX 2001."
+   ]
+  },
+  {
+   "q": "What is meant by **Container**?",
+   "a": "Virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies; lightweight, starts in seconds.",
+   "section": "E",
+   "w": [
+    "Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines.",
+    "Software or firmware that creates and runs virtual machines; also known as a Virtual Machine Manager (VMM).",
+    "The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly."
+   ]
+  },
+  {
+   "q": "What is virtualization?",
+   "a": "Using software to split one physical server into several independent virtual machines",
+   "section": "E",
+   "w": [
+    "Buying one server per application",
+    "Encrypting a hard disk",
+    "Connecting two networks with a router"
+   ]
+  },
+  {
+   "q": "In virtualization, the guest is:",
+   "a": "A virtual machine created on a hypervisor",
+   "section": "E",
+   "w": [
+    "The physical server",
+    "The hypervisor itself",
+    "The network switch"
+   ]
+  },
+  {
+   "q": "What does TCO stand for?",
+   "a": "Total Cost of Ownership",
+   "section": "E",
+   "w": [
+    "Total Capacity Overload",
+    "Technical Control Office",
+    "Time to Complete Operation"
+   ]
+  },
+  {
+   "q": "In what year was VMware founded?",
+   "a": "1998",
+   "section": "E",
+   "w": [
+    "2001",
+    "1999",
+    "2008"
+   ]
+  },
+  {
+   "q": "VMware ESX was released in:",
+   "a": "2001",
+   "section": "E",
+   "w": [
+    "1998",
+    "1999",
+    "2010"
+   ]
+  },
+  {
+   "q": "With virtualization, new environments spin up in:",
+   "a": "Minutes, not weeks",
+   "section": "E",
+   "w": [
+    "Months, not weeks",
+    "Years",
+    "Only after buying new servers"
+   ]
+  },
+  {
+   "q": "User desktops running centrally and streamed to thin clients is:",
+   "a": "Desktop virtualization",
+   "section": "E",
+   "w": [
+    "Server virtualization",
+    "Storage virtualization",
+    "Network virtualization"
+   ]
+  },
+  {
+   "q": "Pooling physical storage and presenting it as flexible virtual disks is:",
+   "a": "Storage virtualization",
+   "section": "E",
+   "w": [
+    "Desktop virtualization",
+    "Network virtualization",
+    "Server virtualization"
+   ]
+  },
+  {
+   "q": "Which hypervisor type is the standard for production data centres?",
+   "a": "Type 1",
+   "section": "E",
+   "w": [
+    "Type 2",
+    "Type 3",
+    "Hosted"
+   ]
+  },
+  {
+   "q": "VMware vSphere is managed via:",
+   "a": "vCenter Server",
+   "section": "E",
+   "w": [
+    "Hyper-V Manager",
+    "services.msc",
+    "Task Manager"
+   ]
+  },
+  {
+   "q": "Which starts faster?",
+   "a": "A container: seconds",
+   "section": "E",
+   "w": [
+    "A VM: seconds",
+    "Both take hours",
+    "A VM: faster than a container"
+   ]
+  },
+  {
+   "q": "What is meant by **Hyper-V Replica**?",
+   "a": "Asynchronous replication of a VM to a second site for disaster recovery.",
+   "section": "F",
+   "w": [
+    "A virtual machine created on a hypervisor; its OS is the guest operating system.",
+    "Untracked VMs; they become untracked risk, so document what is running where.",
+    "Segments traffic logically without separate physical cabling."
+   ]
+  },
+  {
+   "q": "What is meant by **VLAN tagging**?",
+   "a": "Segments traffic logically without separate physical cabling.",
+   "section": "F",
+   "w": [
+    "Asynchronous replication of a VM to a second site for disaster recovery.",
+    "A virtual machine created on a hypervisor; its OS is the guest operating system.",
+    "The hardware where a hypervisor is installed"
+   ]
+  },
+  {
+   "q": "What is meant by **VM sprawl**?",
+   "a": "Untracked VMs; they become untracked risk, so document what is running where.",
+   "section": "F",
+   "w": [
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute.",
+    "Hardware Abstraction Layer: hides device differences from the rest of the OS.",
+    "Remote Desktop Services: delivers desktops and apps to users remotely."
+   ]
+  },
+  {
+   "q": "What connects VMs to each other and to the physical network?",
+   "a": "Virtual switch",
+   "section": "F",
+   "w": [
+    "Checkpoint",
+    "Quorum",
+    "VHDX"
+   ]
+  },
+  {
+   "q": "Which file acts as a Hyper-V VM's disk?",
+   "a": "VHDX",
+   "section": "F",
+   "w": [
+    "NTFS",
+    "ACL",
+    "HKLM"
+   ]
+  },
+  {
+   "q": "Hyper-V Replica provides:",
+   "a": "Asynchronous replication of a VM to a second site for DR",
+   "section": "F",
+   "w": [
+    "Real-time malware scanning",
+    "Biometric sign-in",
+    "Disk encryption"
+   ]
+  },
+  {
+   "q": "Which mechanism restarts VMs on a surviving host after a host failure?",
+   "a": "Failover clustering",
+   "section": "F",
+   "w": [
+    "Live Migration",
+    "NAT",
+    "VLAN tagging"
+   ]
+  },
+  {
+   "q": "Which feature moves a running VM to another host with no downtime?",
+   "a": "Live Migration",
+   "section": "F",
+   "w": [
+    "Failover clustering",
+    "Checkpoint",
+    "Quorum"
+   ]
+  },
+  {
+   "q": "What prevents a split-brain cluster?",
+   "a": "Quorum",
+   "section": "F",
+   "w": [
+    "Shared storage",
+    "Live Migration",
+    "NAT"
+   ]
+  },
+  {
+   "q": "Which lets isolated VMs reach external networks through one shared address?",
+   "a": "NAT networking",
+   "section": "F",
+   "w": [
+    "VLAN tagging",
+    "Isolated/private networking",
+    "Quorum"
+   ]
+  },
+  {
+   "q": "Software-defined storage such as vSAN scales by:",
+   "a": "Adding hosts",
+   "section": "F",
+   "w": [
+    "Adding storage arrays only",
+    "Adding printers",
+    "Removing hosts"
+   ]
+  },
+  {
+   "q": "Why must the hypervisor itself be patched?",
+   "a": "A host vulnerability affects every VM running on it",
+   "section": "F",
+   "w": [
+    "It cannot be patched",
+    "Only guests need patches",
+    "It speeds up booting"
+   ]
+  },
+  {
+   "q": "Hyper-V Manager and vCenter credentials should be protected because they:",
+   "a": "Can control entire fleets of VMs",
+   "section": "F",
+   "w": [
+    "Only control one printer",
+    "Are public by design",
+    "Expire every hour"
+   ]
+  },
+  {
+   "q": "Which is part of good disaster recovery?",
+   "a": "Defined RPO and RTO per system",
+   "section": "F",
+   "w": [
+    "Relying only on checkpoints",
+    "Never testing failover",
+    "Keeping backups on the same host"
+   ]
+  },
+  {
+   "q": "Why is VM sprawl dangerous?",
+   "a": "Untracked VMs become untracked risk",
+   "section": "F",
+   "w": [
+    "It makes VMs faster",
+    "It reduces licence costs",
+    "It improves backups"
+   ]
+  }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Operating system”?",
+   "o": [
+    "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable.",
+    "The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly.",
+    "Built for a single interactive user and desktop apps, with limited concurrent network connections; used on employee workstations.",
+    "Manages processes, threads, memory and scheduling at the lowest software level."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Built for a single interactive user and desktop apps, with limited concurrent network connections; used on employee workstations.”",
+   "o": [
+    "ntoskrnl.exe",
+    "ReFS",
+    "Windows Client (10 / 11)",
+    "Organizational Unit (OU)"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Windows Server (2019 / 2022)”?",
+   "o": [
+    "The hardware where a hypervisor is installed.",
+    "The kernel executable: initialises subsystems and starts the session manager.",
+    "Built to host services for many users, with roles and features instead of desktop bloat; runs Active Directory, DNS, DHCP and Hyper-V.",
+    "A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Hardware Abstraction Layer: hides device differences from the rest of the OS.”",
+   "o": [
+    "Win32 / APIs",
+    "Windows Server (2019 / 2022)",
+    "ntoskrnl.exe",
+    "HAL"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Kernel”?",
+   "o": [
+    "Presents the login screen; the user session begins.",
+    "Built to host services for many users, with roles and features instead of desktop bloat; runs Active Directory, DNS, DHCP and Hyper-V.",
+    "Organises AD objects and is used to apply policy.",
+    "Manages processes, threads, memory and scheduling at the lowest software level."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Background processes (svchost, services.exe) that provide OS functionality.”",
+   "o": [
+    "System services",
+    "Host",
+    "ntoskrnl.exe",
+    "Windows Client (10 / 11)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Win32 / APIs”?",
+   "o": [
+    "The interfaces applications call instead of talking to hardware directly.",
+    "Manages processes, threads, memory and scheduling at the lowest software level.",
+    "Hardware Abstraction Layer: hides device differences from the rest of the OS.",
+    "The directory service that lets Windows Server centrally manage identities and resources; machines join a domain and trust AD for authentication and policy."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Firmware that runs the power-on self test, then hands off to the boot loader.”",
+   "o": [
+    "UEFI / BIOS",
+    "winload.exe",
+    "bootmgfw.efi",
+    "ReFS"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “bootmgfw.efi”?",
+   "o": [
+    "A point-in-time capture of a VM's disk state (and optionally memory) to revert to; a short-term safety net, not a backup.",
+    "The Windows Boot Loader: loads the kernel, HAL and boot-critical drivers into memory.",
+    "Hardware Abstraction Layer: hides device differences from the rest of the OS.",
+    "The Boot Manager: locates and loads the Windows Boot Loader."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The Windows Boot Loader: loads the kernel, HAL and boot-critical drivers into memory.”",
+   "o": [
+    "Mobile app sandboxing",
+    "ReFS",
+    "winload.exe",
+    "SAN (storage)"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “ntoskrnl.exe”?",
+   "o": [
+    "Firmware that runs the power-on self test, then hands off to the boot loader.",
+    "Hardware Abstraction Layer: hides device differences from the rest of the OS.",
+    "Automatically assigns IP addresses to devices as they join the network.",
+    "The kernel executable: initialises subsystems and starts the session manager."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Presents the login screen; the user session begins.”",
+   "o": [
+    "Winlogon",
+    "Organizational Unit (OU)",
+    "Active Directory (AD)",
+    "Software-defined storage (vSAN)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “ReFS”?",
+   "o": [
+    "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable.",
+    "Manages processes, threads, memory and scheduling at the lowest software level.",
+    "A VM's virtual processor cores, memory, virtual hard disk file and virtual network adapter, all drawn from the host.",
+    "The Boot Manager: locates and loads the Windows Boot Loader."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The directory service that lets Windows Server centrally manage identities and resources; machines join a domain and trust AD for authentication and policy.”",
+   "o": [
+    "Active Directory (AD)",
+    "Host",
+    "HKEY_LOCAL_MACHINE / HKEY_CURRENT_USER",
+    "Virtual machine (VM)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Organizational Unit (OU)”?",
+   "o": [
+    "Organises AD objects and is used to apply policy.",
+    "Firmware that runs the power-on self test, then hands off to the boot loader.",
+    "A software container that runs its own OS and acts like a standalone computer, using a small portion of the underlying hardware.",
+    "The hardware where a hypervisor is installed."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “HKEY_LOCAL_MACHINE / HKEY_CURRENT_USER”?",
+   "o": [
+    "A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage.",
+    "Isolates each app from the others; access to contacts, camera, storage and more must be explicitly requested and granted. Every app is untrusted by default.",
+    "Hardware Abstraction Layer: hides device differences from the rest of the OS.",
+    "The two root hives touched most: system-wide settings and per-user settings."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “DNS”?",
+   "o": [
+    "Translates human-readable names (like intranet.bank) into IP addresses.",
+    "Tools that distribute approved Windows updates.",
+    "A VM's virtual processor cores, memory, virtual hard disk file and virtual network adapter, all drawn from the host.",
+    "The directory service that lets Windows Server centrally manage identities and resources; machines join a domain and trust AD for authentication and policy."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Automatically assigns IP addresses to devices as they join the network.”",
+   "o": [
+    "DHCP",
+    "Active Directory (AD)",
+    "Mobile app sandboxing",
+    "winload.exe"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Mobile app sandboxing”?",
+   "o": [
+    "Isolates each app from the others; access to contacts, camera, storage and more must be explicitly requested and granted. Every app is untrusted by default.",
+    "A software container that runs its own OS and acts like a standalone computer, using a small portion of the underlying hardware.",
+    "A point-in-time capture of a VM's disk state (and optionally memory) to revert to; a short-term safety net, not a backup.",
+    "The Windows Boot Loader: loads the kernel, HAL and boot-critical drivers into memory."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “WSUS / Intune”?",
+   "o": [
+    "Pools local disks across hosts into one store, needs no separate SAN hardware and scales by adding hosts.",
+    "The two root hives touched most: system-wide settings and per-user settings.",
+    "Tools that distribute approved Windows updates.",
+    "The hardware where a hypervisor is installed."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A software container that runs its own OS and acts like a standalone computer, using a small portion of the underlying hardware.”",
+   "o": [
+    "Virtual machine (VM)",
+    "WSUS / Intune",
+    "DNS",
+    "Winlogon"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Host”?",
+   "o": [
+    "The hardware where a hypervisor is installed.",
+    "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable.",
+    "Tools that distribute approved Windows updates.",
+    "A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A point-in-time capture of a VM's disk state (and optionally memory) to revert to; a short-term safety net, not a backup.”",
+   "o": [
+    "ntoskrnl.exe",
+    "Checkpoint (snapshot)",
+    "HAL",
+    "Active Directory (AD)"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A VM's virtual processor cores, memory, virtual hard disk file and virtual network adapter, all drawn from the host.”",
+   "o": [
+    "Virtual machine (VM)",
+    "vCPU / vRAM / vDisk / vNIC",
+    "ReFS",
+    "HKEY_LOCAL_MACHINE / HKEY_CURRENT_USER"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage.”",
+   "o": [
+    "HAL",
+    "SAN (storage)",
+    "Windows Server (2019 / 2022)",
+    "Active Directory (AD)"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Software-defined storage (vSAN)”?",
+   "o": [
+    "A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage.",
+    "A VM's virtual processor cores, memory, virtual hard disk file and virtual network adapter, all drawn from the host.",
+    "Pools local disks across hosts into one store, needs no separate SAN hardware and scales by adding hosts.",
+    "The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly.”",
+   "o": [
+    "DNS",
+    "bootmgfw.efi",
+    "Software-defined storage (vSAN)",
+    "Operating system"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Windows Client (10 / 11)”?",
+   "o": [
+    "A point-in-time capture of a VM's disk state (and optionally memory) to revert to; a short-term safety net, not a backup.",
+    "A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage.",
+    "Built for a single interactive user and desktop apps, with limited concurrent network connections; used on employee workstations.",
+    "The interfaces applications call instead of talking to hardware directly."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Built to host services for many users, with roles and features instead of desktop bloat; runs Active Directory, DNS, DHCP and Hyper-V.”",
+   "o": [
+    "vCPU / vRAM / vDisk / vNIC",
+    "Windows Server (2019 / 2022)",
+    "UEFI / BIOS",
+    "bootmgfw.efi"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “HAL”?",
+   "o": [
+    "Hardware Abstraction Layer: hides device differences from the rest of the OS.",
+    "The kernel executable: initialises subsystems and starts the session manager.",
+    "Background processes (svchost, services.exe) that provide OS functionality.",
+    "Firmware that runs the power-on self test, then hands off to the boot loader."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Manages processes, threads, memory and scheduling at the lowest software level.”",
+   "o": [
+    "WSUS / Intune",
+    "Kernel",
+    "Operating system",
+    "ntoskrnl.exe"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “System services”?",
+   "o": [
+    "A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage.",
+    "The interfaces applications call instead of talking to hardware directly.",
+    "Background processes (svchost, services.exe) that provide OS functionality.",
+    "The directory service that lets Windows Server centrally manage identities and resources; machines join a domain and trust AD for authentication and policy."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The interfaces applications call instead of talking to hardware directly.”",
+   "o": [
+    "Software-defined storage (vSAN)",
+    "Winlogon",
+    "Win32 / APIs",
+    "vCPU / vRAM / vDisk / vNIC"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “UEFI / BIOS”?",
+   "o": [
+    "The two root hives touched most: system-wide settings and per-user settings.",
+    "Manages processes, threads, memory and scheduling at the lowest software level.",
+    "Firmware that runs the power-on self test, then hands off to the boot loader.",
+    "The manager of hardware and software: it mediates every request between applications and hardware (CPU time, memory, disk, I/O) so programs never touch hardware directly."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The Boot Manager: locates and loads the Windows Boot Loader.”",
+   "o": [
+    "bootmgfw.efi",
+    "Win32 / APIs",
+    "Software-defined storage (vSAN)",
+    "Mobile app sandboxing"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “winload.exe”?",
+   "o": [
+    "A dedicated high-speed storage network presenting block-level storage to hosts; backbone for clustered, shared VM storage.",
+    "Automatically assigns IP addresses to devices as they join the network.",
+    "Manages processes, threads, memory and scheduling at the lowest software level.",
+    "The Windows Boot Loader: loads the kernel, HAL and boot-critical drivers into memory."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The kernel executable: initialises subsystems and starts the session manager.”",
+   "o": [
+    "ntoskrnl.exe",
+    "UEFI / BIOS",
+    "WSUS / Intune",
+    "Software-defined storage (vSAN)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Winlogon”?",
+   "o": [
+    "The kernel executable: initialises subsystems and starts the session manager.",
+    "Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable.",
+    "Built to host services for many users, with roles and features instead of desktop bloat; runs Active Directory, DNS, DHCP and Hyper-V.",
+    "Presents the login screen; the user session begins."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Resilient File System: built for large-scale, high-availability storage; self-healing; used with Storage Spaces and Hyper-V data volumes; not bootable.”",
+   "o": [
+    "ReFS",
+    "DNS",
+    "Windows Server (2019 / 2022)",
+    "vCPU / vRAM / vDisk / vNIC"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Active Directory (AD)”?",
+   "o": [
+    "The directory service that lets Windows Server centrally manage identities and resources; machines join a domain and trust AD for authentication and policy.",
+    "Automatically assigns IP addresses to devices as they join the network.",
+    "The two root hives touched most: system-wide settings and per-user settings.",
+    "The kernel executable: initialises subsystems and starts the session manager."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Organises AD objects and is used to apply policy.”",
+   "o": [
+    "Operating system",
+    "Organizational Unit (OU)",
+    "Winlogon",
+    "ntoskrnl.exe"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The two root hives touched most: system-wide settings and per-user settings.”",
+   "o": [
+    "UEFI / BIOS",
+    "Mobile app sandboxing",
+    "Checkpoint (snapshot)",
+    "HKEY_LOCAL_MACHINE / HKEY_CURRENT_USER"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Translates human-readable names (like intranet.bank) into IP addresses.”",
+   "o": [
+    "DNS",
+    "Operating system",
+    "SAN (storage)",
+    "ReFS"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “DHCP”?",
+   "o": [
+    "The interfaces applications call instead of talking to hardware directly.",
+    "The Boot Manager: locates and loads the Windows Boot Loader.",
+    "The two root hives touched most: system-wide settings and per-user settings.",
+    "Automatically assigns IP addresses to devices as they join the network."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Isolates each app from the others; access to contacts, camera, storage and more must be explicitly requested and granted. Every app is untrusted by default.”",
+   "o": [
+    "Operating system",
+    "Mobile app sandboxing",
+    "ReFS",
+    "Windows Client (10 / 11)"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Tools that distribute approved Windows updates.”",
+   "o": [
+    "WSUS / Intune",
+    "ntoskrnl.exe",
+    "DHCP",
+    "UEFI / BIOS"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Domain”?",
+   "o": [
+    "Service Control Manager: starts, stops and monitors every registered service.",
+    "The server that hosts Active Directory and authenticates logons.",
+    "Least-privilege model: staff get only the access their role requires.",
+    "The security boundary in Active Directory."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The server that hosts Active Directory and authenticates logons.”",
+   "o": [
+    "Domain Controller",
+    "Security group",
+    "SCM",
+    "Registry"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Pushes settings to many machines at once, including security settings.”",
+   "o": [
+    "ACL",
+    "Role-based access",
+    "Domain Controller",
+    "Group Policy"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Security group”?",
+   "o": [
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute.",
+    "Bundles users so permissions are assigned once, to the group, not to each person.",
+    "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.",
+    "Least-privilege model: staff get only the access their role requires."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Access Control List: attached to files and resources; defines which accounts can read, write or execute.”",
+   "o": [
+    "ACL",
+    "Registry",
+    "Security group",
+    "Group Policy"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Role-based access”?",
+   "o": [
+    "Least-privilege model: staff get only the access their role requires.",
+    "The console for managing services; Get-Service / Set-Service do the same in PowerShell.",
+    "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.",
+    "A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings.”",
+   "o": [
+    "services.msc",
+    "ACL",
+    "Registry",
+    "Security group"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.”",
+   "o": [
+    "Windows service",
+    "ACL",
+    "Domain Controller",
+    "Role-based access"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “SCM”?",
+   "o": [
+    "Service Control Manager: starts, stops and monitors every registered service.",
+    "Bundles users so permissions are assigned once, to the group, not to each person.",
+    "Pushes settings to many machines at once, including security settings.",
+    "The console for managing services; Get-Service / Set-Service do the same in PowerShell."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The console for managing services; Get-Service / Set-Service do the same in PowerShell.”",
+   "o": [
+    "services.msc",
+    "Domain Controller",
+    "Windows service",
+    "Domain"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The security boundary in Active Directory.”",
+   "o": [
+    "Domain Controller",
+    "Role-based access",
+    "services.msc",
+    "Domain"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Domain Controller”?",
+   "o": [
+    "The server that hosts Active Directory and authenticates logons.",
+    "Least-privilege model: staff get only the access their role requires.",
+    "The console for managing services; Get-Service / Set-Service do the same in PowerShell.",
+    "Service Control Manager: starts, stops and monitors every registered service."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Group Policy”?",
+   "o": [
+    "Pushes settings to many machines at once, including security settings.",
+    "Bundles users so permissions are assigned once, to the group, not to each person.",
+    "A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings.",
+    "The console for managing services; Get-Service / Set-Service do the same in PowerShell."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Bundles users so permissions are assigned once, to the group, not to each person.”",
+   "o": [
+    "Security group",
+    "Windows service",
+    "Domain",
+    "SCM"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “ACL”?",
+   "o": [
+    "A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings.",
+    "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.",
+    "Bundles users so permissions are assigned once, to the group, not to each person.",
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Least-privilege model: staff get only the access their role requires.”",
+   "o": [
+    "Domain",
+    "Role-based access",
+    "Registry",
+    "services.msc"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Registry”?",
+   "o": [
+    "A hierarchical settings database of keys and values storing OS and application configuration; Windows' central nervous system for settings.",
+    "Service Control Manager: starts, stops and monitors every registered service.",
+    "Bundles users so permissions are assigned once, to the group, not to each person.",
+    "Least-privilege model: staff get only the access their role requires."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Windows service”?",
+   "o": [
+    "A background process that runs without a user logged on, e.g. print spooler, DNS client, SQL Server.",
+    "Least-privilege model: staff get only the access their role requires.",
+    "Access Control List: attached to files and resources; defines which accounts can read, write or execute.",
+    "Pushes settings to many machines at once, including security settings."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Service Control Manager: starts, stops and monitors every registered service.”",
+   "o": [
+    "services.msc",
+    "Group Policy",
+    "SCM",
+    "Registry"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “services.msc”?",
+   "o": [
+    "Service Control Manager: starts, stops and monitors every registered service.",
+    "The console for managing services; Get-Service / Set-Service do the same in PowerShell.",
+    "The security boundary in Active Directory.",
+    "Pushes settings to many machines at once, including security settings."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Windows Firewall”?",
+   "o": [
+    "Filters inbound and outbound traffic by rule, port and application.",
+    "Built-in full-disk encryption at rest.",
+    "Biometric or PIN sign-in.",
+    "Built-in real-time malware protection."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Built-in real-time malware protection.”",
+   "o": [
+    "Windows Firewall",
+    "Test rings",
+    "Microsoft Defender",
+    "Windows Hello"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “BitLocker”?",
+   "o": [
+    "Biometric or PIN sign-in.",
+    "Built-in real-time malware protection.",
+    "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries.",
+    "Built-in full-disk encryption at rest."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Biometric or PIN sign-in.”",
+   "o": [
+    "Windows Hello",
+    "BitLocker",
+    "Patch Tuesday",
+    "Microsoft Defender"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries.”",
+   "o": [
+    "Patch Tuesday",
+    "Windows Hello",
+    "MDM",
+    "BitLocker"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Sets the monthly patching cadence.”",
+   "o": [
+    "BitLocker",
+    "Windows Hello",
+    "Test rings",
+    "Patch Tuesday"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Test rings”?",
+   "o": [
+    "Sets the monthly patching cadence.",
+    "Groups that validate a patch before broad rollout.",
+    "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries.",
+    "Built-in full-disk encryption at rest."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Filters inbound and outbound traffic by rule, port and application.”",
+   "o": [
+    "Patch Tuesday",
+    "MDM",
+    "Windows Firewall",
+    "BitLocker"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Microsoft Defender”?",
+   "o": [
+    "Biometric or PIN sign-in.",
+    "Groups that validate a patch before broad rollout.",
+    "Built-in real-time malware protection.",
+    "Sets the monthly patching cadence."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Built-in full-disk encryption at rest.”",
+   "o": [
+    "Patch Tuesday",
+    "BitLocker",
+    "Microsoft Defender",
+    "Test rings"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Windows Hello”?",
+   "o": [
+    "Built-in real-time malware protection.",
+    "Filters inbound and outbound traffic by rule, port and application.",
+    "Built-in full-disk encryption at rest.",
+    "Biometric or PIN sign-in."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “MDM”?",
+   "o": [
+    "Built-in full-disk encryption at rest.",
+    "Groups that validate a patch before broad rollout.",
+    "Biometric or PIN sign-in.",
+    "Mobile Device Management: distributes and monitors bank-approved mobile apps, with regular review of permissions and third-party libraries."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A scripting shell that works with structured .NET objects instead of plain text; the backbone of IT automation.”",
+   "o": [
+    "Virtualization",
+    "Resource Monitor",
+    "PowerShell",
+    "Security log"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Security log”?",
+   "o": [
+    "A scripting shell that works with structured .NET objects instead of plain text; the backbone of IT automation.",
+    "Gives per-process disk and network detail and helps spot handle conflicts, beyond Task Manager.",
+    "Event Viewer log of logon attempts, privilege use and audit-policy events; critical for investigations.",
+    "Remote Desktop Services: delivers desktops and apps to users remotely."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Event Viewer log of what happened during OS installation and updates.”",
+   "o": [
+    "PowerShell",
+    "Setup log",
+    "Resource Monitor",
+    "IIS"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Resource Monitor”?",
+   "o": [
+    "Gives per-process disk and network detail and helps spot handle conflicts, beyond Task Manager.",
+    "Web Server role in Windows Server: hosts internal web applications and portals.",
+    "Event Viewer log of logon attempts, privilege use and audit-policy events; critical for investigations.",
+    "Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Web Server role in Windows Server: hosts internal web applications and portals.”",
+   "o": [
+    "Security log",
+    "Resource Monitor",
+    "IIS",
+    "Setup log"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “RDS”?",
+   "o": [
+    "A scripting shell that works with structured .NET objects instead of plain text; the backbone of IT automation.",
+    "Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines.",
+    "Remote Desktop Services: delivers desktops and apps to users remotely.",
+    "Event Viewer log of what happened during OS installation and updates."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Using software (a hypervisor) to split one physical server's CPU, memory and storage into several independent virtual machines.”",
+   "o": [
+    "Setup log",
+    "Resource Monitor",
+    "Security log",
+    "Virtualization"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Hypervisor”?",
+   "o": [
+    "A virtualization provider and the most widely used VM solution: founded 1998, VMware Workstation 1999, VMware ESX 2001.",
+    "Virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies; lightweight, starts in seconds.",
+    "Software or firmware that creates and runs virtual machines; also known as a Virtual Machine Manager (VMM).",
+    "Long-standing enterprise market leader with rich clustering and migration features, managed via vCenter Server."
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “A virtual machine created on a hypervisor; its OS is the guest operating system.”",
+   "o": [
+    "VMware vSphere",
+    "Guest",
+    "Type 1 hypervisor",
+    "Hypervisor"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “VMware”?",
+   "o": [
+    "A virtual machine created on a hypervisor; its OS is the guest operating system.",
+    "Virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies; lightweight, starts in seconds.",
+    "Bare metal: runs directly on hardware with no host OS, better performance; e.g. Hyper-V, VMware ESXi; the standard for production data centres.",
+    "A virtualization provider and the most widely used VM solution: founded 1998, VMware Workstation 1999, VMware ESX 2001."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Bare metal: runs directly on hardware with no host OS, better performance; e.g. Hyper-V, VMware ESXi; the standard for production data centres.”",
+   "o": [
+    "Type 1 hypervisor",
+    "Guest",
+    "VMware vSphere",
+    "Hypervisor"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “VMware vSphere”?",
+   "o": [
+    "Bare metal: runs directly on hardware with no host OS, better performance; e.g. Hyper-V, VMware ESXi; the standard for production data centres.",
+    "A virtualization provider and the most widely used VM solution: founded 1998, VMware Workstation 1999, VMware ESX 2001.",
+    "Long-standing enterprise market leader with rich clustering and migration features, managed via vCenter Server.",
+    "Software or firmware that creates and runs virtual machines; also known as a Virtual Machine Manager (VMM)."
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies; lightweight, starts in seconds.”",
+   "o": [
+    "Guest",
+    "Container",
+    "Hypervisor",
+    "Type 1 hypervisor"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “VHDX”?",
+   "o": [
+    "Lets isolated VMs reach external networks through one shared address.",
+    "The Hyper-V virtual hard disk file that acts as a VM's disk; portable and resizable.",
+    "Segments traffic logically without separate physical cabling.",
+    "Prevents a split-brain cluster."
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Hyper-V Replica”?",
+   "o": [
+    "Moves a running VM from one host to another with zero downtime.",
+    "The Hyper-V virtual hard disk file that acts as a VM's disk; portable and resizable.",
+    "Recovery objectives defined per system in a good disaster-recovery plan.",
+    "Asynchronous replication of a VM to a second site for disaster recovery."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Failover clustering”?",
+   "o": [
+    "Restarts VMs on a surviving host after a host failure.",
+    "Segments traffic logically without separate physical cabling.",
+    "Untracked VMs; they become untracked risk, so document what is running where.",
+    "The Hyper-V virtual hard disk file that acts as a VM's disk; portable and resizable."
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Moves a running VM from one host to another with zero downtime.”",
+   "o": [
+    "Failover clustering",
+    "Live Migration",
+    "VHDX",
+    "VLAN tagging"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Quorum”?",
+   "o": [
+    "Prevents a split-brain cluster.",
+    "Moves a running VM from one host to another with zero downtime.",
+    "The Hyper-V virtual hard disk file that acts as a VM's disk; portable and resizable.",
+    "Recovery objectives defined per system in a good disaster-recovery plan."
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Segments traffic logically without separate physical cabling.”",
+   "o": [
+    "VLAN tagging",
+    "VHDX",
+    "Quorum",
+    "Hyper-V Replica"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “NAT networking”?",
+   "o": [
+    "Moves a running VM from one host to another with zero downtime.",
+    "Lets isolated VMs reach external networks through one shared address.",
+    "Recovery objectives defined per system in a good disaster-recovery plan.",
+    "Prevents a split-brain cluster."
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Recovery objectives defined per system in a good disaster-recovery plan.”",
+   "o": [
+    "Failover clustering",
+    "Live Migration",
+    "VM sprawl",
+    "RPO and RTO"
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “VM sprawl”?",
+   "o": [
+    "Lets isolated VMs reach external networks through one shared address.",
+    "Restarts VMs on a surviving host after a host failure.",
+    "Untracked VMs; they become untracked risk, so document what is running where.",
+    "Prevents a split-brain cluster."
+   ],
+   "a": 2,
+   "section": "F"
+  }
+ ]
+}

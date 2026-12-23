@@ -1,0 +1,3840 @@
+{
+ "id": "sql2-day12",
+ "day": 12,
+ "title": "SQL Query Practice (SQL Day 2)",
+ "short": "SQL2",
+ "subtitle": "Financial math, joins and anti-joins, join fan-out, subqueries, NOT EXISTS and CTEs on PostgreSQL.",
+ "facilitator": "Counsel Ediomoabasi Udoaka",
+ "color": "#1e5bb8",
+ "icon": "🧮",
+ "sections": {
+  "A": "Financial math, NULLIF, COALESCE, CASE and timestamps",
+  "B": "INNER JOIN chains, aliases, LEFT JOIN anti-joins and the join family",
+  "C": "Join fan-out, LEFT JOIN filter placement and SELF JOIN",
+  "D": "Scalar subqueries, NOT IN + NULL, EXISTS and NOT EXISTS",
+  "E": "Common Table Expressions (CTEs) and the fan-out cure"
+ },
+ "notes": [
+  {
+   "type": "p",
+   "text": "These notes cover **SQL Query Practice (SQL Day 2)** on PostgreSQL 16+ and pgAdmin 4 with a 100% synthetic banking database (core_db): financial math and timestamps, relational joins, join fan-out, subqueries and EXISTS, and Common Table Expressions."
+  },
+  {
+   "type": "key",
+   "text": "Decompose before you type. Never join two child grains (accounts and loans) flat: aggregate each to a common grain in its own CTE first. And reconcile against single-table truth: if a multi-table report says total deposits are ₦1.58B when SELECT SUM(current_balance) FROM accounts says ₦1.45B, the query is wrong, no exceptions."
+  },
+  {
+   "type": "h1",
+   "text": "1. Financial math, casting, CASE and timestamps"
+  },
+  {
+   "type": "h2",
+   "text": "Live Trap #3: integer division"
+  },
+  {
+   "type": "p",
+   "text": "When PostgreSQL divides two INTEGERs it discards the remainder. A 45% approval rate written as **18 / 40 returns 0**, with no error. Fix: **ROUND(100.0 * 18 / 40, 2) → 45.00**, or **ROUND((18::NUMERIC / 40) * 100, 2) → 45.00**. Permanent habit: start every percentage with 100.0 or cast the numerator with ::NUMERIC."
+  },
+  {
+   "type": "h2",
+   "text": "Protecting ratios: ROUND and NULLIF"
+  },
+  {
+   "type": "p",
+   "text": "A single zero denominator (for example a reversed, zero-principal Paid Off loan with principal_amount = 0.00) crashes the whole report with **ERROR: division by zero**. **NULLIF(principal_amount, 0)** turns 0 into NULL and leaves other values unchanged; dividing by NULL returns NULL for that row while every other loan calculates normally."
+  },
+  {
+   "type": "ex",
+   "text": "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid"
+  },
+  {
+   "type": "h2",
+   "text": "COALESCE and CASE WHEN"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**COALESCE(value, fallback)** returns the first non-NULL value: COALESCE(email, 'No Email on File'), COALESCE(phone, 'Missing'). email = NULL → 'No Email on File'; a real email stays as it is.",
+    "**CASE WHEN** evaluates top to bottom and stops at the **first match**; order thresholds cleanly and close with ELSE … END AS alias."
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Condition",
+    "CBN-style tier"
+   ],
+   "rows": [
+    [
+     "WHEN days_past_due = 0",
+     "Performing / Paid Off (0 DPD)"
+    ],
+    [
+     "WHEN days_past_due <= 30",
+     "Watchlist (1–30 DPD)"
+    ],
+    [
+     "WHEN days_past_due <= 90",
+     "Substandard (31–90 DPD)"
+    ],
+    [
+     "ELSE",
+     "NPL (>90 DPD), END AS cbn_risk_tier"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Live Trap #4: BETWEEN on a timestamp"
+  },
+  {
+   "type": "p",
+   "text": "txn_timestamp holds hours, minutes and seconds. **BETWEEN '2026-09-01' AND '2026-09-30'** stops at 2026-09-30 00:00:00, silently dropping every transaction during the day on 30 September: **682 rows instead of 706** (24 lost). Safe half-open range: **txn_timestamp >= '2026-09-01' AND txn_timestamp < '2026-10-01'**. With indexes, the same pattern is also much faster."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Tool",
+    "What it does",
+    "Example"
+   ],
+   "rows": [
+    [
+     "DATE_TRUNC('month', ts)::DATE",
+     "Rounds down to the 1st of the month as a real DATE",
+     "2026-09-17 11:08:50 → 2026-09-01"
+    ],
+    [
+     "TO_CHAR(d, 'YYYY-MM')",
+     "Formats as text; always include YYYY",
+     "2026-09-17 → '2026-09'"
+    ],
+    [
+     "EXTRACT(YEAR FROM d)",
+     "Integer part: YEAR, MONTH, DAY, DOW",
+     "2026-09-17 → 2026"
+    ],
+    [
+     "DATE '2026-09-30' - onboarding_date",
+     "Whole days between dates (fixed cutoff)",
+     "2026-09-30 − 2021-02-08 → 2,060 days"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "2. Relational joins"
+  },
+  {
+   "type": "p",
+   "text": "Almost every executive question spans several tables. 'Fee revenue by geopolitical zone' links **transactions → accounts → customers → branches** (t.account_id = a.account_id, a.customer_id = c.customer_id, c.home_branch_id = b.branch_id)."
+  },
+  {
+   "type": "warn",
+   "text": "ERROR: column reference \"account_id\" is ambiguous. Give every table a short alias (t, a, c, b) and prefix every column with it once more than one table appears."
+  },
+  {
+   "type": "h2",
+   "text": "The #1 safety habit: row-count sanity check"
+  },
+  {
+   "type": "p",
+   "text": "Check COUNT(*) before and after joining, **before summing any Naira**. Joining a child table (transactions, 4,000 rows) up to its parent lookups must keep exactly 4,000 rows. If a join increases the row count, stop: you have triggered **join fan-out**."
+  },
+  {
+   "type": "h2",
+   "text": "LEFT JOIN and the anti-join"
+  },
+  {
+   "type": "p",
+   "text": "INNER JOIN silently drops rows with no match, so it cannot answer 'which customers have zero accounts?'. **LEFT JOIN** keeps every left row and pads unmatched right columns with NULL. Adding **WHERE right.primary_key IS NULL** keeps only the gap rows: the **anti-join**."
+  },
+  {
+   "type": "b",
+   "items": [
+    "Customer acquisition gap: customers LEFT JOIN accounts … WHERE a.account_id IS NULL (15 customers with zero accounts).",
+    "Account dormancy radar: accounts LEFT JOIN transactions … WHERE a.status = 'Active' AND t.txn_id IS NULL (30 Active accounts never used).",
+    "Unbanked-credit opportunity: customers LEFT JOIN loans … WHERE l.loan_id IS NULL (125 customers never borrowed)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Live Trap #5: LEFT JOIN + COUNT(*)"
+  },
+  {
+   "type": "p",
+   "text": "A branch with zero accounts still appears after a LEFT JOIN as one row padded with NULLs, so **COUNT(*) = 1** (wrong) while **COUNT(a.account_id) = 0** (right). Rule: after a LEFT JOIN, count the right table's primary key, never COUNT(*)."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Join",
+    "Keeps",
+    "Banking use"
+   ],
+   "rows": [
+    [
+     "INNER JOIN",
+     "Only rows that match on both sides",
+     "Combining transactions with their accounts, customers and branches"
+    ],
+    [
+     "LEFT JOIN",
+     "All left rows + matching right rows (NULL if unmatched)",
+     "Dormant accounts, zero-loan customers, counts that must include 0"
+    ],
+    [
+     "RIGHT JOIN",
+     "Mirror of LEFT JOIN (all right rows)",
+     "Rarely used; flip the table order and write LEFT JOIN"
+    ],
+    [
+     "FULL OUTER JOIN",
+     "All rows from both sides (NULL where either lacks a match)",
+     "Reconciling two mismatched populations"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "3. Join fan-out, filter placement and SELF JOIN"
+  },
+  {
+   "type": "h2",
+   "text": "Live Trap #6: join fan-out"
+  },
+  {
+   "type": "p",
+   "text": "A CFO asks for every customer's total deposits and total loan exposure. Single-table truth: deposits **₦1,445,866,030.50**, loans **₦246,535,172.67**. A naive 3-table join (customers, accounts, loans) produces 297 rows and reports deposits of ₦1,583,224,528.53 (**+9.50%**) and loans of ₦450,600,563.26 (**+82.77%**): over ₦341 million of phantom balances with zero SQL errors."
+  },
+  {
+   "type": "p",
+   "text": "Why: when a customer holds **M accounts and N loans**, joining both child tables directly creates **M × N** rows. Each balance is counted N times and each loan M times. A customer with 3 accounts and 2 loans gets 6 rows and their ₦12,290,009.00 of deposits doubles to ₦24,580,018.00."
+  },
+  {
+   "type": "h2",
+   "text": "Live Trap #7: LEFT JOIN filter placement (ON vs WHERE)"
+  },
+  {
+   "type": "p",
+   "text": "Question: which Active accounts had zero Successful transactions in Q3 2026? Putting **t.status = 'Successful'** and the Q3 dates in **WHERE** evaluates NULL = 'Successful' → UNKNOWN for the padded rows, turning the LEFT JOIN back into an INNER JOIN: **0 rows**. Moving them into **LEFT JOIN … ON** keeps the unmatched accounts, then WHERE t.txn_id IS NULL isolates them: **48 accounts** (30 never used + 18 used only in Q2)."
+  },
+  {
+   "type": "b",
+   "items": [
+    "Left-table filters (a.status = 'Active') and NULL checks (t.txn_id IS NULL) go in **WHERE**.",
+    "Right-table period and status filters go in **LEFT JOIN … ON**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "SELF JOIN: the referral network"
+  },
+  {
+   "type": "p",
+   "text": "customers.referred_by_customer_id (nullable; NULL for organic sign-ups) points back to customers.customer_id in the same table. Join the table to itself with two aliases: **customers AS c** (the referred customer) and **customers AS ref** (the referrer), ON c.referred_by_customer_id = ref.customer_id. COUNT(c.customer_id) gives direct referrals; ref.full_name and ref.segment label the leaderboard."
+  },
+  {
+   "type": "h1",
+   "text": "4. Subqueries, EXISTS and anti-join mastery"
+  },
+  {
+   "type": "h2",
+   "text": "Scalar subqueries"
+  },
+  {
+   "type": "p",
+   "text": "To find Elite NGN accounts above the bank-wide average NGN balance without hard-coding a number that goes stale, embed a **scalar subquery**: a.current_balance > (SELECT AVG(current_balance) FROM public.accounts WHERE currency = 'NGN'). It recomputes every run. **Contract**: used with =, > or <, it must return at most 1 row and 1 column, or a runtime error is raised."
+  },
+  {
+   "type": "h2",
+   "text": "Live Trap #8: NOT IN + NULL"
+  },
+  {
+   "type": "p",
+   "text": "'Customers who have never referred anyone': WHERE customer_id NOT IN (SELECT referred_by_customer_id FROM customers). Because the list contains NULLs, x NOT IN (1, 2, NULL) ≡ (x <> 1) AND (x <> 2) AND (x <> NULL), and x <> NULL is UNKNOWN, so every row collapses to UNKNOWN: **0 rows, no error**."
+  },
+  {
+   "type": "ex",
+   "text": "WHERE NOT EXISTS (SELECT 1 FROM customers AS r WHERE r.referred_by_customer_id = c.customer_id)  →  172 non-referrers (200 − 28 referrers)"
+  },
+  {
+   "type": "p",
+   "text": "**EXISTS** and **NOT EXISTS** combine cleanly, e.g. customers holding at least one Active account (EXISTS) and no Non-Performing loans (NOT EXISTS), with no duplication from customers holding several accounts."
+  },
+  {
+   "type": "p",
+   "text": "Nesting **derived tables** (subqueries in FROM) works for one or two steps, but three or four intermediate aggregations become unreadable from the inside out. CTEs fix that."
+  },
+  {
+   "type": "h1",
+   "text": "5. Common Table Expressions (CTEs)"
+  },
+  {
+   "type": "p",
+   "text": "A **CTE** defines named temporary result sets at the top of a query with **WITH … AS (…)**, read top to bottom like a recipe."
+  },
+  {
+   "type": "n",
+   "items": [
+    "**CTE acct_summary**: rolls accounts (260 rows) up to 1 row per customer_id: total_accounts, active_accounts, total deposits, NGN deposits.",
+    "**CTE loan_summary**: rolls loans (85 rows) up to 1 row per customer_id: total_loans, total_loan_exposure.",
+    "**Final SELECT**: customers (200 rows) LEFT JOIN acct_summary LEFT JOIN loan_summary → **200 rows in, 200 out**, no multiplication. net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The result reconciles exactly to the kobo: 200 rows (vs 297), deposits ₦1,445,866,030.50 (vs +9.50%), loans ₦246,535,172.67 (vs +82.77%). CTEs also combine with NOT EXISTS, e.g. Elite and SME customers with over ₦2,000,000 NGN deposits and no loans."
+  }
+ ],
+ "flashcards": [
+  {
+   "term": "Integer division trap",
+   "meaning": "INTEGER / INTEGER in PostgreSQL discards the decimal remainder: 18 / 40 returns 0 with no error."
+  },
+  {
+   "term": "100.0 or ::NUMERIC",
+   "meaning": "Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00."
+  },
+  {
+   "term": "NULLIF(x, 0)",
+   "meaning": "Turns 0 into NULL and leaves other values unchanged, so dividing by it returns NULL instead of crashing with 'division by zero'."
+  },
+  {
+   "term": "Production-safe ratio",
+   "meaning": "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid."
+  },
+  {
+   "term": "COALESCE(value, fallback)",
+   "meaning": "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File') for KYC remediation lists."
+  },
+  {
+   "term": "CASE WHEN",
+   "meaning": "Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias."
+  },
+  {
+   "term": "CBN delinquency tiers",
+   "meaning": "0 DPD Performing / Paid Off; 1–30 Watchlist; 31–90 Substandard; >90 NPL."
+  },
+  {
+   "term": "Timestamp BETWEEN trap",
+   "meaning": "BETWEEN '2026-09-01' AND '2026-09-30' on a TIMESTAMP stops at 30 Sept 00:00:00 and silently drops the rest of that day."
+  },
+  {
+   "term": "Half-open range",
+   "meaning": ">= start AND < next period start, e.g. >= '2026-09-01' AND < '2026-10-01'. Never loses the last day and is faster with indexes."
+  },
+  {
+   "term": "DATE_TRUNC('month', ts)::DATE",
+   "meaning": "Rounds a date or timestamp down to the 1st of its month, as a real DATE that sorts and charts natively."
+  },
+  {
+   "term": "TO_CHAR(date, 'YYYY-MM')",
+   "meaning": "Formats a date as text; always include YYYY so two different years never merge."
+  },
+  {
+   "term": "EXTRACT(YEAR FROM date)",
+   "meaning": "Pulls an integer part of a date: YEAR, MONTH, DAY or DOW."
+  },
+  {
+   "term": "DATE - DATE",
+   "meaning": "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable."
+  },
+  {
+   "term": "INNER JOIN",
+   "meaning": "Keeps only rows that match on both sides."
+  },
+  {
+   "term": "Table alias",
+   "meaning": "A short name (t, a, c, b) for each table; prefix every column with it once more than one table is in the query."
+  },
+  {
+   "term": "Ambiguous column error",
+   "meaning": "'column reference \"account_id\" is ambiguous': two joined tables share the column name and it was not prefixed with an alias."
+  },
+  {
+   "term": "Row-count sanity check",
+   "meaning": "Check COUNT(*) before and after joining, before summing any Naira. A child table joined up to its parents must keep its row count (4,000 = 4,000)."
+  },
+  {
+   "term": "LEFT JOIN",
+   "meaning": "Keeps every left-table row and pads unmatched right-table columns with NULL."
+  },
+  {
+   "term": "Anti-join",
+   "meaning": "LEFT JOIN … WHERE right.primary_key IS NULL: keeps only the left rows with no match, e.g. customers with zero accounts."
+  },
+  {
+   "term": "COUNT(right.pk) rule",
+   "meaning": "After a LEFT JOIN, count the right table's primary key, never COUNT(*), or an empty parent counts as 1."
+  },
+  {
+   "term": "RIGHT JOIN",
+   "meaning": "Mirror image of LEFT JOIN; teams rewrite it as a LEFT JOIN for readability."
+  },
+  {
+   "term": "FULL OUTER JOIN",
+   "meaning": "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations."
+  },
+  {
+   "term": "Join fan-out",
+   "meaning": "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error."
+  },
+  {
+   "term": "Never join two child grains flat",
+   "meaning": "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join."
+  },
+  {
+   "term": "Single-table truth",
+   "meaning": "If a multi-table report disagrees with SELECT SUM(…) on the single table, the multi-table query is wrong."
+  },
+  {
+   "term": "LEFT JOIN filter placement",
+   "meaning": "Right-table filters (status, period) go in LEFT JOIN … ON; left-table filters and IS NULL checks go in WHERE."
+  },
+  {
+   "term": "SELF JOIN",
+   "meaning": "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id."
+  },
+  {
+   "term": "Scalar subquery",
+   "meaning": "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale."
+  },
+  {
+   "term": "Scalar subquery contract",
+   "meaning": "With =, > or < it must return at most one row and one column; two or more rows raise a runtime error."
+  },
+  {
+   "term": "NOT IN + NULL trap",
+   "meaning": "If the subquery list contains a NULL, x NOT IN (…) becomes UNKNOWN for every row and returns 0 rows with no error."
+  },
+  {
+   "term": "Correlated NOT EXISTS",
+   "meaning": "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join."
+  },
+  {
+   "term": "EXISTS",
+   "meaning": "True if the correlated subquery returns at least one row; no duplication from multiple matches."
+  },
+  {
+   "term": "Derived table",
+   "meaning": "A subquery inside FROM. Fine for 1–2 steps, unreadable for 3–4 nested aggregations."
+  },
+  {
+   "term": "CTE",
+   "meaning": "Common Table Expression: a named temporary result set defined at the top with WITH … AS (…), read top to bottom like a recipe."
+  },
+  {
+   "term": "Chained CTE pipeline",
+   "meaning": "Several CTEs in one WITH, each building on the last, e.g. acct_summary and loan_summary, then a final SELECT."
+  },
+  {
+   "term": "Fan-out cure",
+   "meaning": "Pre-aggregate accounts to one row per customer and loans to one row per customer in separate CTEs, then LEFT JOIN both to customers: 200 rows in, 200 out."
+  },
+  {
+   "term": "Customer 360",
+   "meaning": "One row per customer combining deposits and loan exposure, e.g. net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0)."
+  }
+ ],
+ "examples": [
+  {
+   "type": "p",
+   "text": "The live traps and their fixes."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Trap",
+    "What goes wrong",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Live Trap #3: integer division",
+     "18 / 40 = 0 because INTEGER / INTEGER discards the remainder.",
+     "ROUND(100.0 * 18 / 40, 2) = 45.00, or cast with ::NUMERIC."
+    ],
+    [
+     "Live Trap #4: BETWEEN on a timestamp",
+     "BETWEEN '2026-09-01' AND '2026-09-30' stops at 30 Sept 00:00:00: 682 rows instead of 706.",
+     ">= '2026-09-01' AND < '2026-10-01' (half-open)."
+    ],
+    [
+     "Live Trap #5: LEFT JOIN + COUNT(*)",
+     "An empty branch still appears as one NULL-padded row, so COUNT(*) = 1.",
+     "COUNT(right.pk), e.g. COUNT(a.account_id) = 0."
+    ],
+    [
+     "Live Trap #6: join fan-out",
+     "Joining M accounts and N loans flat makes M × N rows: deposits +9.50%, loans +82.77%.",
+     "Pre-aggregate each child table to one row per customer in its own CTE, then join."
+    ],
+    [
+     "Live Trap #7: right-table filter in WHERE",
+     "t.status = 'Successful' in WHERE turns the LEFT JOIN back into an INNER JOIN: 0 rows instead of 48.",
+     "Put right-table filters in LEFT JOIN … ON; keep left-table filters and IS NULL checks in WHERE."
+    ],
+    [
+     "Live Trap #8: NOT IN + NULL",
+     "x NOT IN (1, 2, NULL) is UNKNOWN for every row: 0 rows, no error.",
+     "Correlated NOT EXISTS: 172 non-referrers."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Which tool for which question?"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Question",
+    "Pattern"
+   ],
+   "rows": [
+    [
+     "Customers with zero accounts",
+     "customers LEFT JOIN accounts WHERE a.account_id IS NULL"
+    ],
+    [
+     "Accounts per branch, including empty branches",
+     "branches LEFT JOIN accounts, COUNT(a.account_id)"
+    ],
+    [
+     "Balances above the live bank average",
+     "Scalar subquery in WHERE"
+    ],
+    [
+     "Customers who never referred anyone",
+     "Correlated NOT EXISTS"
+    ],
+    [
+     "Deposits and loans per customer",
+     "Two pre-aggregated CTEs, then LEFT JOIN"
+    ],
+    [
+     "Who referred whom",
+     "SELF JOIN with two aliases"
+    ],
+    [
+     "Active accounts with no Q3 Successful transactions",
+     "LEFT JOIN with filters in ON, WHERE t.txn_id IS NULL"
+    ]
+   ]
+  }
+ ],
+ "cheatsheet": [
+  {
+   "type": "h2",
+   "text": "SQL Day 2: one page"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Trap",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Live Trap #3: integer division",
+     "ROUND(100.0 * 18 / 40, 2) = 45.00, or cast with ::NUMERIC."
+    ],
+    [
+     "Live Trap #4: BETWEEN on a timestamp",
+     ">= '2026-09-01' AND < '2026-10-01' (half-open)."
+    ],
+    [
+     "Live Trap #5: LEFT JOIN + COUNT(*)",
+     "COUNT(right.pk), e.g. COUNT(a.account_id) = 0."
+    ],
+    [
+     "Live Trap #6: join fan-out",
+     "Pre-aggregate each child table to one row per customer in its own CTE, then join."
+    ],
+    [
+     "Live Trap #7: right-table filter in WHERE",
+     "Put right-table filters in LEFT JOIN … ON; keep left-table filters and IS NULL checks in WHERE."
+    ],
+    [
+     "Live Trap #8: NOT IN + NULL",
+     "Correlated NOT EXISTS: 172 non-referrers."
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Need",
+    "Use"
+   ],
+   "rows": [
+    [
+     "Percent",
+     "ROUND(100.0 * x / NULLIF(y, 0), 2)"
+    ],
+    [
+     "Blank label",
+     "COALESCE(col, 'Missing')"
+    ],
+    [
+     "Month bucket",
+     "DATE_TRUNC('month', ts)::DATE"
+    ],
+    [
+     "A month of timestamps",
+     ">= first AND < next first"
+    ],
+    [
+     "Gaps",
+     "LEFT JOIN … WHERE right.pk IS NULL"
+    ],
+    [
+     "Count after LEFT JOIN",
+     "COUNT(right.pk)"
+    ],
+    [
+     "Same table twice",
+     "SELF JOIN with two aliases"
+    ],
+    [
+     "Live benchmark",
+     "Scalar subquery (1 row × 1 col)"
+    ],
+    [
+     "Never-in list",
+     "NOT EXISTS, not NOT IN"
+    ],
+    [
+     "Two child tables",
+     "Pre-aggregate each in a CTE"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**CBN tiers:** 0 DPD Performing/Paid Off · 1–30 Watchlist · 31–90 Substandard · >90 NPL."
+  }
+ ],
+ "infographics": [
+  {
+   "kind": "compare",
+   "title": "Six live traps",
+   "sub": "Silent wrong answers and their fixes",
+   "cols": [
+    {
+     "t": "Trap",
+     "tone": "bad",
+     "items": [
+      "Live Trap #3: integer division: 18 / 40 = 0 because INTEGER / INTEGER discards the remainder.",
+      "Live Trap #4: BETWEEN on a timestamp: BETWEEN '2026-09-01' AND '2026-09-30' stops at 30 Sept 00:00:00: 682 rows instead of 706.",
+      "Live Trap #5: LEFT JOIN + COUNT(*): An empty branch still appears as one NULL-padded row, so COUNT(*) = 1.",
+      "Live Trap #6: join fan-out: Joining M accounts and N loans flat makes M × N rows: deposits +9.50%, loans +82.77%.",
+      "Live Trap #7: right-table filter in WHERE: t.status = 'Successful' in WHERE turns the LEFT JOIN back into an INNER JOIN: 0 rows instead of 48.",
+      "Live Trap #8: NOT IN + NULL: x NOT IN (1, 2, NULL) is UNKNOWN for every row: 0 rows, no error."
+     ]
+    },
+    {
+     "t": "Fix",
+     "tone": "good",
+     "items": [
+      "ROUND(100.0 * 18 / 40, 2) = 45.00, or cast with ::NUMERIC.",
+      ">= '2026-09-01' AND < '2026-10-01' (half-open).",
+      "COUNT(right.pk), e.g. COUNT(a.account_id) = 0.",
+      "Pre-aggregate each child table to one row per customer in its own CTE, then join.",
+      "Put right-table filters in LEFT JOIN … ON; keep left-table filters and IS NULL checks in WHERE.",
+      "Correlated NOT EXISTS: 172 non-referrers."
+     ]
+    }
+   ],
+   "slide": 4
+  },
+  {
+   "kind": "stats",
+   "title": "What the traps cost",
+   "sub": "Same question, different answers",
+   "items": [
+    {
+     "n": "0 vs 45.00",
+     "l": "18/40 vs ROUND(100.0*18/40,2)"
+    },
+    {
+     "n": "682 vs 706",
+     "l": "rows: BETWEEN vs half-open"
+    },
+    {
+     "n": "1 vs 0",
+     "l": "COUNT(*) vs COUNT(pk) on an empty branch"
+    },
+    {
+     "n": "+9.50% / +82.77%",
+     "l": "deposits / loans inflated by fan-out"
+    },
+    {
+     "n": "0 vs 48",
+     "l": "rows: filter in WHERE vs ON"
+    },
+    {
+     "n": "0 vs 172",
+     "l": "rows: NOT IN vs NOT EXISTS"
+    }
+   ],
+   "slide": 31
+  },
+  {
+   "kind": "flow",
+   "title": "CBN delinquency tiers",
+   "sub": "CASE WHEN, first match wins",
+   "steps": [
+    {
+     "t": "Performing / Paid Off",
+     "d": "days_past_due = 0"
+    },
+    {
+     "t": "Watchlist",
+     "d": "<= 30 (1–30 DPD)"
+    },
+    {
+     "t": "Substandard",
+     "d": "<= 90 (31–90 DPD)"
+    },
+    {
+     "t": "NPL",
+     "d": "ELSE (>90 DPD)"
+    }
+   ],
+   "note": "Order thresholds from smallest to largest.",
+   "slide": 8
+  },
+  {
+   "kind": "flow",
+   "title": "The 4-table join chain",
+   "sub": "Fee revenue by zone",
+   "steps": [
+    {
+     "t": "transactions t",
+     "d": "t.account_id"
+    },
+    {
+     "t": "accounts a",
+     "d": "a.customer_id"
+    },
+    {
+     "t": "customers c",
+     "d": "c.home_branch_id"
+    },
+    {
+     "t": "branches b",
+     "d": "b.zone"
+    }
+   ],
+   "note": "4,000 rows before = 4,000 rows after, or stop.",
+   "slide": 16
+  },
+  {
+   "kind": "compare",
+   "title": "The join family",
+   "sub": "Choosing the right join",
+   "cols": [
+    {
+     "t": "INNER JOIN",
+     "items": [
+      "Only rows that match on both sides",
+      "Combining transactions with their accounts, customers and branches"
+     ]
+    },
+    {
+     "t": "LEFT JOIN",
+     "items": [
+      "All left rows + matching right rows (NULL if unmatched)",
+      "Dormant accounts, zero-loan customers, counts that must include 0"
+     ]
+    },
+    {
+     "t": "RIGHT JOIN",
+     "items": [
+      "Mirror of LEFT JOIN (all right rows)",
+      "Rarely used; flip the table order and write LEFT JOIN"
+     ]
+    },
+    {
+     "t": "FULL OUTER JOIN",
+     "items": [
+      "All rows from both sides (NULL where either lacks a match)",
+      "Reconciling two mismatched populations"
+     ]
+    }
+   ],
+   "slide": 23
+  },
+  {
+   "kind": "compare",
+   "title": "WHERE vs ON in a LEFT JOIN",
+   "sub": "Live Trap #7",
+   "cols": [
+    {
+     "t": "WHERE",
+     "tone": "bad",
+     "items": [
+      "Right-table filter here: NULL = 'Successful' is UNKNOWN",
+      "LEFT JOIN becomes INNER JOIN",
+      "0 rows"
+     ]
+    },
+    {
+     "t": "ON",
+     "tone": "good",
+     "items": [
+      "Right-table filter here",
+      "Unmatched accounts survive with NULL",
+      "48 rows"
+     ]
+    }
+   ],
+   "slide": 34
+  },
+  {
+   "kind": "compare",
+   "title": "NOT IN vs NOT EXISTS",
+   "sub": "Live Trap #8",
+   "cols": [
+    {
+     "t": "NOT IN (nullable list)",
+     "tone": "bad",
+     "items": [
+      "x <> NULL is UNKNOWN",
+      "Whole AND chain UNKNOWN",
+      "0 rows, no error"
+     ]
+    },
+    {
+     "t": "Correlated NOT EXISTS",
+     "tone": "good",
+     "items": [
+      "Checks each row",
+      "NULL-safe",
+      "172 non-referrers"
+     ]
+    }
+   ],
+   "slide": 41
+  },
+  {
+   "kind": "flow",
+   "title": "The CTE fan-out cure",
+   "sub": "Customer 360 in three steps",
+   "steps": [
+    {
+     "t": "acct_summary",
+     "d": "accounts → 1 row per customer"
+    },
+    {
+     "t": "loan_summary",
+     "d": "loans → 1 row per customer"
+    },
+    {
+     "t": "Final SELECT",
+     "d": "customers LEFT JOIN both: 200 → 200 rows"
+    }
+   ],
+   "note": "Totals match single-table truth to the kobo.",
+   "slide": 46
+  },
+  {
+   "kind": "grid",
+   "title": "Date and timestamp toolkit",
+   "sub": "Four tools",
+   "items": [
+    {
+     "t": "DATE_TRUNC('month', ts)::DATE",
+     "d": "2026-09-17 11:08:50 → 2026-09-01"
+    },
+    {
+     "t": "TO_CHAR(d, 'YYYY-MM')",
+     "d": "2026-09-17 → '2026-09'"
+    },
+    {
+     "t": "EXTRACT(YEAR FROM d)",
+     "d": "2026-09-17 → 2026"
+    },
+    {
+     "t": "DATE − DATE",
+     "d": "2026-09-30 − 2021-02-08 → 2,060 days"
+    }
+   ],
+   "slide": 12
+  }
+ ],
+ "questions": [
+  {
+   "id": "sql12-001",
+   "section": "A",
+   "q": "In PostgreSQL, what does 18 / 40 return when both are INTEGERs?",
+   "answer": "0",
+   "wrong": [
+    "0.45",
+    "45",
+    "45.00"
+   ],
+   "why": "INTEGER / INTEGER discards the remainder.",
+   "level": 1
+  },
+  {
+   "id": "sql12-002",
+   "section": "A",
+   "q": "What does ROUND(100.0 * 18 / 40, 2) return?",
+   "answer": "45.00",
+   "wrong": [
+    "0",
+    "0.45",
+    "4500"
+   ],
+   "why": "100.0 makes the arithmetic decimal.",
+   "level": 1
+  },
+  {
+   "id": "sql12-003",
+   "section": "A",
+   "q": "Every SQL percentage should start with:",
+   "answer": "100.0 or a ::NUMERIC cast",
+   "wrong": [
+    "100 as an integer",
+    "A COUNT(*)",
+    "A LEFT JOIN"
+   ],
+   "why": "The permanent habit: 100.0 or ::NUMERIC.",
+   "level": 1
+  },
+  {
+   "id": "sql12-004",
+   "section": "A",
+   "q": "Which expression also returns 45.00 for 18 approved out of 40?",
+   "answer": "ROUND((18::NUMERIC / 40) * 100, 2)",
+   "wrong": [
+    "ROUND(18 / 40 * 100, 2)",
+    "18 / 40 * 100",
+    "ROUND(18 / 40, 2)"
+   ],
+   "why": "Casting the numerator with ::NUMERIC avoids integer division.",
+   "level": 2
+  },
+  {
+   "id": "sql12-005",
+   "section": "A",
+   "q": "What does NULLIF(principal_amount, 0) do?",
+   "answer": "Turns 0 into NULL and leaves other values unchanged",
+   "wrong": [
+    "Turns NULL into 0",
+    "Deletes rows where the value is 0",
+    "Rounds the value to 0 decimals"
+   ],
+   "why": "NULLIF guards the denominator.",
+   "level": 1
+  },
+  {
+   "id": "sql12-006",
+   "section": "A",
+   "q": "Why wrap a denominator in NULLIF(…, 0)?",
+   "answer": "So a zero returns NULL instead of crashing the report with 'division by zero'",
+   "wrong": [
+    "To make the query run faster",
+    "To convert text to numbers",
+    "To round the result"
+   ],
+   "why": "One zero denominator crashes the whole report.",
+   "level": 2
+  },
+  {
+   "id": "sql12-007",
+   "section": "A",
+   "q": "What does COALESCE(email, 'No Email on File') return when email is NULL?",
+   "answer": "'No Email on File'",
+   "wrong": [
+    "NULL",
+    "An error",
+    "An empty string"
+   ],
+   "why": "COALESCE returns the first non-NULL value.",
+   "level": 1
+  },
+  {
+   "id": "sql12-008",
+   "section": "A",
+   "q": "COALESCE returns:",
+   "answer": "The first non-NULL value",
+   "wrong": [
+    "The last value",
+    "The largest value",
+    "The number of NULLs"
+   ],
+   "why": "First non-NULL wins.",
+   "level": 1
+  },
+  {
+   "id": "sql12-009",
+   "section": "A",
+   "q": "A CASE WHEN expression stops at:",
+   "answer": "The first matching condition",
+   "wrong": [
+    "The last matching condition",
+    "The ELSE only",
+    "Every matching condition"
+   ],
+   "why": "CASE evaluates top to bottom; first match wins.",
+   "level": 1
+  },
+  {
+   "id": "sql12-010",
+   "section": "A",
+   "q": "In CBN-style tiers, a loan 0 days past due is:",
+   "answer": "Performing / Paid Off",
+   "wrong": [
+    "Watchlist",
+    "Substandard",
+    "NPL"
+   ],
+   "why": "0 DPD = Performing / Paid Off.",
+   "level": 1
+  },
+  {
+   "id": "sql12-011",
+   "section": "A",
+   "q": "In CBN-style tiers, 1–30 days past due is:",
+   "answer": "Watchlist",
+   "wrong": [
+    "Substandard",
+    "NPL",
+    "Performing"
+   ],
+   "why": "1–30 DPD = Watchlist.",
+   "level": 1
+  },
+  {
+   "id": "sql12-012",
+   "section": "A",
+   "q": "In CBN-style tiers, 31–90 days past due is:",
+   "answer": "Substandard",
+   "wrong": [
+    "Watchlist",
+    "NPL",
+    "Paid Off"
+   ],
+   "why": "31–90 DPD = Substandard.",
+   "level": 1
+  },
+  {
+   "id": "sql12-013",
+   "section": "A",
+   "q": "In CBN-style tiers, more than 90 days past due is:",
+   "answer": "NPL",
+   "wrong": [
+    "Watchlist",
+    "Substandard",
+    "Performing"
+   ],
+   "why": "Over 90 DPD = Non-Performing Loan.",
+   "level": 1
+  },
+  {
+   "id": "sql12-014",
+   "section": "A",
+   "q": "What does NPL stand for?",
+   "answer": "Non-Performing Loan",
+   "wrong": [
+    "New Personal Loan",
+    "Net Payment Limit",
+    "National Payment Ledger"
+   ],
+   "why": "NPL: Non-Performing Loan.",
+   "level": 1
+  },
+  {
+   "id": "sql12-015",
+   "section": "A",
+   "q": "Why must CASE thresholds be ordered from smallest to largest?",
+   "answer": "Because CASE stops at the first true WHEN",
+   "wrong": [
+    "Because PostgreSQL sorts them automatically",
+    "Because ELSE runs first",
+    "Because CASE needs a GROUP BY"
+   ],
+   "why": "First match wins.",
+   "level": 2
+  },
+  {
+   "id": "sql12-016",
+   "section": "A",
+   "q": "Every CASE expression should close with:",
+   "answer": "ELSE … END AS alias",
+   "wrong": [
+    "GROUP BY",
+    "LIMIT 1",
+    "HAVING"
+   ],
+   "why": "Close with ELSE … END AS alias.",
+   "level": 1
+  },
+  {
+   "id": "sql12-017",
+   "section": "A",
+   "q": "On a TIMESTAMP column, BETWEEN '2026-09-01' AND '2026-09-30' stops at:",
+   "answer": "2026-09-30 00:00:00",
+   "wrong": [
+    "2026-09-30 23:59:59",
+    "2026-10-01 00:00:00",
+    "2026-09-29 23:59:59"
+   ],
+   "why": "The end date means midnight at the start of 30 September.",
+   "level": 2
+  },
+  {
+   "id": "sql12-018",
+   "section": "A",
+   "q": "Which filter safely captures every September 2026 timestamp?",
+   "answer": "txn_timestamp >= '2026-09-01' AND txn_timestamp < '2026-10-01'",
+   "wrong": [
+    "txn_timestamp BETWEEN '2026-09-01' AND '2026-09-30'",
+    "txn_timestamp = '2026-09'",
+    "txn_timestamp > '2026-09-01' AND txn_timestamp <= '2026-09-30'"
+   ],
+   "why": "Half-open range: >= start AND < next start.",
+   "level": 2
+  },
+  {
+   "id": "sql12-019",
+   "section": "A",
+   "q": "A '>= start AND < next period start' filter is called a:",
+   "answer": "Half-open range",
+   "wrong": [
+    "Closed range",
+    "Scalar subquery",
+    "Anti-join"
+   ],
+   "why": "Half-open range.",
+   "level": 1
+  },
+  {
+   "id": "sql12-020",
+   "section": "A",
+   "q": "What does DATE_TRUNC('month', TIMESTAMP '2026-09-17 11:08:50')::DATE return?",
+   "answer": "2026-09-01",
+   "wrong": [
+    "2026-09-17",
+    "2026-09",
+    "2026"
+   ],
+   "why": "Rounds down to the 1st of the month.",
+   "level": 2
+  },
+  {
+   "id": "sql12-021",
+   "section": "A",
+   "q": "Why should TO_CHAR month labels include YYYY?",
+   "answer": "So two different years never merge",
+   "wrong": [
+    "To make the query faster",
+    "Because MM is not allowed alone",
+    "To remove NULLs"
+   ],
+   "why": "'09' alone merges September 2025 and 2026.",
+   "level": 2
+  },
+  {
+   "id": "sql12-022",
+   "section": "A",
+   "q": "EXTRACT(YEAR FROM DATE '2026-09-17') returns:",
+   "answer": "2026",
+   "wrong": [
+    "9",
+    "17",
+    "'2026-09'"
+   ],
+   "why": "EXTRACT pulls an integer part.",
+   "level": 1
+  },
+  {
+   "id": "sql12-023",
+   "section": "A",
+   "q": "DATE '2026-09-30' - DATE '2021-02-08' returns:",
+   "answer": "2,060 days",
+   "wrong": [
+    "5 years",
+    "2,060 months",
+    "An error"
+   ],
+   "why": "Subtracting two DATEs returns whole days.",
+   "level": 2
+  },
+  {
+   "id": "sql12-024",
+   "section": "A",
+   "q": "Why use a fixed cutoff date such as DATE '2026-09-30' for tenure?",
+   "answer": "It makes the report repeatable",
+   "wrong": [
+    "It is faster than CURRENT_DATE",
+    "It removes NULLs",
+    "It is required by GROUP BY"
+   ],
+   "why": "A fixed cutoff gives the same answer every run.",
+   "level": 2
+  },
+  {
+   "id": "sql12-025",
+   "section": "B",
+   "q": "Which join keeps only rows that match on both sides?",
+   "answer": "INNER JOIN",
+   "wrong": [
+    "LEFT JOIN",
+    "FULL OUTER JOIN",
+    "RIGHT JOIN"
+   ],
+   "why": "INNER JOIN keeps matches only.",
+   "level": 1
+  },
+  {
+   "id": "sql12-026",
+   "section": "B",
+   "q": "Which join keeps every row from the left table and pads unmatched right columns with NULL?",
+   "answer": "LEFT JOIN",
+   "wrong": [
+    "INNER JOIN",
+    "SELF JOIN",
+    "CROSS JOIN"
+   ],
+   "why": "LEFT JOIN keeps all left rows.",
+   "level": 1
+  },
+  {
+   "id": "sql12-027",
+   "section": "B",
+   "q": "'column reference \"account_id\" is ambiguous' means:",
+   "answer": "Two joined tables share the column and it was not prefixed with an alias",
+   "wrong": [
+    "The column does not exist",
+    "The table is empty",
+    "The column contains NULLs"
+   ],
+   "why": "Prefix every column with its table alias.",
+   "level": 2
+  },
+  {
+   "id": "sql12-028",
+   "section": "B",
+   "q": "Once more than one table is in a query, every column should be:",
+   "answer": "Prefixed with its table alias",
+   "wrong": [
+    "Wrapped in COALESCE",
+    "Aggregated",
+    "Sorted"
+   ],
+   "why": "Qualification standard: t.account_id, a.account_id.",
+   "level": 1
+  },
+  {
+   "id": "sql12-029",
+   "section": "B",
+   "q": "Fee revenue by zone links transactions to which tables, in order?",
+   "answer": "accounts → customers → branches",
+   "wrong": [
+    "branches → loans → accounts",
+    "customers → loans → transactions",
+    "accounts → loans → branches"
+   ],
+   "why": "transactions → accounts → customers → branches.",
+   "level": 2
+  },
+  {
+   "id": "sql12-030",
+   "section": "B",
+   "q": "Before summing any Naira after a join, you should:",
+   "answer": "Compare COUNT(*) before and after the join",
+   "wrong": [
+    "Drop all NULLs",
+    "Use RIGHT JOIN",
+    "Add LIMIT 10"
+   ],
+   "why": "The row-count sanity check is the #1 safety habit.",
+   "level": 2
+  },
+  {
+   "id": "sql12-031",
+   "section": "B",
+   "q": "Joining 4,000 transactions up to accounts, customers and branches should return:",
+   "answer": "Exactly 4,000 rows",
+   "wrong": [
+    "More than 4,000 rows",
+    "Fewer than 4,000 rows",
+    "One row per branch"
+   ],
+   "why": "A child joined to its parents keeps its row count.",
+   "level": 2
+  },
+  {
+   "id": "sql12-032",
+   "section": "B",
+   "q": "If a join unexpectedly increases the row count, you have triggered:",
+   "answer": "Join fan-out",
+   "wrong": [
+    "Integer division",
+    "An anti-join",
+    "A scalar subquery"
+   ],
+   "why": "Stop: row multiplication.",
+   "level": 2
+  },
+  {
+   "id": "sql12-033",
+   "section": "B",
+   "q": "Why can't an INNER JOIN find customers with zero accounts?",
+   "answer": "It drops every row that has no match",
+   "wrong": [
+    "It returns too many rows",
+    "It cannot join customers",
+    "It only works with dates"
+   ],
+   "why": "INNER JOIN silently drops unmatched rows.",
+   "level": 2
+  },
+  {
+   "id": "sql12-034",
+   "section": "B",
+   "q": "A LEFT JOIN followed by WHERE right.primary_key IS NULL is called:",
+   "answer": "An anti-join",
+   "wrong": [
+    "A SELF JOIN",
+    "A fan-out",
+    "A scalar subquery"
+   ],
+   "why": "It keeps only the unmatched gap rows.",
+   "level": 1
+  },
+  {
+   "id": "sql12-035",
+   "section": "B",
+   "q": "Which query finds onboarded customers with zero accounts?",
+   "answer": "customers LEFT JOIN accounts … WHERE a.account_id IS NULL",
+   "wrong": [
+    "customers INNER JOIN accounts",
+    "accounts LEFT JOIN customers … WHERE c.customer_id IS NOT NULL",
+    "SELECT COUNT(*) FROM accounts"
+   ],
+   "why": "The customer acquisition gap anti-join.",
+   "level": 2
+  },
+  {
+   "id": "sql12-036",
+   "section": "B",
+   "q": "After a LEFT JOIN, an empty branch shows COUNT(*) = 1 because:",
+   "answer": "It still appears as one row padded with NULLs",
+   "wrong": [
+    "PostgreSQL adds a fake account",
+    "COUNT(*) skips NULLs",
+    "The branch has one hidden account"
+   ],
+   "why": "COUNT(*) counts the padded row.",
+   "level": 2
+  },
+  {
+   "id": "sql12-037",
+   "section": "B",
+   "q": "After a LEFT JOIN, child records should be counted with:",
+   "answer": "COUNT(right.pk), e.g. COUNT(a.account_id)",
+   "wrong": [
+    "COUNT(*)",
+    "SUM(*)",
+    "COUNT(1)"
+   ],
+   "why": "COUNT(right.pk) skips the NULL padding.",
+   "level": 1
+  },
+  {
+   "id": "sql12-038",
+   "section": "B",
+   "q": "What does COUNT(a.account_id) return for a branch with no accounts after a LEFT JOIN?",
+   "answer": "0",
+   "wrong": [
+    "1",
+    "NULL",
+    "An error"
+   ],
+   "why": "It skips the NULL-padded row.",
+   "level": 2
+  },
+  {
+   "id": "sql12-039",
+   "section": "B",
+   "q": "Which join is the mirror image of LEFT JOIN?",
+   "answer": "RIGHT JOIN",
+   "wrong": [
+    "INNER JOIN",
+    "FULL OUTER JOIN",
+    "SELF JOIN"
+   ],
+   "why": "Teams rewrite it as a LEFT JOIN.",
+   "level": 1
+  },
+  {
+   "id": "sql12-040",
+   "section": "B",
+   "q": "Which join keeps all rows from both sides?",
+   "answer": "FULL OUTER JOIN",
+   "wrong": [
+    "INNER JOIN",
+    "LEFT JOIN",
+    "SELF JOIN"
+   ],
+   "why": "Used to reconcile two mismatched populations.",
+   "level": 2
+  },
+  {
+   "id": "sql12-041",
+   "section": "B",
+   "q": "How do teams usually handle a RIGHT JOIN?",
+   "answer": "Flip the table order and write a LEFT JOIN",
+   "wrong": [
+    "Replace it with INNER JOIN",
+    "Use NOT IN",
+    "Avoid joins entirely"
+   ],
+   "why": "For readability.",
+   "level": 2
+  },
+  {
+   "id": "sql12-042",
+   "section": "B",
+   "q": "Which join suits counts that must include zero?",
+   "answer": "LEFT JOIN",
+   "wrong": [
+    "INNER JOIN",
+    "RIGHT JOIN only",
+    "CROSS JOIN"
+   ],
+   "why": "LEFT JOIN keeps parents with no children.",
+   "level": 2
+  },
+  {
+   "id": "sql12-043",
+   "section": "C",
+   "q": "Joining a customer's M accounts and N loans flat produces how many rows for that customer?",
+   "answer": "M × N",
+   "wrong": [
+    "M + N",
+    "M − N",
+    "1"
+   ],
+   "why": "Every account pairs with every loan.",
+   "level": 1
+  },
+  {
+   "id": "sql12-044",
+   "section": "C",
+   "q": "A customer has 3 accounts and 2 loans. A flat join produces:",
+   "answer": "6 rows",
+   "wrong": [
+    "5 rows",
+    "3 rows",
+    "1 row"
+   ],
+   "why": "3 × 2 = 6.",
+   "level": 2
+  },
+  {
+   "id": "sql12-045",
+   "section": "C",
+   "q": "In a flat accounts-and-loans join, each account balance is counted:",
+   "answer": "N times, once per loan",
+   "wrong": [
+    "Once",
+    "M times",
+    "Never"
+   ],
+   "why": "Balances repeat once per loan.",
+   "level": 2
+  },
+  {
+   "id": "sql12-046",
+   "section": "C",
+   "q": "A naive 3-table join overstated deposits by +9.50% and loans by +82.77%. What caused it?",
+   "answer": "Join fan-out",
+   "wrong": [
+    "Integer division",
+    "The BETWEEN trap",
+    "NOT IN + NULL"
+   ],
+   "why": "M × N row multiplication.",
+   "level": 2
+  },
+  {
+   "id": "sql12-047",
+   "section": "C",
+   "q": "Which statement best describes join fan-out?",
+   "answer": "Row multiplication that inflates totals with no SQL error",
+   "wrong": [
+    "A syntax error",
+    "A missing table",
+    "A timeout"
+   ],
+   "why": "Plausible wrong numbers, zero errors.",
+   "level": 1
+  },
+  {
+   "id": "sql12-048",
+   "section": "C",
+   "q": "The rule 'never join two child grains flat' means:",
+   "answer": "Aggregate each child table to a common grain before joining",
+   "wrong": [
+    "Never use more than two tables",
+    "Always use RIGHT JOIN",
+    "Never aggregate"
+   ],
+   "why": "Pre-aggregate accounts and loans separately.",
+   "level": 1
+  },
+  {
+   "id": "sql12-049",
+   "section": "C",
+   "q": "A multi-table report shows deposits of ₦1.58B but SUM(current_balance) on accounts shows ₦1.45B. Which is right?",
+   "answer": "The single-table sum",
+   "wrong": [
+    "The multi-table report",
+    "Both",
+    "Neither"
+   ],
+   "why": "Reconcile against single-table truth.",
+   "level": 2
+  },
+  {
+   "id": "sql12-050",
+   "section": "C",
+   "q": "In a LEFT JOIN, where must right-table filters such as t.status = 'Successful' go?",
+   "answer": "In the LEFT JOIN … ON clause",
+   "wrong": [
+    "In WHERE",
+    "In GROUP BY",
+    "In ORDER BY"
+   ],
+   "why": "In WHERE they turn the LEFT JOIN into an INNER JOIN.",
+   "level": 2
+  },
+  {
+   "id": "sql12-051",
+   "section": "C",
+   "q": "Putting a right-table filter in WHERE after a LEFT JOIN:",
+   "answer": "Turns the LEFT JOIN back into an INNER JOIN",
+   "wrong": [
+    "Speeds up the query",
+    "Keeps all left rows",
+    "Creates a SELF JOIN"
+   ],
+   "why": "NULL = 'Successful' is UNKNOWN, so padded rows drop.",
+   "level": 2
+  },
+  {
+   "id": "sql12-052",
+   "section": "C",
+   "q": "In a LEFT JOIN, left-table filters and IS NULL checks go in:",
+   "answer": "WHERE",
+   "wrong": [
+    "ON",
+    "HAVING",
+    "GROUP BY"
+   ],
+   "why": "a.status = 'Active' and t.txn_id IS NULL go in WHERE.",
+   "level": 2
+  },
+  {
+   "id": "sql12-053",
+   "section": "C",
+   "q": "What is NULL = 'Successful' in SQL?",
+   "answer": "UNKNOWN",
+   "wrong": [
+    "TRUE",
+    "FALSE",
+    "'Successful'"
+   ],
+   "why": "Any comparison with NULL is UNKNOWN.",
+   "level": 2
+  },
+  {
+   "id": "sql12-054",
+   "section": "C",
+   "q": "Joining a table to itself is called:",
+   "answer": "A SELF JOIN",
+   "wrong": [
+    "An anti-join",
+    "A FULL OUTER JOIN",
+    "A CTE"
+   ],
+   "why": "Two aliases, one table.",
+   "level": 1
+  },
+  {
+   "id": "sql12-055",
+   "section": "C",
+   "q": "A SELF JOIN requires:",
+   "answer": "Two distinct aliases for the same table",
+   "wrong": [
+    "Two different databases",
+    "A RIGHT JOIN",
+    "A scalar subquery"
+   ],
+   "why": "e.g. customers AS c and customers AS ref.",
+   "level": 1
+  },
+  {
+   "id": "sql12-056",
+   "section": "C",
+   "q": "In the referral SELF JOIN, which condition links a referred customer to their referrer?",
+   "answer": "c.referred_by_customer_id = ref.customer_id",
+   "wrong": [
+    "c.customer_id = ref.customer_id",
+    "c.referred_by_customer_id IS NULL",
+    "ref.referred_by_customer_id = c.referred_by_customer_id"
+   ],
+   "why": "The FK points back to the PK in the same table.",
+   "level": 2
+  },
+  {
+   "id": "sql12-057",
+   "section": "C",
+   "q": "referred_by_customer_id is NULL when a customer:",
+   "answer": "Signed up organically",
+   "wrong": [
+    "Referred someone",
+    "Has a loan",
+    "Is Elite"
+   ],
+   "why": "NULL if organic sign-up.",
+   "level": 2
+  },
+  {
+   "id": "sql12-058",
+   "section": "D",
+   "q": "A scalar subquery returns:",
+   "answer": "At most one row and one column",
+   "wrong": [
+    "Many rows",
+    "A whole table",
+    "Only NULL"
+   ],
+   "why": "1 row × 1 column.",
+   "level": 1
+  },
+  {
+   "id": "sql12-059",
+   "section": "D",
+   "q": "What happens if a subquery used with > returns two rows?",
+   "answer": "A runtime error is raised",
+   "wrong": [
+    "The first row is used",
+    "The query returns 0 rows",
+    "PostgreSQL averages them"
+   ],
+   "why": "The scalar subquery contract.",
+   "level": 2
+  },
+  {
+   "id": "sql12-060",
+   "section": "D",
+   "q": "Why compare balances to (SELECT AVG(current_balance) …) instead of a typed number?",
+   "answer": "It recomputes every run, so it never goes stale",
+   "wrong": [
+    "It is required by PostgreSQL",
+    "It avoids joins",
+    "It removes NULLs"
+   ],
+   "why": "A dynamic benchmark.",
+   "level": 2
+  },
+  {
+   "id": "sql12-061",
+   "section": "D",
+   "q": "WHERE customer_id NOT IN (SELECT referred_by_customer_id FROM customers) returns 0 rows because:",
+   "answer": "The subquery list contains NULLs",
+   "wrong": [
+    "No customer has referred anyone",
+    "NOT IN is not supported",
+    "customer_id is text"
+   ],
+   "why": "x <> NULL is UNKNOWN for every row.",
+   "level": 2
+  },
+  {
+   "id": "sql12-062",
+   "section": "D",
+   "q": "x NOT IN (1, 2, NULL) is equivalent to:",
+   "answer": "(x <> 1) AND (x <> 2) AND (x <> NULL)",
+   "wrong": [
+    "(x = 1) OR (x = 2)",
+    "x IS NULL",
+    "(x <> 1) OR (x <> 2)"
+   ],
+   "why": "The NULL comparison makes the chain UNKNOWN.",
+   "level": 2
+  },
+  {
+   "id": "sql12-063",
+   "section": "D",
+   "q": "What is the NULL-safe replacement for NOT IN on a nullable subquery?",
+   "answer": "Correlated NOT EXISTS",
+   "wrong": [
+    "NOT LIKE",
+    "IN",
+    "COUNT(*)"
+   ],
+   "why": "The gold-standard anti-join.",
+   "level": 1
+  },
+  {
+   "id": "sql12-064",
+   "section": "D",
+   "q": "Which pattern is a correlated NOT EXISTS?",
+   "answer": "WHERE NOT EXISTS (SELECT 1 FROM customers r WHERE r.referred_by_customer_id = c.customer_id)",
+   "wrong": [
+    "WHERE customer_id NOT IN (SELECT referred_by_customer_id FROM customers)",
+    "WHERE referred_by_customer_id = NULL",
+    "WHERE EXISTS (SELECT * FROM customers)"
+   ],
+   "why": "The inner query refers to the outer row.",
+   "level": 2
+  },
+  {
+   "id": "sql12-065",
+   "section": "D",
+   "q": "200 customers, 28 have referred someone. How many rows does NOT EXISTS return for 'never referred'?",
+   "answer": "172",
+   "wrong": [
+    "0",
+    "28",
+    "200"
+   ],
+   "why": "200 − 28 = 172.",
+   "level": 2
+  },
+  {
+   "id": "sql12-066",
+   "section": "D",
+   "q": "EXISTS returns true when:",
+   "answer": "The subquery returns at least one row",
+   "wrong": [
+    "The subquery returns NULL",
+    "The subquery returns exactly 0 rows",
+    "The outer table is empty"
+   ],
+   "why": "EXISTS checks for any matching row.",
+   "level": 1
+  },
+  {
+   "id": "sql12-067",
+   "section": "D",
+   "q": "Why are EXISTS and NOT EXISTS useful for customers with several accounts?",
+   "answer": "They test for a match without duplicating the customer",
+   "wrong": [
+    "They multiply rows",
+    "They need GROUP BY",
+    "They ignore the WHERE clause"
+   ],
+   "why": "No multi-account duplication.",
+   "level": 2
+  },
+  {
+   "id": "sql12-068",
+   "section": "D",
+   "q": "A subquery placed inside FROM is called a:",
+   "answer": "Derived table",
+   "wrong": [
+    "Scalar subquery",
+    "SELF JOIN",
+    "Half-open range"
+   ],
+   "why": "Derived tables get messy past 1–2 steps.",
+   "level": 2
+  },
+  {
+   "id": "sql12-069",
+   "section": "D",
+   "q": "Why do nested derived tables motivate CTEs?",
+   "answer": "Three or four nested aggregations become unreadable from the inside out",
+   "wrong": [
+    "Derived tables are not allowed in PostgreSQL",
+    "They always cause fan-out",
+    "They cannot use WHERE"
+   ],
+   "why": "CTEs give clean top-to-bottom pipelines.",
+   "level": 2
+  },
+  {
+   "id": "sql12-070",
+   "section": "E",
+   "q": "What does CTE stand for?",
+   "answer": "Common Table Expression",
+   "wrong": [
+    "Customer Transaction Entry",
+    "Combined Table Extract",
+    "Central Table Engine"
+   ],
+   "why": "CTE: Common Table Expression.",
+   "level": 1
+  },
+  {
+   "id": "sql12-071",
+   "section": "E",
+   "q": "Which keyword starts a CTE?",
+   "answer": "WITH",
+   "wrong": [
+    "FROM",
+    "CASE",
+    "HAVING"
+   ],
+   "why": "WITH … AS (…).",
+   "level": 1
+  },
+  {
+   "id": "sql12-072",
+   "section": "E",
+   "q": "A CTE is:",
+   "answer": "A temporary result set given a name at the top of a query",
+   "wrong": [
+    "A permanent table",
+    "A type of index",
+    "A join type"
+   ],
+   "why": "Defined with WITH … AS (…).",
+   "level": 1
+  },
+  {
+   "id": "sql12-073",
+   "section": "E",
+   "q": "How is a chained CTE pipeline read?",
+   "answer": "Top to bottom, like a recipe",
+   "wrong": [
+    "Inside out",
+    "Bottom to top",
+    "Only by PostgreSQL"
+   ],
+   "why": "Each CTE builds on the last.",
+   "level": 2
+  },
+  {
+   "id": "sql12-074",
+   "section": "E",
+   "q": "How do CTEs cure join fan-out?",
+   "answer": "Pre-aggregate each child table to one row per customer, then join 1-to-1",
+   "wrong": [
+    "Join accounts and loans flat, then divide",
+    "Use RIGHT JOIN",
+    "Use NOT IN"
+   ],
+   "why": "Turn M × N into a guaranteed 1-to-1 join.",
+   "level": 2
+  },
+  {
+   "id": "sql12-075",
+   "section": "E",
+   "q": "In the Customer 360 pipeline, acct_summary rolls accounts up to:",
+   "answer": "Exactly one row per customer_id",
+   "wrong": [
+    "One row per account",
+    "One row per branch",
+    "One row per transaction"
+   ],
+   "why": "Then it can join safely.",
+   "level": 2
+  },
+  {
+   "id": "sql12-076",
+   "section": "E",
+   "q": "Starting from 200 customers and LEFT JOINing two one-row-per-customer CTEs returns:",
+   "answer": "200 rows",
+   "wrong": [
+    "297 rows",
+    "400 rows",
+    "85 rows"
+   ],
+   "why": "No row multiplication.",
+   "level": 2
+  },
+  {
+   "id": "sql12-077",
+   "section": "E",
+   "q": "Why use LEFT JOIN, not INNER JOIN, from customers to the summary CTEs?",
+   "answer": "To keep customers who have no accounts or no loans",
+   "wrong": [
+    "To multiply rows",
+    "To remove NULLs",
+    "To sort the output"
+   ],
+   "why": "Every customer stays in the Customer 360.",
+   "level": 2
+  },
+  {
+   "id": "sql12-078",
+   "section": "E",
+   "q": "In net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0), why use COALESCE?",
+   "answer": "So a customer with no loans or no deposits gets 0 instead of NULL",
+   "wrong": [
+    "To round the result",
+    "To count rows",
+    "To join tables"
+   ],
+   "why": "NULL minus anything is NULL.",
+   "level": 2
+  },
+  {
+   "id": "sql12-079",
+   "section": "E",
+   "q": "A correct Customer 360 total should match:",
+   "answer": "SELECT SUM(current_balance) FROM accounts, to the kobo",
+   "wrong": [
+    "The naive flat join total",
+    "The number of customers",
+    "The loan count"
+   ],
+   "why": "Reconcile against single-table truth.",
+   "level": 2
+  }
+ ],
+ "general": [
+  {
+   "id": "sql12g-001",
+   "section": "A",
+   "q": "An approval-rate report shows 0% for every branch though some loans were approved. What is the likely cause?",
+   "answer": "Integer division of two INTEGER counts",
+   "wrong": [
+    "The BETWEEN trap",
+    "A SELF JOIN",
+    "A NULL in NOT IN"
+   ],
+   "why": "Start with 100.0 or cast to ::NUMERIC.",
+   "level": 2
+  },
+  {
+   "id": "sql12g-002",
+   "section": "A",
+   "q": "A repayment ratio report crashes with 'division by zero' because one loan has principal_amount = 0.00. What is the fix?",
+   "answer": "Divide by NULLIF(principal_amount, 0)",
+   "wrong": [
+    "Divide by COALESCE(principal_amount, 0)",
+    "Delete the loan",
+    "Use INTEGER division"
+   ],
+   "why": "NULLIF turns 0 into NULL; that row shows NULL.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-003",
+   "section": "A",
+   "q": "A loan with principal ₦1,000,000 has ₦250,000 outstanding. What does ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) return?",
+   "answer": "75.00",
+   "wrong": [
+    "25.00",
+    "0",
+    "NULL"
+   ],
+   "why": "100 × 750,000 / 1,000,000 = 75.00.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-004",
+   "section": "A",
+   "q": "A loan is exactly 30 days past due. Which tier does the CASE expression give it?",
+   "answer": "Watchlist",
+   "wrong": [
+    "Substandard",
+    "Performing",
+    "NPL"
+   ],
+   "why": "<= 30 matches first.",
+   "level": 2
+  },
+  {
+   "id": "sql12g-005",
+   "section": "A",
+   "q": "A loan is 31 days past due. Which tier?",
+   "answer": "Substandard",
+   "wrong": [
+    "Watchlist",
+    "NPL",
+    "Performing"
+   ],
+   "why": "Fails <= 30, matches <= 90.",
+   "level": 2
+  },
+  {
+   "id": "sql12g-006",
+   "section": "A",
+   "q": "A CASE lists WHEN days_past_due <= 90 THEN 'Substandard' before WHEN days_past_due <= 30 THEN 'Watchlist'. What happens to a loan 10 days past due?",
+   "answer": "It is labelled Substandard, because the first match wins",
+   "wrong": [
+    "It is labelled Watchlist",
+    "It gets both labels",
+    "It falls to ELSE"
+   ],
+   "why": "Order thresholds smallest to largest.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-007",
+   "section": "A",
+   "q": "A September report uses BETWEEN on a TIMESTAMP and returns 682 rows; the half-open version returns 706. How many transactions were lost and when?",
+   "answer": "24, all during the day on 30 September",
+   "wrong": [
+    "24 on 1 September",
+    "682 across the month",
+    "None: the counts are equal"
+   ],
+   "why": "BETWEEN stops at 30 Sept 00:00:00.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-008",
+   "section": "A",
+   "q": "A contact-centre list must show 'Missing' where phone is blank. Which expression?",
+   "answer": "COALESCE(phone, 'Missing')",
+   "wrong": [
+    "NULLIF(phone, 'Missing')",
+    "CASE phone END",
+    "ROUND(phone, 2)"
+   ],
+   "why": "COALESCE fills NULLs with a label.",
+   "level": 2
+  },
+  {
+   "id": "sql12g-009",
+   "section": "B",
+   "q": "A report of accounts per branch shows 1 account for a branch that has none. What went wrong?",
+   "answer": "COUNT(*) counted the NULL-padded row; use COUNT(a.account_id)",
+   "wrong": [
+    "The branch has a hidden account",
+    "INNER JOIN was used",
+    "The BETWEEN trap"
+   ],
+   "why": "Count the right table's primary key.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-010",
+   "section": "B",
+   "q": "After joining transactions to accounts, customers and branches, the row count rises from 4,000 to 4,350. What should the analyst do?",
+   "answer": "Stop and investigate fan-out before summing anything",
+   "wrong": [
+    "Sum the amounts anyway",
+    "Divide by 4,350",
+    "Switch to RIGHT JOIN"
+   ],
+   "why": "A child joined up to its parents must keep its count.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-011",
+   "section": "B",
+   "q": "Marketing wants customers who have never taken a loan. Which pattern?",
+   "answer": "customers LEFT JOIN loans … WHERE l.loan_id IS NULL",
+   "wrong": [
+    "customers INNER JOIN loans",
+    "loans LEFT JOIN customers",
+    "SELECT * FROM loans WHERE loan_id IS NULL"
+   ],
+   "why": "The unbanked-credit anti-join.",
+   "level": 2
+  },
+  {
+   "id": "sql12g-012",
+   "section": "B",
+   "q": "Two lists of customers from different systems must be reconciled, keeping unmatched rows from both. Which join?",
+   "answer": "FULL OUTER JOIN",
+   "wrong": [
+    "INNER JOIN",
+    "LEFT JOIN",
+    "SELF JOIN"
+   ],
+   "why": "FULL OUTER keeps both sides.",
+   "level": 2
+  },
+  {
+   "id": "sql12g-013",
+   "section": "B",
+   "q": "Which comparison of INNER and LEFT JOIN is correct?",
+   "answer": "INNER keeps only matches; LEFT keeps every left row and pads missing matches with NULL",
+   "wrong": [
+    "Both keep every row",
+    "INNER keeps every left row; LEFT keeps only matches",
+    "LEFT JOIN removes NULLs"
+   ],
+   "why": "Use LEFT for gaps and zero counts.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-014",
+   "section": "C",
+   "q": "A CFO report joins customers to accounts and loans in one query and deposits come out 9.50% too high. What is the fix?",
+   "answer": "Aggregate accounts and loans per customer in separate CTEs, then join",
+   "wrong": [
+    "Add DISTINCT to SELECT",
+    "Use INNER JOIN instead of LEFT",
+    "Divide the total by 2"
+   ],
+   "why": "Pre-aggregate each child grain.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-015",
+   "section": "C",
+   "q": "A customer with 4 accounts and 3 loans is joined flat. How many rows, and how many times is each loan counted?",
+   "answer": "12 rows; each loan counted 4 times",
+   "wrong": [
+    "7 rows; each loan once",
+    "12 rows; each loan 3 times",
+    "4 rows; each loan once"
+   ],
+   "why": "M × N = 12; each loan repeats once per account.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-016",
+   "section": "C",
+   "q": "An analyst wants Active accounts with no Successful Q3 transactions and puts t.status = 'Successful' in WHERE. The result is 0 rows. Why?",
+   "answer": "The padded rows have NULL status, so the WHERE drops them",
+   "wrong": [
+    "There are no such accounts",
+    "LEFT JOIN cannot be filtered",
+    "The dates are wrong"
+   ],
+   "why": "Move right-table filters into ON.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-017",
+   "section": "C",
+   "q": "A leaderboard of who referred the most customers needs which join?",
+   "answer": "A SELF JOIN on customers",
+   "wrong": [
+    "A FULL OUTER JOIN on loans",
+    "An anti-join on accounts",
+    "No join"
+   ],
+   "why": "The referral link is inside the customers table.",
+   "level": 2
+  },
+  {
+   "id": "sql12g-018",
+   "section": "D",
+   "q": "Marketing's 'never referred anyone' list comes back empty with no error. The query used NOT IN on referred_by_customer_id. What is the fix?",
+   "answer": "Rewrite it with a correlated NOT EXISTS",
+   "wrong": [
+    "Add DISTINCT",
+    "Use IN instead",
+    "Add LIMIT"
+   ],
+   "why": "NOT IN breaks on NULLs; NOT EXISTS is NULL-safe.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-019",
+   "section": "D",
+   "q": "An analyst hard-codes 6450792.57 as the average NGN balance in a filter. What is the risk and the fix?",
+   "answer": "It goes stale; use a scalar subquery that recomputes each run",
+   "wrong": [
+    "It is too precise; round it",
+    "It causes fan-out; use a CTE",
+    "There is no risk"
+   ],
+   "why": "Dynamic benchmarks never go stale.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-020",
+   "section": "D",
+   "q": "Find customers with at least one Active account and no Non-Performing loans. Which pair?",
+   "answer": "EXISTS for the account and NOT EXISTS for the NPL",
+   "wrong": [
+    "Two INNER JOINs",
+    "NOT IN for both",
+    "A SELF JOIN"
+   ],
+   "why": "EXISTS + NOT EXISTS, no duplication.",
+   "level": 2
+  },
+  {
+   "id": "sql12g-021",
+   "section": "E",
+   "q": "Why is a CTE pipeline easier to maintain than nested derived tables?",
+   "answer": "Each step has its own name and reads top to bottom",
+   "wrong": [
+    "CTEs run without a database",
+    "Derived tables cannot aggregate",
+    "CTEs remove the need for joins"
+   ],
+   "why": "Readable, modular WITH pipelines.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-022",
+   "section": "E",
+   "q": "After building a Customer 360 with two CTEs, how do you prove it is right?",
+   "answer": "Its row count equals the customer count and its totals match the single-table sums",
+   "wrong": [
+    "It runs without errors",
+    "It returns more rows than the naive join",
+    "It has no NULLs"
+   ],
+   "why": "Reconcile to single-table truth.",
+   "level": 3
+  },
+  {
+   "id": "sql12g-023",
+   "section": "E",
+   "q": "Which pattern finds Elite and SME customers with over ₦2,000,000 NGN deposits and no loans?",
+   "answer": "A pre-aggregated deposits CTE plus a correlated NOT EXISTS on loans",
+   "wrong": [
+    "A flat join of accounts and loans",
+    "NOT IN on loans",
+    "A RIGHT JOIN on branches only"
+   ],
+   "why": "CTE + NOT EXISTS.",
+   "level": 2
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "Three disciplines",
+   "remember": "Decompose before you type.",
+   "points": [
+    "**Never join two child grains flat**: aggregate accounts and loans separately first.",
+    "**Reconcile against single-table truth**: if a join says ₦1.58B but SUM on accounts says ₦1.45B, the join is wrong.",
+    "Save your work so it can be upgraded later."
+   ]
+  },
+  {
+   "title": "Financial math",
+   "remember": "100.0, NULLIF, ROUND.",
+   "points": [
+    "18 / 40 = **0** (integer division). ROUND(100.0 * 18 / 40, 2) = **45.00**.",
+    "NULLIF(denominator, 0) turns a zero into NULL: the row shows NULL and the report survives.",
+    "COALESCE(email, 'No Email on File') cleans blanks for contact centres."
+   ]
+  },
+  {
+   "title": "CASE and timestamps",
+   "remember": "First match wins; half-open ranges.",
+   "points": [
+    "CASE stops at the first true WHEN: 0 → Performing, <= 30 Watchlist, <= 90 Substandard, ELSE NPL.",
+    "BETWEEN on a TIMESTAMP loses the last day (682 vs 706 rows). Use >= start AND < next start.",
+    "DATE_TRUNC, TO_CHAR('YYYY-MM'), EXTRACT, DATE − DATE."
+   ]
+  },
+  {
+   "title": "Joins",
+   "remember": "Alias everything; count before and after.",
+   "points": [
+    "Chain transactions → accounts → customers → branches with INNER JOIN.",
+    "Prefix every column with its alias or get 'column reference is ambiguous'.",
+    "Joining a child up to its parents must keep the row count; if it grows, stop: fan-out."
+   ]
+  },
+  {
+   "title": "LEFT JOIN anti-joins",
+   "remember": "WHERE right.pk IS NULL.",
+   "points": [
+    "INNER JOIN cannot find gaps; LEFT JOIN keeps every left row and pads with NULL.",
+    "Anti-join examples: customers with zero accounts, Active accounts with zero transactions, customers with no loans.",
+    "Count COUNT(right.pk), not COUNT(*), after a LEFT JOIN."
+   ]
+  },
+  {
+   "title": "Fan-out and filter placement",
+   "remember": "M × N rows; right-table filters in ON.",
+   "points": [
+    "3 accounts × 2 loans = 6 rows: balances doubled.",
+    "Right-table filters in WHERE make NULL = 'Successful' UNKNOWN and drop the gap rows (0 vs 48)."
+   ]
+  },
+  {
+   "title": "SELF JOIN",
+   "remember": "Two aliases, one table.",
+   "points": [
+    "customers c (referred) JOIN customers ref (referrer) ON c.referred_by_customer_id = ref.customer_id.",
+    "COUNT(c.customer_id) counts direct referrals per referrer."
+   ]
+  },
+  {
+   "title": "Subqueries",
+   "remember": "Live benchmarks; NOT EXISTS over NOT IN.",
+   "points": [
+    "A scalar subquery must return 1 row × 1 column and recomputes every run.",
+    "NOT IN with a NULL in the list returns 0 rows silently; correlated NOT EXISTS is NULL-safe (172 rows).",
+    "EXISTS + NOT EXISTS combine cleanly with no multi-account duplication."
+   ]
+  },
+  {
+   "title": "CTEs",
+   "remember": "WITH … AS, top to bottom.",
+   "points": [
+    "CTEs replace unreadable nested derived tables.",
+    "acct_summary and loan_summary at 1 row per customer, then LEFT JOIN both to customers: 200 → 200 rows, totals match to the kobo."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "id": "q1",
+   "module": "Financial math",
+   "title": "Approval rate",
+   "problem": "18 of 40 loan applications were approved (both INTEGER counts).",
+   "ask": "What do 18 / 40 and ROUND(100.0 * 18 / 40, 2) return?",
+   "input": null,
+   "steps": [
+    "INTEGER / INTEGER discards the remainder: **0**.",
+    "100.0 makes it decimal: 1800.0 / 40 = 45.0.",
+    "ROUND(…, 2) = **45.00**."
+   ],
+   "answer": "0, then 45.00.",
+   "why": "Start percentages with 100.0 or ::NUMERIC."
+  },
+  {
+   "id": "q2",
+   "module": "Fan-out",
+   "title": "3 accounts × 2 loans",
+   "problem": "A customer has 3 accounts totalling ₦12,290,009.00 and 2 loans. Accounts and loans are joined flat to customers.",
+   "ask": "How many rows appear, and what does SUM(balance) show?",
+   "input": null,
+   "steps": [
+    "M × N = 3 × 2 = **6 rows**.",
+    "Each account appears once per loan (2 times).",
+    "SUM = 2 × 12,290,009.00 = **₦24,580,018.00**."
+   ],
+   "answer": "6 rows; deposits doubled to ₦24,580,018.00.",
+   "why": "Pre-aggregate each child table in its own CTE."
+  },
+  {
+   "id": "q3",
+   "module": "Filter placement",
+   "title": "ON vs WHERE",
+   "problem": "accounts LEFT JOIN transactions, looking for Active accounts with no Successful Q3 transaction.",
+   "ask": "Where must t.status = 'Successful' and the Q3 dates go?",
+   "input": null,
+   "steps": [
+    "In WHERE, NULL = 'Successful' is UNKNOWN, so padded rows drop: **0 rows**.",
+    "In ON, unmatched accounts survive with NULL.",
+    "WHERE a.status = 'Active' AND t.txn_id IS NULL → **48 rows**."
+   ],
+   "answer": "In the LEFT JOIN … ON clause.",
+   "why": "Right-table filters in ON; left-table filters and IS NULL in WHERE."
+  },
+  {
+   "id": "q4",
+   "module": "NOT EXISTS",
+   "title": "Never referred anyone",
+   "problem": "200 customers; 28 have referred someone; referred_by_customer_id contains NULLs.",
+   "ask": "What do NOT IN and NOT EXISTS return?",
+   "input": null,
+   "steps": [
+    "NOT IN with a NULL in the list: every row UNKNOWN → **0 rows**.",
+    "NOT EXISTS checks per customer, NULL-safe.",
+    "200 − 28 = **172 rows**."
+   ],
+   "answer": "NOT IN 0; NOT EXISTS 172.",
+   "why": "Use correlated NOT EXISTS for anti-joins."
+  },
+  {
+   "id": "q5",
+   "module": "Timestamps",
+   "title": "September's missing rows",
+   "problem": "BETWEEN '2026-09-01' AND '2026-09-30' returns 682 rows; the half-open filter returns 706.",
+   "ask": "Why the difference?",
+   "input": null,
+   "steps": [
+    "'2026-09-30' means 30 Sept 00:00:00.",
+    "Transactions later that day are excluded: 706 − 682 = **24**."
+   ],
+   "answer": "24 transactions on 30 September were dropped.",
+   "why": "Use >= start AND < next month start."
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is meant by **CASE WHEN**?",
+   "a": "Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias.",
+   "section": "A",
+   "w": [
+    "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id.",
+    "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join.",
+    "Keeps every left-table row and pads unmatched right-table columns with NULL."
+   ]
+  },
+  {
+   "q": "In PostgreSQL, what does 18 / 40 return when both are INTEGERs?",
+   "a": "0",
+   "section": "A",
+   "w": [
+    "0.45",
+    "45",
+    "45.00"
+   ]
+  },
+  {
+   "q": "What does ROUND(100.0 * 18 / 40, 2) return?",
+   "a": "45.00",
+   "section": "A",
+   "w": [
+    "WITH",
+    "2,060 days",
+    "Watchlist"
+   ]
+  },
+  {
+   "q": "Every SQL percentage should start with:",
+   "a": "100.0 or a ::NUMERIC cast",
+   "section": "A",
+   "w": [
+    "100 as an integer",
+    "A COUNT(*)",
+    "A LEFT JOIN"
+   ]
+  },
+  {
+   "q": "Which expression also returns 45.00 for 18 approved out of 40?",
+   "a": "ROUND((18::NUMERIC / 40) * 100, 2)",
+   "section": "A",
+   "w": [
+    "ROUND(18 / 40 * 100, 2)",
+    "18 / 40 * 100",
+    "ROUND(18 / 40, 2)"
+   ]
+  },
+  {
+   "q": "What does NULLIF(principal_amount, 0) do?",
+   "a": "Turns 0 into NULL and leaves other values unchanged",
+   "section": "A",
+   "w": [
+    "Turns NULL into 0",
+    "Deletes rows where the value is 0",
+    "Rounds the value to 0 decimals"
+   ]
+  },
+  {
+   "q": "Why wrap a denominator in NULLIF(…, 0)?",
+   "a": "So a zero returns NULL instead of crashing the report with 'division by zero'",
+   "section": "A",
+   "w": [
+    "To make the query run faster",
+    "To convert text to numbers",
+    "To round the result"
+   ]
+  },
+  {
+   "q": "What does COALESCE(email, 'No Email on File') return when email is NULL?",
+   "a": "'No Email on File'",
+   "section": "A",
+   "w": [
+    "NULL",
+    "An error",
+    "An empty string"
+   ]
+  },
+  {
+   "q": "COALESCE returns:",
+   "a": "The first non-NULL value",
+   "section": "A",
+   "w": [
+    "The last value",
+    "The largest value",
+    "The number of NULLs"
+   ]
+  },
+  {
+   "q": "In CBN-style tiers, a loan 0 days past due is:",
+   "a": "Performing / Paid Off",
+   "section": "A",
+   "w": [
+    "Watchlist",
+    "Substandard",
+    "NPL"
+   ]
+  },
+  {
+   "q": "In CBN-style tiers, 1–30 days past due is:",
+   "a": "Watchlist",
+   "section": "A",
+   "w": [
+    "Substandard",
+    "NPL",
+    "Performing"
+   ]
+  },
+  {
+   "q": "In CBN-style tiers, 31–90 days past due is:",
+   "a": "Substandard",
+   "section": "A",
+   "w": [
+    "Watchlist",
+    "NPL",
+    "Paid Off"
+   ]
+  },
+  {
+   "q": "In CBN-style tiers, more than 90 days past due is:",
+   "a": "NPL",
+   "section": "A",
+   "w": [
+    "Watchlist",
+    "Substandard",
+    "Performing"
+   ]
+  },
+  {
+   "q": "What does NPL stand for?",
+   "a": "Non-Performing Loan",
+   "section": "A",
+   "w": [
+    "New Personal Loan",
+    "Net Payment Limit",
+    "National Payment Ledger"
+   ]
+  },
+  {
+   "q": "Why must CASE thresholds be ordered from smallest to largest?",
+   "a": "Because CASE stops at the first true WHEN",
+   "section": "A",
+   "w": [
+    "Because PostgreSQL sorts them automatically",
+    "Because ELSE runs first",
+    "Because CASE needs a GROUP BY"
+   ]
+  },
+  {
+   "q": "Every CASE expression should close with:",
+   "a": "ELSE … END AS alias",
+   "section": "A",
+   "w": [
+    "GROUP BY",
+    "LIMIT 1",
+    "HAVING"
+   ]
+  },
+  {
+   "q": "On a TIMESTAMP column, BETWEEN '2026-09-01' AND '2026-09-30' stops at:",
+   "a": "2026-09-30 00:00:00",
+   "section": "A",
+   "w": [
+    "2026-09-30 23:59:59",
+    "2026-10-01 00:00:00",
+    "2026-09-29 23:59:59"
+   ]
+  },
+  {
+   "q": "Which filter safely captures every September 2026 timestamp?",
+   "a": "txn_timestamp >= '2026-09-01' AND txn_timestamp < '2026-10-01'",
+   "section": "A",
+   "w": [
+    "txn_timestamp BETWEEN '2026-09-01' AND '2026-09-30'",
+    "txn_timestamp = '2026-09'",
+    "txn_timestamp > '2026-09-01' AND txn_timestamp <= '2026-09-30'"
+   ]
+  },
+  {
+   "q": "What does DATE_TRUNC('month', TIMESTAMP '2026-09-17 11:08:50')::DATE return?",
+   "a": "2026-09-01",
+   "section": "A",
+   "w": [
+    "2026-09-17",
+    "2026-09",
+    "2026"
+   ]
+  },
+  {
+   "q": "Why should TO_CHAR month labels include YYYY?",
+   "a": "So two different years never merge",
+   "section": "A",
+   "w": [
+    "To make the query faster",
+    "Because MM is not allowed alone",
+    "To remove NULLs"
+   ]
+  },
+  {
+   "q": "EXTRACT(YEAR FROM DATE '2026-09-17') returns:",
+   "a": "2026",
+   "section": "A",
+   "w": [
+    "9",
+    "17",
+    "'2026-09'"
+   ]
+  },
+  {
+   "q": "DATE '2026-09-30' - DATE '2021-02-08' returns:",
+   "a": "2,060 days",
+   "section": "A",
+   "w": [
+    "5 years",
+    "2,060 months",
+    "An error"
+   ]
+  },
+  {
+   "q": "Why use a fixed cutoff date such as DATE '2026-09-30' for tenure?",
+   "a": "It makes the report repeatable",
+   "section": "A",
+   "w": [
+    "It is faster than CURRENT_DATE",
+    "It removes NULLs",
+    "It is required by GROUP BY"
+   ]
+  },
+  {
+   "q": "What is meant by **INNER JOIN**?",
+   "a": "Keeps only rows that match on both sides",
+   "section": "B",
+   "w": [
+    "Keeps every left-table row and pads unmatched right-table columns with NULL.",
+    "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.",
+    "Several CTEs in one WITH, each building on the last, e.g. acct_summary and loan_summary, then a final SELECT."
+   ]
+  },
+  {
+   "q": "What is meant by **LEFT JOIN**?",
+   "a": "Keeps every left-table row and pads unmatched right-table columns with NULL.",
+   "section": "B",
+   "w": [
+    "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.",
+    "Several CTEs in one WITH, each building on the last, e.g. acct_summary and loan_summary, then a final SELECT.",
+    "Keeps only rows that match on both sides"
+   ]
+  },
+  {
+   "q": "What is meant by **RIGHT JOIN**?",
+   "a": "Mirror image of LEFT JOIN; teams rewrite it as a LEFT JOIN for readability.",
+   "section": "B",
+   "w": [
+    "Keeps every left-table row and pads unmatched right-table columns with NULL.",
+    "True if the correlated subquery returns at least one row; no duplication from multiple matches.",
+    "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id."
+   ]
+  },
+  {
+   "q": "Which join keeps only rows that match on both sides?",
+   "a": "INNER JOIN",
+   "section": "B",
+   "w": [
+    "LEFT JOIN",
+    "FULL OUTER JOIN",
+    "RIGHT JOIN"
+   ]
+  },
+  {
+   "q": "Which join keeps every row from the left table and pads unmatched right columns with NULL?",
+   "a": "LEFT JOIN",
+   "section": "B",
+   "w": [
+    "INNER JOIN",
+    "SELF JOIN",
+    "CROSS JOIN"
+   ]
+  },
+  {
+   "q": "'column reference \"account_id\" is ambiguous' means:",
+   "a": "Two joined tables share the column and it was not prefixed with an alias",
+   "section": "B",
+   "w": [
+    "The column does not exist",
+    "The table is empty",
+    "The column contains NULLs"
+   ]
+  },
+  {
+   "q": "Once more than one table is in a query, every column should be:",
+   "a": "Prefixed with its table alias",
+   "section": "B",
+   "w": [
+    "Wrapped in COALESCE",
+    "Aggregated",
+    "Sorted"
+   ]
+  },
+  {
+   "q": "Fee revenue by zone links transactions to which tables, in order?",
+   "a": "accounts → customers → branches",
+   "section": "B",
+   "w": [
+    "branches → loans → accounts",
+    "customers → loans → transactions",
+    "accounts → loans → branches"
+   ]
+  },
+  {
+   "q": "Before summing any Naira after a join, you should:",
+   "a": "Compare COUNT(*) before and after the join",
+   "section": "B",
+   "w": [
+    "Drop all NULLs",
+    "Use RIGHT JOIN",
+    "Add LIMIT 10"
+   ]
+  },
+  {
+   "q": "Joining 4,000 transactions up to accounts, customers and branches should return:",
+   "a": "Exactly 4,000 rows",
+   "section": "B",
+   "w": [
+    "More than 4,000 rows",
+    "Fewer than 4,000 rows",
+    "One row per branch"
+   ]
+  },
+  {
+   "q": "Why can't an INNER JOIN find customers with zero accounts?",
+   "a": "It drops every row that has no match",
+   "section": "B",
+   "w": [
+    "It returns too many rows",
+    "It cannot join customers",
+    "It only works with dates"
+   ]
+  },
+  {
+   "q": "Which query finds onboarded customers with zero accounts?",
+   "a": "customers LEFT JOIN accounts … WHERE a.account_id IS NULL",
+   "section": "B",
+   "w": [
+    "customers INNER JOIN accounts",
+    "accounts LEFT JOIN customers … WHERE c.customer_id IS NOT NULL",
+    "SELECT COUNT(*) FROM accounts"
+   ]
+  },
+  {
+   "q": "Which join is the mirror image of LEFT JOIN?",
+   "a": "RIGHT JOIN",
+   "section": "B",
+   "w": [
+    "INNER JOIN",
+    "FULL OUTER JOIN",
+    "SELF JOIN"
+   ]
+  },
+  {
+   "q": "Which join keeps all rows from both sides?",
+   "a": "FULL OUTER JOIN",
+   "section": "B",
+   "w": [
+    "INNER JOIN",
+    "LEFT JOIN",
+    "SELF JOIN"
+   ]
+  },
+  {
+   "q": "How do teams usually handle a RIGHT JOIN?",
+   "a": "Flip the table order and write a LEFT JOIN",
+   "section": "B",
+   "w": [
+    "Replace it with INNER JOIN",
+    "Use NOT IN",
+    "Avoid joins entirely"
+   ]
+  },
+  {
+   "q": "Marketing wants customers who have never taken a loan. Which pattern?",
+   "a": "customers LEFT JOIN loans … WHERE l.loan_id IS NULL",
+   "section": "B",
+   "w": [
+    "customers INNER JOIN loans",
+    "loans LEFT JOIN customers",
+    "SELECT * FROM loans WHERE loan_id IS NULL"
+   ]
+  },
+  {
+   "q": "What is meant by **Join fan-out**?",
+   "a": "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.",
+   "section": "C",
+   "w": [
+    "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join.",
+    "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id.",
+    "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale."
+   ]
+  },
+  {
+   "q": "What is meant by **Never join two child grains flat**?",
+   "a": "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join.",
+   "section": "C",
+   "w": [
+    "Keeps only rows that match on both sides",
+    "Keeps every left-table row and pads unmatched right-table columns with NULL.",
+    "A subquery inside FROM. Fine for 1–2 steps, unreadable for 3–4 nested aggregations."
+   ]
+  },
+  {
+   "q": "What is meant by **SELF JOIN**?",
+   "a": "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id.",
+   "section": "C",
+   "w": [
+    "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale.",
+    "Keeps only rows that match on both sides",
+    "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join."
+   ]
+  },
+  {
+   "q": "Joining a customer's M accounts and N loans flat produces how many rows for that customer?",
+   "a": "M × N",
+   "section": "C",
+   "w": [
+    "LEFT JOIN",
+    "NPL",
+    "45.00"
+   ]
+  },
+  {
+   "q": "The rule 'never join two child grains flat' means:",
+   "a": "Aggregate each child table to a common grain before joining",
+   "section": "C",
+   "w": [
+    "Never use more than two tables",
+    "Always use RIGHT JOIN",
+    "Never aggregate"
+   ]
+  },
+  {
+   "q": "Putting a right-table filter in WHERE after a LEFT JOIN:",
+   "a": "Turns the LEFT JOIN back into an INNER JOIN",
+   "section": "C",
+   "w": [
+    "Speeds up the query",
+    "Keeps all left rows",
+    "Creates a SELF JOIN"
+   ]
+  },
+  {
+   "q": "What is NULL = 'Successful' in SQL?",
+   "a": "UNKNOWN",
+   "section": "C",
+   "w": [
+    "TRUE",
+    "FALSE",
+    "'Successful'"
+   ]
+  },
+  {
+   "q": "Joining a table to itself is called:",
+   "a": "A SELF JOIN",
+   "section": "C",
+   "w": [
+    "An anti-join",
+    "A FULL OUTER JOIN",
+    "A CTE"
+   ]
+  },
+  {
+   "q": "In the referral SELF JOIN, which condition links a referred customer to their referrer?",
+   "a": "c.referred_by_customer_id = ref.customer_id",
+   "section": "C",
+   "w": [
+    "c.customer_id = ref.customer_id",
+    "c.referred_by_customer_id IS NULL",
+    "ref.referred_by_customer_id = c.referred_by_customer_id"
+   ]
+  },
+  {
+   "q": "referred_by_customer_id is NULL when a customer:",
+   "a": "Signed up organically",
+   "section": "C",
+   "w": [
+    "Referred someone",
+    "Has a loan",
+    "Is Elite"
+   ]
+  },
+  {
+   "q": "What is meant by **Scalar subquery**?",
+   "a": "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale.",
+   "section": "D",
+   "w": [
+    "Mirror image of LEFT JOIN; teams rewrite it as a LEFT JOIN for readability.",
+    "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id.",
+    "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join."
+   ]
+  },
+  {
+   "q": "What is meant by **Correlated NOT EXISTS**?",
+   "a": "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join.",
+   "section": "D",
+   "w": [
+    "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale.",
+    "One row per customer combining deposits and loan exposure, e.g. net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0).",
+    "True if the correlated subquery returns at least one row; no duplication from multiple matches."
+   ]
+  },
+  {
+   "q": "What is meant by **EXISTS**?",
+   "a": "True if the correlated subquery returns at least one row; no duplication from multiple matches.",
+   "section": "D",
+   "w": [
+    "Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias.",
+    "Several CTEs in one WITH, each building on the last, e.g. acct_summary and loan_summary, then a final SELECT.",
+    "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id."
+   ]
+  },
+  {
+   "q": "What is meant by **Derived table**?",
+   "a": "A subquery inside FROM. Fine for 1–2 steps, unreadable for 3–4 nested aggregations.",
+   "section": "D",
+   "w": [
+    "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.",
+    "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join.",
+    "True if the correlated subquery returns at least one row; no duplication from multiple matches."
+   ]
+  },
+  {
+   "q": "What happens if a subquery used with > returns two rows?",
+   "a": "A runtime error is raised",
+   "section": "D",
+   "w": [
+    "The first row is used",
+    "The query returns 0 rows",
+    "PostgreSQL averages them"
+   ]
+  },
+  {
+   "q": "Why compare balances to (SELECT AVG(current_balance) …) instead of a typed number?",
+   "a": "It recomputes every run, so it never goes stale",
+   "section": "D",
+   "w": [
+    "It is required by PostgreSQL",
+    "It avoids joins",
+    "It removes NULLs"
+   ]
+  },
+  {
+   "q": "EXISTS returns true when:",
+   "a": "The subquery returns at least one row",
+   "section": "D",
+   "w": [
+    "The subquery returns NULL",
+    "The subquery returns exactly 0 rows",
+    "The outer table is empty"
+   ]
+  },
+  {
+   "q": "Why do nested derived tables motivate CTEs?",
+   "a": "Three or four nested aggregations become unreadable from the inside out",
+   "section": "D",
+   "w": [
+    "Derived tables are not allowed in PostgreSQL",
+    "They always cause fan-out",
+    "They cannot use WHERE"
+   ]
+  },
+  {
+   "q": "Find customers with at least one Active account and no Non-Performing loans. Which pair?",
+   "a": "EXISTS for the account and NOT EXISTS for the NPL",
+   "section": "D",
+   "w": [
+    "Two INNER JOINs",
+    "NOT IN for both",
+    "A SELF JOIN"
+   ]
+  },
+  {
+   "q": "What is meant by **Chained CTE pipeline**?",
+   "a": "Several CTEs in one WITH, each building on the last, e.g. acct_summary and loan_summary, then a final SELECT.",
+   "section": "E",
+   "w": [
+    "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join.",
+    "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id.",
+    "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join."
+   ]
+  },
+  {
+   "q": "What is meant by **Customer 360**?",
+   "a": "One row per customer combining deposits and loan exposure, e.g. net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0).",
+   "section": "E",
+   "w": [
+    "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join.",
+    "Keeps only rows that match on both sides",
+    "True if the correlated subquery returns at least one row; no duplication from multiple matches."
+   ]
+  },
+  {
+   "q": "What does CTE stand for?",
+   "a": "Common Table Expression",
+   "section": "E",
+   "w": [
+    "Customer Transaction Entry",
+    "Combined Table Extract",
+    "Central Table Engine"
+   ]
+  },
+  {
+   "q": "Which keyword starts a CTE?",
+   "a": "WITH",
+   "section": "E",
+   "w": [
+    "FROM",
+    "CASE",
+    "HAVING"
+   ]
+  },
+  {
+   "q": "How is a chained CTE pipeline read?",
+   "a": "Top to bottom, like a recipe",
+   "section": "E",
+   "w": [
+    "Inside out",
+    "Bottom to top",
+    "Only by PostgreSQL"
+   ]
+  },
+  {
+   "q": "How do CTEs cure join fan-out?",
+   "a": "Pre-aggregate each child table to one row per customer, then join 1-to-1",
+   "section": "E",
+   "w": [
+    "Join accounts and loans flat, then divide",
+    "Use RIGHT JOIN",
+    "Use NOT IN"
+   ]
+  },
+  {
+   "q": "In the Customer 360 pipeline, acct_summary rolls accounts up to:",
+   "a": "Exactly one row per customer_id",
+   "section": "E",
+   "w": [
+    "One row per account",
+    "One row per branch",
+    "One row per transaction"
+   ]
+  },
+  {
+   "q": "Starting from 200 customers and LEFT JOINing two one-row-per-customer CTEs returns:",
+   "a": "200 rows",
+   "section": "E",
+   "w": [
+    "297 rows",
+    "400 rows",
+    "85 rows"
+   ]
+  },
+  {
+   "q": "Why use LEFT JOIN, not INNER JOIN, from customers to the summary CTEs?",
+   "a": "To keep customers who have no accounts or no loans",
+   "section": "E",
+   "w": [
+    "To multiply rows",
+    "To remove NULLs",
+    "To sort the output"
+   ]
+  },
+  {
+   "q": "In net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0), why use COALESCE?",
+   "a": "So a customer with no loans or no deposits gets 0 instead of NULL",
+   "section": "E",
+   "w": [
+    "To round the result",
+    "To count rows",
+    "To join tables"
+   ]
+  },
+  {
+   "q": "Which pattern finds Elite and SME customers with over ₦2,000,000 NGN deposits and no loans?",
+   "a": "A pre-aggregated deposits CTE plus a correlated NOT EXISTS on loans",
+   "section": "E",
+   "w": [
+    "A flat join of accounts and loans",
+    "NOT IN on loans",
+    "A RIGHT JOIN on branches only"
+   ]
+  }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Integer division trap”?",
+   "o": [
+    "'column reference \"account_id\" is ambiguous': two joined tables share the column name and it was not prefixed with an alias.",
+    "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable.",
+    "Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00.",
+    "INTEGER / INTEGER in PostgreSQL discards the decimal remainder: 18 / 40 returns 0 with no error."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00.”",
+   "o": [
+    "DATE_TRUNC('month', ts)::DATE",
+    "CBN delinquency tiers",
+    "100.0 or ::NUMERIC",
+    "Row-count sanity check"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “NULLIF(x, 0)”?",
+   "o": [
+    "Turns 0 into NULL and leaves other values unchanged, so dividing by it returns NULL instead of crashing with 'division by zero'.",
+    "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable.",
+    "With =, > or < it must return at most one row and one column; two or more rows raise a runtime error.",
+    "Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid.”",
+   "o": [
+    "Production-safe ratio",
+    "COALESCE(value, fallback)",
+    "COUNT(right.pk) rule",
+    "100.0 or ::NUMERIC"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “COALESCE(value, fallback)”?",
+   "o": [
+    "With =, > or < it must return at most one row and one column; two or more rows raise a runtime error.",
+    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File') for KYC remediation lists.",
+    "Pre-aggregate accounts to one row per customer and loans to one row per customer in separate CTEs, then LEFT JOIN both to customers: 200 rows in, 200 out.",
+    "'column reference \"account_id\" is ambiguous': two joined tables share the column name and it was not prefixed with an alias."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias.”",
+   "o": [
+    "Row-count sanity check",
+    "CASE WHEN",
+    "Scalar subquery contract",
+    "CBN delinquency tiers"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “CBN delinquency tiers”?",
+   "o": [
+    "Pulls an integer part of a date: YEAR, MONTH, DAY or DOW.",
+    "0 DPD Performing / Paid Off; 1–30 Watchlist; 31–90 Substandard; >90 NPL.",
+    "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable.",
+    "Check COUNT(*) before and after joining, before summing any Naira. A child table joined up to its parents must keep its row count (4,000 = 4,000)."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “BETWEEN '2026-09-01' AND '2026-09-30' on a TIMESTAMP stops at 30 Sept 00:00:00 and silently drops the rest of that day.”",
+   "o": [
+    "Single-table truth",
+    "Timestamp BETWEEN trap",
+    "100.0 or ::NUMERIC",
+    "CASE WHEN"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Half-open range”?",
+   "o": [
+    "BETWEEN '2026-09-01' AND '2026-09-30' on a TIMESTAMP stops at 30 Sept 00:00:00 and silently drops the rest of that day.",
+    ">= start AND < next period start, e.g. >= '2026-09-01' AND < '2026-10-01'. Never loses the last day and is faster with indexes.",
+    "Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00.",
+    "Turns 0 into NULL and leaves other values unchanged, so dividing by it returns NULL instead of crashing with 'division by zero'."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Rounds a date or timestamp down to the 1st of its month, as a real DATE that sorts and charts natively.”",
+   "o": [
+    "Half-open range",
+    "NOT IN + NULL trap",
+    "COALESCE(value, fallback)",
+    "DATE_TRUNC('month', ts)::DATE"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “TO_CHAR(date, 'YYYY-MM')”?",
+   "o": [
+    "INTEGER / INTEGER in PostgreSQL discards the decimal remainder: 18 / 40 returns 0 with no error.",
+    "Right-table filters (status, period) go in LEFT JOIN … ON; left-table filters and IS NULL checks go in WHERE.",
+    "Formats a date as text; always include YYYY so two different years never merge.",
+    "'column reference \"account_id\" is ambiguous': two joined tables share the column name and it was not prefixed with an alias."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Pulls an integer part of a date: YEAR, MONTH, DAY or DOW.”",
+   "o": [
+    "EXTRACT(YEAR FROM date)",
+    "Half-open range",
+    "Fan-out cure",
+    "Row-count sanity check"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “DATE - DATE”?",
+   "o": [
+    "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid.",
+    "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable.",
+    "After a LEFT JOIN, count the right table's primary key, never COUNT(*), or an empty parent counts as 1.",
+    "Check COUNT(*) before and after joining, before summing any Naira. A child table joined up to its parents must keep its row count (4,000 = 4,000)."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “'column reference \"account_id\" is ambiguous': two joined tables share the column name and it was not prefixed with an alias.”",
+   "o": [
+    "100.0 or ::NUMERIC",
+    "NOT IN + NULL trap",
+    "Row-count sanity check",
+    "Ambiguous column error"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Row-count sanity check”?",
+   "o": [
+    "Pre-aggregate accounts to one row per customer and loans to one row per customer in separate CTEs, then LEFT JOIN both to customers: 200 rows in, 200 out.",
+    "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid.",
+    "Check COUNT(*) before and after joining, before summing any Naira. A child table joined up to its parents must keep its row count (4,000 = 4,000).",
+    "Formats a date as text; always include YYYY so two different years never merge."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “After a LEFT JOIN, count the right table's primary key, never COUNT(*), or an empty parent counts as 1.”",
+   "o": [
+    "Timestamp BETWEEN trap",
+    "COUNT(right.pk) rule",
+    "Half-open range",
+    "CBN delinquency tiers"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Single-table truth”?",
+   "o": [
+    "Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00.",
+    "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable.",
+    "Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias.",
+    "If a multi-table report disagrees with SELECT SUM(…) on the single table, the multi-table query is wrong."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Right-table filters (status, period) go in LEFT JOIN … ON; left-table filters and IS NULL checks go in WHERE.”",
+   "o": [
+    "Ambiguous column error",
+    "TO_CHAR(date, 'YYYY-MM')",
+    "LEFT JOIN filter placement",
+    "Scalar subquery contract"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Scalar subquery contract”?",
+   "o": [
+    "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid.",
+    "If a multi-table report disagrees with SELECT SUM(…) on the single table, the multi-table query is wrong.",
+    "With =, > or < it must return at most one row and one column; two or more rows raise a runtime error.",
+    "BETWEEN '2026-09-01' AND '2026-09-30' on a TIMESTAMP stops at 30 Sept 00:00:00 and silently drops the rest of that day."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “If the subquery list contains a NULL, x NOT IN (…) becomes UNKNOWN for every row and returns 0 rows with no error.”",
+   "o": [
+    "Scalar subquery contract",
+    "Row-count sanity check",
+    "NOT IN + NULL trap",
+    "Fan-out cure"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Fan-out cure”?",
+   "o": [
+    "If the subquery list contains a NULL, x NOT IN (…) becomes UNKNOWN for every row and returns 0 rows with no error.",
+    "Pre-aggregate accounts to one row per customer and loans to one row per customer in separate CTEs, then LEFT JOIN both to customers: 200 rows in, 200 out.",
+    "Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00.",
+    "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “INTEGER / INTEGER in PostgreSQL discards the decimal remainder: 18 / 40 returns 0 with no error.”",
+   "o": [
+    "Production-safe ratio",
+    "Row-count sanity check",
+    "Single-table truth",
+    "Integer division trap"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “100.0 or ::NUMERIC”?",
+   "o": [
+    "Formats a date as text; always include YYYY so two different years never merge.",
+    "Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00.",
+    "Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias.",
+    "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Turns 0 into NULL and leaves other values unchanged, so dividing by it returns NULL instead of crashing with 'division by zero'.”",
+   "o": [
+    "Ambiguous column error",
+    "Production-safe ratio",
+    "Single-table truth",
+    "NULLIF(x, 0)"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Production-safe ratio”?",
+   "o": [
+    "'column reference \"account_id\" is ambiguous': two joined tables share the column name and it was not prefixed with an alias.",
+    "Right-table filters (status, period) go in LEFT JOIN … ON; left-table filters and IS NULL checks go in WHERE.",
+    "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid.",
+    "0 DPD Performing / Paid Off; 1–30 Watchlist; 31–90 Substandard; >90 NPL."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File') for KYC remediation lists.”",
+   "o": [
+    "COALESCE(value, fallback)",
+    "TO_CHAR(date, 'YYYY-MM')",
+    "Integer division trap",
+    "Half-open range"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “CASE WHEN”?",
+   "o": [
+    "Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias.",
+    "Pulls an integer part of a date: YEAR, MONTH, DAY or DOW.",
+    "With =, > or < it must return at most one row and one column; two or more rows raise a runtime error.",
+    "If a multi-table report disagrees with SELECT SUM(…) on the single table, the multi-table query is wrong."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “0 DPD Performing / Paid Off; 1–30 Watchlist; 31–90 Substandard; >90 NPL.”",
+   "o": [
+    "LEFT JOIN filter placement",
+    "Integer division trap",
+    "CBN delinquency tiers",
+    "Single-table truth"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Timestamp BETWEEN trap”?",
+   "o": [
+    "After a LEFT JOIN, count the right table's primary key, never COUNT(*), or an empty parent counts as 1.",
+    "With =, > or < it must return at most one row and one column; two or more rows raise a runtime error.",
+    "Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias.",
+    "BETWEEN '2026-09-01' AND '2026-09-30' on a TIMESTAMP stops at 30 Sept 00:00:00 and silently drops the rest of that day."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “>= start AND < next period start, e.g. >= '2026-09-01' AND < '2026-10-01'. Never loses the last day and is faster with indexes.”",
+   "o": [
+    "Scalar subquery contract",
+    "NOT IN + NULL trap",
+    "NULLIF(x, 0)",
+    "Half-open range"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “DATE_TRUNC('month', ts)::DATE”?",
+   "o": [
+    "If the subquery list contains a NULL, x NOT IN (…) becomes UNKNOWN for every row and returns 0 rows with no error.",
+    "Rounds a date or timestamp down to the 1st of its month, as a real DATE that sorts and charts natively.",
+    "Check COUNT(*) before and after joining, before summing any Naira. A child table joined up to its parents must keep its row count (4,000 = 4,000).",
+    "INTEGER / INTEGER in PostgreSQL discards the decimal remainder: 18 / 40 returns 0 with no error."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Formats a date as text; always include YYYY so two different years never merge.”",
+   "o": [
+    "Timestamp BETWEEN trap",
+    "TO_CHAR(date, 'YYYY-MM')",
+    "Production-safe ratio",
+    "Half-open range"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “EXTRACT(YEAR FROM date)”?",
+   "o": [
+    "0 DPD Performing / Paid Off; 1–30 Watchlist; 31–90 Substandard; >90 NPL.",
+    "Returns the first non-NULL value, e.g. COALESCE(email, 'No Email on File') for KYC remediation lists.",
+    "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable.",
+    "Pulls an integer part of a date: YEAR, MONTH, DAY or DOW."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable.”",
+   "o": [
+    "DATE - DATE",
+    "NOT IN + NULL trap",
+    "CASE WHEN",
+    "LEFT JOIN filter placement"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Ambiguous column error”?",
+   "o": [
+    "Check COUNT(*) before and after joining, before summing any Naira. A child table joined up to its parents must keep its row count (4,000 = 4,000).",
+    "'column reference \"account_id\" is ambiguous': two joined tables share the column name and it was not prefixed with an alias.",
+    "ROUND(100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2) AS pct_repaid.",
+    "Right-table filters (status, period) go in LEFT JOIN … ON; left-table filters and IS NULL checks go in WHERE."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Check COUNT(*) before and after joining, before summing any Naira. A child table joined up to its parents must keep its row count (4,000 = 4,000).”",
+   "o": [
+    "Ambiguous column error",
+    "Row-count sanity check",
+    "CASE WHEN",
+    "Half-open range"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “COUNT(right.pk) rule”?",
+   "o": [
+    "With =, > or < it must return at most one row and one column; two or more rows raise a runtime error.",
+    "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable.",
+    "After a LEFT JOIN, count the right table's primary key, never COUNT(*), or an empty parent counts as 1.",
+    "Pulls an integer part of a date: YEAR, MONTH, DAY or DOW."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “If a multi-table report disagrees with SELECT SUM(…) on the single table, the multi-table query is wrong.”",
+   "o": [
+    "Integer division trap",
+    "Single-table truth",
+    "EXTRACT(YEAR FROM date)",
+    "Fan-out cure"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “LEFT JOIN filter placement”?",
+   "o": [
+    ">= start AND < next period start, e.g. >= '2026-09-01' AND < '2026-10-01'. Never loses the last day and is faster with indexes.",
+    "Evaluates conditions top to bottom and stops at the first match; order thresholds cleanly and close with ELSE … END AS alias.",
+    "Pre-aggregate accounts to one row per customer and loans to one row per customer in separate CTEs, then LEFT JOIN both to customers: 200 rows in, 200 out.",
+    "Right-table filters (status, period) go in LEFT JOIN … ON; left-table filters and IS NULL checks go in WHERE."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “With =, > or < it must return at most one row and one column; two or more rows raise a runtime error.”",
+   "o": [
+    "Scalar subquery contract",
+    "COALESCE(value, fallback)",
+    "Row-count sanity check",
+    "CBN delinquency tiers"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “NOT IN + NULL trap”?",
+   "o": [
+    "If the subquery list contains a NULL, x NOT IN (…) becomes UNKNOWN for every row and returns 0 rows with no error.",
+    "Pulls an integer part of a date: YEAR, MONTH, DAY or DOW.",
+    "Pre-aggregate accounts to one row per customer and loans to one row per customer in separate CTEs, then LEFT JOIN both to customers: 200 rows in, 200 out.",
+    "Subtracting two DATEs returns whole days; a fixed cutoff makes tenure reports repeatable."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Pre-aggregate accounts to one row per customer and loans to one row per customer in separate CTEs, then LEFT JOIN both to customers: 200 rows in, 200 out.”",
+   "o": [
+    "EXTRACT(YEAR FROM date)",
+    "LEFT JOIN filter placement",
+    "Row-count sanity check",
+    "Fan-out cure"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Keeps only rows that match on both sides.”",
+   "o": [
+    "INNER JOIN",
+    "Join fan-out",
+    "RIGHT JOIN",
+    "Table alias"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Table alias”?",
+   "o": [
+    "Keeps every left-table row and pads unmatched right-table columns with NULL.",
+    "A short name (t, a, c, b) for each table; prefix every column with it once more than one table is in the query.",
+    "LEFT JOIN … WHERE right.primary_key IS NULL: keeps only the left rows with no match, e.g. customers with zero accounts.",
+    "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Keeps every left-table row and pads unmatched right-table columns with NULL.”",
+   "o": [
+    "Anti-join",
+    "LEFT JOIN",
+    "Join fan-out",
+    "FULL OUTER JOIN"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Anti-join”?",
+   "o": [
+    "LEFT JOIN … WHERE right.primary_key IS NULL: keeps only the left rows with no match, e.g. customers with zero accounts.",
+    "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.",
+    "Keeps every left-table row and pads unmatched right-table columns with NULL.",
+    "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “RIGHT JOIN”?",
+   "o": [
+    "Keeps only rows that match on both sides.",
+    "Keeps every left-table row and pads unmatched right-table columns with NULL.",
+    "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations.",
+    "Mirror image of LEFT JOIN; teams rewrite it as a LEFT JOIN for readability."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations.”",
+   "o": [
+    "INNER JOIN",
+    "Table alias",
+    "Join fan-out",
+    "FULL OUTER JOIN"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Join fan-out”?",
+   "o": [
+    "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations.",
+    "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.",
+    "LEFT JOIN … WHERE right.primary_key IS NULL: keeps only the left rows with no match, e.g. customers with zero accounts.",
+    "Keeps every left-table row and pads unmatched right-table columns with NULL."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “INNER JOIN”?",
+   "o": [
+    "LEFT JOIN … WHERE right.primary_key IS NULL: keeps only the left rows with no match, e.g. customers with zero accounts.",
+    "Mirror image of LEFT JOIN; teams rewrite it as a LEFT JOIN for readability.",
+    "Keeps only rows that match on both sides.",
+    "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A short name (t, a, c, b) for each table; prefix every column with it once more than one table is in the query.”",
+   "o": [
+    "INNER JOIN",
+    "Table alias",
+    "Anti-join",
+    "Join fan-out"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “LEFT JOIN”?",
+   "o": [
+    "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.",
+    "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations.",
+    "Mirror image of LEFT JOIN; teams rewrite it as a LEFT JOIN for readability.",
+    "Keeps every left-table row and pads unmatched right-table columns with NULL."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “LEFT JOIN … WHERE right.primary_key IS NULL: keeps only the left rows with no match, e.g. customers with zero accounts.”",
+   "o": [
+    "INNER JOIN",
+    "Anti-join",
+    "LEFT JOIN",
+    "RIGHT JOIN"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Mirror image of LEFT JOIN; teams rewrite it as a LEFT JOIN for readability.”",
+   "o": [
+    "Join fan-out",
+    "Table alias",
+    "RIGHT JOIN",
+    "INNER JOIN"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “FULL OUTER JOIN”?",
+   "o": [
+    "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations.",
+    "A short name (t, a, c, b) for each table; prefix every column with it once more than one table is in the query.",
+    "Mirror image of LEFT JOIN; teams rewrite it as a LEFT JOIN for readability.",
+    "Keeps every left-table row and pads unmatched right-table columns with NULL."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.”",
+   "o": [
+    "Anti-join",
+    "Table alias",
+    "Join fan-out",
+    "LEFT JOIN"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join.”",
+   "o": [
+    "EXTRACT(YEAR FROM date)",
+    "Never join two child grains flat",
+    "Integer division trap",
+    "SELF JOIN"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “SELF JOIN”?",
+   "o": [
+    "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join.",
+    "A short name (t, a, c, b) for each table; prefix every column with it once more than one table is in the query.",
+    "Keeps all rows from both sides, with NULL where either side lacks a match; used to reconcile two mismatched populations.",
+    "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Never join two child grains flat”?",
+   "o": [
+    "Pre-aggregate accounts to one row per customer and loans to one row per customer in separate CTEs, then LEFT JOIN both to customers: 200 rows in, 200 out.",
+    "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join.",
+    "Aggregate each child table (accounts, loans) to a common grain in its own CTE, verify it, then join.",
+    "Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Joining a table to itself with two aliases, e.g. customers c (referred) to customers ref (referrer) on c.referred_by_customer_id = ref.customer_id.”",
+   "o": [
+    "SELF JOIN",
+    "Never join two child grains flat",
+    "CASE WHEN",
+    "Ambiguous column error"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale.”",
+   "o": [
+    "Correlated NOT EXISTS",
+    "EXISTS",
+    "Scalar subquery",
+    "Derived table"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Correlated NOT EXISTS”?",
+   "o": [
+    "True if the correlated subquery returns at least one row; no duplication from multiple matches.",
+    "A subquery inside FROM. Fine for 1–2 steps, unreadable for 3–4 nested aggregations.",
+    "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join.",
+    "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “True if the correlated subquery returns at least one row; no duplication from multiple matches.”",
+   "o": [
+    "Derived table",
+    "Correlated NOT EXISTS",
+    "Scalar subquery",
+    "EXISTS"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Derived table”?",
+   "o": [
+    "A subquery inside FROM. Fine for 1–2 steps, unreadable for 3–4 nested aggregations.",
+    "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale.",
+    "True if the correlated subquery returns at least one row; no duplication from multiple matches.",
+    "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Scalar subquery”?",
+   "o": [
+    "A subquery inside FROM. Fine for 1–2 steps, unreadable for 3–4 nested aggregations.",
+    "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale.",
+    "True if the correlated subquery returns at least one row; no duplication from multiple matches.",
+    "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join.”",
+   "o": [
+    "Scalar subquery",
+    "Correlated NOT EXISTS",
+    "EXISTS",
+    "Derived table"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “EXISTS”?",
+   "o": [
+    "WHERE NOT EXISTS (SELECT 1 FROM … WHERE inner.col = outer.col): the NULL-safe gold-standard anti-join.",
+    "A subquery inside FROM. Fine for 1–2 steps, unreadable for 3–4 nested aggregations.",
+    "True if the correlated subquery returns at least one row; no duplication from multiple matches.",
+    "A subquery returning 1 row × 1 column used as a live benchmark, e.g. balance > (SELECT AVG(current_balance) …). Never goes stale."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “A subquery inside FROM. Fine for 1–2 steps, unreadable for 3–4 nested aggregations.”",
+   "o": [
+    "Correlated NOT EXISTS",
+    "EXISTS",
+    "Derived table",
+    "Scalar subquery"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Several CTEs in one WITH, each building on the last, e.g. acct_summary and loan_summary, then a final SELECT.”",
+   "o": [
+    "Row-count sanity check",
+    "100.0 or ::NUMERIC",
+    "Chained CTE pipeline",
+    "Customer 360"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “One row per customer combining deposits and loan exposure, e.g. net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0).”",
+   "o": [
+    "Chained CTE pipeline",
+    "SELF JOIN",
+    "Customer 360",
+    "Scalar subquery"
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Chained CTE pipeline”?",
+   "o": [
+    "One row per customer combining deposits and loan exposure, e.g. net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0).",
+    "Start every percentage with the decimal literal 100.0 or cast the numerator with ::NUMERIC: ROUND(100.0 * 18 / 40, 2) = 45.00.",
+    "Joining two 1-to-many child tables flat creates M × N rows per parent, so every balance is counted N times and every loan M times, with no error.",
+    "Several CTEs in one WITH, each building on the last, e.g. acct_summary and loan_summary, then a final SELECT."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Customer 360”?",
+   "o": [
+    "One row per customer combining deposits and loan exposure, e.g. net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0).",
+    "Several CTEs in one WITH, each building on the last, e.g. acct_summary and loan_summary, then a final SELECT.",
+    "After a LEFT JOIN, count the right table's primary key, never COUNT(*), or an empty parent counts as 1.",
+    "0 DPD Performing / Paid Off; 1–30 Watchlist; 31–90 Substandard; >90 NPL."
+   ],
+   "a": 0,
+   "section": "E"
+  }
+ ]
+}

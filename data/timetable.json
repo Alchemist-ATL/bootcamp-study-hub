@@ -139,14 +139,9 @@
        "link": "tmb-day5"
       }
      ]
-    },
-    {
-     "date": "2026-12-05",
-     "week": 1,
-     "kind": "test",
-     "label": "Weekly test"
     }
-   ]
+   ],
+   "exam": "2026-12-07"
   },
   {
    "week": 2,
@@ -167,6 +162,9 @@
        "supervisor": "Olabode",
        "link": "sql-day6"
       }
+     ],
+     "tests": [
+      1
      ]
     },
     {
@@ -203,11 +201,11 @@
      "sessions": [
       {
        "slot": "",
-       "topic": "Cloud Computing",
-       "course": "Cloud Fundamentals",
+       "topic": "Python Basics and Problem Solving",
+       "course": "Programming Fundamentals",
        "faculty": [
-        "Ibrahim Qomorudeen",
-        "Aladejebi Gbenga"
+        "Leonard Emelieze",
+        "Finomo Awajiogak"
        ],
        "supervisor": "Olabode"
       }
@@ -226,7 +224,8 @@
         "Yinka Ajayi",
         "Abe Samuel"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "net-day9"
       }
      ]
     },
@@ -246,14 +245,9 @@
        "supervisor": "Olabode"
       }
      ]
-    },
-    {
-     "date": "2026-12-12",
-     "week": 2,
-     "kind": "test",
-     "label": "Weekly test"
     }
-   ]
+   ],
+   "exam": "2026-12-14"
   },
   {
    "week": 3,
@@ -271,7 +265,8 @@
         "Munachi Umeh",
         "Ibrahim Qomorudeen"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "win-day11"
       },
       {
        "slot": "PM",
@@ -283,27 +278,13 @@
        ],
        "supervisor": "Olabode"
       }
+     ],
+     "tests": [
+      2
      ]
     },
     {
      "date": "2026-12-15",
-     "week": 3,
-     "kind": "class",
-     "sessions": [
-      {
-       "slot": "",
-       "topic": "Python Basics and Problem Solving",
-       "course": "Programming Fundamentals",
-       "faculty": [
-        "Leonard Emelieze",
-        "Finomo Awajiogak"
-       ],
-       "supervisor": "Olabode"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
      "week": 3,
      "kind": "class",
      "sessions": [
@@ -315,7 +296,26 @@
         "Counsel Ediomoabasi Udoaka",
         "Abidemi Alao"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "sql2-day12"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "week": 3,
+     "kind": "class",
+     "sessions": [
+      {
+       "slot": "",
+       "topic": "Cloud Computing",
+       "course": "Cloud Fundamentals",
+       "faculty": [
+        "Ibrahim Qomorudeen",
+        "Aladejebi Gbenga"
+       ],
+       "supervisor": "Olabode",
+       "link": "cloud-day13"
       }
      ]
     },
@@ -332,7 +332,8 @@
         "Munachi Umeh",
         "Abimbolu Olufemi"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "cyb1-day14"
       },
       {
        "slot": "PM",
@@ -342,7 +343,8 @@
         "Abimbolu Olufemi",
         "Munachi Umeh"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "cyb2-day14"
       }
      ]
     },
@@ -359,17 +361,13 @@
         "Leonard Emelieze",
         "Seun Oni"
        ],
-       "supervisor": "Olabode"
+       "supervisor": "Olabode",
+       "link": "agile-day15"
       }
      ]
-    },
-    {
-     "date": "2026-12-19",
-     "week": 3,
-     "kind": "test",
-     "label": "Weekly test"
     }
-   ]
+   ],
+   "exam": "2027-01-11"
   },
   {
    "week": null,
@@ -400,12 +398,6 @@
     },
     {
      "date": "2026-12-25",
-     "week": null,
-     "kind": "break",
-     "label": "End-of-year break"
-    },
-    {
-     "date": "2026-12-26",
      "week": null,
      "kind": "break",
      "label": "End-of-year break"
@@ -441,12 +433,6 @@
     },
     {
      "date": "2027-01-01",
-     "week": null,
-     "kind": "break",
-     "label": "End-of-year break"
-    },
-    {
-     "date": "2027-01-02",
      "week": null,
      "kind": "break",
      "label": "End-of-year break"
@@ -548,14 +534,9 @@
        "supervisor": "Olabode"
       }
      ]
-    },
-    {
-     "date": "2027-01-09",
-     "week": 4,
-     "kind": "test",
-     "label": "Weekly test"
     }
-   ]
+   ],
+   "exam": "2027-01-11"
   },
   {
    "week": 5,
@@ -575,6 +556,10 @@
        ],
        "supervisor": "Olabode"
       }
+     ],
+     "tests": [
+      3,
+      4
      ]
     },
     {
@@ -643,14 +628,9 @@
      "week": null,
      "kind": "break",
      "label": "Election break"
-    },
-    {
-     "date": "2027-01-16",
-     "week": null,
-     "kind": "break",
-     "label": "Election break"
     }
-   ]
+   ],
+   "exam": "2027-01-18"
   },
   {
    "week": 6,
@@ -670,6 +650,9 @@
        ],
        "supervisor": "Olabode"
       }
+     ],
+     "tests": [
+      5
      ]
     },
     {
@@ -749,14 +732,9 @@
        "supervisor": "Olabode"
       }
      ]
-    },
-    {
-     "date": "2027-01-23",
-     "week": 6,
-     "kind": "test",
-     "label": "Weekly test"
     }
-   ]
+   ],
+   "exam": "2027-01-25"
   },
   {
    "week": 7,
@@ -786,6 +764,9 @@
        ],
        "supervisor": "Olabode"
       }
+     ],
+     "tests": [
+      6
      ]
     },
     {
@@ -855,14 +836,9 @@
        "supervisor": "Olabode"
       }
      ]
-    },
-    {
-     "date": "2027-01-30",
-     "week": 7,
-     "kind": "test",
-     "label": "Weekly test"
     }
-   ]
+   ],
+   "exam": "2027-02-01"
   },
   {
    "week": 8,
@@ -882,6 +858,9 @@
        ],
        "supervisor": "Olabode"
       }
+     ],
+     "tests": [
+      7
      ]
     },
     {
@@ -940,14 +919,9 @@
      "week": null,
      "kind": "break",
      "label": "Election break"
-    },
-    {
-     "date": "2027-02-06",
-     "week": null,
-     "kind": "break",
-     "label": "Election break"
     }
-   ]
+   ],
+   "exam": "2027-02-08"
   },
   {
    "week": 9,
@@ -967,6 +941,9 @@
        ],
        "supervisor": "Olabode"
       }
+     ],
+     "tests": [
+      8
      ]
     },
     {
@@ -1046,14 +1023,9 @@
        "supervisor": "Olabode"
       }
      ]
-    },
-    {
-     "date": "2027-02-13",
-     "week": 9,
-     "kind": "test",
-     "label": "Weekly test"
     }
-   ]
+   ],
+   "exam": "2027-02-15"
   },
   {
    "week": 10,
@@ -1073,6 +1045,9 @@
        ],
        "supervisor": "Olabode"
       }
+     ],
+     "tests": [
+      9
      ]
     },
     {
@@ -1152,14 +1127,9 @@
        "supervisor": "Olabode"
       }
      ]
-    },
-    {
-     "date": "2027-02-20",
-     "week": 10,
-     "kind": "test",
-     "label": "Weekly test"
     }
-   ]
+   ],
+   "exam": "2027-02-22"
   },
   {
    "week": 11,
@@ -1183,6 +1153,9 @@
        "faculty": [],
        "supervisor": "Olabode"
       }
+     ],
+     "tests": [
+      10
      ]
     },
     {

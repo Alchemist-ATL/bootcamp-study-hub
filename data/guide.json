@@ -935,6 +935,536 @@
      "meaning": "Short-code banking on any phone"
     }
    ]
+  },
+  {
+   "course": "net-day9",
+   "topic": "Networking",
+   "items": [
+    {
+     "term": "LAN",
+     "meaning": "Local Area Network"
+    },
+    {
+     "term": "WAN",
+     "meaning": "Wide Area Network"
+    },
+    {
+     "term": "MAN",
+     "meaning": "Metropolitan Area Network"
+    },
+    {
+     "term": "SAN",
+     "meaning": "Storage Area Network"
+    },
+    {
+     "term": "NOS",
+     "meaning": "Network Operating System"
+    },
+    {
+     "term": "NIC",
+     "meaning": "Network Interface Card"
+    },
+    {
+     "term": "ISDN",
+     "meaning": "Integrated Services Digital Network (a digital telephone line)"
+    },
+    {
+     "term": "Modem",
+     "meaning": "MOdulator-DEModulator"
+    },
+    {
+     "term": "OSI",
+     "meaning": "Open Systems Interconnection"
+    },
+    {
+     "term": "ISO",
+     "meaning": "International Organization for Standardization"
+    },
+    {
+     "term": "CSMA/CD",
+     "meaning": "Carrier Sense Multiple Access with Collision Detection"
+    },
+    {
+     "term": "FCS",
+     "meaning": "Frame Check Sequence"
+    },
+    {
+     "term": "MAC",
+     "meaning": "Media Access Control (Layer 2 / physical address)"
+    },
+    {
+     "term": "WAP",
+     "meaning": "Wireless Access Point"
+    },
+    {
+     "term": "PSTN",
+     "meaning": "Public Switched Telephone Network"
+    },
+    {
+     "term": "TCP",
+     "meaning": "Transmission Control Protocol"
+    },
+    {
+     "term": "UDP",
+     "meaning": "User Datagram Protocol"
+    },
+    {
+     "term": "IP",
+     "meaning": "Internet Protocol"
+    },
+    {
+     "term": "ARP / RARP",
+     "meaning": "Address Resolution Protocol / Reverse ARP"
+    },
+    {
+     "term": "ICMP",
+     "meaning": "Internet Control Message Protocol"
+    },
+    {
+     "term": "IGMP",
+     "meaning": "Internet Group Management Protocol"
+    },
+    {
+     "term": "FTP",
+     "meaning": "File Transfer Protocol"
+    },
+    {
+     "term": "SMTP",
+     "meaning": "Simple Mail Transfer Protocol"
+    },
+    {
+     "term": "HTTP",
+     "meaning": "HyperText Transfer Protocol"
+    },
+    {
+     "term": "DNS",
+     "meaning": "Domain Name System"
+    },
+    {
+     "term": "SNMP",
+     "meaning": "Simple Network Management Protocol"
+    },
+    {
+     "term": "SCTP",
+     "meaning": "Stream Control Transmission Protocol"
+    },
+    {
+     "term": "PPP",
+     "meaning": "Point-to-Point Protocol"
+    },
+    {
+     "term": "FDDI",
+     "meaning": "Fiber Distributed Data Interface"
+    },
+    {
+     "term": "TR",
+     "meaning": "Token Ring"
+    },
+    {
+     "term": "Cat5 / Cat5e / Cat6 / Cat6a",
+     "meaning": "Ethernet cable categories"
+    }
+   ]
+  },
+  {
+   "course": "win-day11",
+   "topic": "Windows and virtualization",
+   "items": [
+    {
+     "term": "OS",
+     "meaning": "Operating System"
+    },
+    {
+     "term": "HAL",
+     "meaning": "Hardware Abstraction Layer"
+    },
+    {
+     "term": "API",
+     "meaning": "Application Programming Interface"
+    },
+    {
+     "term": "UEFI",
+     "meaning": "Unified Extensible Firmware Interface"
+    },
+    {
+     "term": "BIOS",
+     "meaning": "Basic Input/Output System"
+    },
+    {
+     "term": "NTFS",
+     "meaning": "New Technology File System"
+    },
+    {
+     "term": "ReFS",
+     "meaning": "Resilient File System"
+    },
+    {
+     "term": "AD",
+     "meaning": "Active Directory"
+    },
+    {
+     "term": "AD DS",
+     "meaning": "Active Directory Domain Services"
+    },
+    {
+     "term": "OU",
+     "meaning": "Organizational Unit"
+    },
+    {
+     "term": "ACL",
+     "meaning": "Access Control List"
+    },
+    {
+     "term": "SCM",
+     "meaning": "Service Control Manager"
+    },
+    {
+     "term": "DNS",
+     "meaning": "Domain Name System"
+    },
+    {
+     "term": "DHCP",
+     "meaning": "Dynamic Host Configuration Protocol"
+    },
+    {
+     "term": "TLS",
+     "meaning": "Transport Layer Security"
+    },
+    {
+     "term": "MDM",
+     "meaning": "Mobile Device Management"
+    },
+    {
+     "term": "WSUS",
+     "meaning": "Windows Server Update Services"
+    },
+    {
+     "term": "IIS",
+     "meaning": "Internet Information Services (web server)"
+    },
+    {
+     "term": "RDS",
+     "meaning": "Remote Desktop Services"
+    },
+    {
+     "term": "VM",
+     "meaning": "Virtual Machine"
+    },
+    {
+     "term": "VMM",
+     "meaning": "Virtual Machine Manager (hypervisor)"
+    },
+    {
+     "term": "TCO",
+     "meaning": "Total Cost of Ownership"
+    },
+    {
+     "term": "DR",
+     "meaning": "Disaster Recovery"
+    },
+    {
+     "term": "VHDX",
+     "meaning": "Hyper-V virtual hard disk file"
+    },
+    {
+     "term": "vCPU / vRAM / vNIC",
+     "meaning": "Virtual CPU / RAM / network adapter"
+    },
+    {
+     "term": "VLAN",
+     "meaning": "Virtual LAN"
+    },
+    {
+     "term": "NAT",
+     "meaning": "Network Address Translation"
+    },
+    {
+     "term": "SAN",
+     "meaning": "Storage Area Network"
+    },
+    {
+     "term": "vSAN",
+     "meaning": "Software-defined (virtual) SAN"
+    },
+    {
+     "term": "RPO",
+     "meaning": "Recovery Point Objective"
+    },
+    {
+     "term": "RTO",
+     "meaning": "Recovery Time Objective"
+    },
+    {
+     "term": "ESXi",
+     "meaning": "VMware's bare-metal hypervisor"
+    }
+   ]
+  },
+  {
+   "course": "sql2-day12",
+   "topic": "SQL Day 2",
+   "items": [
+    {
+     "term": "CTE",
+     "meaning": "Common Table Expression"
+    },
+    {
+     "term": "DPD",
+     "meaning": "Days Past Due"
+    },
+    {
+     "term": "NPL",
+     "meaning": "Non-Performing Loan"
+    },
+    {
+     "term": "CBN",
+     "meaning": "Central Bank of Nigeria"
+    },
+    {
+     "term": "KYC",
+     "meaning": "Know Your Customer"
+    },
+    {
+     "term": "NGN",
+     "meaning": "Nigerian Naira"
+    },
+    {
+     "term": "PK",
+     "meaning": "Primary Key"
+    },
+    {
+     "term": "FK",
+     "meaning": "Foreign Key"
+    },
+    {
+     "term": "CFO",
+     "meaning": "Chief Financial Officer"
+    },
+    {
+     "term": "EXCO",
+     "meaning": "Executive Committee"
+    },
+    {
+     "term": "DOW",
+     "meaning": "Day of week (EXTRACT part)"
+    }
+   ]
+  },
+  {
+   "course": "cloud-day13",
+   "topic": "Cloud",
+   "items": [
+    {
+     "term": "IaaS",
+     "meaning": "Infrastructure as a Service"
+    },
+    {
+     "term": "PaaS",
+     "meaning": "Platform as a Service"
+    },
+    {
+     "term": "SaaS",
+     "meaning": "Software as a Service"
+    },
+    {
+     "term": "NIST",
+     "meaning": "National Institute of Standards and Technology"
+    },
+    {
+     "term": "AWS",
+     "meaning": "Amazon Web Services"
+    },
+    {
+     "term": "GCP",
+     "meaning": "Google Cloud Platform"
+    },
+    {
+     "term": "AZ",
+     "meaning": "Availability Zone"
+    },
+    {
+     "term": "EC2",
+     "meaning": "Elastic Compute Cloud"
+    },
+    {
+     "term": "S3",
+     "meaning": "Simple Storage Service"
+    },
+    {
+     "term": "RDS",
+     "meaning": "Relational Database Service"
+    },
+    {
+     "term": "EKS / AKS / GKE",
+     "meaning": "Elastic / Azure / Google Kubernetes Engine (or Service)"
+    },
+    {
+     "term": "ECS",
+     "meaning": "Elastic Container Service"
+    },
+    {
+     "term": "ECR",
+     "meaning": "Elastic Container Registry"
+    },
+    {
+     "term": "IAM",
+     "meaning": "Identity and Access Management"
+    },
+    {
+     "term": "VPC",
+     "meaning": "Virtual Private Cloud"
+    },
+    {
+     "term": "SSH",
+     "meaning": "Secure Shell"
+    },
+    {
+     "term": "FTP / SFTP",
+     "meaning": "File Transfer Protocol / Secure FTP"
+    },
+    {
+     "term": "RDP",
+     "meaning": "Remote Desktop Protocol"
+    },
+    {
+     "term": "HTTP / HTTPS",
+     "meaning": "HyperText Transfer Protocol / Secure"
+    },
+    {
+     "term": "CDN",
+     "meaning": "Content Delivery Network"
+    },
+    {
+     "term": "CI/CD",
+     "meaning": "Continuous Integration / Continuous Delivery"
+    },
+    {
+     "term": "IaC",
+     "meaning": "Infrastructure as Code"
+    },
+    {
+     "term": "CapEx / OpEx",
+     "meaning": "Capital / operational expense"
+    },
+    {
+     "term": "PM2",
+     "meaning": "Process manager that keeps Node.js apps running"
+    }
+   ]
+  },
+  {
+   "course": "cyb1-day14",
+   "topic": "Social engineering",
+   "items": [
+    {
+     "term": "BEC",
+     "meaning": "Business Email Compromise"
+    },
+    {
+     "term": "Vishing",
+     "meaning": "Voice phishing"
+    },
+    {
+     "term": "Smishing",
+     "meaning": "SMS phishing"
+    },
+    {
+     "term": "CFO",
+     "meaning": "Chief Financial Officer"
+    },
+    {
+     "term": "EOD",
+     "meaning": "End of day"
+    },
+    {
+     "term": "USB",
+     "meaning": "Universal Serial Bus (a USB drive)"
+    },
+    {
+     "term": "PIN",
+     "meaning": "Personal Identification Number"
+    }
+   ]
+  },
+  {
+   "course": "cyb2-day14",
+   "topic": "Threats & Attacks II",
+   "items": [
+    {
+     "term": "APT",
+     "meaning": "Advanced Persistent Threat"
+    },
+    {
+     "term": "RAT",
+     "meaning": "Remote Administrative Tool"
+    },
+    {
+     "term": "CVE",
+     "meaning": "Common Vulnerabilities and Exposures"
+    },
+    {
+     "term": "US-CERT",
+     "meaning": "United States Computer Emergency Readiness Team"
+    },
+    {
+     "term": "IOC",
+     "meaning": "Indicator of Compromise"
+    },
+    {
+     "term": "AIS",
+     "meaning": "Automated Indicator Sharing"
+    },
+    {
+     "term": "CISA",
+     "meaning": "Cybersecurity and Infrastructure Security Agency"
+    },
+    {
+     "term": "STIX",
+     "meaning": "Structured Threat Information Expression"
+    },
+    {
+     "term": "TAXII",
+     "meaning": "Trusted Automated Exchange of Intelligence Information"
+    },
+    {
+     "term": "LAN",
+     "meaning": "Local Area Network"
+    },
+    {
+     "term": "NOS",
+     "meaning": "Network Operating System"
+    },
+    {
+     "term": "SaaS / IaaS / PaaS",
+     "meaning": "Software / Infrastructure / Platform as a Service"
+    },
+    {
+     "term": "MITRE",
+     "meaning": "The not-for-profit that maintains the CVE list"
+    }
+   ]
+  },
+  {
+   "course": "agile-day15",
+   "topic": "Agile & Scrum",
+   "items": [
+    {
+     "term": "PO",
+     "meaning": "Product Owner"
+    },
+    {
+     "term": "SM",
+     "meaning": "Scrum Master"
+    },
+    {
+     "term": "DoD",
+     "meaning": "Definition of Done"
+    },
+    {
+     "term": "WIP",
+     "meaning": "Work in Progress"
+    }
+   ]
   }
  ]
 }

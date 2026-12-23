@@ -1,0 +1,861 @@
+{
+ "groups": [
+  {
+   "title": "Title and Day 2 mindset",
+   "from": 1,
+   "to": 2,
+   "section": null
+  },
+  {
+   "title": "Module 1: financial math, CASE and timestamps",
+   "from": 3,
+   "to": 14,
+   "section": "A"
+  },
+  {
+   "title": "Module 2: relational joins",
+   "from": 15,
+   "to": 25,
+   "section": "B"
+  },
+  {
+   "title": "Individual lab",
+   "from": 26,
+   "to": 29,
+   "section": "B"
+  },
+  {
+   "title": "Module 3: fan-out, ON vs WHERE, SELF JOIN",
+   "from": 30,
+   "to": 37,
+   "section": "C"
+  },
+  {
+   "title": "Module 4: subqueries and EXISTS",
+   "from": 38,
+   "to": 44,
+   "section": "D"
+  },
+  {
+   "title": "Module 5: CTEs",
+   "from": 45,
+   "to": 50,
+   "section": "E"
+  },
+  {
+   "title": "Group lab and wrap-up",
+   "from": 51,
+   "to": 58,
+   "section": null
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/sql2-day12/001.jpg",
+   "title": "SQL Query Practice",
+   "text": [
+    "DATA & ANALYTICS BOOTCAMP  •  DAY 2 OF 3",
+    "Analytical Muscle Memory: Financial Math, Relational Joins, Join Fan-Out, Subqueries & Multi-Stage CTEs",
+    "Financial Math · Timestamps · Relational Joins · Individual Lab · Fan-Out · NOT EXISTS · Chained CTEs · 5-Group Lab",
+    "PostgreSQL 16+ (14–18 Compatible) & pgAdmin 4 on core_db   |   100% Synthetic Banking Database"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/sql2-day12/002.jpg",
+   "title": "Decompose Before You Type — Three Disciplines for Day 2",
+   "text": [
+    "DAY 2 MINDSET",
+    "Never Join Two Child Grains Flat",
+    "Never cram two different child grains (accounts & loans) into one flat JOIN. Aggregate each child table to a common grain in its own CTE first, verify its checksum, then join cleanly.",
+    "Reconcile Against Single-Table Truth",
+    "If a multi-table report claims total deposits are ₦1.58B when SELECT SUM(current_balance) FROM accounts says ₦1.45B, the query is wrong — no exceptions.",
+    "Save Both Graded Lab Packs",
+    "Save your Individual Lab script as individual_lab_day2.sql and your 5-Group Sprint as retail_reconciliation_day2.sql — you will upgrade these exact CFO metrics on Day 3."
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/sql2-day12/003.jpg",
+   "title": "Financial Math, Casting, CASE Logic & Timestamps",
+   "text": [
+    "MODULE 1 OF 6  •  09:00 – 09:55 (55 Minutes)",
+    "MODULE OBJECTIVE",
+    "Defeat PostgreSQL's integer-division trap, protect financial ratios with NULLIF, classify CBN delinquency tiers with CASE WHEN, clean blanks with COALESCE, and filter timestamps safely."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/sql2-day12/004.jpg",
+   "title": "Live Trap #3 — PostgreSQL Integer Division",
+   "text": [
+    "SECTION 1.1",
+    "When PostgreSQL divides two INTEGERs, it discards the decimal remainder completely. Calculating a 45% approval rate as 18 / 40 silently returns 0!",
+    "WRONG — INTEGER / INTEGER",
+    "18 / 40  =  0",
+    "Decimal remainder (.45) is truncated!",
+    "Zero error raised — silent wrong KPI.",
+    "RIGHT — DECIMAL LITERAL OR ::NUMERIC CAST",
+    "ROUND(100.0 * 18 / 40, 2)  →  45.00",
+    "ROUND((18::NUMERIC / 40) * 100, 2)  →  45.00",
+    "Permanent Habit: Always start every SQL percentage calculation with 100.0 (a decimal literal) or cast the numerator explicitly with ::NUMERIC."
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/sql2-day12/005.jpg",
+   "title": "Live Trap #3: Integer Division (0) vs. Explicit Numeric Casting (45.00%)",
+   "text": [
+    "SECTION 1.1"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/sql2-day12/006.jpg",
+   "title": "Protecting Financial Ratios — ROUND & NULLIF",
+   "text": [
+    "SECTION 1.2",
+    "THE ZERO-DENOMINATOR CRASH",
+    "▸ Real Banking Edge Case: In core_db, loan_id = 1 is a reversed / zero-principal Paid Off record where principal_amount = 0.00.",
+    "▸ Report Failure: A single zero denominator crashes the entire report with ERROR: division by zero.",
+    "NULLIF(denominator, 0) SAFETY GUARD",
+    "▸ How NULLIF Works: NULLIF(principal_amount, 0) turns 0 into NULL cleanly while leaving non-zero values unchanged.",
+    "▸ Graceful Output: Dividing by NULL returns [null] for loan_id = 1 instead of crashing the query, while loans 2–85 calculate exact percentages cleanly with ROUND(..., 2).",
+    "PRODUCTION-SAFE RATIO PATTERN:",
+    "ROUND( 100.0 * (principal_amount - outstanding_balance) / NULLIF(principal_amount, 0), 2 ) AS pct_repaid"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/sql2-day12/007.jpg",
+   "title": "Example 1.2: Safe Loan Repayment Ratio with NULLIF (Notice loan_id = 1)",
+   "text": [
+    "SECTION 1.2"
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/sql2-day12/008.jpg",
+   "title": "Filling Gaps with COALESCE & Classifying Risk with CASE WHEN",
+   "text": [
+    "SECTION 1.3",
+    "COALESCE(value, fallback)",
+    "▸ Returns First Non-NULL Value: Replaces missing cells with clean business labels.",
+    "▸ Contact-Centre Ready: Ideal for KYC remediation lists — e.g., COALESCE(email, 'No Email on File') or COALESCE(phone, 'Missing').",
+    "EXAMPLE TRANSFORMATION:",
+    "email = NULL  →  'No Email on File'",
+    "email = 'ada@bank.ng'  →  'ada@bank.ng'",
+    "CASE WHEN — TOP-TO-BOTTOM EVALUATION (FIRST MATCH WINS)",
+    "Evaluates conditions top-to-bottom and stops at the FIRST match — always order thresholds cleanly and close with ELSE ... END AS alias.",
+    "WHEN days_past_due = 0",
+    "Performing / Paid Off (0 DPD)",
+    "WHEN days_past_due <= 30",
+    "Watchlist (1–30 DPD)",
+    "WHEN days_past_due <= 90",
+    "Substandard (31–90 DPD)",
+    "ELSE",
+    "NPL (>90 DPD)   [END AS cbn_risk_tier]"
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/sql2-day12/009.jpg",
+   "title": "Example 1.3: CBN-Style Delinquency Bucketing with CASE WHEN",
+   "text": [
+    "SECTION 1.3"
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/sql2-day12/010.jpg",
+   "title": "Live Trap #4 — The Timestamp BETWEEN Trap",
+   "text": [
+    "SECTION 1.4",
+    "transactions.txn_timestamp is a TIMESTAMP (hours, minutes, seconds). Writing BETWEEN '2026-09-01' AND '2026-09-30' stops at midnight (2026-09-30 00:00:00) — silently dropping every transaction during the day on September 30th!",
+    "SEPTEMBER 2026 TRANSACTION TIMELINE:",
+    "Sept 1 00:00:00  ──────────────────────────────  Sept 30 00:00:00",
+    "BETWEEN captures 682 rows",
+    "Sept 30 (Daytime)",
+    "24 ROWS DROPPED!",
+    "BROKEN — BETWEEN ON TIMESTAMP",
+    "WHERE txn_timestamp BETWEEN '2026-09-01' AND '2026-09-30'",
+    "Returns 682 rows — silently loses 24 transactions!",
+    "SAFE — HALF-OPEN RANGE (>= AND <)",
+    "WHERE txn_timestamp >= '2026-09-01'",
+    "AND txn_timestamp <  '2026-10-01'",
+    "Returns all 706 rows — 24 Sept 30 transactions saved!",
+    "PERMANENT HABIT + DAY 3 PERFORMANCE BONUS",
+    "For every TIMESTAMP filter, always write >= start AND < next_period_start. On Day 3, this exact half-open pattern is also 50x–100x faster with PostgreSQL indexes."
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/sql2-day12/011.jpg",
+   "title": "Live Trap #4: Timestamp BETWEEN Trap — 682 Rows vs. 706 Rows",
+   "text": [
+    "SECTION 1.4"
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/sql2-day12/012.jpg",
+   "title": "PostgreSQL Date & Timestamp Toolkit",
+   "text": [
+    "SECTION 1.4 (cont.)",
+    "PostgreSQL Date Tool · What It Does · Example",
+    "DATE_TRUNC('month', ts)::DATE · Rounds a date/timestamp down to the 1st of its month (sorts & charts natively as a real DATE) · 2026-09-17 11:08:50  →  2026-09-01",
+    "TO_CHAR(date_col, 'YYYY-MM') · Formats a date as text (always include YYYY so two different years never merge!) · 2026-09-17  →  '2026-09'",
+    "EXTRACT(YEAR FROM date_col) · Pulls an integer component (YEAR, MONTH, DAY, DOW) · 2026-09-17  →  2026",
+    "DATE '2026-09-30' - onboarding_date · Subtracts two DATEs to return exact tenure in whole days (fixed cutoff = repeatable reports) · 2026-09-30 - 2021-02-08  →  2060 days"
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/sql2-day12/013.jpg",
+   "title": "Lab 1: Risk Tiers, Clean Contacts & Q3 MobileApp Volume (Tasks 1–3)",
+   "text": [
+    "SECTION 1.5"
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/sql2-day12/014.jpg",
+   "title": "Lab 1 Verification Checksums (Verify Before Peeking!)",
+   "text": [
+    "SECTION 1.5 (cont.)",
+    "Match Your Calculations Against These Audited Checksums:",
+    "Task 1 (Contact Hygiene): First 5 customers missing email or phone displayed cleanly with 'No Email on File' / 'No Phone on File' via COALESCE.",
+    "Task 2 (Q3 MobileApp Throughput): 710 transactions  |  Total Amount = ₦90,712,224.00 (safe half-open range 2026-07-01 to < 2026-10-01).",
+    "Task 3 (Longest-Tenured Customers as of 2026-09-30): #1 = Ekaette Nwosu (onboarded 2021-02-08, 2,060 days with bank)."
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/sql2-day12/015.jpg",
+   "title": "Connecting the Bank — Relational Joins",
+   "text": [
+    "MODULE 2 OF 6  •  09:55 – 11:00 (65 Minutes)",
+    "MODULE OBJECTIVE",
+    "Chain 2–4 tables with INNER JOIN, find missing and dormant records with LEFT JOIN anti-joins, defeat the LEFT JOIN + COUNT(*) bug, and lock in the Row-Count Sanity Check habit."
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/sql2-day12/016.jpg",
+   "title": "INNER JOIN Chaining, Table Aliases & Preventing Ambiguity",
+   "text": [
+    "SECTION 2.1",
+    "Almost every EXCO question spans multiple tables — e.g., 'Fee revenue by geopolitical zone' links transactions → accounts → customers → branches:",
+    "transactions  AS t",
+    "t.fee_amount",
+    "t.account_id",
+    "accounts  AS a",
+    "a.account_id",
+    "a.customer_id",
+    "customers  AS c",
+    "c.customer_id",
+    "c.home_branch_id",
+    "branches  AS b",
+    "b.branch_id",
+    "b.zone",
+    "COMMON ERROR — column reference \"account_id\" is ambiguous",
+    "ERROR:  column reference \"account_id\" is ambiguous",
+    "Qualification Standard: Give every table a short alias (t, a, c, b) and prefix EVERY column with its alias (t.account_id, a.account_id, b.zone) once more than one table appears in a query."
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/sql2-day12/017.jpg",
+   "title": "The #1 Safety Habit — Pre/Post-Join Row-Count Sanity Check",
+   "text": [
+    "SECTION 2.1 (cont.)",
+    "PRE-JOIN BASE TABLE",
+    "4,000",
+    "raw public.transactions rows",
+    "MUST EQUAL =",
+    "POST-JOIN 4-TABLE CHAIN",
+    "4,000",
+    "transactions → accounts → customers → branches",
+    "WHEN TO STOP IMMEDIATELY — JOIN FAN-OUT ALERT",
+    "▸ Always verify COUNT(*) before and after joining BEFORE summing any Naira amount.",
+    "▸ Joining a child table (transactions) UP to its parent lookup tables (accounts → customers → branches) MUST keep the exact 4,000 row count.",
+    "▸ If a join unexpectedly INCREASES your row count, STOP immediately — you have triggered row multiplication (Join Fan-Out), which Module 3 exposes and Module 5 solves cleanly using CTEs."
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/sql2-day12/018.jpg",
+   "title": "Example 2.1: Mandatory Pre/Post-Join Row-Count Sanity Check (4,000 = 4,000)",
+   "text": [
+    "SECTION 2.1"
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/sql2-day12/019.jpg",
+   "title": "LEFT JOIN & The Anti-Join Pattern (WHERE right.pk IS NULL)",
+   "text": [
+    "SECTION 2.2",
+    "WHY INNER JOIN CANNOT FIND GAPS",
+    "INNER JOIN silently drops every row that lacks a match on the other side — making it impossible to answer 'Which onboarded customers have ZERO accounts?' or 'Which Active accounts have ZERO transactions?'",
+    "HOW LEFT JOIN + ANTI-JOIN ISOLATES GAPS",
+    "LEFT JOIN keeps EVERY row from the left table and pads unmatched right-table columns with NULL. Adding WHERE right.primary_key IS NULL keeps ONLY the unmatched gap rows (the Anti-Join pattern)!",
+    "ANTI-JOIN BANKING PATTERNS YOU USE TODAY:",
+    "▸ Customer Acquisition Gap: customers LEFT JOIN accounts ... WHERE a.account_id IS NULL → isolates 15 onboarded customers with ZERO bank accounts.",
+    "▸ Account Dormancy Radar: accounts LEFT JOIN transactions ... WHERE a.status = 'Active' AND t.txn_id IS NULL → isolates 30 Active accounts with ZERO transactions ever.",
+    "▸ Unbanked-Credit Opportunity: customers LEFT JOIN loans ... WHERE l.loan_id IS NULL → isolates 125 customers who have never taken a loan from the bank."
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/sql2-day12/020.jpg",
+   "title": "Example 2.2: LEFT JOIN Anti-Join — Customer Acquisition Gap (15 Rows)",
+   "text": [
+    "SECTION 2.2"
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/sql2-day12/021.jpg",
+   "title": "Live Trap #5 — The LEFT JOIN + COUNT(*) Bug (Branch 12)",
+   "text": [
+    "SECTION 2.3",
+    "After a LEFT JOIN, a branch with ZERO accounts (Branch 12, Yola Main Branch, North East) still appears as 1 row padded with NULLs on the right side.",
+    "WRONG — COUNT(*) COUNTS PADDED NULL ROW!",
+    "Branch 12 — Yola Main Branch",
+    "COUNT(*)  =  1",
+    "Falsely reports 1 account for an empty branch!",
+    "RIGHT — COUNT(a.account_id) SKIPS NULL!",
+    "Branch 12 — Yola Main Branch",
+    "COUNT(a.account_id) = 0",
+    "Accurately returns 0 accounts (while Branches 6, 11, 8, 10 return 15–18)!",
+    "Permanent LEFT JOIN Rule: Whenever counting child records after a LEFT JOIN, ALWAYS count the right table's primary key — COUNT(right.pk) — NEVER COUNT(*)!"
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/sql2-day12/022.jpg",
+   "title": "Live Trap #5: Proving COUNT(*) vs. COUNT(right.pk) on Branch 12",
+   "text": [
+    "SECTION 2.3"
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/sql2-day12/023.jpg",
+   "title": "Join Family Quick Reference — Choosing the Right Join",
+   "text": [
+    "SECTION 2.4",
+    "Join Type · What It Keeps · Banking Use Case",
+    "INNER JOIN · Only rows that match on BOTH sides. · Combining transactions with their accounts, customers, and branches.",
+    "LEFT JOIN · ALL rows from the left table + matching right rows (NULL if unmatched). · Finding dormant accounts, zero-loan customers, or counts that must include 0.",
+    "RIGHT JOIN · Mirror image of LEFT JOIN (all right rows). Teams rewrite as LEFT JOIN for readability. · Rarely used directly; flip table order and write LEFT JOIN instead.",
+    "FULL OUTER JOIN · ALL rows from BOTH sides (NULL where either side lacks a match). · Reconciling two mismatched populations where unmatched rows on both sides must be preserved."
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/sql2-day12/024.jpg",
+   "title": "Lab 2: Zone Fee Revenue & Dormancy Anti-Joins (Tasks 1–2)",
+   "text": [
+    "SECTION 2.5"
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/sql2-day12/025.jpg",
+   "title": "Lab 2 Verification Checksums (Verify Before Peeking!)",
+   "text": [
+    "SECTION 2.5 (cont.)",
+    "Match Your Multi-Table Join Outputs Against These Audited Checksums:",
+    "Task 1 (All-Channel Fee Revenue by Zone): 6 rows totaling ₦89,712.24 across all channels (#1 = South West at ₦22,831.50; #6 = North East at ₦9,287.58).",
+    "Task 2 (Active Dormancy List): Exactly 30 Active accounts have zero transactions ever."
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/sql2-day12/026.jpg",
+   "title": "Graded Individual Lab — Modules 1 & 2 Practice Checkpoint",
+   "text": [
+    "FULL LAB MODE #1  •  11:15 – 12:00 (45 Minutes)",
+    "LAB MODE OBJECTIVE",
+    "Independently write, verify, and submit 3 banking SQL queries covering financial ratios, half-open timestamps, 4-table INNER JOINs, and LEFT JOIN anti-joins (100 Points — Pass: 80/100)."
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/sql2-day12/027.jpg",
+   "title": "Individual Lab 1: 3-Part Timed Solo Build (Save as individual_lab_day2.sql)  •  30-Min Build + 15-Min Live Grading",
+   "text": [
+    "FULL LAB MODE #1"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/sql2-day12/028.jpg",
+   "title": "Individual Lab Deliverables & Verified Checksums (100 Points)",
+   "text": [
+    "FULL LAB MODE #1",
+    "Solo Timed Build (30 min: 11:15 – 11:45): Work independently with zero peer sharing. Save all 3 queries in individual_lab_day2.sql and match EVERY checksum before 11:45 grading.",
+    "Ticket · Business Requirement (Modules 1 & 2) · Points · Audited Ground-Truth Checksum (Verify First!)",
+    "T1 · Q3 Channel Reliability (Module 1): For Q3 2026 (2026-07-01 to < 2026-10-01), show each channel's total attempts, failed_count, and failure_rate_pct using 100.0 / NULLIF(COUNT(*), 0), highest failure rate first. · 30 pts · 6 rows | Worst: USSD (300 attempts, 48 failed, 16.00%) | Best: Branch (247 attempts, 5 failed, 2.02%)",
+    "T2 · Digital Fee Leaders by Zone (Module 2): Chain a 4-table INNER JOIN (transactions → accounts → customers → branches) ranking all 6 zones by Successful fee_amount across MobileApp, OnlineBanking, and USSD. · 35 pts · 6 rows | Grand Total Digital Fees = ₦68,692.08 | #1 South West (628 txns, ₦17,546.47) | #6 North East (175 txns, ₦6,958.81)",
+    "T3 · All-Time Account Dormancy Radar (Module 2): Use a LEFT JOIN anti-join (WHERE t.txn_id IS NULL) and COUNT(a.account_id) — NOT COUNT(*) — to count Active accounts with zero transactions ever, grouped by account_type. · 35 pts · 4 rows totaling 30 Active accounts: Savings (10), Current (8), BizAccount (7), Domiciliary (5)"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/sql2-day12/029.jpg",
+   "title": "Individual Lab Grading Rubric & Live Walkthrough (11:45 – 12:00)",
+   "text": [
+    "FULL LAB MODE #1",
+    "EXACT CHECKSUM MATCH",
+    "60% of Score",
+    "Output row counts, Naira sums, and top-ranked entities match the audited core_db checksum sheet with zero rounding or truncation drift.",
+    "ZERO-TRAP SQL HYGIENE",
+    "25% of Score",
+    "Half-open timestamps (>= and <), 100.0 / NULLIF() division guards, qualified table aliases on 4-table joins, and COUNT(a.account_id) on LEFT JOINs.",
+    "CLEAN & DETERMINISTIC",
+    "15% of Score",
+    "Explicit column lists (no SELECT *), executive AS aliases, deterministic ORDER BY tie-breakers, and saved cleanly in individual_lab_day2.sql.",
+    "PASS MARK: 80 / 100  •  15-MINUTE LIVE GRADING & WALKTHROUGH (11:45 – 12:00)",
+    "At 11:45, keyboards down. The facilitator verifies each participant's script against the 3 checksums, records individual scores out of 100, and reviews T1–T3 reference SQL live before Module 3 introduces Join Fan-Out."
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/sql2-day12/030.jpg",
+   "title": "Join Fan-Out, LEFT JOIN Filter Placement & SELF JOIN",
+   "text": [
+    "MODULE 3 OF 6  •  12:00 – 12:45 (45 Minutes)",
+    "MODULE OBJECTIVE",
+    "Trigger and quantify Join Fan-Out (+9.50% deposits / +82.77% loans), defeat the LEFT JOIN ON vs. WHERE filter trap (0 vs. 48 Q3 dormant), and trace the bank's customer referral network via SELF JOIN."
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/sql2-day12/031.jpg",
+   "title": "Live Trap #6 — 'The Query That Breaks Day 1' (Join Fan-Out Explosion)",
+   "text": [
+    "SECTION 3.1",
+    "CFO Request: 'Give me one table showing every customer's Total Deposits AND Total Loan Exposure — plus the bank-wide grand totals.'",
+    "SINGLE-TABLE GROUND TRUTH (200 CUSTOMERS)",
+    "TRUE TOTAL DEPOSITS (accounts)",
+    "₦1,445,866,030.50",
+    "TRUE TOTAL LOANS (loans)",
+    "₦246,535,172.67",
+    "NAIVE 3-TABLE JOIN (297 EXPLODED ROWS!)",
+    "NAIVE OVERSTATED DEPOSITS (+₦137,358,498.03)",
+    "₦1,583,224,528.53  (+9.50%!)",
+    "NAIVE OVERSTATED LOANS (+₦204,065,390.59)",
+    "₦450,600,563.26  (+82.77%!)",
+    "LIVE TRAP #6 AUDIT — OVER ₦341 MILLION IN PHANTOM BALANCES (ZERO SQL ERRORS!)",
+    "When a customer holds M accounts AND N loans, joining both 1-to-many child tables directly creates M × N Cartesian rows. Every account balance is counted N times, and every loan is counted M times!"
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/sql2-day12/032.jpg",
+   "title": "Why Join Fan-Out Happens — Visual Proof on Customer 10 (3 × 2 = 6 Rows)",
+   "text": [
+    "SECTION 3.1 (cont.)",
+    "3 ACCOUNTS (M = 3)",
+    "Account 9",
+    "₦2,994,540.00",
+    "Account 195",
+    "₦2,728,351.50",
+    "Account 250",
+    "₦6,567,117.50",
+    "True Total: ₦12,290,009.00",
+    "×",
+    "2 LOANS (N = 2)",
+    "Loan 1",
+    "₦0.00 (Paid Off)",
+    "Loan 11",
+    "₦0.00 (Paid Off)",
+    "6 EXPLODED ROWS (2× INFLATION!)",
+    "Customer 10: Summit Agro Ventures",
+    "▸ Acct 9 × Loan 1 & Loan 11 (2×)",
+    "▸ Acct 195 × Loan 1 & Loan 11 (2×)",
+    "▸ Acct 250 × Loan 1 & Loan 11 (2×)",
+    "Doubled to ₦24,580,018.00!",
+    "The Permanent Cure (Module 5): Pre-aggregate accounts to 1 row per customer in one CTE and loans to 1 row per customer in a second CTE — turning M × N multiplication into a guaranteed 1-to-1 join reconciling down to the exact kobo!"
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/sql2-day12/033.jpg",
+   "title": "Live Trap #6 & Lab 3.1: Trigger Join Fan-Out & Prove Cartesian Multiplication on Customer 10",
+   "text": [
+    "SECTION 3.1"
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/sql2-day12/034.jpg",
+   "title": "Live Trap #7 — LEFT JOIN Filter Placement (ON vs. WHERE)",
+   "text": [
+    "SECTION 3.2",
+    "Retail Banking Brief: 'Which Active accounts had ZERO Successful transactions in Q3 2026 (2026-07-01 to < 2026-10-01)?' (vs. the 30 all-time dormant accounts from Individual Lab 1).",
+    "WRONG — RIGHT-TABLE FILTER INSIDE WHERE",
+    "▸ Putting t.status = 'Successful' and Q3 dates in WHERE evaluates NULL = 'Successful' → UNKNOWN.",
+    "▸ Silently rejects every NULL-padded dormant row — converting LEFT JOIN back into an INNER JOIN!",
+    "RETURNS 0 ROWS (SILENT BUG!)",
+    "RIGHT — RIGHT-TABLE FILTER INSIDE ON CLAUSE",
+    "▸ Move t.status = 'Successful' and Q3 date bounds directly into LEFT JOIN ... ON.",
+    "▸ Active accounts with no Q3 Successful match survive with NULL — then WHERE t.txn_id IS NULL isolates them!",
+    "48 ACTIVE ACCOUNTS (30 Never + 18 Q2 Only)",
+    "LIVE TRAP #7 RULE — WHERE vs. ON IN A LEFT JOIN",
+    "• Left-table filters (a.status = 'Active') & NULL checks (t.txn_id IS NULL) → Go in WHERE.",
+    "• Right-table period/status filters (t.status = 'Successful', Q3 date range) → MUST go in LEFT JOIN ... ON."
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/sql2-day12/035.jpg",
+   "title": "Live Trap #7: LEFT JOIN Filter Placement — 0 Rows (WHERE) vs. 48 Q3 Dormant Accounts (ON)",
+   "text": [
+    "SECTION 3.2"
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/sql2-day12/036.jpg",
+   "title": "SELF JOIN — Tracing the bank's Customer Referral Network",
+   "text": [
+    "SECTION 3.3",
+    "The nullable column customers.referred_by_customer_id points back to customers.customer_id inside the EXACT SAME table. Joining a table to itself requires two distinct aliases.",
+    "public.customers  AS  c  (REFERRED)",
+    "▸ Represents the newly referred customer.",
+    "▸ Holds FK: c.referred_by_customer_id (nullable — NULL if organic signup).",
+    "▸ COUNT(c.customer_id) counts direct referrals.",
+    "ON c.referred_by_customer_id",
+    "= ref.customer_id",
+    "public.customers  AS  ref  (REFERRER)",
+    "▸ Represents the existing customer who referred them.",
+    "▸ Matches PK: ref.customer_id.",
+    "▸ Exposes ref.full_name & ref.segment for the leaderboard.",
+    "LAB 3.2 VERIFIED REFERRAL LEADERBOARD CHECKSUM",
+    "28 active referrers accounting for 57 direct referrals  |  #1 Hauwa Ibrahim (Elite, 6 referrals)  |  #2 Babatunde Coker (Retail, 4) & Crest Traders (SME, 4)."
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/sql2-day12/037.jpg",
+   "title": "Lab 3.2: SELF JOIN Customer Referral Leaderboard",
+   "text": [
+    "SECTION 3.3"
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/sql2-day12/038.jpg",
+   "title": "Subqueries, EXISTS & Anti-Join Mastery",
+   "text": [
+    "MODULE 4 OF 6  •  13:45 – 14:40 (55 Minutes)",
+    "MODULE OBJECTIVE",
+    "Compare rows against dynamic bank-wide benchmarks using scalar subqueries, expose the NOT IN + NULL silent-empty trap, and master PostgreSQL's gold-standard correlated NOT EXISTS anti-join."
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/sql2-day12/039.jpg",
+   "title": "Scalar Subqueries — Comparing Against Dynamic Benchmarks",
+   "text": [
+    "SECTION 4.1",
+    "How do you find Elite NGN accounts whose balance exceeds the bank-wide average NGN balance without hard-coding a number that goes stale tomorrow? Embed a scalar subquery inside WHERE.",
+    "1. INNER SCALAR SUBQUERY (1 ROW × 1 COL)",
+    "SELECT AVG(current_balance)",
+    "FROM public.accounts WHERE currency = 'NGN'",
+    "DYNAMIC BENCHMARK COMPUTED LIVE:",
+    "₦6,450,792.57",
+    "2. OUTER FILTER QUERY (NEVER STALE!)",
+    "▸ Filters WHERE a.currency = 'NGN' AND c.segment = 'Elite' AND a.current_balance > (scalar subquery).",
+    "▸ Verified Output: 32 Elite NGN accounts exceeding ₦6,450,792.57 (#1 Temitope Ogunleye at ₦27,922,974.61).",
+    "▸ Re-computes fresh every run — zero manual hard-coding!",
+    "Scalar Subquery Contract: A subquery used with =, >, or < MUST return at most 1 row and 1 column — returning 2+ rows raises a runtime error."
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/sql2-day12/040.jpg",
+   "title": "Lab 4.1: Scalar Subquery Benchmark (32 Elite NGN Accounts Above Avg)",
+   "text": [
+    "SECTION 4.1"
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/sql2-day12/041.jpg",
+   "title": "Live Trap #8 — The NOT IN + NULL Silent-Empty Trap",
+   "text": [
+    "SECTION 4.2",
+    "Marketing Request: 'Give me all customers who have NEVER referred anyone else.' (customers.referred_by_customer_id contains NULLs!)",
+    "HOW POSTGRESQL EXPANDS  NOT IN  WHENEVER A SINGLE NULL EXISTS:",
+    "x NOT IN (1, 2, NULL)   ≡   (x <> 1)  AND  (x <> 2)  AND  (x <> NULL)",
+    "Because (x <> NULL) = UNKNOWN, the entire AND chain collapses to UNKNOWN for EVERY row → 0 rows returned with ZERO error!",
+    "BROKEN — NOT IN ON NULLABLE SUBQUERY",
+    "WHERE customer_id NOT IN (",
+    "SELECT referred_by_customer_id FROM customers",
+    ")",
+    "SILENTLY RETURNS 0 ROWS!",
+    "GOLD STANDARD — CORRELATED NOT EXISTS",
+    "WHERE NOT EXISTS (",
+    "SELECT 1 FROM customers AS r",
+    "WHERE r.referred_by_customer_id = c.customer_id",
+    ")",
+    "172 NON-REFERRERS (100% NULL-SAFE!)"
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/sql2-day12/042.jpg",
+   "title": "Live Trap #8: NOT IN + NULL (0 Rows) vs. Correlated NOT EXISTS (172 Non-Referrers)",
+   "text": [
+    "SECTION 4.2"
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/sql2-day12/043.jpg",
+   "title": "Lab 4.2: Combining EXISTS & NOT EXISTS (Active Depositors with Zero NPLs)",
+   "text": [
+    "SECTION 4.3"
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/sql2-day12/044.jpg",
+   "title": "Lab 4 Verification Checksums & Why Derived Tables Motivate CTEs",
+   "text": [
+    "SECTION 4.3 (cont.)",
+    "TRAP #8 CHECKSUM",
+    "NOT IN = 0 rows",
+    "NOT EXISTS = 172 rows",
+    "(200 total − 28 active referrers = 172)",
+    "LAB 4.2 CHECKSUM (EXISTS + NOT EXISTS)",
+    "149 customers",
+    "hold >= 1 Active account (EXISTS) AND",
+    "0 Non-Performing loans (NOT EXISTS)",
+    "with zero multi-account duplication!",
+    "WHY DERIVED TABLES GET MESSY — MOTIVATING MODULE 5 (CTEs)",
+    "Nesting derived tables (subqueries inside FROM) works for 1–2 steps, but once an executive banking report requires 3 or 4 intermediate aggregations, nested subqueries become unreadable from the inside out. Common Table Expressions (CTEs) solve that permanently with clean top-to-bottom pipelines."
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/sql2-day12/045.jpg",
+   "title": "Common Table Expressions (CTEs) & Solving Join Fan-Out",
+   "text": [
+    "MODULE 5 OF 6  •  14:40 – 15:35 (55 Minutes)",
+    "MODULE OBJECTIVE",
+    "Refactor nested SQL into readable, modular WITH pipelines and permanently eliminate Module 3's Join Fan-Out explosion to deliver an audited Customer 360 table."
+   ]
+  },
+  {
+   "n": 46,
+   "img": "slides/sql2-day12/046.jpg",
+   "title": "Anatomy of a Chained CTE Pipeline — Eliminating Join Fan-Out",
+   "text": [
+    "SECTION 5.1",
+    "A Common Table Expression (CTE) defines named temporary result sets at the top of a query using WITH ... AS (...), reading cleanly top-to-bottom like an analytical recipe.",
+    "STEP 1: CTE  acct_summary",
+    "▸ Rolls public.accounts (260 rows) up to exactly 1 row per customer_id.",
+    "▸ Computes total_accounts, active_accounts, total_deposits_all_ccy & total_ngn_deposits.",
+    "STEP 2: CTE  loan_summary",
+    "▸ Rolls public.loans (85 rows) up to exactly 1 row per customer_id.",
+    "▸ Computes total_loans & total_loan_exposure cleanly at customer grain.",
+    "STEP 3: FINAL SELECT (1-TO-1 SAFE JOIN!)",
+    "▸ Base Table: public.customers (200 rows).",
+    "▸ LEFT JOIN acct_summary (<=1 row per customer) + LEFT JOIN loan_summary (<=1 row per customer).",
+    "▸ Result: 200 rows → 1-to-1 → 200 rows with ZERO row multiplication!",
+    "net_ngn_pos = COALESCE(ngn_deposits, 0) − COALESCE(loan_exposure, 0)"
+   ]
+  },
+  {
+   "n": 47,
+   "img": "slides/sql2-day12/047.jpg",
+   "title": "Lab 5.1: Fan-Out-Free Customer 360 via Pre-Aggregated CTEs",
+   "text": [
+    "SECTION 5.2"
+   ]
+  },
+  {
+   "n": 48,
+   "img": "slides/sql2-day12/048.jpg",
+   "title": "Audit Reconciliation Proof — Exact Kobo Match!",
+   "text": [
+    "SECTION 5.2 (cont.)",
+    "ROW COUNT CHECK",
+    "Module 3 Naive Join:",
+    "297 Exploded Rows",
+    "✓ 200 Rows",
+    "Exactly 1 row per customer — zero Cartesian fan-out!",
+    "DEPOSIT TOTAL CHECK",
+    "Module 3 Naive Join:",
+    "₦1,583,224,528.53 (+9.50%)",
+    "✓ ₦1,445,866,030.50",
+    "Exact kobo match to SELECT SUM(current_balance) FROM accounts!",
+    "LOAN TOTAL CHECK",
+    "Module 3 Naive Join:",
+    "₦450,600,563.26 (+82.77%)",
+    "✓ ₦246,535,172.67",
+    "Exact kobo match to SELECT SUM(outstanding_balance) FROM loans!",
+    "Top Customer 360 Net NGN Exposure: #1 Keystone Agricultural Holdings (Corporate, 2 accounts, ₦46,045,954.99 NGN deposits, ₦0.00 loans)."
+   ]
+  },
+  {
+   "n": 49,
+   "img": "slides/sql2-day12/049.jpg",
+   "title": "Lab 5.2: High-Deposit Cross-Sell Pipeline (CTE + NOT EXISTS)",
+   "text": [
+    "SECTION 5.3"
+   ]
+  },
+  {
+   "n": 50,
+   "img": "slides/sql2-day12/050.jpg",
+   "title": "Lab 5.2 Target Architecture & Verification Checksum",
+   "text": [
+    "SECTION 5.3 (cont.)",
+    "Verify Your High-Deposit Cross-Sell Pipeline Combines CTEs & Anti-Joins Cleanly:",
+    "Pattern Combined: Pre-aggregated ngn_deposits CTE (> ₦2,000,000) + INNER JOIN branches + WHERE segment IN ('Elite', 'SME') + correlated NOT EXISTS on public.loans.",
+    "Audited Checksum: Exactly 48 target Elite & SME customers qualify — #1 Apex Fashion House (SME, South West, ₦27,922,974.61), #2 Aisha Nwosu (Elite, South West, ₦22,520,269.50)."
+   ]
+  },
+  {
+   "n": 51,
+   "img": "slides/sql2-day12/051.jpg",
+   "title": "Graded 5-Group Lab — 5-Part CFO & Retail Analytical Report",
+   "text": [
+    "MODULE 6 OF 6  •  FULL LAB MODE #2  •  15:50 – 17:00 (70 Minutes)",
+    "MODULE OBJECTIVE",
+    "Split into 5 balanced groups for a 45-minute graded sprint delivering 5 audited queries in retail_reconciliation_day2.sql (100 Points), followed by a 25-minute live grading leaderboard & Day 3 preview."
+   ]
+  },
+  {
+   "n": 52,
+   "img": "slides/sql2-day12/052.jpg",
+   "title": "5-Group Assignment Protocol, Team Roles & 100-Point Rubric",
+   "text": [
+    "FULL LAB MODE #2",
+    "GROUP 1",
+    "Alpha Ledger",
+    "GROUP 2",
+    "NUBAN Guardians",
+    "GROUP 3",
+    "CTE Architects",
+    "GROUP 4",
+    "Anti-Join Squad",
+    "GROUP 5",
+    "EXCO Analysts",
+    "MANDATORY ROLES INSIDE EACH OF THE 5 GROUPS",
+    "1. SQL Driver(s):",
+    "Writes and executes the 5 queries live inside pgAdmin 4, saving cleanly to retail_reconciliation_day2.sql.",
+    "2. Audit Verifier:",
+    "Cross-checks every output row count and Naira sum against the Checksum Sheet and single-table ground truth.",
+    "3. Business Presenter:",
+    "Explains the team's CTE and join choices and walks through one assigned query during the 16:35 live grading debrief.",
+    "100-POINT TEAM GRADING RUBRIC (PASS: 80 / 100)",
+    "Deliverables Q1 – Q5 (90 Points — 18 pts each)",
+    "12 pts per query for exact verified checksum match + 6 pts for fan-out-free, NULL-safe PostgreSQL logic.",
+    "Single-Table Reconciliation Proof (5 Points)",
+    "Attach the independent Ground-Truth query proving Q1 matches ₦1,445,866,030.50 deposits & ₦246,535,172.67 loans.",
+    "SQL Hygiene & Walkthrough (5 Points)",
+    "Clean aliases, deterministic ORDER BY tie-breakers, zero SELECT *, and a concise 2-minute team walkthrough."
+   ]
+  },
+  {
+   "n": 53,
+   "img": "slides/sql2-day12/053.jpg",
+   "title": "Group Lab 6.1: 5-Part Timed 5-Group Build (Save as retail_reconciliation_day2.sql)  •  45-Min Build + 25-Min Live Grading",
+   "text": [
+    "FULL LAB MODE #2"
+   ]
+  },
+  {
+   "n": 54,
+   "img": "slides/sql2-day12/054.jpg",
+   "title": "5-Group Lab Deliverables & Checksum Verification Sheet (Q1 – Q3)",
+   "text": [
+    "SECTION 6.1",
+    "45-Minute Team Build (15:50 – 16:35): Save all 5 queries in retail_reconciliation_day2.sql and verify EVERY checksum before 16:35 live grading.",
+    "# · CFO / Retail Analytical Deliverable · Pts · Audited Expected Checksum (Verify First!)",
+    "Q1 · Audited Customer 360 Net Exposure (Module 5): Pre-aggregated CTEs joining deposits + loans onto customers, ordered by net_ngn_exposure DESC, customer_id. · 18 · 200 rows | Audited All-Ccy Deposits = ₦1,445,866,030.50 | Audited Loans = ₦246,535,172.67 | #1 Net NGN: Keystone Agricultural Holdings (₦46,045,954.99)",
+    "Q2 · High-Deposit Cross-Sell Pipeline (Modules 4 & 5): Elite & SME customers with > ₦2,000,000 total NGN deposits and 0 loans (Pre-aggregated CTE + correlated NOT EXISTS). · 18 · 48 target customers | #1 Apex Fashion House (SME, South West, ₦27,922,974.61) | #2 Aisha Nwosu (Elite, South West, ₦22,520,269.50)",
+    "Q3 · True Q3 Channel Dormancy (Modules 1 & 3): Active accounts with zero Successful transactions in Q3 2026 (LEFT JOIN with right-table filters in ON), largest balance first. · 18 · 48 Active accounts (vs. 0 if filtered in WHERE) | #1 & #2 tied at ₦27,922,974.61 (Apex Fashion House & Temitope Ogunleye)"
+   ]
+  },
+  {
+   "n": 55,
+   "img": "slides/sql2-day12/055.jpg",
+   "title": "5-Group Lab Deliverables (Q4 – Q5) & Live Scoring Board",
+   "text": [
+    "SECTION 6.1 (cont.)",
+    "# · CFO / Retail Analytical Deliverable · Pts · Audited Expected Checksum (Verify First!)",
+    "Q4 · Credit Portfolio Delinquency Mix (Module 1): Bucket all 85 loans into CBN CASE tiers (0 DPD, 1–30, 31–90, >90) showing loan_count, unique_borrowers (COUNT DISTINCT), and total_outstanding_balance. · 18 · 4 rows | 85 total loans | Total Outstanding = ₦246,535,172.67 | 0 DPD: 51 loans / 41 borrowers (₦137,103,130.41) | NPL >90: 9 loans / 9 borrowers (₦28,085,793.17)",
+    "Q5 · Referrer Impact Leaderboard (Modules 3 & 5): Combine a SELF JOIN referral count CTE with a pre-aggregated NGN deposits CTE (LEFT JOIN + COALESCE) for all active referrers, ordered by direct_referrals DESC, referrer_ngn_deposits DESC, referrer_id. · 18 · 28 active referrers | 57 total direct referrals | Combined Referrer NGN = ₦274,562,639.12 | #1 Hauwa Ibrahim (6 refs, ₦6,436,489.00) | #2 Crest Traders (4 refs, ₦4,720,696.00)",
+    "LIVE 5-GROUP LEADERBOARD & GRADING MATRIX (16:35 – 17:00  •  +10 PTS AUDIT PROOF & SQL HYGIENE = 100 PTS)",
+    "Group Name · Q1 (18) · Q2 (18) · Q3 (18) · Q4 (18) · Q5 (18) · Audit & Hygiene (10) · Total (/100)",
+    "GROUP 1: Alpha Ledger · — · — · — · — · — · — · —",
+    "GROUP 2: NUBAN Guardians · — · — · — · — · — · — · —",
+    "GROUP 3: CTE Architects · — · — · — · — · — · — · —",
+    "GROUP 4: Anti-Join Squad · — · — · — · — · — · — · —",
+    "GROUP 5: EXCO Analysts · — · — · — · — · — · — · —"
+   ]
+  },
+  {
+   "n": 56,
+   "img": "slides/sql2-day12/056.jpg",
+   "title": "Day 2 Exit Competency Checklist",
+   "text": [
+    "SECTION 6.3",
+    "✓",
+    "Financial Math, CASE Logic & Safe Timestamps",
+    "I defeat PostgreSQL integer division (100.0 / ::NUMERIC), protect ratios with NULLIF, classify CBN tiers with CASE WHEN, clean NULLs with COALESCE, and always use half-open timestamps (>= and <).",
+    "✓",
+    "Relational Joins, Anti-Joins & SELF JOINs",
+    "I chain 2–4 INNER JOINs with Row-Count Sanity Checks, isolate gaps via LEFT JOIN anti-joins, use COUNT(right.pk) (not COUNT(*)), place right-table filters in ON, and write SELF JOINs.",
+    "✓",
+    "Subqueries, NOT EXISTS & Chained CTEs",
+    "I write dynamic scalar subqueries, replace NULL-unsafe NOT IN with correlated NOT EXISTS, and eliminate Join Fan-Out with pre-aggregated CTEs matching single-table truth to the kobo.",
+    "✓",
+    "Timed Production Execution (Individual & 5-Group Labs)",
+    "I delivered verified solo queries in Individual Lab 1 (individual_lab_day2.sql) and collaborated inside a 5-group banking team sprint (retail_reconciliation_day2.sql) under Checksum-First grading."
+   ]
+  },
+  {
+   "n": 57,
+   "img": "slides/sql2-day12/057.jpg",
+   "title": "Preview of Day 3 (Advanced SQL) — Hitting the Ceiling of CTEs",
+   "text": [
+    "SECTION 6.3 (cont.)",
+    "THE CEILING OF CTEs — SIX ADVANCED BANKING QUESTIONS COMING TOMORROW AT 09:00:",
+    "Set Ops & FILTER",
+    "Compare digital cohorts with UNION / INTERSECT / EXCEPT & build horizontal channel pivots",
+    "Top-N & Running Ledger",
+    "Rank Top accounts per branch & reconstruct row-by-row Running Statement Balances",
+    "Fraud Velocity",
+    "Flag consecutive high-value debits within tight time windows using LAG()",
+    "Recursive Graphs",
+    "Walk multi-tier customer referral hierarchies using cycle-safe WITH RECURSIVE",
+    "JSONB & Regex",
+    "Extract mobile app error telemetry from JSONB & parse banking narrations with Regex",
+    "Tuning, Views & ACID",
+    "Optimize large-scale queries with EXPLAIN ANALYZE, governed Views & ACID transfers",
+    "TOMORROW AT 09:00 — KEEP core_db READY (ZERO NEW SETUP)",
+    "Day 3 opens with Set Operations & FILTER Pivots, advances into PostgreSQL Window Functions (ROW_NUMBER, RANK, DENSE_RANK, DISTINCT ON, LAG/LEAD, ROWS vs. RANGE), Recursive CTEs, and JSONB, and finishes with EXPLAIN ANALYZE Indexing, Views, and ACID transfers."
+   ]
+  },
+  {
+   "n": 58,
+   "img": "slides/sql2-day12/058.jpg",
+   "title": "DAY 2 COMPLETE • SAVE individual_lab_day2.sql & retail_reconciliation_day2.sql",
+   "text": [
+    "Ready for Day 3: Advanced SQL",
+    "Tomorrow at 09:00: Set Operations & FILTER Pivots, Window Functions, Fraud Velocity Detection, Recursive Referral Trees, JSONB Parsing, EXPLAIN ANALYZE Indexing & ACID Core-Banking Transfers."
+   ]
+  }
+ ]
+}

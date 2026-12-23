@@ -1,0 +1,781 @@
+{
+ "groups": [
+  {
+   "title": "Title and agenda",
+   "from": 1,
+   "to": 2,
+   "section": null
+  },
+  {
+   "title": "Cloud foundations",
+   "from": 3,
+   "to": 10,
+   "section": "A"
+  },
+  {
+   "title": "Service and deployment models",
+   "from": 11,
+   "to": 16,
+   "section": "B"
+  },
+  {
+   "title": "Advantages, regions and providers",
+   "from": 17,
+   "to": 22,
+   "section": "C"
+  },
+  {
+   "title": "Building blocks and security groups",
+   "from": 23,
+   "to": 30,
+   "section": "D"
+  },
+  {
+   "title": "Containers, deploying on AWS and elasticity",
+   "from": 31,
+   "to": 35,
+   "section": "E"
+  },
+  {
+   "title": "Shared responsibility and cost",
+   "from": 36,
+   "to": 38,
+   "section": "F"
+  },
+  {
+   "title": "Labs, deployments and best practice",
+   "from": 39,
+   "to": 45,
+   "section": "F"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/cloud-day13/001.jpg",
+   "title": "Cloud Computing",
+   "text": [
+    "ONE-DAY INTENSIVE COURSE",
+    "Foundations, Architecture, and Hands-On Practice",
+    "Full Day",
+    "Sessions",
+    "Hands-On Labs"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/cloud-day13/002.jpg",
+   "title": "Today's Agenda",
+   "text": [
+    "A full day, split into four blocks of theory and practice",
+    "09:00 – 10:30",
+    "Block 1 — Cloud Foundations",
+    "What cloud computing is, essential characteristics, service & deployment models",
+    "10:45 – 12:15",
+    "Block 2 — Core Building Blocks",
+    "Compute, storage, networking, databases, virtualization & containers",
+    "13:15 – 14:45",
+    "Block 3 — Reliability, Security & Cost",
+    "Elasticity, shared responsibility model, pricing strategy",
+    "15:00 – 17:00",
+    "Block 4 — Hands-On Labs & Wrap-Up",
+    "Guided labs, real-world case studies, best-practice checklist, Q&A"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/cloud-day13/003.jpg",
+   "title": "Cloud Foundations",
+   "text": [
+    "BLOCK 1",
+    "What cloud computing is, and the vocabulary you'll use all day",
+    "Every application depends on computing resources such as servers or computing power, storage, databases, networking, and security. For example, a website needs a server to run its code, storage to keep files, a database to store information, and a network to allow users to access it.",
+    "Traditionally, organizations had to buy and maintain these resources themselves. Cloud computing changes this by allowing us to access these resources over the internet whenever we need them, without necessarily owning the physical infrastructure.."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/cloud-day13/004.jpg",
+   "title": "Client, network and server",
+   "text": [
+    "A client talks to a server over a network",
+    "Clients have IP addresses",
+    "Servers have IP addresses"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/cloud-day13/005.jpg",
+   "title": "What is a server composed of?",
+   "text": [
+    "Compute: CPU",
+    "Memory: RAM",
+    "Storage: data",
+    "Database: store data in a structured way",
+    "Network: routers, switch, DNS server"
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/cloud-day13/006.jpg",
+   "title": "IT Terminology",
+   "text": [
+    "Network: cables, routers and servers connected with each other",
+    "Router: a networking device that forwards data packets between computer networks; it knows where to send your packets on the internet",
+    "Switch: takes a packet and sends it to the correct server or client on your network"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/cloud-day13/007.jpg",
+   "title": "Traditionally, how to build infrastructure",
+   "text": [
+    "Home or garage → office → data center"
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/cloud-day13/008.jpg",
+   "title": "Problems with traditional IT approach",
+   "text": [
+    "Pay the rent for the data center",
+    "Pay for power supply, cooling, maintenance",
+    "Adding and replacing hardware takes time",
+    "Scaling is limited",
+    "Hire a 24/7 team to monitor the infrastructure",
+    "How to deal with disasters? (earthquake, power shutdown, fire…)",
+    "Can we externalize all this?"
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/cloud-day13/009.jpg",
+   "title": "You've been using some cloud services",
+   "text": [
+    "Gmail: e-mail cloud service; pay for ONLY your emails stored (no infrastructure)",
+    "Dropbox: cloud storage service, originally built on AWS",
+    "Netflix: built on AWS; video on demand"
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/cloud-day13/010.jpg",
+   "title": "What Is Cloud Computing?",
+   "text": [
+    "Working Definition",
+    "On-demand delivery of computing power, storage, and applications over the internet — paid for as you use them, instead of owned and run on your own hardware.",
+    "\"You rent a fully staffed, elastic data center by the minute.\"",
+    "Before the cloud, teams had to buy servers, wait weeks for delivery, and over-provision for peak demand that rarely came.",
+    "The 5 Essential Characteristics (NIST)",
+    "On-demand self-service",
+    "Provision resources yourself, no human in the loop",
+    "Broad network access",
+    "Available over the internet, from any device",
+    "Resource pooling",
+    "Provider serves many customers from shared infrastructure",
+    "Rapid elasticity",
+    "Scale up or down automatically, in minutes",
+    "Measured service",
+    "Usage is metered — you pay for what you consume"
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/cloud-day13/011.jpg",
+   "title": "Service Models: IaaS, PaaS, SaaS",
+   "text": [
+    "The higher you go, the less infrastructure you manage — and the less control you have",
+    "IaaS",
+    "Infrastructure as a Service",
+    "Providing building blocks for cloud IT",
+    "Provides networking, computers, data storage space (Storage volumes)",
+    "Easy parallel with traditional on-premises IT",
+    "Load balancers",
+    "You manage: OS, runtime, apps, data",
+    "e.g. EC2, Azure VMs, Compute Engine",
+    "PaaS",
+    "Platform as a Service",
+    "Removes the need for your organization to manage the underlying  infrastructure",
+    "App deployment",
+    "Databases",
+    "Auto-scaling",
+    "You manage: your code & data only",
+    "e.g. Elastic Beanstalk, App Engine, Heroku",
+    "SaaS",
+    "Software as a Service",
+    "Ready-to-use apps",
+    "Multi-tenant",
+    "Vendor-managed everything",
+    "Subscription pricing",
+    "You manage: nothing but your data",
+    "e.g. Gmail, Salesforce, Slack"
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/cloud-day13/012.jpg",
+   "title": "Service Models: IaaS, PaaS, SaaS",
+   "text": [
+    "The higher you go, the less infrastructure you manage — and the less control you have",
+    "IaaS",
+    "Infrastructure as a Service",
+    "Providing building blocks for cloud IT",
+    "Provides networking, computers, data storage space (Storage volumes)",
+    "Easy parallel with traditional on-premises IT",
+    "Load balancers",
+    "You manage: OS, runtime, apps, data",
+    "e.g. EC2, Azure VMs, Compute Engine",
+    "PaaS",
+    "Platform as a Service",
+    "Removes the need for your organization to manage the underlying  infrastructure",
+    "App deployment",
+    "Databases",
+    "Auto-scaling",
+    "You manage: your code & data only",
+    "e.g. Elastic Beanstalk, App Engine, Heroku",
+    "SaaS",
+    "Software as a Service",
+    "Ready-to-use apps",
+    "Multi-tenant",
+    "Vendor-managed everything",
+    "Subscription pricing",
+    "You manage: nothing but your data",
+    "e.g. Gmail, Salesforce, Slack",
+    "Amazon Ec2 (on(AWS) GCP, Azure, Rackspace, Digital Ocean, Linode",
+    "Elastic Beanstalk(AWS), Heroku, windows Azure(Microsoft)",
+    "Google App Engine(GCP)",
+    "Google Apps (Gmail) Dropbox, zoom"
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/cloud-day13/013.jpg",
+   "title": "The deployment Models of the cloud",
+   "text": [
+    "The higher you go, the less infrastructure you manage — and the less control you have",
+    "Private Cloud",
+    "Cloud services used by a single organization, not exposed to the public",
+    "Complete Control",
+    "Security for sensitive applications",
+    "Meet specific business needs",
+    "rackspace",
+    "Public Cloud",
+    "Cloud resources owned and operated by a third-party cloud service provider delivered over the internet",
+    "Hybrid Cloud",
+    "Keep some servers on premises and extend some capabilities to the cloud",
+    "Control over sensitive assets in your private infrastructure",
+    "Flexibility and cost-effectiveness of the public cloud"
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/cloud-day13/014.jpg",
+   "title": "Breaking the wall with DevOps",
+   "text": [
+    "DevOps lifecycle: what happens to software from idea to production",
+    "Cloud computing: where and how computing resources are provided",
+    "Deploying to the cloud: move to new work",
+    "AWS / Azure / GCP: companies or platforms that provide cloud services (cloud providers)",
+    "CloudFormation: predictable, controlled changes"
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/cloud-day13/015.jpg",
+   "title": "Deployment Models",
+   "text": [
+    "Where the infrastructure actually lives, and who else shares it",
+    "Public Cloud",
+    "Shared infrastructure, owned & operated by a third-party provider (AWS, Azure, GCP). Lowest cost, fastest to start.",
+    "Private Cloud",
+    "Dedicated infrastructure for a single organization — on-prem or hosted. Maximum control, higher cost.",
+    "Hybrid Cloud",
+    "A mix of public and private, connected so workloads move between them as needed.",
+    "Multi-Cloud",
+    "Using more than one public cloud provider at once — often to avoid lock-in or use best-of-breed services."
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/cloud-day13/016.jpg",
+   "title": "The Five Characteristics of Cloud Computing",
+   "text": [
+    "Where the infrastructure actually lives, and who else shares it",
+    "On-demand self service:",
+    "Users can provision resources and use them without human interaction from the service provider",
+    "Multiple customers can share the same infrastructure and applications with security and privacy",
+    "Multiple customers are services from the same physical resources",
+    "Resources available over the network, and can be accessed by diverse client platforms",
+    "Broad Network Access",
+    "Multi-tenancy and resource pooling",
+    "Rapid elasticity and scalability",
+    "Usage is measured, users pay correctly for they have used"
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/cloud-day13/017.jpg",
+   "title": "Six Advantages of Cloud Computing",
+   "text": [
+    "Trade capital expense for operational expense",
+    "Pay On-demand: don’t own hardware",
+    "Scale based on actual measured usage",
+    "Prices are reduced at AWS is more efficient due to large scale",
+    "Benefit from massive economies of scale",
+    "Stop guessing capacity",
+    "Increase speed and agility",
+    "Stop spending money running and maintaining data centers",
+    "Go global in minutes: leverage the AWS global infrastructure",
+    "Flexibility: change resource types when needed",
+    "Cost-Effectiveness: pay as you go for what you use",
+    "Scalability: accommodate larger loads by making hardware stronger or adding additional nodes",
+    "Elasticity: ability to scale out and scale-in when needed",
+    "High-availability and fault-tolerance: build across data centers",
+    "Agility: rapidly develop, test and launch software applications",
+    "Problem solved by cloud"
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/cloud-day13/018.jpg",
+   "title": "AWS Regions",
+   "text": [
+    "AWS has regions all around the world (e.g. us-east-1 N. Virginia, eu-west-2 London, af-south-1 Cape Town)",
+    "A region is a cluster of data centers",
+    "Most AWS services are region-scoped"
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/cloud-day13/019.jpg",
+   "title": "How to choose an AWS region",
+   "text": [
+    "AWS has regions all around the world",
+    "If you need to launch a new application, where should you do it?",
+    "Compliance with data governance and legal requirements: data never leaves a region without your explicit permission",
+    "Proximity to customers: reduced latency",
+    "Available Services within a Region: new services and new features aren’t available in every Region",
+    "Pricing: pricing varies region to region and is transparent in the service pricing page"
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/cloud-day13/020.jpg",
+   "title": "How to choose an AWS region",
+   "text": [
+    "Compliance with data governance and legal requirements",
+    "Proximity to customers: reduced latency",
+    "Available services within a region",
+    "Pricing varies region to region"
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/cloud-day13/021.jpg",
+   "title": "AWS Availability Zones",
+   "text": [
+    "Each region has many availability zones (usually 3, min 3, max 6), e.g. ap-southeast-2a, 2b, 2c",
+    "Each AZ is one or more discrete data centers with redundant power, networking and connectivity",
+    "AZs are separate from each other, so they are isolated from disasters",
+    "They are connected with high-bandwidth, ultra-low-latency networking"
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/cloud-day13/022.jpg",
+   "title": "The Big Three Providers",
+   "text": [
+    "Concepts transfer between providers — naming and console layout do not",
+    "Capability · AWS · Microsoft Azure · Google Cloud (GCP)",
+    "Virtual machines · EC2 · Virtual Machines · Compute Engine",
+    "Object storage · S3 · Blob Storage · Cloud Storage",
+    "Managed relational DB · RDS · Azure SQL Database · Cloud SQL",
+    "Serverless functions · Lambda · Azure Functions · Cloud Functions",
+    "Container orchestration · EKS · AKS · GKE",
+    "Identity & access · IAM · Entra ID · Cloud IAM"
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/cloud-day13/023.jpg",
+   "title": "The Four Core Building Blocks",
+   "text": [
+    "Compute",
+    "Virtual machines, containers, and serverless functions that actually run your code.",
+    "S",
+    "Storage",
+    "Object storage for files, block storage for VM disks, file storage for shared access.",
+    "N",
+    "Networking",
+    "Virtual networks, subnets, load balancers, and firewalls connecting it all securely.",
+    "Databases",
+    "Managed relational, NoSQL, and caching services — no patching or backups to babysit."
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/cloud-day13/024.jpg",
+   "title": "Security Groups",
+   "text": [
+    "Security Groups are the fundamental of network security in AWS.",
+    "They control how traffic is allowed into or out of our EC2 Instances",
+    "Security groups rules can reference by IP",
+    "Security groups only contain allow rules",
+    "EC2 User Data",
+    "Iti is possible to bootstrap our instances using an EC2 User data script",
+    "Bootstrapping means launching commands when a machine starts",
+    "That script is only run once at the instance first start",
+    "EC2 user data Is used to automate boot tasks such as:",
+    "Installing updates",
+    "Installing software",
+    "Downloading common files from the internet",
+    "Security Groups Deeper Dive",
+    "Security groups are acting as a “firewall” on EC2 instances",
+    "They regulate:",
+    "Access to ports",
+    "Authorised IP ranges –IPv4 and IPv6",
+    "Control to inbound network(from other to the instance)",
+    "Control of outbound network (from the instance to other)",
+    "Launching an EC2 instance"
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/cloud-day13/025.jpg",
+   "title": "Security Groups",
+   "text": [
+    "Security Groups can be attached  to multiple instances",
+    "It is locked down to a region/ VPC combination",
+    "Does live “outside” the EC2 – if traffic is blocked the EC2 instance wont see it",
+    "Its  good to maintain one separate security group for SSH access",
+    "If your application is not accessible(time out) then it’s a security group issue",
+    "If your application gives a “connection refused” error then it’s an application error",
+    "All inbound traffic is blocked by default",
+    "All outbound traffic is authorised by default",
+    "Security Groups Deeper Dive",
+    "Security groups are acting as a “firewall” on EC2 instances",
+    "They regulate:",
+    "Access to ports",
+    "Authorised IP ranges –IPv4 and IPv6",
+    "Control to inbound network(from other to the instance)",
+    "Control of outbound network (from the instance to other)"
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/cloud-day13/026.jpg",
+   "title": "Security Groups",
+   "text": [
+    "It is locked down to a region/ VPC combination",
+    "Does live “outside” the EC2 – if traffic is blocked the EC2 instance wont see it",
+    "Its  good to maintain one separate security group for SSH access",
+    "If your application is not accessible(time out) then it’s a security group issue",
+    "If your application gives a “connection refused” error then it’s an application error",
+    "All inbound traffic is blocked by default",
+    "All outbound traffic is authorised by default",
+    "Security Groups Deeper Dive"
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/cloud-day13/027.jpg",
+   "title": "SSH",
+   "text": [
+    "22 = SSH (secure Shell) – log into a Linux instance",
+    "21 = FTP(File Transfer Protocol) – upload files into a file share",
+    "22 = SFTP(Secure File Transfer Protocol) – upload files using SSH",
+    "80 = HTTP – access unsecured websites",
+    "443 = HTTPS – access secured websites",
+    "3389 = RDP (Remote Desktop Protocol) – log into a Windows instance",
+    "All inbound traffic is blocked by default",
+    "Security Groups Deeper Dive",
+    "Security groups are acting as a “firewall” on EC2 instances",
+    "They regulate:",
+    "Access to ports",
+    "Authorised IP ranges –IPv4 and IPv6",
+    "Control to inbound network(from other to the instance)",
+    "Control of outbound network (from the instance to other)",
+    "COMMON LINE INTERFACE that can be used on mac or Linux"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/cloud-day13/028.jpg",
+   "title": "Shared Responsibility Model diagram",
+   "text": [
+    "Customer = responsibility for security IN the cloud: customer data; platform, applications, identity and access management; OS, network and firewall configuration; client-side and server-side encryption; network traffic protection",
+    "AWS = responsibility for security OF the cloud: compute, storage, database, networking software; hardware and global infrastructure (regions, availability zones, edge locations)"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/cloud-day13/029.jpg",
+   "title": "Shared Responsibility Model for EC2",
+   "text": [
+    "AWS: infrastructure (global network security), isolation on physical hosts, replacing faulty hardware, compliance validation",
+    "You: security group rules, OS patches and updates, software and utilities installed on the instance, IAM roles and user access management, data security on your instance"
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/cloud-day13/030.jpg",
+   "title": "Core Building Blocks",
+   "text": [
+    "BLOCK 2",
+    "The resources you'll actually provision — compute, storage, network, data"
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/cloud-day13/031.jpg",
+   "title": "Virtualization vs. Containers",
+   "text": [
+    "Two ways to slice a physical machine into isolated, shareable pieces",
+    "Virtual Machines",
+    "App",
+    "Guest OS",
+    "Hypervisor",
+    "Physical Server",
+    "Each VM ships a full guest OS — heavier, slower to boot (minutes), strongly isolated.",
+    "Containers",
+    "App A",
+    "App B",
+    "Container Runtime",
+    "Host OS + Server",
+    "Containers share the host kernel — lightweight, boot in seconds, pack more workloads per server."
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/cloud-day13/032.jpg",
+   "title": "Four Ways to Deploy on AWS",
+   "text": [
+    "DEPLOYMENT OPTIONS",
+    "Amplify",
+    "Frontend & full-stack apps",
+    "React/Vue/Next.js, wants CI/CD included",
+    "S3 + CloudFront",
+    "Static websites",
+    "Pure HTML/CSS/JS, max cost control",
+    "EC2",
+    "Backend APIs, full control",
+    "Custom OS-level deps, persistent server",
+    "App Runner / ECS",
+    "Containerized apps",
+    "Already have a Dockerfile (Day 3)",
+    "Not ranked best-to-worst — each solves a different problem. “What does my app actually need?”"
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/cloud-day13/033.jpg",
+   "title": "AMPLIFY · FRONTEND & FULL-STACK",
+   "text": [
+    "Deploy a React App",
+    "Confirm It Builds",
+    "npm run build — verify dist/ or build/ is produced",
+    "Connect Repository",
+    "Amplify Console → New app → Host web app → authorize GitHub",
+    "Confirm Build Settings",
+    "Amplify auto-detects framework, generates amplify.yml",
+    "Deploy",
+    "Save and deploy → live *.amplifyapp.com URL in minutes",
+    "Verify CI/CD",
+    "Push a change — confirm auto-rebuild with no manual trigger"
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/cloud-day13/034.jpg",
+   "title": "Which Option, Again?",
+   "text": [
+    "RECAP",
+    "Frontend framework, wants CI/CD included",
+    "Amplify",
+    "Pure static HTML/CSS/JS, max cost control",
+    "S3 + CloudFront",
+    "Backend needing full OS control",
+    "EC2",
+    "Containerized, wants simplest managed deploy",
+    "App Runner",
+    "Containerized, needs production-scale orchestration",
+    "ECS + Fargate (or EKS)",
+    "And regardless of which option: once you're provisioning this more than once, CloudFormation (or Terraform, Day 4) is how you stop clicking through the console by hand."
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/cloud-day13/035.jpg",
+   "title": "Elasticity & Scalability",
+   "text": [
+    "Two related ideas that let cloud systems match capacity to real demand",
+    "Vertical Scaling",
+    "Scale UP — add more CPU/RAM to an existing machine. Simple, but has a hard ceiling and usually needs a restart.",
+    "Horizontal Scaling",
+    "Scale OUT — add more machines behind a load balancer. Near-limitless, and the cloud-native default.",
+    "Auto Scaling",
+    "Adds/removes instances automatically based on load",
+    "Pay-as-you-go",
+    "Billed by the second or hour — no idle capacity to pay for",
+    "Global Reach",
+    "Deploy across regions in minutes, not months"
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/cloud-day13/036.jpg",
+   "title": "Reliability, Security & Cost",
+   "text": [
+    "BLOCK 3",
+    "The non-negotiables — who's responsible for what, and what it costs"
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/cloud-day13/037.jpg",
+   "title": "The Shared Responsibility Model",
+   "text": [
+    "Security in the cloud is a partnership — know your half",
+    "Provider secures",
+    "\"OF the cloud\"",
+    "•  Physical data centers",
+    "•  Host infrastructure & hypervisor",
+    "•  Network infrastructure",
+    "•  Global regions & availability zones",
+    "You secure",
+    "\"IN the cloud\"",
+    "•  Your data & encryption",
+    "•  Identity & access management",
+    "•  OS patching & app configuration",
+    "•  Network & firewall rules you define"
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/cloud-day13/038.jpg",
+   "title": "Cost Management & Pricing",
+   "text": [
+    "On-Demand",
+    "Pay by the second/hour, no commitment. Most flexible, most expensive per unit.",
+    "Reserved / Savings Plans",
+    "Commit to 1–3 years of usage for a steep discount (up to ~70%).",
+    "Spot / Preemptible",
+    "Bid on spare capacity at deep discounts — can be reclaimed with short notice.",
+    "Five habits that keep the cloud bill under control",
+    "Tag every resource by owner/project",
+    "Set budget alerts before month-end",
+    "Shut down idle dev/test resources",
+    "Right-size instances using real metrics",
+    "Review the cost dashboard weekly"
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/cloud-day13/039.jpg",
+   "title": "Hands-On Labs & Wrap-Up",
+   "text": [
+    "BLOCK 4",
+    "Put the morning's concepts into practice, then review and close"
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/cloud-day13/040.jpg",
+   "title": "Afternoon Hands-On Labs",
+   "text": [
+    "Guided, in a free-tier sandbox account — bring a laptop",
+    "Lab 2 — Object Storage",
+    "Create a storage bucket, upload files, set access permissions.",
+    "Lab 3 — Deploy a Container",
+    "Build a container image and deploy it behind a load balancer."
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/cloud-day13/041.jpg",
+   "title": "S3 + CLOUDFRONT · STATIC WEBSITES",
+   "text": [
+    "Deploy a Static Site",
+    "# 1. Create the bucket",
+    "aws s3 mb s3://my-project-static-site-2026",
+    "# 2. Upload the site (redeploy command going forward)",
+    "aws s3 sync ./dist s3://my-project-static-site-2026 --delete",
+    "# 3. Production: CloudFront with Origin Access Control (console)",
+    "#    Origin = your bucket, redirect HTTP → HTTPS",
+    "# 4. After every redeploy, invalidate the CDN cache",
+    "aws cloudfront create-invalidation --distribution-id <ID> --paths \"/*\"",
+    "Typically the cheapest option, full visibility into every piece — at the cost of Amplify's automated CI/CD."
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/cloud-day13/042.jpg",
+   "title": "EC2 · BACKEND APIS & FULL CONTROL",
+   "text": [
+    "Deploy a Node.js API",
+    "Launch & Secure",
+    "t2.micro, Ubuntu · key pair · SSH restricted to your IP",
+    "Connect",
+    "ssh -i your-key.pem ubuntu@<instance-ip>",
+    "Install Dependencies",
+    "apt update/upgrade · install Node.js, git",
+    "Clone & Install",
+    "git clone ... · npm install",
+    "Run Persistently",
+    "pm2 start server.js · pm2 startup · pm2 save"
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/cloud-day13/043.jpg",
+   "title": "APP RUNNER / ECS · CONTAINERIZED APPS",
+   "text": [
+    "Deploy via App Runner",
+    "App Runner",
+    "ECS + Fargate",
+    "Setup Complexity",
+    "Lowest — a few clicks, no cluster",
+    "Higher — cluster, task def, service",
+    "Networking Control",
+    "Limited/simplified",
+    "Full VPC/subnet/load balancer control",
+    "Best For",
+    "Single-service apps, demos, small-mid prod",
+    "Multi-service, fine-grained scaling",
+    "Push to ECR (same as the earlier demo), then App Runner Console → Create service → pick the ECR image → set “Automatic” deploy trigger. Public HTTPS endpoint, no load balancer or CloudFront setup needed."
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/cloud-day13/044.jpg",
+   "title": "Best-Practice Checklist",
+   "text": [
+    "Take these five habits back to your own projects",
+    "✓",
+    "Least privilege",
+    "Grant only the access a person or service actually needs — nothing more.",
+    "✓",
+    "Automate everything",
+    "Provision infrastructure as code, not by clicking through a console.",
+    "✓",
+    "Design for failure",
+    "Assume any component can fail — build in redundancy across zones.",
+    "✓",
+    "Monitor & alert",
+    "Instrument workloads so problems surface before customers notice.",
+    "✓",
+    "Encrypt by default",
+    "Data at rest and in transit — make it the default, not an afterthought.",
+    "✓",
+    "Tag & track cost",
+    "Every resource owned, labeled, and reviewed — nothing running unaccounted."
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/cloud-day13/045.jpg",
+   "title": "Slide 45",
+   "text": []
+  }
+ ]
+}

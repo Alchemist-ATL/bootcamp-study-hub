@@ -1,0 +1,5229 @@
+{
+ "id": "net-day9",
+ "day": 9,
+ "title": "Networking Fundamentals",
+ "short": "NET",
+ "subtitle": "Transmission media, topologies, network types, the OSI model and Ethernet cabling.",
+ "facilitator": "Yinka Ajayi",
+ "color": "#2e7d32",
+ "icon": "🌐",
+ "sections": {
+  "A": "What a network is, benefits and risks",
+  "B": "Transmission media: physical and wireless",
+  "C": "Topologies, terminology and network hardware",
+  "D": "Network architecture and LAN, MAN, WAN",
+  "E": "The OSI model and TCP/IP",
+  "F": "Duplex and Ethernet cabling"
+ },
+ "notes": [
+  {
+   "type": "p",
+   "text": "These notes cover **Networking Fundamentals** (Networking I): what a network is, transmission media, how networks are categorised, types of network, the OSI model and Ethernet cabling."
+  },
+  {
+   "type": "h1",
+   "text": "1. What is a network?"
+  },
+  {
+   "type": "p",
+   "text": "A network is something that connects things together for a specific purpose. The term is used for telephone, television, computer and even people networks. In computing, a network is simply **two or more computers that are linked together**."
+  },
+  {
+   "type": "h2",
+   "text": "Why do we use networks?"
+  },
+  {
+   "type": "p",
+   "text": "In one word: **convenience**. People expect interoperability from electronic devices. Networks allow the transfer of files, data and shared applications without copying anything to a floppy disk, and they let computers share printers, scanners, fax machines, processors, disk drives and other resources."
+  },
+  {
+   "type": "p",
+   "text": "The most common types are the **LAN** (confined to a limited geographical area) and the **WAN** (covers a large geographical area). Most WANs are made up of several connected LANs."
+  },
+  {
+   "type": "h2",
+   "text": "Benefits of a network"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Information sharing**: authorised users can use other computers on the network to access and share information and data.",
+    "**Hardware sharing**: one device, such as a printer or scanner, can be shared by many users.",
+    "**Software sharing**: instead of installing a program on each computer, install it on the server and let all users access it from one location.",
+    "**Collaborative environment**: users work together on group projects by combining the power of diverse equipment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Risks of network computing"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Equipment malfunctions and system failures, which may be caused by natural disasters (floods, storms, fires) and electrical disturbances.",
+    "Computer hackers.",
+    "Virus attacks."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "2. Transmission media"
+  },
+  {
+   "type": "p",
+   "text": "The link through which data travels from one computer to another is the **communications channel**. Sending data through it needs transmission media, which may be **physical** or **wireless**."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Physical medium",
+    "What it is",
+    "Key facts"
+   ],
+   "rows": [
+    [
+     "Twisted-pair cable",
+     "Two independently insulated wires twisted around each other",
+     "Least expensive; used in many telephone systems"
+    ],
+    [
+     "Coaxial cable",
+     "Insulated centre wire grounded by a shield of braided wire",
+     "Main cabling of cable television; dearer than twisted pair"
+    ],
+    [
+     "Fiber-optic cable",
+     "Hundreds of clear fiberglass or plastic fibres",
+     "Greater bandwidth, lighter, less interference; fragile and expensive"
+    ],
+    [
+     "ISDN line",
+     "Special digital telephone line",
+     "Transmits and receives at very high speeds"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Wireless medium",
+    "How it works"
+   ],
+   "rows": [
+    [
+     "Microwave",
+     "High-frequency radio signals through the atmosphere"
+    ],
+    [
+     "Satellite",
+     "Receives signals, amplifies them and transmits them to the right locations"
+    ],
+    [
+     "Cellular",
+     "Antennas like telephone towers pick up radio signals within an area called a cell"
+    ],
+    [
+     "Infrared",
+     "Infrared light waves between devices, e.g. PCs and peripherals"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "3. How networks are categorised"
+  },
+  {
+   "type": "p",
+   "text": "Networks are usually classified by three properties: **topology**, **protocol** and **architecture**."
+  },
+  {
+   "type": "h2",
+   "text": "Topologies"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Topology",
+    "Layout"
+   ],
+   "rows": [
+    [
+     "Bus",
+     "All computers linked by a single line of cable"
+    ],
+    [
+     "Star",
+     "Computers and peripherals linked to a central computer called a host"
+    ],
+    [
+     "Ring",
+     "Each computer connects to two others; the network forms a circle"
+    ],
+    [
+     "Hybrid",
+     "A mix of layout types to meet the organisation's needs"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Networking terminology"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Media**: the wire cabling that forms most connections; some networks use wireless media such as infrared or radio.",
+    "**Client/server**: servers host resources and provide security; a client requests resources from the server.",
+    "**Peer-to-peer**: every computer is both client and server; also called a **workgroup**.",
+    "**LAN** (single area within a company), **WAN** (multiple areas, telecom carriers), **MAN** (between LAN and WAN), **SAN** (networked storage devices for very fast storage).",
+    "**NOS**: allows communication, security and distribution of data, files and applications over a network.",
+    "**NIC**: lets a computer connect to the network through the media."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Networking hardware"
+  },
+  {
+   "type": "p",
+   "text": "All the physical components: NIC, cable, hub, switch, router and connectors."
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Hub**: a device with several ports linking computers in a LAN. Its major function is to **replicate data it receives from one device to all the others**.",
+    "**Repeater**: signals weaken in copper because of electrical resistance, which limits cable length. A repeater sits between two segments and **amplifies and retransmits** the signal.",
+    "**Modem** (MOdulator-DEModulator): converts digital data to analog signals for voice networks such as the telephone system, and converts them back at the other end.",
+    "**Router**: connects two or more networks and forwards data packets between them, deciding the segment from its **routing table**."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "4. Network architecture"
+  },
+  {
+   "type": "p",
+   "text": "Architecture is the way a network is designed and built. The two major types:"
+  },
+  {
+   "type": "table",
+   "header": [
+    "",
+    "Peer-to-peer",
+    "Client/server"
+   ],
+   "rows": [
+    [
+     "How",
+     "Computers connect in a workgroup to share files, printers and Internet access; for a small number of computers",
+     "A client sends information to a server, which relays it back to the client or to other computers"
+    ],
+    [
+     "Advantages",
+     "Cheaper hardware; easy to administer; no NOS; more built-in redundancy; easy setup and low cost",
+     "Very secure; better performance; centralised backup; very reliable"
+    ],
+    [
+     "Disadvantages",
+     "Not very secure; no central storage or archiving; extra load on each computer; hard version control",
+     "Needs professional administration; more hardware- and software-intensive; expensive dedicated software"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "5. Types of network"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**LAN**: small area such as an office; computers connect to each other and to printers or modems; data rate is very fast.",
+    "**MAN**: a town or city; high-speed connections using fibre optic.",
+    "**WAN**: a larger area than a MAN (countries or cities); uses public networks, telephone lines, satellites or leased lines."
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Parameter",
+    "LAN",
+    "WAN",
+    "MAN"
+   ],
+   "rows": [
+    [
+     "Ownership",
+     "Private",
+     "Private or public",
+     "Private or public"
+    ],
+    [
+     "Area covered",
+     "Small",
+     "Very large",
+     "Moderate"
+    ],
+    [
+     "Design and maintenance",
+     "Easy",
+     "Not easy",
+     "Not easy"
+    ],
+    [
+     "Medium",
+     "Coaxial cable",
+     "PSTN or satellite links",
+     "Coaxial cable, PSTN, optical fibre, wireless"
+    ],
+    [
+     "Bandwidth",
+     "Low",
+     "High",
+     "Moderate"
+    ],
+    [
+     "Data rate (speed)",
+     "High",
+     "Low",
+     "Moderate"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "6. The OSI model"
+  },
+  {
+   "type": "p",
+   "text": "The **Open Systems Interconnection (OSI)** model was developed by the **ISO** (International Organization for Standardization) in **1974**. It describes how information from a software application on one computer moves through a network medium to a software application on another. It has **seven layers**, each with a specific function."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Layer",
+    "Name",
+    "Job",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "7",
+     "Application",
+     "Access to network resources; services identified by port numbers",
+     "Telnet, FTP, SMTP, HTTP, DNS, SNMP"
+    ],
+    [
+     "6",
+     "Presentation",
+     "Translate, encrypt and compress data",
+     "JPEG, ASCII, GIF, MPEG, MIDI, TIFF"
+    ],
+    [
+     "5",
+     "Session",
+     "Establish, manage and terminate sessions",
+     "Log-on and password validation"
+    ],
+    [
+     "4",
+     "Transport",
+     "Reliable process-to-process delivery and error recovery",
+     "TCP, UDP, SCTP; ports; segments"
+    ],
+    [
+     "3",
+     "Network",
+     "Move packets from source to destination; internetworking",
+     "IP, ARP/RARP, ICMP, IGMP; routers; packets"
+    ],
+    [
+     "2",
+     "Data Link",
+     "Organise bits into frames; hop-to-hop delivery",
+     "IEEE 802, PPP, FDDI; switches, bridges, WAPs; MAC; frames"
+    ],
+    [
+     "1",
+     "Physical",
+     "Transmit bits over a medium; mechanical and electrical specs",
+     "Coax, fibre, 10Base, wireless; bits"
+    ]
+   ]
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Upper layers (software layers)**: application issues, implemented in software. The application layer is closest to the end user.",
+    "**Lower layers (hardware layers)**: data transport. Physical and data link are implemented in hardware and software.",
+    "The **transport layer** is the heart of OSI."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Layer by layer"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Application (7)**: networking services to the user; also called the **desktop layer**; services identified by **port numbers** (ports are entry and exit points). Examples: file transfer, e-mail, remote login. It checks the partner is available, resources exist and both ends agree on integrity, privacy and error recovery.",
+    "**Presentation (6)**: four tasks: compatibility with the OS, encapsulation for transmission, formatting (ASCII, binary), and encryption, compression and translation. File types: JPEG, ASCII, GIF, MPEG, MIDI, TIFF.",
+    "**Session (5)**: controls the dialogue: starts, controls and ends sessions, requests the logical connection, handles log-on or password validation, and terminates the connection.",
+    "**Transport (4)**: reliable exchange between processes: error-free, in sequence, no loss or duplication; connectionless or connection-oriented service; flow control using the **three-way handshake**. Tasks: identifying service, multiplexing and de-multiplexing, segmentation, sequencing and reassembling, error correction, flow control.",
+    "**Network (3)**: routes packets along the most optimum path; logical addressing; **routers and L3 switches**; the IP-address layer; source-to-destination delivery of packets.",
+    "**Data link (2)**: breaks data into **frames** and reassembles them; acknowledgement and retransmission; flow control; simplex, half or full duplex. **Switches, bridges, WAPs** and cable modems work here. Error **detection** by the **Frame Check Sequence**, but no error recovery. MAC addresses are Layer 2 addresses.",
+    "**Physical (1)**: the physical interface; rules for passing bits; voltages, timing, data rates, distances, connectors. Moves bits hop to hop as electrical pulses (coax, twisted pair) or light (fibre)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Encapsulation"
+  },
+  {
+   "type": "p",
+   "text": "Going down the sender's stack, data gets a transport header (**segment**), a network header (**packet**), a data link header and trailer (**frame**), and is sent as **bits**. The receiver strips them in reverse (de-capsulation)."
+  },
+  {
+   "type": "h1",
+   "text": "7. Duplex and Ethernet cabling"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Half duplex",
+    "Full duplex"
+   ],
+   "rows": [
+    [
+     "One wire connects and transmits",
+     "Two wires connect and transmit"
+    ],
+    [
+     "Collisions possible if both transmit together",
+     "No collisions"
+    ],
+    [
+     "Uses CSMA/CD",
+     "CSMA/CD not needed; 100 percent transmission rate"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "An **Ethernet cable** is a popular cable for high-speed networking between devices such as PCs, routers and switches on a LAN. It has **4 twisted pairs** (orange, green, blue, brown) and comes in categories:"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Category",
+    "Data rate",
+    "Signal frequency",
+    "Standard"
+   ],
+   "rows": [
+    [
+     "Cat5",
+     "100 Mbps",
+     "100 MHz",
+     "TIA/EIA"
+    ],
+    [
+     "Cat5e",
+     "100 Mbps / 1 Gbps",
+     "100 MHz",
+     "TIA/EIA-568-B"
+    ],
+    [
+     "Cat6",
+     "1 Gbps / 10 Gbps",
+     "250 MHz",
+     "TIA/EIA-568-B"
+    ],
+    [
+     "Cat6a",
+     "1 Gbps / 10 Gbps",
+     "500 MHz",
+     "ANSI/TIA/EIA-568-B.2-10"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Cable",
+    "Connects",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Straight-through",
+     "Different devices",
+     "Computer-switch, hub-switch, router-computer"
+    ],
+    [
+     "Crossover",
+     "Same devices",
+     "Computer-computer, router-router, switch-switch"
+    ],
+    [
+     "Rolled-over",
+     "A host to a router console",
+     "Router console serial (COM) port; not for Ethernet links"
+    ]
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "term": "Network",
+   "meaning": "Two or more computers linked together; more generally, something that connects things together for a specific purpose."
+  },
+  {
+   "term": "Communications channel",
+   "meaning": "The link through which data is transmitted from one computer to another. Sending data through it needs physical or wireless transmission media."
+  },
+  {
+   "term": "Twisted-pair cable",
+   "meaning": "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems."
+  },
+  {
+   "term": "Coaxial cable",
+   "meaning": "An insulated centre wire grounded by a shield of braided wire. The main cabling of the cable television industry; more expensive than twisted pair."
+  },
+  {
+   "term": "Fiber-optic cable",
+   "meaning": "Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive."
+  },
+  {
+   "term": "ISDN line",
+   "meaning": "A special digital telephone line that transmits and receives information at very high speeds."
+  },
+  {
+   "term": "Microwave system",
+   "meaning": "Wireless medium that transmits data via high-frequency radio signals through the atmosphere."
+  },
+  {
+   "term": "Satellite system",
+   "meaning": "Satellites receive transmitted signals, amplify them and transmit them to the appropriate locations."
+  },
+  {
+   "term": "Cellular technology",
+   "meaning": "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell."
+  },
+  {
+   "term": "Infrared technology",
+   "meaning": "Transmits data as infrared light waves from one device to another, giving wireless links between PCs and peripherals."
+  },
+  {
+   "term": "Network topology",
+   "meaning": "The layout: the way computers and peripherals are configured to form a network."
+  },
+  {
+   "term": "Bus topology",
+   "meaning": "All computers are linked by a single line of cable."
+  },
+  {
+   "term": "Star topology",
+   "meaning": "Multiple computers and peripherals are linked to a central computer, called a host."
+  },
+  {
+   "term": "Ring topology",
+   "meaning": "Each computer is connected to two other computers, with the entire network forming a circle."
+  },
+  {
+   "term": "Hybrid topology",
+   "meaning": "A combination of layout types, mixing topologies to meet the organisation's needs."
+  },
+  {
+   "term": "Media",
+   "meaning": "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals."
+  },
+  {
+   "term": "Client",
+   "meaning": "The computer that requests resources from the server."
+  },
+  {
+   "term": "Server",
+   "meaning": "Hosts the resources for clients to use and provides security."
+  },
+  {
+   "term": "Peer-to-peer network",
+   "meaning": "Every computer acts as both a client and a server. Also known as a workgroup."
+  },
+  {
+   "term": "LAN",
+   "meaning": "Local area network: contained within a company or department in a single geographic area."
+  },
+  {
+   "term": "WAN",
+   "meaning": "Wide area network: spans multiple geographic areas, usually connected by common telecommunication carriers."
+  },
+  {
+   "term": "MAN",
+   "meaning": "Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city."
+  },
+  {
+   "term": "SAN",
+   "meaning": "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork."
+  },
+  {
+   "term": "NOS",
+   "meaning": "Network operating system: allows communication, security and distribution of data, files and applications over a network."
+  },
+  {
+   "term": "NIC",
+   "meaning": "Network interface card: a device that lets a computer or other device connect to a network through the media."
+  },
+  {
+   "term": "Networking hardware",
+   "meaning": "All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors."
+  },
+  {
+   "term": "Hub",
+   "meaning": "An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others."
+  },
+  {
+   "term": "Repeater",
+   "meaning": "Connected to two cable segments; it amplifies a signal arriving from one segment and retransmits it to the other, overcoming signal weakening over distance."
+  },
+  {
+   "term": "Modem",
+   "meaning": "MOdulator-DEModulator: converts digital data from a computer to analog signals for voice networks such as the telephone system, and back again."
+  },
+  {
+   "term": "Router",
+   "meaning": "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table."
+  },
+  {
+   "term": "Network architecture",
+   "meaning": "The way a network is designed and built. The two major types are peer-to-peer and client/server."
+  },
+  {
+   "term": "OSI model",
+   "meaning": "Open Systems Interconnection: a seven-layer model developed by the ISO in 1974 describing how information moves from an application on one computer to an application on another."
+  },
+  {
+   "term": "Application layer (7)",
+   "meaning": "Provides networking services to the user; also called the desktop layer. Services are identified by port numbers."
+  },
+  {
+   "term": "Presentation layer (6)",
+   "meaning": "Handles OS compatibility, encapsulation, data formatting (ASCII, binary), encryption, compression and translation. File types: JPEG, ASCII, GIF, MPEG, MIDI, TIFF."
+  },
+  {
+   "term": "Session layer (5)",
+   "meaning": "Controls the dialogue between two end systems: starts, controls and ends sessions, handles log-on and password validation and terminates the connection."
+  },
+  {
+   "term": "Transport layer (4)",
+   "meaning": "The heart of the OSI model: reliable, error-free, in-sequence, end-to-end delivery with no loss or duplication. Uses the three-way handshake."
+  },
+  {
+   "term": "Network layer (3)",
+   "meaning": "Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here."
+  },
+  {
+   "term": "Data link layer (2)",
+   "meaning": "Breaks data into frames, detects errors with the Frame Check Sequence, implements flow control. Switches, bridges and WAPs work here; MAC addresses are Layer 2 addresses."
+  },
+  {
+   "term": "Physical layer (1)",
+   "meaning": "Moves individual bits as electrical pulses or light across the medium; defines voltages, timing, data rates, distances and connectors."
+  },
+  {
+   "term": "Three-way handshake",
+   "meaning": "The transport-layer method that establishes the connection between two devices, used for flow control."
+  },
+  {
+   "term": "Frame Check Sequence",
+   "meaning": "How the data link layer detects errors. The layer detects errors but does not perform error recovery."
+  },
+  {
+   "term": "Data encapsulation",
+   "meaning": "Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it."
+  },
+  {
+   "term": "Half duplex",
+   "meaning": "One wire is used; collisions can happen if both ends transmit at once, so it uses CSMA/CD."
+  },
+  {
+   "term": "Full duplex",
+   "meaning": "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent."
+  },
+  {
+   "term": "CSMA/CD",
+   "meaning": "Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions."
+  },
+  {
+   "term": "Ethernet cable",
+   "meaning": "A popular network cable for high-speed networking between devices such as PCs, routers and switches on a LAN. Made of 4 twisted pairs: orange, green, blue and brown."
+  },
+  {
+   "term": "Straight-through cable",
+   "meaning": "Connects different devices: computer to switch, hub to switch, router to computer."
+  },
+  {
+   "term": "Crossover cable",
+   "meaning": "Connects the same kind of device: computer to computer, router to router, switch to switch."
+  },
+  {
+   "term": "Rolled-over cable",
+   "meaning": "Not used for Ethernet connections; connects a host to a router's console serial (COM) port."
+  }
+ ],
+ "examples": [
+  {
+   "type": "p",
+   "text": "Short scenarios that apply the networking ideas."
+  },
+  {
+   "type": "h2",
+   "text": "Picking a cable"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Connect",
+    "Cable"
+   ],
+   "rows": [
+    [
+     "PC to switch",
+     "Straight-through"
+    ],
+    [
+     "Switch to switch",
+     "Crossover"
+    ],
+    [
+     "PC to PC",
+     "Crossover"
+    ],
+    [
+     "Laptop to router console port",
+     "Rolled-over"
+    ],
+    [
+     "Router to computer",
+     "Straight-through"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Which layer?"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Thing",
+    "OSI layer"
+   ],
+   "rows": [
+    [
+     "Router, IP address",
+     "Network (3)"
+    ],
+    [
+     "Switch, bridge, MAC address, frame",
+     "Data link (2)"
+    ],
+    [
+     "TCP, UDP, three-way handshake, segment",
+     "Transport (4)"
+    ],
+    [
+     "Encryption, compression, JPEG",
+     "Presentation (6)"
+    ],
+    [
+     "Log-on validation, start/end a session",
+     "Session (5)"
+    ],
+    [
+     "E-mail, file transfer, port numbers",
+     "Application (7)"
+    ],
+    [
+     "Voltages, connectors, bits",
+     "Physical (1)"
+    ]
+   ]
+  }
+ ],
+ "cheatsheet": [
+  {
+   "type": "h2",
+   "text": "Networking Fundamentals: one page"
+  },
+  {
+   "type": "p",
+   "text": "**OSI (top down):** 7 Application · 6 Presentation · 5 Session · 4 Transport (heart) · 3 Network · 2 Data Link · 1 Physical. ISO, 1974."
+  },
+  {
+   "type": "p",
+   "text": "**Units:** segment (L4) → packet (L3) → frame (L2) → bits (L1)."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Need",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Cheapest cable",
+     "Twisted pair"
+    ],
+    [
+     "Most bandwidth, least interference",
+     "Fiber optic"
+    ],
+    [
+     "Cable TV cable",
+     "Coaxial"
+    ],
+    [
+     "Single cable topology",
+     "Bus"
+    ],
+    [
+     "Central host",
+     "Star"
+    ],
+    [
+     "Circle",
+     "Ring"
+    ],
+    [
+     "Copies data to all ports",
+     "Hub"
+    ],
+    [
+     "Amplifies a weak signal",
+     "Repeater"
+    ],
+    [
+     "Digital ↔ analog",
+     "Modem"
+    ],
+    [
+     "Forwards packets between networks",
+     "Router (routing table)"
+    ],
+    [
+     "Different devices",
+     "Straight-through"
+    ],
+    [
+     "Same devices",
+     "Crossover"
+    ],
+    [
+     "Router console",
+     "Rolled-over"
+    ],
+    [
+     "Half duplex collisions",
+     "CSMA/CD"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Category",
+    "Data rate",
+    "Frequency"
+   ],
+   "rows": [
+    [
+     "Cat5",
+     "100 Mbps",
+     "100 MHz"
+    ],
+    [
+     "Cat5e",
+     "100 Mbps / 1 Gbps",
+     "100 MHz"
+    ],
+    [
+     "Cat6",
+     "1 Gbps / 10 Gbps",
+     "250 MHz"
+    ],
+    [
+     "Cat6a",
+     "1 Gbps / 10 Gbps",
+     "500 MHz"
+    ]
+   ]
+  }
+ ],
+ "infographics": [
+  {
+   "kind": "pyramid",
+   "title": "The OSI model",
+   "sub": "Seven layers, ISO 1974",
+   "levels": [
+    {
+     "t": "7 Application",
+     "d": "Access to network resources; services identified by port numbers"
+    },
+    {
+     "t": "6 Presentation",
+     "d": "Translate, encrypt and compress data"
+    },
+    {
+     "t": "5 Session",
+     "d": "Establish, manage and terminate sessions"
+    },
+    {
+     "t": "4 Transport",
+     "d": "Reliable process-to-process delivery and error recovery"
+    },
+    {
+     "t": "3 Network",
+     "d": "Move packets from source to destination; internetworking"
+    },
+    {
+     "t": "2 Data Link",
+     "d": "Organise bits into frames; hop-to-hop delivery"
+    },
+    {
+     "t": "1 Physical",
+     "d": "Transmit bits over a medium; mechanical and electrical specs"
+    }
+   ],
+   "keys": [
+    "▲ Upper (software) layers",
+    "▼ Lower (hardware) layers"
+   ],
+   "slide": 42
+  },
+  {
+   "kind": "flow",
+   "title": "Encapsulation",
+   "sub": "What the data is called at each layer",
+   "steps": [
+    {
+     "t": "Data",
+     "d": "Application, presentation, session"
+    },
+    {
+     "t": "Segment",
+     "d": "Transport header added"
+    },
+    {
+     "t": "Packet",
+     "d": "Network header added"
+    },
+    {
+     "t": "Frame",
+     "d": "Data link header and trailer"
+    },
+    {
+     "t": "Bits",
+     "d": "Physical layer sends them"
+    }
+   ],
+   "note": "The receiver strips the headers in reverse (de-capsulation).",
+   "slide": 59
+  },
+  {
+   "kind": "grid",
+   "title": "Transmission media",
+   "sub": "Physical and wireless",
+   "items": [
+    {
+     "t": "Twisted pair",
+     "d": "Cheapest; telephone systems"
+    },
+    {
+     "t": "Coaxial",
+     "d": "Braided shield; cable TV"
+    },
+    {
+     "t": "Fiber optic",
+     "d": "Most bandwidth; fragile, expensive"
+    },
+    {
+     "t": "ISDN",
+     "d": "Digital phone line, very high speed"
+    },
+    {
+     "t": "Microwave",
+     "d": "High-frequency radio"
+    },
+    {
+     "t": "Satellite",
+     "d": "Receive, amplify, retransmit"
+    },
+    {
+     "t": "Cellular",
+     "d": "Towers per cell"
+    },
+    {
+     "t": "Infrared",
+     "d": "Light waves to peripherals"
+    }
+   ],
+   "slide": 8
+  },
+  {
+   "kind": "grid",
+   "title": "Topologies",
+   "sub": "How the network is laid out",
+   "items": [
+    {
+     "t": "Bus",
+     "d": "Single line of cable"
+    },
+    {
+     "t": "Star",
+     "d": "Central host"
+    },
+    {
+     "t": "Ring",
+     "d": "Each node has two neighbours; a circle"
+    },
+    {
+     "t": "Hybrid",
+     "d": "Mix of layouts"
+    }
+   ],
+   "slide": 18
+  },
+  {
+   "kind": "compare",
+   "title": "Peer-to-peer vs client/server",
+   "sub": "The two major architectures",
+   "cols": [
+    {
+     "t": "Peer-to-peer (workgroup)",
+     "items": [
+      "Cheap, easy setup, no NOS",
+      "Built-in redundancy",
+      "Not very secure; no central storage",
+      "Hard version control"
+     ]
+    },
+    {
+     "t": "Client/server",
+     "tone": "good",
+     "items": [
+      "Very secure, reliable",
+      "Better performance",
+      "Centralised backup",
+      "Needs professional admin; costly software"
+     ]
+    }
+   ],
+   "slide": 34
+  },
+  {
+   "kind": "compare",
+   "title": "LAN vs MAN vs WAN",
+   "sub": "Size, speed and ownership",
+   "cols": [
+    {
+     "t": "LAN",
+     "items": [
+      "Small area; private",
+      "Easy to maintain",
+      "High data rate, low bandwidth"
+     ]
+    },
+    {
+     "t": "MAN",
+     "items": [
+      "Town or city",
+      "Fibre optic",
+      "Moderate everything"
+     ]
+    },
+    {
+     "t": "WAN",
+     "items": [
+      "Countries; private or public",
+      "PSTN or satellite",
+      "High bandwidth, low data rate"
+     ]
+    }
+   ],
+   "slide": 40
+  },
+  {
+   "kind": "grid",
+   "title": "Network hardware",
+   "sub": "What each device does",
+   "items": [
+    {
+     "t": "NIC",
+     "d": "Connects a device to the media"
+    },
+    {
+     "t": "Hub",
+     "d": "Copies data to every other port"
+    },
+    {
+     "t": "Repeater",
+     "d": "Amplifies and retransmits"
+    },
+    {
+     "t": "Modem",
+     "d": "Digital ↔ analog"
+    },
+    {
+     "t": "Switch",
+     "d": "Layer 2, frames, MAC"
+    },
+    {
+     "t": "Router",
+     "d": "Layer 3, routing table, packets"
+    }
+   ],
+   "slide": 27
+  },
+  {
+   "kind": "compare",
+   "title": "Ethernet cables",
+   "sub": "Which cable for which link",
+   "cols": [
+    {
+     "t": "Straight-through",
+     "items": [
+      "Different devices",
+      "PC–switch, hub–switch, router–PC"
+     ]
+    },
+    {
+     "t": "Crossover",
+     "tone": "warn",
+     "items": [
+      "Same devices",
+      "PC–PC, switch–switch, router–router"
+     ]
+    },
+    {
+     "t": "Rolled-over",
+     "tone": "good",
+     "items": [
+      "Host to router console (COM)",
+      "Not for Ethernet links"
+     ]
+    }
+   ],
+   "slide": 65
+  },
+  {
+   "kind": "stats",
+   "title": "Ethernet categories",
+   "sub": "Signal frequency",
+   "items": [
+    {
+     "n": "100 MHz",
+     "l": "Cat5 (100 Mbps)"
+    },
+    {
+     "n": "100 MHz",
+     "l": "Cat5e (up to 1 Gbps)"
+    },
+    {
+     "n": "250 MHz",
+     "l": "Cat6 (1–10 Gbps)"
+    },
+    {
+     "n": "500 MHz",
+     "l": "Cat6a (1–10 Gbps)"
+    }
+   ],
+   "slide": 63
+  }
+ ],
+ "questions": [
+  {
+   "id": "net9-001",
+   "section": "A",
+   "q": "What is a computer network?",
+   "answer": "Two or more computers that are linked together",
+   "wrong": [
+    "A single computer with many users",
+    "A program that stores files on one disk",
+    "A cable that connects a printer to a computer"
+   ],
+   "why": "A network is simply two or more computers linked together.",
+   "level": 1
+  },
+  {
+   "id": "net9-002",
+   "section": "A",
+   "q": "In one word, why do we use networks?",
+   "answer": "Convenience",
+   "wrong": [
+    "Entertainment",
+    "Decoration",
+    "Isolation"
+   ],
+   "why": "The question 'why use networks' can be answered in one word: convenience.",
+   "level": 1
+  },
+  {
+   "id": "net9-003",
+   "section": "A",
+   "q": "Which of these is a benefit of a network?",
+   "answer": "Hardware sharing",
+   "wrong": [
+    "Virus attacks",
+    "System failures",
+    "Computer hackers"
+   ],
+   "why": "Benefits: information, hardware and software sharing, and a collaborative environment.",
+   "level": 1
+  },
+  {
+   "id": "net9-004",
+   "section": "A",
+   "q": "Installing a program once on the server so every user can access it is an example of:",
+   "answer": "Software sharing",
+   "wrong": [
+    "Hardware sharing",
+    "Peer-to-peer",
+    "Data encapsulation"
+   ],
+   "why": "Software sharing: install on the server instead of on each computer.",
+   "level": 2
+  },
+  {
+   "id": "net9-005",
+   "section": "A",
+   "q": "Which of these is a risk of network computing?",
+   "answer": "Virus attacks",
+   "wrong": [
+    "Information sharing",
+    "Software sharing",
+    "Collaborative environment"
+   ],
+   "why": "Risks: equipment malfunctions, system failures, hackers and virus attacks.",
+   "level": 1
+  },
+  {
+   "id": "net9-006",
+   "section": "A",
+   "q": "Floods, storms, fires and electrical disturbances can cause:",
+   "answer": "Equipment malfunctions and system failures",
+   "wrong": [
+    "Faster data rates",
+    "Lower cable costs",
+    "Better collaboration"
+   ],
+   "why": "Malfunctions and failures may be caused by natural disasters and electrical disturbances.",
+   "level": 2
+  },
+  {
+   "id": "net9-007",
+   "section": "A",
+   "q": "Most WANs are made up of:",
+   "answer": "Several connected LANs",
+   "wrong": [
+    "A single computer",
+    "One hub",
+    "A single cable"
+   ],
+   "why": "Most WANs are made up of several connected LANs.",
+   "level": 1
+  },
+  {
+   "id": "net9-008",
+   "section": "A",
+   "q": "What is the primary difference between a LAN and a WAN?",
+   "answer": "The geographical area they cover",
+   "wrong": [
+    "The colour of the cables",
+    "The number of printers",
+    "The operating system used"
+   ],
+   "why": "A LAN is confined to a limited area; a WAN covers a large geographical area.",
+   "level": 1
+  },
+  {
+   "id": "net9-009",
+   "section": "B",
+   "q": "The link through which data is transmitted from one computer to another is called the:",
+   "answer": "Communications channel",
+   "wrong": [
+    "Routing table",
+    "Session layer",
+    "Network interface"
+   ],
+   "why": "That link is the communications channel.",
+   "level": 1
+  },
+  {
+   "id": "net9-010",
+   "section": "B",
+   "q": "Transmission media may be either:",
+   "answer": "Physical or wireless",
+   "wrong": [
+    "Upper or lower",
+    "Public or private",
+    "Analog or binary"
+   ],
+   "why": "Media may be physical or wireless.",
+   "level": 1
+  },
+  {
+   "id": "net9-011",
+   "section": "B",
+   "q": "Which is the least expensive type of cable?",
+   "answer": "Twisted-pair cable",
+   "wrong": [
+    "Fiber-optic cable",
+    "Coaxial cable",
+    "ISDN line"
+   ],
+   "why": "Twisted pair is the least expensive, used in many telephone systems.",
+   "level": 1
+  },
+  {
+   "id": "net9-012",
+   "section": "B",
+   "q": "Twisted-pair cable consists of:",
+   "answer": "Two independently insulated wires twisted around each other",
+   "wrong": [
+    "Hundreds of glass fibres",
+    "An insulated centre wire inside braided wire",
+    "A digital telephone line"
+   ],
+   "why": "Two insulated wires twisted together.",
+   "level": 1
+  },
+  {
+   "id": "net9-013",
+   "section": "B",
+   "q": "Which cable is the primary type used by the cable television industry?",
+   "answer": "Coaxial cable",
+   "wrong": [
+    "Twisted-pair cable",
+    "Fiber-optic cable",
+    "Rolled-over cable"
+   ],
+   "why": "Coaxial is the cable TV industry's main cabling.",
+   "level": 1
+  },
+  {
+   "id": "net9-014",
+   "section": "B",
+   "q": "An insulated centre wire grounded by a shield of braided wire describes:",
+   "answer": "Coaxial cable",
+   "wrong": [
+    "Fiber-optic cable",
+    "Twisted-pair cable",
+    "Infrared"
+   ],
+   "why": "That is coaxial cable.",
+   "level": 2
+  },
+  {
+   "id": "net9-015",
+   "section": "B",
+   "q": "Which cable is made of hundreds of clear fiberglass or plastic fibres?",
+   "answer": "Fiber-optic cable",
+   "wrong": [
+    "Coaxial cable",
+    "Twisted-pair cable",
+    "Ethernet crossover cable"
+   ],
+   "why": "Fiber optic contains hundreds of clear glass or plastic threads.",
+   "level": 1
+  },
+  {
+   "id": "net9-016",
+   "section": "B",
+   "q": "Which of these is NOT true of fiber-optic cable?",
+   "answer": "It is cheap and very robust",
+   "wrong": [
+    "It has greater bandwidth",
+    "It is lighter than metal wires",
+    "It is less susceptible to interference"
+   ],
+   "why": "Fiber optic is fragile and expensive.",
+   "level": 2
+  },
+  {
+   "id": "net9-017",
+   "section": "B",
+   "q": "A special digital telephone line that transmits and receives at very high speeds is:",
+   "answer": "An ISDN line",
+   "wrong": [
+    "A coaxial cable",
+    "A microwave system",
+    "A hub"
+   ],
+   "why": "ISDN is a special digital telephone line.",
+   "level": 1
+  },
+  {
+   "id": "net9-018",
+   "section": "B",
+   "q": "Which wireless medium transmits data via high-frequency radio signals through the atmosphere?",
+   "answer": "Microwave system",
+   "wrong": [
+    "Infrared",
+    "Twisted pair",
+    "ISDN"
+   ],
+   "why": "Microwave uses high-frequency radio signals.",
+   "level": 1
+  },
+  {
+   "id": "net9-019",
+   "section": "B",
+   "q": "Which system receives transmitted signals, amplifies them and transmits them to the appropriate locations?",
+   "answer": "Satellite system",
+   "wrong": [
+    "Cellular technology",
+    "Coaxial cable",
+    "Hub"
+   ],
+   "why": "Satellites receive, amplify and retransmit.",
+   "level": 2
+  },
+  {
+   "id": "net9-020",
+   "section": "B",
+   "q": "Cellular technology picks up radio signals within a specific area called a:",
+   "answer": "Cell",
+   "wrong": [
+    "Ring",
+    "Segment",
+    "Frame"
+   ],
+   "why": "Antennas pick up signals within an area called a cell.",
+   "level": 1
+  },
+  {
+   "id": "net9-021",
+   "section": "B",
+   "q": "Which technology transmits data as light waves between PCs and peripherals?",
+   "answer": "Infrared",
+   "wrong": [
+    "Microwave",
+    "Satellite",
+    "Coaxial"
+   ],
+   "why": "Infrared transmits data as infrared light waves.",
+   "level": 1
+  },
+  {
+   "id": "net9-022",
+   "section": "C",
+   "q": "Networks are usually classified by which three properties?",
+   "answer": "Topology, protocol and architecture",
+   "wrong": [
+    "Speed, colour and size",
+    "Cable, printer and server",
+    "Client, server and router"
+   ],
+   "why": "Topology, protocol and architecture.",
+   "level": 1
+  },
+  {
+   "id": "net9-023",
+   "section": "C",
+   "q": "What is a network topology?",
+   "answer": "The way computers and peripherals are configured to form a network",
+   "wrong": [
+    "The speed of the network",
+    "A list of users",
+    "The cost of the cables"
+   ],
+   "why": "Topology is the layout.",
+   "level": 1
+  },
+  {
+   "id": "net9-024",
+   "section": "C",
+   "q": "In which topology are all computers linked by a single line of cable?",
+   "answer": "Bus",
+   "wrong": [
+    "Star",
+    "Ring",
+    "Hybrid"
+   ],
+   "why": "Bus: a single line of cable.",
+   "level": 1
+  },
+  {
+   "id": "net9-025",
+   "section": "C",
+   "q": "In a star topology, devices are linked to a central computer called a:",
+   "answer": "Host",
+   "wrong": [
+    "Peer",
+    "Repeater",
+    "Ring"
+   ],
+   "why": "Star: linked to a central host.",
+   "level": 1
+  },
+  {
+   "id": "net9-026",
+   "section": "C",
+   "q": "In which topology is each computer connected to two others, forming a circle?",
+   "answer": "Ring",
+   "wrong": [
+    "Bus",
+    "Star",
+    "Hybrid"
+   ],
+   "why": "Ring: two neighbours each, forming a circle.",
+   "level": 1
+  },
+  {
+   "id": "net9-027",
+   "section": "C",
+   "q": "A network that combines different layout types is a:",
+   "answer": "Hybrid topology",
+   "wrong": [
+    "Bus topology",
+    "Star topology",
+    "Ring topology"
+   ],
+   "why": "Hybrid mixes topologies.",
+   "level": 1
+  },
+  {
+   "id": "net9-028",
+   "section": "C",
+   "q": "In client/server networking, the client is the computer that:",
+   "answer": "Requests resources from the server",
+   "wrong": [
+    "Hosts resources for others",
+    "Provides the security",
+    "Forwards packets between networks"
+   ],
+   "why": "The client requests; the server hosts and secures.",
+   "level": 1
+  },
+  {
+   "id": "net9-029",
+   "section": "C",
+   "q": "Which networks are also known as workgroups?",
+   "answer": "Peer-to-peer networks",
+   "wrong": [
+    "Client/server networks",
+    "Wide area networks",
+    "Storage area networks"
+   ],
+   "why": "Peer-to-peer networks are also called workgroups.",
+   "level": 1
+  },
+  {
+   "id": "net9-030",
+   "section": "C",
+   "q": "A network where every computer acts as both a client and a server is:",
+   "answer": "Peer-to-peer",
+   "wrong": [
+    "Client/server",
+    "SAN",
+    "MAN"
+   ],
+   "why": "That is peer-to-peer.",
+   "level": 2
+  },
+  {
+   "id": "net9-031",
+   "section": "C",
+   "q": "What does SAN stand for?",
+   "answer": "Storage Area Network",
+   "wrong": [
+    "Server Access Node",
+    "System Area Network",
+    "Secure Application Network"
+   ],
+   "why": "SAN: Storage Area Network.",
+   "level": 1
+  },
+  {
+   "id": "net9-032",
+   "section": "C",
+   "q": "A series of storage devices networked together for very fast data storage is a:",
+   "answer": "SAN",
+   "wrong": [
+    "MAN",
+    "LAN",
+    "NOS"
+   ],
+   "why": "A SAN networks storage devices for fast storage.",
+   "level": 2
+  },
+  {
+   "id": "net9-033",
+   "section": "C",
+   "q": "What does NOS stand for?",
+   "answer": "Network Operating System",
+   "wrong": [
+    "Network Output Signal",
+    "Node Ownership Standard",
+    "New Online Service"
+   ],
+   "why": "NOS: Network Operating System.",
+   "level": 1
+  },
+  {
+   "id": "net9-034",
+   "section": "C",
+   "q": "What does NIC stand for?",
+   "answer": "Network Interface Card",
+   "wrong": [
+    "Network Internet Cable",
+    "Node Integration Code",
+    "Network Information Centre"
+   ],
+   "why": "NIC: Network Interface Card.",
+   "level": 1
+  },
+  {
+   "id": "net9-035",
+   "section": "C",
+   "q": "A device that lets a computer connect to a network through the media is a:",
+   "answer": "NIC",
+   "wrong": [
+    "Modem",
+    "Router",
+    "Repeater"
+   ],
+   "why": "The NIC connects a device to the network media.",
+   "level": 1
+  },
+  {
+   "id": "net9-036",
+   "section": "C",
+   "q": "The hub's major function is to:",
+   "answer": "Replicate data it receives from one device to all others",
+   "wrong": [
+    "Choose the best path using a routing table",
+    "Convert digital data to analog",
+    "Amplify a weak signal between two segments"
+   ],
+   "why": "A hub copies data to every other device.",
+   "level": 1
+  },
+  {
+   "id": "net9-037",
+   "section": "C",
+   "q": "Why do electrical signals in copper wires weaken?",
+   "answer": "Because of the wire's electrical resistance",
+   "wrong": [
+    "Because of encryption",
+    "Because of the routing table",
+    "Because of the three-way handshake"
+   ],
+   "why": "Signals weaken due to the wire's resistance, limiting cable length.",
+   "level": 2
+  },
+  {
+   "id": "net9-038",
+   "section": "C",
+   "q": "Which device amplifies a signal from one cable segment and retransmits it to another?",
+   "answer": "Repeater",
+   "wrong": [
+    "Hub",
+    "Modem",
+    "NIC"
+   ],
+   "why": "A repeater amplifies and retransmits.",
+   "level": 1
+  },
+  {
+   "id": "net9-039",
+   "section": "C",
+   "q": "What does Modem stand for?",
+   "answer": "MOdulator-DEModulator",
+   "wrong": [
+    "Modern Device Manager",
+    "Mobile Data Emitter",
+    "Multiple Device Modulator"
+   ],
+   "why": "Modem = MOdulator-DEModulator.",
+   "level": 1
+  },
+  {
+   "id": "net9-040",
+   "section": "C",
+   "q": "A modem converts:",
+   "answer": "Digital data to analog signals and back",
+   "wrong": [
+    "IP addresses to MAC addresses",
+    "Frames to packets",
+    "Light to radio waves"
+   ],
+   "why": "It converts digital pulses to audible tones and back.",
+   "level": 1
+  },
+  {
+   "id": "net9-041",
+   "section": "C",
+   "q": "Which device connects two or more networks and forwards data packets between them?",
+   "answer": "Router",
+   "wrong": [
+    "Hub",
+    "Repeater",
+    "NIC"
+   ],
+   "why": "A router forwards packets between networks.",
+   "level": 1
+  },
+  {
+   "id": "net9-042",
+   "section": "C",
+   "q": "A router decides which segment to forward data to using its:",
+   "answer": "Routing table",
+   "wrong": [
+    "MAC table of colours",
+    "Frame Check Sequence",
+    "Port number list"
+   ],
+   "why": "The router consults its routing table.",
+   "level": 2
+  },
+  {
+   "id": "net9-043",
+   "section": "D",
+   "q": "Network architecture refers to:",
+   "answer": "The way a network is designed and built",
+   "wrong": [
+    "The colour of the cables",
+    "The speed of the modem",
+    "The list of users"
+   ],
+   "why": "Architecture is how a network is designed and built.",
+   "level": 1
+  },
+  {
+   "id": "net9-044",
+   "section": "D",
+   "q": "What are the two major types of network architecture?",
+   "answer": "Peer-to-peer and client/server",
+   "wrong": [
+    "LAN and WAN",
+    "Bus and star",
+    "Half duplex and full duplex"
+   ],
+   "why": "Peer-to-peer and client/server.",
+   "level": 1
+  },
+  {
+   "id": "net9-045",
+   "section": "D",
+   "q": "Which architecture is used to connect a small number of computers?",
+   "answer": "Peer-to-peer",
+   "wrong": [
+    "Client/server",
+    "WAN",
+    "MAN"
+   ],
+   "why": "P2P workgroups connect a small number of computers.",
+   "level": 1
+  },
+  {
+   "id": "net9-046",
+   "section": "D",
+   "q": "Which is an advantage of peer-to-peer architecture?",
+   "answer": "No NOS is required",
+   "wrong": [
+    "Very secure",
+    "Centralised backup",
+    "Better performance"
+   ],
+   "why": "P2P needs no NOS; security and central backup belong to client/server.",
+   "level": 2
+  },
+  {
+   "id": "net9-047",
+   "section": "D",
+   "q": "Which is a disadvantage of peer-to-peer architecture?",
+   "answer": "Not very secure",
+   "wrong": [
+    "Requires professional administration",
+    "Expensive dedicated software",
+    "More hardware-intensive"
+   ],
+   "why": "P2P is not very secure and has no central storage.",
+   "level": 2
+  },
+  {
+   "id": "net9-048",
+   "section": "D",
+   "q": "Hard version control and no central point of storage are disadvantages of:",
+   "answer": "Peer-to-peer architecture",
+   "wrong": [
+    "Client/server architecture",
+    "Fiber-optic cabling",
+    "Full duplex"
+   ],
+   "why": "Those are P2P disadvantages.",
+   "level": 2
+  },
+  {
+   "id": "net9-049",
+   "section": "D",
+   "q": "Which is an advantage of client/server architecture?",
+   "answer": "Centralised backup",
+   "wrong": [
+    "No NOS required",
+    "Easy setup and low cost",
+    "Uses less expensive hardware"
+   ],
+   "why": "Client/server: very secure, better performance, centralised backup, very reliable.",
+   "level": 2
+  },
+  {
+   "id": "net9-050",
+   "section": "D",
+   "q": "Which is a disadvantage of client/server architecture?",
+   "answer": "Requires professional administration",
+   "wrong": [
+    "Not very secure",
+    "No central storage",
+    "Hard to maintain version control"
+   ],
+   "why": "Client/server needs professional admin and costly software.",
+   "level": 2
+  },
+  {
+   "id": "net9-051",
+   "section": "D",
+   "q": "Which network is used in a small area such as an office?",
+   "answer": "LAN",
+   "wrong": [
+    "WAN",
+    "MAN",
+    "SAN"
+   ],
+   "why": "LAN: small area, office or organisation.",
+   "level": 1
+  },
+  {
+   "id": "net9-052",
+   "section": "D",
+   "q": "Which network covers a town or city?",
+   "answer": "MAN",
+   "wrong": [
+    "LAN",
+    "WAN",
+    "SAN"
+   ],
+   "why": "MAN: a town or city.",
+   "level": 1
+  },
+  {
+   "id": "net9-053",
+   "section": "D",
+   "q": "Which network covers countries and uses public networks, telephone lines, satellites or leased lines?",
+   "answer": "WAN",
+   "wrong": [
+    "LAN",
+    "MAN",
+    "SAN"
+   ],
+   "why": "WAN covers a larger area than a MAN.",
+   "level": 1
+  },
+  {
+   "id": "net9-054",
+   "section": "D",
+   "q": "A MAN enables high-speed connections using:",
+   "answer": "Fiber optic",
+   "wrong": [
+    "Infrared",
+    "Floppy disks",
+    "Rolled-over cables"
+   ],
+   "why": "MAN: high-speed connections using fibre optic.",
+   "level": 2
+  },
+  {
+   "id": "net9-055",
+   "section": "D",
+   "q": "Which network type has the highest data rate (speed)?",
+   "answer": "LAN",
+   "wrong": [
+    "WAN",
+    "MAN",
+    "They are all equal"
+   ],
+   "why": "LAN data rate is high; WAN low; MAN moderate.",
+   "level": 2
+  },
+  {
+   "id": "net9-056",
+   "section": "D",
+   "q": "Which network type has high bandwidth but a low data rate?",
+   "answer": "WAN",
+   "wrong": [
+    "LAN",
+    "MAN",
+    "SAN"
+   ],
+   "why": "WAN: bandwidth high, data rate low.",
+   "level": 2
+  },
+  {
+   "id": "net9-057",
+   "section": "D",
+   "q": "Which network type is easy to design and maintain?",
+   "answer": "LAN",
+   "wrong": [
+    "WAN",
+    "MAN",
+    "All three equally"
+   ],
+   "why": "LAN design and maintenance is easy; WAN and MAN are not.",
+   "level": 2
+  },
+  {
+   "id": "net9-058",
+   "section": "D",
+   "q": "Ownership of a LAN is usually:",
+   "answer": "Private",
+   "wrong": [
+    "Public only",
+    "Government only",
+    "Shared by all ISPs"
+   ],
+   "why": "LAN ownership is private; WAN and MAN can be private or public.",
+   "level": 2
+  },
+  {
+   "id": "net9-059",
+   "section": "E",
+   "q": "What does OSI stand for?",
+   "answer": "Open Systems Interconnection",
+   "wrong": [
+    "Online Service Integration",
+    "Open Source Internet",
+    "Operating System Interface"
+   ],
+   "why": "OSI: Open Systems Interconnection.",
+   "level": 1
+  },
+  {
+   "id": "net9-060",
+   "section": "E",
+   "q": "Which organisation developed the OSI model?",
+   "answer": "The ISO (International Organization for Standardization)",
+   "wrong": [
+    "The IEEE",
+    "Microsoft",
+    "The cable television industry"
+   ],
+   "why": "The ISO developed it.",
+   "level": 1
+  },
+  {
+   "id": "net9-061",
+   "section": "E",
+   "q": "In what year was the OSI model developed?",
+   "answer": "1974",
+   "wrong": [
+    "1994",
+    "1984",
+    "2004"
+   ],
+   "why": "Developed by the ISO in 1974.",
+   "level": 1
+  },
+  {
+   "id": "net9-062",
+   "section": "E",
+   "q": "How many layers does the OSI model have?",
+   "answer": "Seven",
+   "wrong": [
+    "Four",
+    "Five",
+    "Nine"
+   ],
+   "why": "Seven layers.",
+   "level": 1
+  },
+  {
+   "id": "net9-063",
+   "section": "E",
+   "q": "Which is Layer 7 of the OSI model?",
+   "answer": "Application",
+   "wrong": [
+    "Physical",
+    "Transport",
+    "Session"
+   ],
+   "why": "Layer 7 is Application.",
+   "level": 1
+  },
+  {
+   "id": "net9-064",
+   "section": "E",
+   "q": "Which is Layer 1 of the OSI model?",
+   "answer": "Physical",
+   "wrong": [
+    "Application",
+    "Data Link",
+    "Network"
+   ],
+   "why": "Layer 1 is Physical.",
+   "level": 1
+  },
+  {
+   "id": "net9-065",
+   "section": "E",
+   "q": "Which is the correct order of the OSI layers from 7 down to 1?",
+   "answer": "Application, Presentation, Session, Transport, Network, Data Link, Physical",
+   "wrong": [
+    "Application, Session, Presentation, Network, Transport, Data Link, Physical",
+    "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+    "Application, Presentation, Transport, Session, Network, Physical, Data Link"
+   ],
+   "why": "7 Application down to 1 Physical.",
+   "level": 2
+  },
+  {
+   "id": "net9-066",
+   "section": "E",
+   "q": "Which layer is known as the heart of the OSI model?",
+   "answer": "Transport layer",
+   "wrong": [
+    "Network layer",
+    "Physical layer",
+    "Application layer"
+   ],
+   "why": "Transport is the heart of OSI.",
+   "level": 1
+  },
+  {
+   "id": "net9-067",
+   "section": "E",
+   "q": "The upper layers of the OSI model are also called the:",
+   "answer": "Software layers",
+   "wrong": [
+    "Hardware layers",
+    "Cable layers",
+    "Wireless layers"
+   ],
+   "why": "Upper layers = software layers; lower = hardware layers.",
+   "level": 2
+  },
+  {
+   "id": "net9-068",
+   "section": "E",
+   "q": "Which layer is also known as the desktop layer?",
+   "answer": "Application layer",
+   "wrong": [
+    "Session layer",
+    "Data link layer",
+    "Presentation layer"
+   ],
+   "why": "Application layer = desktop layer.",
+   "level": 1
+  },
+  {
+   "id": "net9-069",
+   "section": "E",
+   "q": "At the application layer, services are identified using:",
+   "answer": "Port numbers",
+   "wrong": [
+    "MAC addresses",
+    "Frame Check Sequences",
+    "Routing tables"
+   ],
+   "why": "Ports are the entry and exit points; services are identified by port numbers.",
+   "level": 2
+  },
+  {
+   "id": "net9-070",
+   "section": "E",
+   "q": "File types such as JPEG, GIF, MPEG and TIFF belong to which layer?",
+   "answer": "Presentation",
+   "wrong": [
+    "Session",
+    "Transport",
+    "Network"
+   ],
+   "why": "Presentation layer file types: JPEG, ASCII, GIF, MPEG, MIDI, TIFF.",
+   "level": 2
+  },
+  {
+   "id": "net9-071",
+   "section": "E",
+   "q": "Data encryption, compression and translation happen at the:",
+   "answer": "Presentation layer",
+   "wrong": [
+    "Physical layer",
+    "Network layer",
+    "Data link layer"
+   ],
+   "why": "Presentation: translate, encrypt and compress.",
+   "level": 1
+  },
+  {
+   "id": "net9-072",
+   "section": "E",
+   "q": "Which layer starts, controls and ends conversations between applications?",
+   "answer": "Session layer",
+   "wrong": [
+    "Transport layer",
+    "Network layer",
+    "Physical layer"
+   ],
+   "why": "Session layer controls the dialogue.",
+   "level": 1
+  },
+  {
+   "id": "net9-073",
+   "section": "E",
+   "q": "Log-on and password validation is handled by the:",
+   "answer": "Session layer",
+   "wrong": [
+    "Presentation layer",
+    "Data link layer",
+    "Physical layer"
+   ],
+   "why": "The session layer handles log-on or password validation.",
+   "level": 2
+  },
+  {
+   "id": "net9-074",
+   "section": "E",
+   "q": "Which layer ensures data units are delivered error free, in sequence, with no loss or duplication?",
+   "answer": "Transport layer",
+   "wrong": [
+    "Session layer",
+    "Physical layer",
+    "Application layer"
+   ],
+   "why": "Transport ensures reliable delivery.",
+   "level": 1
+  },
+  {
+   "id": "net9-075",
+   "section": "E",
+   "q": "The three-way handshake is used at the:",
+   "answer": "Transport layer",
+   "wrong": [
+    "Physical layer",
+    "Presentation layer",
+    "Data link layer"
+   ],
+   "why": "Transport uses the three-way handshake for flow control.",
+   "level": 1
+  },
+  {
+   "id": "net9-076",
+   "section": "E",
+   "q": "The three-way handshake helps to:",
+   "answer": "Establish the connection between two devices",
+   "wrong": [
+    "Encrypt data",
+    "Convert digital to analog",
+    "Amplify a signal"
+   ],
+   "why": "It establishes the connection.",
+   "level": 2
+  },
+  {
+   "id": "net9-077",
+   "section": "E",
+   "q": "Which of these is NOT a task of the transport layer?",
+   "answer": "Converting data into light pulses",
+   "wrong": [
+    "Segmentation",
+    "Multiplexing and de-multiplexing",
+    "Sequencing and reassembling"
+   ],
+   "why": "Moving bits as light is the physical layer's job.",
+   "level": 2
+  },
+  {
+   "id": "net9-078",
+   "section": "E",
+   "q": "The two methods of transporting data at the transport layer are:",
+   "answer": "Connection-oriented and connectionless",
+   "wrong": [
+    "Bus and ring",
+    "Half and full duplex",
+    "Upper and lower"
+   ],
+   "why": "Connection-oriented and connectionless.",
+   "level": 2
+  },
+  {
+   "id": "net9-079",
+   "section": "E",
+   "q": "Routers and L3 switches work at which layer?",
+   "answer": "Network layer",
+   "wrong": [
+    "Data link layer",
+    "Physical layer",
+    "Session layer"
+   ],
+   "why": "Network layer (Layer 3).",
+   "level": 1
+  },
+  {
+   "id": "net9-080",
+   "section": "E",
+   "q": "Which layer is the IP-address-understanding layer?",
+   "answer": "Network layer",
+   "wrong": [
+    "Data link layer",
+    "Transport layer",
+    "Application layer"
+   ],
+   "why": "The network layer uses logical (IP) addressing.",
+   "level": 1
+  },
+  {
+   "id": "net9-081",
+   "section": "E",
+   "q": "Which layer defines the most optimum path a packet should take from source to destination?",
+   "answer": "Network layer",
+   "wrong": [
+    "Session layer",
+    "Presentation layer",
+    "Physical layer"
+   ],
+   "why": "The network layer routes packets along the best path.",
+   "level": 2
+  },
+  {
+   "id": "net9-082",
+   "section": "E",
+   "q": "Switches operate at which layer?",
+   "answer": "Layer 2 (Data Link)",
+   "wrong": [
+    "Layer 3 (Network)",
+    "Layer 1 (Physical)",
+    "Layer 4 (Transport)"
+   ],
+   "why": "Switches operate at Layer 2, as do bridges.",
+   "level": 1
+  },
+  {
+   "id": "net9-083",
+   "section": "E",
+   "q": "MAC addresses are known as:",
+   "answer": "Layer 2 addresses",
+   "wrong": [
+    "Layer 3 addresses",
+    "Layer 4 addresses",
+    "Layer 7 addresses"
+   ],
+   "why": "MAC addresses are Layer 2 addresses.",
+   "level": 1
+  },
+  {
+   "id": "net9-084",
+   "section": "E",
+   "q": "The data link layer detects errors using the:",
+   "answer": "Frame Check Sequence",
+   "wrong": [
+    "Three-way handshake",
+    "Routing table",
+    "Port number"
+   ],
+   "why": "Error detection is by the Frame Check Sequence.",
+   "level": 2
+  },
+  {
+   "id": "net9-085",
+   "section": "E",
+   "q": "Which statement about the data link layer is true?",
+   "answer": "It detects errors but does not perform error recovery",
+   "wrong": [
+    "It performs error recovery but no detection",
+    "It routes packets between networks",
+    "It encrypts data"
+   ],
+   "why": "FCS detects errors; there is no recovery at Layer 2.",
+   "level": 2
+  },
+  {
+   "id": "net9-086",
+   "section": "E",
+   "q": "Wireless Access Points (WAPs) operate at which layer?",
+   "answer": "Data link layer",
+   "wrong": [
+    "Network layer",
+    "Application layer",
+    "Session layer"
+   ],
+   "why": "WAPs operate at Layer 2.",
+   "level": 2
+  },
+  {
+   "id": "net9-087",
+   "section": "E",
+   "q": "Which layer moves individual bits from one node to the next?",
+   "answer": "Physical layer",
+   "wrong": [
+    "Data link layer",
+    "Network layer",
+    "Transport layer"
+   ],
+   "why": "Physical: movement of individual bits hop to hop.",
+   "level": 1
+  },
+  {
+   "id": "net9-088",
+   "section": "E",
+   "q": "On a fiber-optic cable, data at the physical layer travels as:",
+   "answer": "Light",
+   "wrong": [
+    "Electrical pulses",
+    "Radio waves",
+    "Frames"
+   ],
+   "why": "Electrical pulses on coax or twisted pair; light on fibre.",
+   "level": 2
+  },
+  {
+   "id": "net9-089",
+   "section": "E",
+   "q": "At the transport layer, data is called a:",
+   "answer": "Segment",
+   "wrong": [
+    "Frame",
+    "Packet",
+    "Bit"
+   ],
+   "why": "Transport: segment; network: packet; data link: frame.",
+   "level": 2
+  },
+  {
+   "id": "net9-090",
+   "section": "E",
+   "q": "At the data link layer, data is called a:",
+   "answer": "Frame",
+   "wrong": [
+    "Segment",
+    "Packet",
+    "Bit"
+   ],
+   "why": "The data link layer organises bits into frames.",
+   "level": 2
+  },
+  {
+   "id": "net9-091",
+   "section": "E",
+   "q": "At the network layer, data is called a:",
+   "answer": "Packet",
+   "wrong": [
+    "Frame",
+    "Segment",
+    "Bit"
+   ],
+   "why": "The network layer moves packets.",
+   "level": 2
+  },
+  {
+   "id": "net9-092",
+   "section": "E",
+   "q": "Which protocol belongs to the network layer?",
+   "answer": "IP",
+   "wrong": [
+    "HTTP",
+    "TCP",
+    "FTP"
+   ],
+   "why": "Network: IP, ARP/RARP, ICMP, IGMP.",
+   "level": 2
+  },
+  {
+   "id": "net9-093",
+   "section": "E",
+   "q": "Which protocols belong to the transport layer?",
+   "answer": "TCP and UDP",
+   "wrong": [
+    "HTTP and SMTP",
+    "IP and ICMP",
+    "PPP and FDDI"
+   ],
+   "why": "Transport: SCTP, TCP, UDP.",
+   "level": 2
+  },
+  {
+   "id": "net9-094",
+   "section": "E",
+   "q": "Which protocol belongs to the application layer?",
+   "answer": "SMTP",
+   "wrong": [
+    "UDP",
+    "ARP",
+    "PPP"
+   ],
+   "why": "Application: Telnet, FTP, SMTP, HTTP, DNS, SNMP.",
+   "level": 2
+  },
+  {
+   "id": "net9-095",
+   "section": "F",
+   "q": "Which uses one wire to connect and transmit data?",
+   "answer": "Half duplex",
+   "wrong": [
+    "Full duplex",
+    "Fiber optic",
+    "Crossover"
+   ],
+   "why": "Half duplex uses one wire.",
+   "level": 1
+  },
+  {
+   "id": "net9-096",
+   "section": "F",
+   "q": "Which protocol does half-duplex Ethernet use?",
+   "answer": "CSMA/CD",
+   "wrong": [
+    "TCP",
+    "FDDI",
+    "DNS"
+   ],
+   "why": "Half duplex uses CSMA/CD.",
+   "level": 1
+  },
+  {
+   "id": "net9-097",
+   "section": "F",
+   "q": "Which statement about full duplex is true?",
+   "answer": "There are no chances of collision",
+   "wrong": [
+    "It uses CSMA/CD",
+    "It uses only one wire",
+    "Collisions happen when both ends transmit"
+   ],
+   "why": "Full duplex: two wires, no collisions.",
+   "level": 2
+  },
+  {
+   "id": "net9-098",
+   "section": "F",
+   "q": "What does CSMA/CD stand for?",
+   "answer": "Carrier Sense Multiple Access with Collision Detection",
+   "wrong": [
+    "Cable System Multiple Access with Cable Data",
+    "Carrier Signal Media Access with Collision Delay",
+    "Central Server Multiple Access with Connection Detection"
+   ],
+   "why": "CSMA/CD: Carrier Sense Multiple Access with Collision Detection.",
+   "level": 1
+  },
+  {
+   "id": "net9-099",
+   "section": "F",
+   "q": "How many twisted pairs does an Ethernet cable have?",
+   "answer": "4",
+   "wrong": [
+    "2",
+    "6",
+    "8"
+   ],
+   "why": "Ethernet cable is composed of 4 twisted pairs.",
+   "level": 1
+  },
+  {
+   "id": "net9-100",
+   "section": "F",
+   "q": "Which colours are the four pairs in an Ethernet cable?",
+   "answer": "Orange, green, blue and brown",
+   "wrong": [
+    "Red, green, blue and black",
+    "Orange, yellow, purple and white",
+    "Red, white, blue and grey"
+   ],
+   "why": "Orange, green, blue and brown.",
+   "level": 2
+  },
+  {
+   "id": "net9-101",
+   "section": "F",
+   "q": "What is the signal frequency of Cat6 cable?",
+   "answer": "250 MHz",
+   "wrong": [
+    "100 MHz",
+    "500 MHz",
+    "1 GHz"
+   ],
+   "why": "Cat6: 250 MHz; Cat6a: 500 MHz.",
+   "level": 2
+  },
+  {
+   "id": "net9-102",
+   "section": "F",
+   "q": "What is the data rate of Cat5 cable?",
+   "answer": "100 Mbps",
+   "wrong": [
+    "10 Gbps",
+    "1 Gbps only",
+    "250 Mbps"
+   ],
+   "why": "Cat5: 100 Mbps at 100 MHz.",
+   "level": 2
+  },
+  {
+   "id": "net9-103",
+   "section": "F",
+   "q": "Which category runs at a 500 MHz signal frequency?",
+   "answer": "Cat6a",
+   "wrong": [
+    "Cat5",
+    "Cat5e",
+    "Cat6"
+   ],
+   "why": "Cat6a: 500 MHz.",
+   "level": 2
+  },
+  {
+   "id": "net9-104",
+   "section": "F",
+   "q": "Which cable connects different devices, such as a computer to a switch?",
+   "answer": "Straight-through cable",
+   "wrong": [
+    "Crossover cable",
+    "Rolled-over cable",
+    "Coaxial cable"
+   ],
+   "why": "Straight-through: different devices.",
+   "level": 1
+  },
+  {
+   "id": "net9-105",
+   "section": "F",
+   "q": "Which cable connects the same kind of device, such as switch to switch?",
+   "answer": "Crossover cable",
+   "wrong": [
+    "Straight-through cable",
+    "Rolled-over cable",
+    "Console cable only"
+   ],
+   "why": "Crossover: same devices.",
+   "level": 1
+  },
+  {
+   "id": "net9-106",
+   "section": "F",
+   "q": "Which cable connects a host to a router's console serial port?",
+   "answer": "Rolled-over cable",
+   "wrong": [
+    "Straight-through cable",
+    "Crossover cable",
+    "Coaxial cable"
+   ],
+   "why": "Rolled-over: host to router console (COM) port.",
+   "level": 1
+  },
+  {
+   "id": "net9-107",
+   "section": "F",
+   "q": "Connecting a router to a computer needs which cable?",
+   "answer": "Straight-through",
+   "wrong": [
+    "Crossover",
+    "Rolled-over",
+    "Coaxial"
+   ],
+   "why": "Router-to-computer appears under straight-through.",
+   "level": 2
+  },
+  {
+   "id": "net9-108",
+   "section": "F",
+   "q": "Connecting a computer directly to another computer needs which cable?",
+   "answer": "Crossover",
+   "wrong": [
+    "Straight-through",
+    "Rolled-over",
+    "ISDN"
+   ],
+   "why": "Computer-to-computer is the same device: crossover.",
+   "level": 2
+  }
+ ],
+ "general": [
+  {
+   "id": "net9g-001",
+   "section": "A",
+   "q": "A team installs one printer and lets thirty staff print to it over the network. Which benefit is this?",
+   "answer": "Hardware sharing",
+   "wrong": [
+    "Software sharing",
+    "Information sharing",
+    "Collaborative environment"
+   ],
+   "why": "One device shared by many users is hardware sharing.",
+   "level": 2
+  },
+  {
+   "id": "net9g-002",
+   "section": "A",
+   "q": "Staff in three departments edit the same project files over the network. Which benefit does this show?",
+   "answer": "Collaborative environment",
+   "wrong": [
+    "Hardware sharing",
+    "Equipment malfunction",
+    "Repeater"
+   ],
+   "why": "Working together on group projects is the collaborative environment.",
+   "level": 2
+  },
+  {
+   "id": "net9g-003",
+   "section": "A",
+   "q": "A storm damages a server room and the network goes down. Which network risk is this?",
+   "answer": "Equipment malfunction or system failure caused by a natural disaster",
+   "wrong": [
+    "A virus attack",
+    "A hacker",
+    "Software sharing"
+   ],
+   "why": "Natural disasters can cause malfunctions and system failures.",
+   "level": 2
+  },
+  {
+   "id": "net9g-004",
+   "section": "B",
+   "q": "A company needs a cable with the most bandwidth and least interference and can afford a fragile, expensive option. Which should it use?",
+   "answer": "Fiber-optic cable",
+   "wrong": [
+    "Twisted-pair cable",
+    "Coaxial cable",
+    "Rolled-over cable"
+   ],
+   "why": "Fiber has greater bandwidth and less interference but is fragile and expensive.",
+   "level": 2
+  },
+  {
+   "id": "net9g-005",
+   "section": "B",
+   "q": "A budget office network must use the cheapest cable. Which is it?",
+   "answer": "Twisted pair",
+   "wrong": [
+    "Fiber optic",
+    "Coaxial",
+    "ISDN"
+   ],
+   "why": "Twisted pair is the least expensive.",
+   "level": 2
+  },
+  {
+   "id": "net9g-006",
+   "section": "B",
+   "q": "A wireless keyboard links to a PC using light waves. Which medium is this?",
+   "answer": "Infrared",
+   "wrong": [
+    "Microwave",
+    "Satellite",
+    "Cellular"
+   ],
+   "why": "Infrared provides wireless links between PCs and peripherals.",
+   "level": 2
+  },
+  {
+   "id": "net9g-007",
+   "section": "B",
+   "q": "How does fiber-optic cable compare with metal wire?",
+   "answer": "It is lighter and less susceptible to interference, but fragile",
+   "wrong": [
+    "It is heavier and cheaper",
+    "It carries less data",
+    "It is more susceptible to interference"
+   ],
+   "why": "Fibre: lighter, more bandwidth, less interference, fragile and expensive.",
+   "level": 3
+  },
+  {
+   "id": "net9g-008",
+   "section": "B",
+   "q": "Which is a physical medium rather than a wireless one?",
+   "answer": "ISDN line",
+   "wrong": [
+    "Microwave",
+    "Satellite",
+    "Cellular"
+   ],
+   "why": "ISDN is a digital telephone line; the others are wireless.",
+   "level": 2
+  },
+  {
+   "id": "net9g-009",
+   "section": "C",
+   "q": "A small office links every PC to one central computer. Which topology is this?",
+   "answer": "Star",
+   "wrong": [
+    "Bus",
+    "Ring",
+    "Hybrid"
+   ],
+   "why": "Devices linked to a central host form a star.",
+   "level": 2
+  },
+  {
+   "id": "net9g-010",
+   "section": "C",
+   "q": "An engineer joins two buildings' networks and data between them must be forwarded by a routing table. Which device is needed?",
+   "answer": "Router",
+   "wrong": [
+    "Hub",
+    "Repeater",
+    "NIC"
+   ],
+   "why": "Routers forward packets between networks using a routing table.",
+   "level": 2
+  },
+  {
+   "id": "net9g-011",
+   "section": "C",
+   "q": "Two computers are too far apart and the signal fades along the copper cable. Which device fixes this?",
+   "answer": "Repeater",
+   "wrong": [
+    "Hub",
+    "Modem",
+    "Router"
+   ],
+   "why": "A repeater amplifies and retransmits over longer distances.",
+   "level": 2
+  },
+  {
+   "id": "net9g-012",
+   "section": "C",
+   "q": "A computer must send data over a telephone line that only carries analog signals. Which device does it need?",
+   "answer": "Modem",
+   "wrong": [
+    "Hub",
+    "Repeater",
+    "Switch"
+   ],
+   "why": "A modem converts digital data to analog and back.",
+   "level": 2
+  },
+  {
+   "id": "net9g-013",
+   "section": "C",
+   "q": "Why can a hub create unnecessary traffic?",
+   "answer": "It copies data from one device to all other devices",
+   "wrong": [
+    "It drops all packets",
+    "It encrypts every frame",
+    "It only sends data to the router"
+   ],
+   "why": "The hub replicates data to all others.",
+   "level": 3
+  },
+  {
+   "id": "net9g-014",
+   "section": "C",
+   "q": "A laptop has no way to plug into the network cable. Which component is missing?",
+   "answer": "NIC",
+   "wrong": [
+    "NOS",
+    "Router",
+    "Repeater"
+   ],
+   "why": "The NIC connects a device to the network media.",
+   "level": 2
+  },
+  {
+   "id": "net9g-015",
+   "section": "C",
+   "q": "How is a MAN positioned relative to a LAN and a WAN?",
+   "answer": "It is the intermediate stage between a LAN and a WAN",
+   "wrong": [
+    "It is smaller than a LAN",
+    "It is larger than a WAN",
+    "It is a type of storage network"
+   ],
+   "why": "MAN is between LAN and WAN.",
+   "level": 3
+  },
+  {
+   "id": "net9g-016",
+   "section": "D",
+   "q": "A five-person start-up wants cheap, easy file and printer sharing without a server. Which architecture fits?",
+   "answer": "Peer-to-peer",
+   "wrong": [
+    "Client/server",
+    "WAN",
+    "SAN"
+   ],
+   "why": "P2P suits a small number of computers and is low cost.",
+   "level": 2
+  },
+  {
+   "id": "net9g-017",
+   "section": "D",
+   "q": "A bank needs strong security and centralised backup for thousands of users. Which architecture fits?",
+   "answer": "Client/server",
+   "wrong": [
+    "Peer-to-peer",
+    "Workgroup",
+    "Bus"
+   ],
+   "why": "Client/server is very secure with centralised backup.",
+   "level": 2
+  },
+  {
+   "id": "net9g-018",
+   "section": "D",
+   "q": "What is the main trade-off of client/server compared with peer-to-peer?",
+   "answer": "Better security and reliability, but more cost and professional administration",
+   "wrong": [
+    "Lower cost but less security",
+    "No server needed but slower",
+    "Easier setup but no backup"
+   ],
+   "why": "Client/server gains security and reliability at higher cost and admin effort.",
+   "level": 3
+  },
+  {
+   "id": "net9g-019",
+   "section": "D",
+   "q": "Comparing LAN and WAN, which pairing is correct?",
+   "answer": "LAN: high data rate, low bandwidth; WAN: low data rate, high bandwidth",
+   "wrong": [
+    "LAN: low data rate; WAN: high data rate",
+    "Both have low bandwidth",
+    "LAN: public ownership; WAN: private only"
+   ],
+   "why": "LAN data rate high and bandwidth low; WAN the reverse.",
+   "level": 3
+  },
+  {
+   "id": "net9g-020",
+   "section": "D",
+   "q": "A bank links branches in Lagos, Abuja and London over leased lines and satellites. Which network type is this?",
+   "answer": "WAN",
+   "wrong": [
+    "LAN",
+    "MAN",
+    "SAN"
+   ],
+   "why": "Countries and leased lines or satellites: WAN.",
+   "level": 2
+  },
+  {
+   "id": "net9g-021",
+   "section": "D",
+   "q": "Which medium is typical for a WAN?",
+   "answer": "PSTN or satellite links",
+   "wrong": [
+    "Coaxial cable only",
+    "Infrared only",
+    "Crossover cables"
+   ],
+   "why": "WAN medium: PSTN or satellite links.",
+   "level": 2
+  },
+  {
+   "id": "net9g-022",
+   "section": "E",
+   "q": "A user opens a web page and the page's images arrive compressed as JPEG. Which layer handles the JPEG format?",
+   "answer": "Presentation",
+   "wrong": [
+    "Session",
+    "Network",
+    "Physical"
+   ],
+   "why": "JPEG is a presentation-layer file type.",
+   "level": 2
+  },
+  {
+   "id": "net9g-023",
+   "section": "E",
+   "q": "A connection drops and the user must log on again before the conversation resumes. Which layer manages the dialogue and log-on?",
+   "answer": "Session",
+   "wrong": [
+    "Transport",
+    "Data link",
+    "Presentation"
+   ],
+   "why": "The session layer manages sessions and log-on validation.",
+   "level": 3
+  },
+  {
+   "id": "net9g-024",
+   "section": "E",
+   "q": "Packets arrive out of order and the receiver puts them back in sequence. Which layer does this?",
+   "answer": "Transport",
+   "wrong": [
+    "Network",
+    "Data link",
+    "Physical"
+   ],
+   "why": "Sequencing and reassembling is a transport task.",
+   "level": 3
+  },
+  {
+   "id": "net9g-025",
+   "section": "E",
+   "q": "A switch forwards a frame using a MAC address. Which layer is it working at?",
+   "answer": "Data link (Layer 2)",
+   "wrong": [
+    "Network (Layer 3)",
+    "Transport (Layer 4)",
+    "Physical (Layer 1)"
+   ],
+   "why": "Switches, frames and MAC addresses are Layer 2.",
+   "level": 3
+  },
+  {
+   "id": "net9g-026",
+   "section": "E",
+   "q": "A router picks the best route for a packet using IP addresses. Which layer is this?",
+   "answer": "Network (Layer 3)",
+   "wrong": [
+    "Data link (Layer 2)",
+    "Session (Layer 5)",
+    "Application (Layer 7)"
+   ],
+   "why": "Routing and IP addressing are Layer 3.",
+   "level": 3
+  },
+  {
+   "id": "net9g-027",
+   "section": "E",
+   "q": "Which layers are implemented in hardware and software?",
+   "answer": "Physical and data link",
+   "wrong": [
+    "Application and presentation",
+    "Session and transport",
+    "Only the application layer"
+   ],
+   "why": "Lower layers: physical and data link are hardware and software.",
+   "level": 2
+  },
+  {
+   "id": "net9g-028",
+   "section": "E",
+   "q": "A frame arrives corrupted. What does the data link layer do?",
+   "answer": "Detects the error with the Frame Check Sequence but does not recover it",
+   "wrong": [
+    "Recovers the error itself",
+    "Re-routes it to another network",
+    "Encrypts it again"
+   ],
+   "why": "Layer 2 detects, but does not recover, errors.",
+   "level": 3
+  },
+  {
+   "id": "net9g-029",
+   "section": "E",
+   "q": "Which pairing of layer and unit is correct?",
+   "answer": "Transport – segment; Network – packet; Data link – frame",
+   "wrong": [
+    "Transport – frame; Network – segment; Data link – packet",
+    "Transport – packet; Network – frame; Data link – bit",
+    "Transport – bit; Network – segment; Data link – packet"
+   ],
+   "why": "Segment, packet, frame, bits from Layer 4 down.",
+   "level": 3
+  },
+  {
+   "id": "net9g-030",
+   "section": "E",
+   "q": "Which job belongs to the application layer?",
+   "answer": "Checking that the remote partner is available and resources exist",
+   "wrong": [
+    "Moving bits as electrical pulses",
+    "Organising bits into frames",
+    "Choosing the best path for packets"
+   ],
+   "why": "The application layer checks partner availability and agreed procedures.",
+   "level": 2
+  },
+  {
+   "id": "net9g-031",
+   "section": "E",
+   "q": "A web browser and an e-mail client both run on one PC and their traffic must be kept apart. Which transport task does this?",
+   "answer": "Multiplexing and de-multiplexing",
+   "wrong": [
+    "Data encryption",
+    "Frame checking",
+    "Signal amplification"
+   ],
+   "why": "Transport identifies services and multiplexes and de-multiplexes them.",
+   "level": 3
+  },
+  {
+   "id": "net9g-032",
+   "section": "F",
+   "q": "Two PCs are joined with one shared wire and collide when both send at once. What is the setup and the fix?",
+   "answer": "Half duplex; move to full duplex with two wires",
+   "wrong": [
+    "Full duplex; move to half duplex",
+    "Half duplex; add a modem",
+    "Full duplex; add CSMA/CD"
+   ],
+   "why": "Half duplex collides; full duplex uses two wires and has none.",
+   "level": 3
+  },
+  {
+   "id": "net9g-033",
+   "section": "F",
+   "q": "An engineer needs to configure a new router through its console port. Which cable is needed?",
+   "answer": "Rolled-over",
+   "wrong": [
+    "Crossover",
+    "Straight-through",
+    "Coaxial"
+   ],
+   "why": "Rolled-over connects a host to the router console.",
+   "level": 2
+  },
+  {
+   "id": "net9g-034",
+   "section": "F",
+   "q": "A technician joins two switches with a straight-through cable. What should have been used?",
+   "answer": "A crossover cable, because the devices are the same",
+   "wrong": [
+    "A rolled-over cable",
+    "A coaxial cable",
+    "Nothing: straight-through is correct for same devices"
+   ],
+   "why": "Same devices need crossover.",
+   "level": 3
+  },
+  {
+   "id": "net9g-035",
+   "section": "F",
+   "q": "A network needs up to 10 Gbps at a 500 MHz signal frequency. Which category fits?",
+   "answer": "Cat6a",
+   "wrong": [
+    "Cat5",
+    "Cat5e",
+    "Cat6"
+   ],
+   "why": "Cat6a: 1–10 Gbps at 500 MHz.",
+   "level": 2
+  },
+  {
+   "id": "net9g-036",
+   "section": "F",
+   "q": "Cat5e and Cat6 share which standard?",
+   "answer": "TIA/EIA-568-B",
+   "wrong": [
+    "ANSI/TIA/EIA-568-B.2-10",
+    "TIA/EIA only",
+    "IEEE 1974"
+   ],
+   "why": "Both are TIA/EIA-568-B.",
+   "level": 3
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "What a network is",
+   "remember": "Two or more linked computers; the reason is convenience.",
+   "points": [
+    "A network connects things together for a specific purpose (telephone, TV, computer or people networks).",
+    "Networks let you transfer files and data, share applications and share printers, scanners, disk drives and other peripherals.",
+    "LAN = limited area; WAN = large area; most WANs are several connected LANs."
+   ]
+  },
+  {
+   "title": "Benefits and risks",
+   "remember": "Share information, hardware and software; collaborate.",
+   "points": [
+    "**Benefits**: information sharing, hardware sharing, software sharing (install once on the server), a collaborative environment.",
+    "**Risks**: equipment malfunctions, system failures (natural disasters, electrical disturbances), hackers and virus attacks."
+   ]
+  },
+  {
+   "title": "Transmission media",
+   "remember": "Physical or wireless.",
+   "points": [
+    "**Physical**: twisted pair (cheapest), coaxial (cable TV), fiber-optic (most bandwidth, fragile, expensive), ISDN (digital phone line).",
+    "**Wireless**: microwave (high-frequency radio), satellite (receive, amplify, retransmit), cellular (towers per cell), infrared (light waves between PCs and peripherals)."
+   ]
+  },
+  {
+   "title": "Three ways to classify a network",
+   "remember": "Topology, protocol, architecture.",
+   "points": [
+    "**Topologies**: bus (single cable), star (central host), ring (circle, two neighbours each), hybrid (mix)."
+   ]
+  },
+  {
+   "title": "Network hardware",
+   "remember": "NIC, cable, hub, switch, router.",
+   "points": [
+    "**Hub** copies data to every other device. **Repeater** amplifies and retransmits between two segments. **Modem** converts digital to analog and back. **Router** forwards packets between networks using a routing table."
+   ]
+  },
+  {
+   "title": "Peer-to-peer vs client/server",
+   "remember": "Cheap and simple vs secure and central.",
+   "points": [
+    "**P2P (workgroup)**: cheap, easy, no NOS, built-in redundancy; but not very secure, no central storage, extra load, hard version control.",
+    "**Client/server**: very secure, better performance, central backup, very reliable; but needs professional admin, more hardware and software, expensive dedicated software."
+   ]
+  },
+  {
+   "title": "LAN, MAN, WAN",
+   "remember": "Small and fast, city, country.",
+   "points": [
+    "LAN: small area, private, easy, fast data rate, low bandwidth.",
+    "MAN: town or city, fibre, moderate.",
+    "WAN: countries; public networks, telephone lines, satellites or leased lines; high bandwidth, low data rate, not easy to maintain."
+   ]
+  },
+  {
+   "title": "OSI model",
+   "remember": "ISO, 1974, seven layers.",
+   "points": [
+    "7 Application, 6 Presentation, 5 Session, 4 Transport, 3 Network, 2 Data Link, 1 Physical.",
+    "Upper layers (software) deal with application issues; lower layers (hardware) deal with data transport.",
+    "Transport (Layer 4) is the **heart of OSI**."
+   ]
+  },
+  {
+   "title": "Encapsulation",
+   "remember": "Segment, packet, frame, bits.",
+   "points": [
+    "Transport adds a header: **segment**. Network adds a header: **packet**. Data link adds header and trailer: **frame**. Physical sends **bits**."
+   ]
+  },
+  {
+   "title": "Duplex and cabling",
+   "remember": "Half uses CSMA/CD; full has no collisions.",
+   "points": [
+    "Ethernet cable = 4 twisted pairs (orange, green, blue, brown); Cat5 to Cat6a.",
+    "**Straight-through**: different devices. **Crossover**: same devices. **Rolled-over**: host to router console port."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "id": "n1",
+   "module": "Cabling",
+   "title": "Wiring a small office",
+   "problem": "An office links PCs to a switch, two switches to each other, and an engineer's laptop to the router's console port.",
+   "ask": "Which cable does each link need?",
+   "input": null,
+   "steps": [
+    "PC to switch: different devices → **straight-through**.",
+    "Switch to switch: same device → **crossover**.",
+    "Laptop to router console (COM) port → **rolled-over**."
+   ],
+   "answer": "Straight-through, crossover, rolled-over.",
+   "why": "Different devices: straight-through; same devices: crossover; console: rolled-over."
+  },
+  {
+   "id": "n2",
+   "module": "OSI",
+   "title": "Following an e-mail down the stack",
+   "problem": "A user sends an e-mail.",
+   "ask": "What is the data called at the transport, network, data link and physical layers?",
+   "input": null,
+   "steps": [
+    "Transport adds its header → **segment**.",
+    "Network adds its header → **packet**.",
+    "Data link adds a header and trailer → **frame**.",
+    "Physical sends **bits**."
+   ],
+   "answer": "Segment, packet, frame, bits.",
+   "why": "Each layer encapsulates the one above."
+  },
+  {
+   "id": "n3",
+   "module": "Duplex",
+   "title": "Why full duplex has no collisions",
+   "problem": "A link can run half duplex (one wire) or full duplex (two wires).",
+   "ask": "Which one needs CSMA/CD?",
+   "input": null,
+   "steps": [
+    "Half duplex shares one wire, so both ends transmitting together collide.",
+    "It uses **CSMA/CD** to detect collisions.",
+    "Full duplex has a wire each way: no collisions, 100 percent rate."
+   ],
+   "answer": "Half duplex.",
+   "why": "Separate send and receive paths remove collisions."
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is meant by **Network**?",
+   "a": "Two or more computers linked together; more generally, something that connects things together for a specific purpose.",
+   "section": "A",
+   "w": [
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork.",
+    "Hosts the resources for clients to use and provides security."
+   ]
+  },
+  {
+   "q": "What is meant by **Server**?",
+   "a": "Hosts the resources for clients to use and provides security.",
+   "section": "A",
+   "w": [
+    "Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city.",
+    "The layout: the way computers and peripherals are configured to form a network.",
+    "The way a network is designed and built. The two major types are peer-to-peer and client/server."
+   ]
+  },
+  {
+   "q": "What is meant by **LAN**?",
+   "a": "Local area network: contained within a company or department in a single geographic area.",
+   "section": "A",
+   "w": [
+    "The layout: the way computers and peripherals are configured to form a network.",
+    "Connects different devices: computer to switch, hub to switch, router to computer.",
+    "The way a network is designed and built. The two major types are peer-to-peer and client/server."
+   ]
+  },
+  {
+   "q": "What is meant by **WAN**?",
+   "a": "Wide area network: spans multiple geographic areas, usually connected by common telecommunication carriers.",
+   "section": "A",
+   "w": [
+    "Two or more computers linked together; more generally, something that connects things together for a specific purpose.",
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions."
+   ]
+  },
+  {
+   "q": "What is a computer network?",
+   "a": "Two or more computers that are linked together",
+   "section": "A",
+   "w": [
+    "A single computer with many users",
+    "A program that stores files on one disk",
+    "A cable that connects a printer to a computer"
+   ]
+  },
+  {
+   "q": "In one word, why do we use networks?",
+   "a": "Convenience",
+   "section": "A",
+   "w": [
+    "Entertainment",
+    "Decoration",
+    "Isolation"
+   ]
+  },
+  {
+   "q": "Installing a program once on the server so every user can access it is an example of:",
+   "a": "Software sharing",
+   "section": "A",
+   "w": [
+    "Hardware sharing",
+    "Peer-to-peer",
+    "Data encapsulation"
+   ]
+  },
+  {
+   "q": "Floods, storms, fires and electrical disturbances can cause:",
+   "a": "Equipment malfunctions and system failures",
+   "section": "A",
+   "w": [
+    "Faster data rates",
+    "Lower cable costs",
+    "Better collaboration"
+   ]
+  },
+  {
+   "q": "Most WANs are made up of:",
+   "a": "Several connected LANs",
+   "section": "A",
+   "w": [
+    "A single computer",
+    "One hub",
+    "A single cable"
+   ]
+  },
+  {
+   "q": "What is the primary difference between a LAN and a WAN?",
+   "a": "The geographical area they cover",
+   "section": "A",
+   "w": [
+    "The colour of the cables",
+    "The number of printers",
+    "The operating system used"
+   ]
+  },
+  {
+   "q": "Staff in three departments edit the same project files over the network. Which benefit does this show?",
+   "a": "Collaborative environment",
+   "section": "A",
+   "w": [
+    "Hardware sharing",
+    "Equipment malfunction",
+    "Repeater"
+   ]
+  },
+  {
+   "q": "What is meant by **Twisted-pair cable**?",
+   "a": "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems.",
+   "section": "B",
+   "w": [
+    "Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city.",
+    "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent.",
+    "Wide area network: spans multiple geographic areas, usually connected by common telecommunication carriers."
+   ]
+  },
+  {
+   "q": "What is meant by **Fiber-optic cable**?",
+   "a": "Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive.",
+   "section": "B",
+   "w": [
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals.",
+    "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent.",
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell."
+   ]
+  },
+  {
+   "q": "What is meant by **Cellular technology**?",
+   "a": "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell.",
+   "section": "B",
+   "w": [
+    "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork.",
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent."
+   ]
+  },
+  {
+   "q": "What is meant by **Media**?",
+   "a": "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals.",
+   "section": "B",
+   "w": [
+    "Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive.",
+    "Network interface card: a device that lets a computer or other device connect to a network through the media.",
+    "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems."
+   ]
+  },
+  {
+   "q": "The link through which data is transmitted from one computer to another is called the:",
+   "a": "Communications channel",
+   "section": "B",
+   "w": [
+    "Routing table",
+    "Session layer",
+    "Network interface"
+   ]
+  },
+  {
+   "q": "Transmission media may be either:",
+   "a": "Physical or wireless",
+   "section": "B",
+   "w": [
+    "Upper or lower",
+    "Public or private",
+    "Analog or binary"
+   ]
+  },
+  {
+   "q": "Which cable is the primary type used by the cable television industry?",
+   "a": "Coaxial cable",
+   "section": "B",
+   "w": [
+    "Twisted-pair cable",
+    "Fiber-optic cable",
+    "Rolled-over cable"
+   ]
+  },
+  {
+   "q": "Which cable is made of hundreds of clear fiberglass or plastic fibres?",
+   "a": "Fiber-optic cable",
+   "section": "B",
+   "w": [
+    "Coaxial cable",
+    "Twisted-pair cable",
+    "Ethernet crossover cable"
+   ]
+  },
+  {
+   "q": "Which wireless medium transmits data via high-frequency radio signals through the atmosphere?",
+   "a": "Microwave system",
+   "section": "B",
+   "w": [
+    "Infrared",
+    "Twisted pair",
+    "ISDN"
+   ]
+  },
+  {
+   "q": "Which system receives transmitted signals, amplifies them and transmits them to the appropriate locations?",
+   "a": "Satellite system",
+   "section": "B",
+   "w": [
+    "Cellular technology",
+    "Coaxial cable",
+    "Hub"
+   ]
+  },
+  {
+   "q": "Cellular technology picks up radio signals within a specific area called a:",
+   "a": "Cell",
+   "section": "B",
+   "w": [
+    "Ring",
+    "Segment",
+    "Frame"
+   ]
+  },
+  {
+   "q": "Which technology transmits data as light waves between PCs and peripherals?",
+   "a": "Infrared",
+   "section": "B",
+   "w": [
+    "Microwave",
+    "Satellite",
+    "Coaxial"
+   ]
+  },
+  {
+   "q": "What is meant by **Network topology**?",
+   "a": "The layout: the way computers and peripherals are configured to form a network.",
+   "section": "C",
+   "w": [
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell.",
+    "An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others.",
+    "The computer that requests resources from the server"
+   ]
+  },
+  {
+   "q": "What is meant by **Star topology**?",
+   "a": "Multiple computers and peripherals are linked to a central computer, called a host.",
+   "section": "C",
+   "w": [
+    "The layout: the way computers and peripherals are configured to form a network.",
+    "The computer that requests resources from the server",
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network."
+   ]
+  },
+  {
+   "q": "What is meant by **Client**?",
+   "a": "The computer that requests resources from the server",
+   "section": "C",
+   "w": [
+    "An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others.",
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell.",
+    "Multiple computers and peripherals are linked to a central computer, called a host."
+   ]
+  },
+  {
+   "q": "What is meant by **SAN**?",
+   "a": "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork.",
+   "section": "C",
+   "w": [
+    "The transport-layer method that establishes the connection between two devices, used for flow control.",
+    "Multiple computers and peripherals are linked to a central computer, called a host.",
+    "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent."
+   ]
+  },
+  {
+   "q": "What is meant by **NOS**?",
+   "a": "Network operating system: allows communication, security and distribution of data, files and applications over a network.",
+   "section": "C",
+   "w": [
+    "The computer that requests resources from the server",
+    "The layout: the way computers and peripherals are configured to form a network.",
+    "Wide area network: spans multiple geographic areas, usually connected by common telecommunication carriers."
+   ]
+  },
+  {
+   "q": "What is meant by **NIC**?",
+   "a": "Network interface card: a device that lets a computer or other device connect to a network through the media.",
+   "section": "C",
+   "w": [
+    "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table.",
+    "The transport-layer method that establishes the connection between two devices, used for flow control.",
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network."
+   ]
+  },
+  {
+   "q": "What is meant by **Hub**?",
+   "a": "An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others.",
+   "section": "C",
+   "w": [
+    "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems.",
+    "MOdulator-DEModulator: converts digital data from a computer to analog signals for voice networks such as the telephone system, and back again.",
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals."
+   ]
+  },
+  {
+   "q": "What is meant by **Modem**?",
+   "a": "MOdulator-DEModulator: converts digital data from a computer to analog signals for voice networks such as the telephone system, and back again.",
+   "section": "C",
+   "w": [
+    "The computer that requests resources from the server",
+    "Network interface card: a device that lets a computer or other device connect to a network through the media.",
+    "Multiple computers and peripherals are linked to a central computer, called a host."
+   ]
+  },
+  {
+   "q": "What is meant by **Router**?",
+   "a": "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table.",
+   "section": "C",
+   "w": [
+    "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems.",
+    "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork.",
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network."
+   ]
+  },
+  {
+   "q": "Networks are usually classified by which three properties?",
+   "a": "Topology, protocol and architecture",
+   "section": "C",
+   "w": [
+    "Speed, colour and size",
+    "Cable, printer and server",
+    "Client, server and router"
+   ]
+  },
+  {
+   "q": "What is a network topology?",
+   "a": "The way computers and peripherals are configured to form a network",
+   "section": "C",
+   "w": [
+    "The speed of the network",
+    "A list of users",
+    "The cost of the cables"
+   ]
+  },
+  {
+   "q": "In which topology are all computers linked by a single line of cable?",
+   "a": "Bus",
+   "section": "C",
+   "w": [
+    "Star",
+    "Ring",
+    "Hybrid"
+   ]
+  },
+  {
+   "q": "In which topology is each computer connected to two others, forming a circle?",
+   "a": "Ring",
+   "section": "C",
+   "w": [
+    "Bus",
+    "Star",
+    "Hybrid"
+   ]
+  },
+  {
+   "q": "In client/server networking, the client is the computer that:",
+   "a": "Requests resources from the server",
+   "section": "C",
+   "w": [
+    "Hosts resources for others",
+    "Provides the security",
+    "Forwards packets between networks"
+   ]
+  },
+  {
+   "q": "Which networks are also known as workgroups?",
+   "a": "Peer-to-peer networks",
+   "section": "C",
+   "w": [
+    "Client/server networks",
+    "Wide area networks",
+    "Storage area networks"
+   ]
+  },
+  {
+   "q": "What does SAN stand for?",
+   "a": "Storage Area Network",
+   "section": "C",
+   "w": [
+    "Server Access Node",
+    "System Area Network",
+    "Secure Application Network"
+   ]
+  },
+  {
+   "q": "What does NOS stand for?",
+   "a": "Network Operating System",
+   "section": "C",
+   "w": [
+    "Network Output Signal",
+    "Node Ownership Standard",
+    "New Online Service"
+   ]
+  },
+  {
+   "q": "What does NIC stand for?",
+   "a": "Network Interface Card",
+   "section": "C",
+   "w": [
+    "Network Internet Cable",
+    "Node Integration Code",
+    "Network Information Centre"
+   ]
+  },
+  {
+   "q": "The hub's major function is to:",
+   "a": "Replicate data it receives from one device to all others",
+   "section": "C",
+   "w": [
+    "Choose the best path using a routing table",
+    "Convert digital data to analog",
+    "Amplify a weak signal between two segments"
+   ]
+  },
+  {
+   "q": "Why do electrical signals in copper wires weaken?",
+   "a": "Because of the wire's electrical resistance",
+   "section": "C",
+   "w": [
+    "Because of encryption",
+    "Because of the routing table",
+    "Because of the three-way handshake"
+   ]
+  },
+  {
+   "q": "Which device amplifies a signal from one cable segment and retransmits it to another?",
+   "a": "Repeater",
+   "section": "C",
+   "w": [
+    "Hub",
+    "Modem",
+    "NIC"
+   ]
+  },
+  {
+   "q": "What does Modem stand for?",
+   "a": "MOdulator-DEModulator",
+   "section": "C",
+   "w": [
+    "Modern Device Manager",
+    "Mobile Data Emitter",
+    "Multiple Device Modulator"
+   ]
+  },
+  {
+   "q": "Which device connects two or more networks and forwards data packets between them?",
+   "a": "Router",
+   "section": "C",
+   "w": [
+    "Hub",
+    "Repeater",
+    "NIC"
+   ]
+  },
+  {
+   "q": "What is meant by **MAN**?",
+   "a": "Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city.",
+   "section": "D",
+   "w": [
+    "Network interface card: a device that lets a computer or other device connect to a network through the media.",
+    "Connects different devices: computer to switch, hub to switch, router to computer.",
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell."
+   ]
+  },
+  {
+   "q": "What is meant by **Network architecture**?",
+   "a": "The way a network is designed and built. The two major types are peer-to-peer and client/server.",
+   "section": "D",
+   "w": [
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city.",
+    "Multiple computers and peripherals are linked to a central computer, called a host."
+   ]
+  },
+  {
+   "q": "Network architecture refers to:",
+   "a": "The way a network is designed and built",
+   "section": "D",
+   "w": [
+    "The colour of the cables",
+    "The speed of the modem",
+    "The list of users"
+   ]
+  },
+  {
+   "q": "What are the two major types of network architecture?",
+   "a": "Peer-to-peer and client/server",
+   "section": "D",
+   "w": [
+    "LAN and WAN",
+    "Bus and star",
+    "Half duplex and full duplex"
+   ]
+  },
+  {
+   "q": "Which architecture is used to connect a small number of computers?",
+   "a": "Peer-to-peer",
+   "section": "D",
+   "w": [
+    "Client/server",
+    "WAN",
+    "MAN"
+   ]
+  },
+  {
+   "q": "Hard version control and no central point of storage are disadvantages of:",
+   "a": "Peer-to-peer architecture",
+   "section": "D",
+   "w": [
+    "Client/server architecture",
+    "Fiber-optic cabling",
+    "Full duplex"
+   ]
+  },
+  {
+   "q": "Which network is used in a small area such as an office?",
+   "a": "LAN",
+   "section": "D",
+   "w": [
+    "WAN",
+    "MAN",
+    "SAN"
+   ]
+  },
+  {
+   "q": "Which network covers a town or city?",
+   "a": "MAN",
+   "section": "D",
+   "w": [
+    "LAN",
+    "WAN",
+    "SAN"
+   ]
+  },
+  {
+   "q": "Which network covers countries and uses public networks, telephone lines, satellites or leased lines?",
+   "a": "WAN",
+   "section": "D",
+   "w": [
+    "LAN",
+    "MAN",
+    "SAN"
+   ]
+  },
+  {
+   "q": "Ownership of a LAN is usually:",
+   "a": "Private",
+   "section": "D",
+   "w": [
+    "Public only",
+    "Government only",
+    "Shared by all ISPs"
+   ]
+  },
+  {
+   "q": "Which medium is typical for a WAN?",
+   "a": "PSTN or satellite links",
+   "section": "D",
+   "w": [
+    "Coaxial cable only",
+    "Infrared only",
+    "Crossover cables"
+   ]
+  },
+  {
+   "q": "What is meant by **Three-way handshake**?",
+   "a": "The transport-layer method that establishes the connection between two devices, used for flow control.",
+   "section": "E",
+   "w": [
+    "Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city.",
+    "The way a network is designed and built. The two major types are peer-to-peer and client/server.",
+    "Network interface card: a device that lets a computer or other device connect to a network through the media."
+   ]
+  },
+  {
+   "q": "What does OSI stand for?",
+   "a": "Open Systems Interconnection",
+   "section": "E",
+   "w": [
+    "Online Service Integration",
+    "Open Source Internet",
+    "Operating System Interface"
+   ]
+  },
+  {
+   "q": "Which organisation developed the OSI model?",
+   "a": "The ISO (International Organization for Standardization)",
+   "section": "E",
+   "w": [
+    "The IEEE",
+    "Microsoft",
+    "The cable television industry"
+   ]
+  },
+  {
+   "q": "In what year was the OSI model developed?",
+   "a": "1974",
+   "section": "E",
+   "w": [
+    "1994",
+    "1984",
+    "2004"
+   ]
+  },
+  {
+   "q": "How many layers does the OSI model have?",
+   "a": "Seven",
+   "section": "E",
+   "w": [
+    "Four",
+    "Five",
+    "Nine"
+   ]
+  },
+  {
+   "q": "Which is Layer 7 of the OSI model?",
+   "a": "Application",
+   "section": "E",
+   "w": [
+    "Physical",
+    "Transport",
+    "Session"
+   ]
+  },
+  {
+   "q": "Which is Layer 1 of the OSI model?",
+   "a": "Physical",
+   "section": "E",
+   "w": [
+    "Application",
+    "Data Link",
+    "Network"
+   ]
+  },
+  {
+   "q": "The upper layers of the OSI model are also called the:",
+   "a": "Software layers",
+   "section": "E",
+   "w": [
+    "Hardware layers",
+    "Cable layers",
+    "Wireless layers"
+   ]
+  },
+  {
+   "q": "At the application layer, services are identified using:",
+   "a": "Port numbers",
+   "section": "E",
+   "w": [
+    "MAC addresses",
+    "Frame Check Sequences",
+    "Routing tables"
+   ]
+  },
+  {
+   "q": "File types such as JPEG, GIF, MPEG and TIFF belong to which layer?",
+   "a": "Presentation",
+   "section": "E",
+   "w": [
+    "Session",
+    "Transport",
+    "Network"
+   ]
+  },
+  {
+   "q": "Data encryption, compression and translation happen at the:",
+   "a": "Presentation layer",
+   "section": "E",
+   "w": [
+    "Physical layer",
+    "Network layer",
+    "Data link layer"
+   ]
+  },
+  {
+   "q": "Log-on and password validation is handled by the:",
+   "a": "Session layer",
+   "section": "E",
+   "w": [
+    "Presentation layer",
+    "Data link layer",
+    "Physical layer"
+   ]
+  },
+  {
+   "q": "The three-way handshake is used at the:",
+   "a": "Transport layer",
+   "section": "E",
+   "w": [
+    "Physical layer",
+    "Presentation layer",
+    "Data link layer"
+   ]
+  },
+  {
+   "q": "The three-way handshake helps to:",
+   "a": "Establish the connection between two devices",
+   "section": "E",
+   "w": [
+    "Encrypt data",
+    "Convert digital to analog",
+    "Amplify a signal"
+   ]
+  },
+  {
+   "q": "The two methods of transporting data at the transport layer are:",
+   "a": "Connection-oriented and connectionless",
+   "section": "E",
+   "w": [
+    "Bus and ring",
+    "Half and full duplex",
+    "Upper and lower"
+   ]
+  },
+  {
+   "q": "Routers and L3 switches work at which layer?",
+   "a": "Network layer",
+   "section": "E",
+   "w": [
+    "Data link layer",
+    "Physical layer",
+    "Session layer"
+   ]
+  },
+  {
+   "q": "Switches operate at which layer?",
+   "a": "Layer 2 (Data Link)",
+   "section": "E",
+   "w": [
+    "Layer 3 (Network)",
+    "Layer 1 (Physical)",
+    "Layer 4 (Transport)"
+   ]
+  },
+  {
+   "q": "MAC addresses are known as:",
+   "a": "Layer 2 addresses",
+   "section": "E",
+   "w": [
+    "Layer 3 addresses",
+    "Layer 4 addresses",
+    "Layer 7 addresses"
+   ]
+  },
+  {
+   "q": "The data link layer detects errors using the:",
+   "a": "Frame Check Sequence",
+   "section": "E",
+   "w": [
+    "Three-way handshake",
+    "Routing table",
+    "Port number"
+   ]
+  },
+  {
+   "q": "Wireless Access Points (WAPs) operate at which layer?",
+   "a": "Data link layer",
+   "section": "E",
+   "w": [
+    "Network layer",
+    "Application layer",
+    "Session layer"
+   ]
+  },
+  {
+   "q": "On a fiber-optic cable, data at the physical layer travels as:",
+   "a": "Light",
+   "section": "E",
+   "w": [
+    "Electrical pulses",
+    "Radio waves",
+    "Frames"
+   ]
+  },
+  {
+   "q": "At the transport layer, data is called a:",
+   "a": "Segment",
+   "section": "E",
+   "w": [
+    "Frame",
+    "Packet",
+    "Bit"
+   ]
+  },
+  {
+   "q": "At the data link layer, data is called a:",
+   "a": "Frame",
+   "section": "E",
+   "w": [
+    "Segment",
+    "Packet",
+    "Bit"
+   ]
+  },
+  {
+   "q": "At the network layer, data is called a:",
+   "a": "Packet",
+   "section": "E",
+   "w": [
+    "Frame",
+    "Segment",
+    "Bit"
+   ]
+  },
+  {
+   "q": "Which protocol belongs to the network layer?",
+   "a": "IP",
+   "section": "E",
+   "w": [
+    "HTTP",
+    "TCP",
+    "FTP"
+   ]
+  },
+  {
+   "q": "Which protocols belong to the transport layer?",
+   "a": "TCP and UDP",
+   "section": "E",
+   "w": [
+    "HTTP and SMTP",
+    "IP and ICMP",
+    "PPP and FDDI"
+   ]
+  },
+  {
+   "q": "Which protocol belongs to the application layer?",
+   "a": "SMTP",
+   "section": "E",
+   "w": [
+    "UDP",
+    "ARP",
+    "PPP"
+   ]
+  },
+  {
+   "q": "Which job belongs to the application layer?",
+   "a": "Checking that the remote partner is available and resources exist",
+   "section": "E",
+   "w": [
+    "Moving bits as electrical pulses",
+    "Organising bits into frames",
+    "Choosing the best path for packets"
+   ]
+  },
+  {
+   "q": "What is meant by **Full duplex**?",
+   "a": "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent.",
+   "section": "F",
+   "w": [
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network.",
+    "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems.",
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals."
+   ]
+  },
+  {
+   "q": "What is meant by **CSMA/CD**?",
+   "a": "Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions.",
+   "section": "F",
+   "w": [
+    "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent.",
+    "Two or more computers linked together; more generally, something that connects things together for a specific purpose.",
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network."
+   ]
+  },
+  {
+   "q": "What is meant by **Ethernet cable**?",
+   "a": "A popular network cable for high-speed networking between devices such as PCs, routers and switches on a LAN. Made of 4 twisted pairs: orange, green, blue and brown.",
+   "section": "F",
+   "w": [
+    "An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others.",
+    "Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive.",
+    "Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions."
+   ]
+  },
+  {
+   "q": "What is meant by **Straight-through cable**?",
+   "a": "Connects different devices: computer to switch, hub to switch, router to computer.",
+   "section": "F",
+   "w": [
+    "Wide area network: spans multiple geographic areas, usually connected by common telecommunication carriers.",
+    "Local area network: contained within a company or department in a single geographic area.",
+    "A popular network cable for high-speed networking between devices such as PCs, routers and switches on a LAN. Made of 4 twisted pairs: orange, green, blue and brown."
+   ]
+  },
+  {
+   "q": "Which uses one wire to connect and transmit data?",
+   "a": "Half duplex",
+   "section": "F",
+   "w": [
+    "Full duplex",
+    "Fiber optic",
+    "Crossover"
+   ]
+  },
+  {
+   "q": "Which protocol does half-duplex Ethernet use?",
+   "a": "CSMA/CD",
+   "section": "F",
+   "w": [
+    "TCP",
+    "FDDI",
+    "DNS"
+   ]
+  },
+  {
+   "q": "What does CSMA/CD stand for?",
+   "a": "Carrier Sense Multiple Access with Collision Detection",
+   "section": "F",
+   "w": [
+    "Cable System Multiple Access with Cable Data",
+    "Carrier Signal Media Access with Collision Delay",
+    "Central Server Multiple Access with Connection Detection"
+   ]
+  },
+  {
+   "q": "How many twisted pairs does an Ethernet cable have?",
+   "a": "4",
+   "section": "F",
+   "w": [
+    "2",
+    "6",
+    "8"
+   ]
+  },
+  {
+   "q": "Which colours are the four pairs in an Ethernet cable?",
+   "a": "Orange, green, blue and brown",
+   "section": "F",
+   "w": [
+    "Red, green, blue and black",
+    "Orange, yellow, purple and white",
+    "Red, white, blue and grey"
+   ]
+  },
+  {
+   "q": "What is the signal frequency of Cat6 cable?",
+   "a": "250 MHz",
+   "section": "F",
+   "w": [
+    "100 MHz",
+    "500 MHz",
+    "1 GHz"
+   ]
+  },
+  {
+   "q": "What is the data rate of Cat5 cable?",
+   "a": "100 Mbps",
+   "section": "F",
+   "w": [
+    "10 Gbps",
+    "1 Gbps only",
+    "250 Mbps"
+   ]
+  },
+  {
+   "q": "Which category runs at a 500 MHz signal frequency?",
+   "a": "Cat6a",
+   "section": "F",
+   "w": [
+    "Cat5",
+    "Cat5e",
+    "Cat6"
+   ]
+  },
+  {
+   "q": "Which cable connects different devices, such as a computer to a switch?",
+   "a": "Straight-through cable",
+   "section": "F",
+   "w": [
+    "Crossover cable",
+    "Rolled-over cable",
+    "Coaxial cable"
+   ]
+  },
+  {
+   "q": "Which cable connects the same kind of device, such as switch to switch?",
+   "a": "Crossover cable",
+   "section": "F",
+   "w": [
+    "Straight-through cable",
+    "Rolled-over cable",
+    "Console cable only"
+   ]
+  },
+  {
+   "q": "Which cable connects a host to a router's console serial port?",
+   "a": "Rolled-over cable",
+   "section": "F",
+   "w": [
+    "Straight-through cable",
+    "Crossover cable",
+    "Coaxial cable"
+   ]
+  },
+  {
+   "q": "Connecting a router to a computer needs which cable?",
+   "a": "Straight-through",
+   "section": "F",
+   "w": [
+    "Crossover",
+    "Rolled-over",
+    "Coaxial"
+   ]
+  },
+  {
+   "q": "Connecting a computer directly to another computer needs which cable?",
+   "a": "Crossover",
+   "section": "F",
+   "w": [
+    "Straight-through",
+    "Rolled-over",
+    "ISDN"
+   ]
+  }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Network”?",
+   "o": [
+    "All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors.",
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Two or more computers linked together; more generally, something that connects things together for a specific purpose.",
+    "Hosts the resources for clients to use and provides security."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Transmits data as infrared light waves from one device to another, giving wireless links between PCs and peripherals.”",
+   "o": [
+    "Transport layer (4)",
+    "Application layer (7)",
+    "Network layer (3)",
+    "Infrared technology"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “All computers are linked by a single line of cable.”",
+   "o": [
+    "Transport layer (4)",
+    "Presentation layer (6)",
+    "Application layer (7)",
+    "Bus topology"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Each computer is connected to two other computers, with the entire network forming a circle.”",
+   "o": [
+    "Data encapsulation",
+    "Ring topology",
+    "Network layer (3)",
+    "WAN"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Hosts the resources for clients to use and provides security.”",
+   "o": [
+    "Network layer (3)",
+    "Presentation layer (6)",
+    "Application layer (7)",
+    "Server"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Local area network: contained within a company or department in a single geographic area.”",
+   "o": [
+    "Networking hardware",
+    "Presentation layer (6)",
+    "LAN",
+    "Bus topology"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “WAN”?",
+   "o": [
+    "Provides networking services to the user; also called the desktop layer. Services are identified by port numbers.",
+    "Two or more computers linked together; more generally, something that connects things together for a specific purpose.",
+    "Controls the dialogue between two end systems: starts, controls and ends sessions, handles log-on and password validation and terminates the connection.",
+    "Wide area network: spans multiple geographic areas, usually connected by common telecommunication carriers."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors.”",
+   "o": [
+    "WAN",
+    "Ring topology",
+    "Application layer (7)",
+    "Networking hardware"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Provides networking services to the user; also called the desktop layer. Services are identified by port numbers.”",
+   "o": [
+    "Network",
+    "Ring topology",
+    "Infrared technology",
+    "Application layer (7)"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Presentation layer (6)”?",
+   "o": [
+    "The heart of the OSI model: reliable, error-free, in-sequence, end-to-end delivery with no loss or duplication. Uses the three-way handshake.",
+    "Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it.",
+    "Breaks data into frames, detects errors with the Frame Check Sequence, implements flow control. Switches, bridges and WAPs work here; MAC addresses are Layer 2 addresses.",
+    "Handles OS compatibility, encapsulation, data formatting (ASCII, binary), encryption, compression and translation. File types: JPEG, ASCII, GIF, MPEG, MIDI, TIFF."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Controls the dialogue between two end systems: starts, controls and ends sessions, handles log-on and password validation and terminates the connection.”",
+   "o": [
+    "Session layer (5)",
+    "WAN",
+    "Ring topology",
+    "Network layer (3)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Transport layer (4)”?",
+   "o": [
+    "Handles OS compatibility, encapsulation, data formatting (ASCII, binary), encryption, compression and translation. File types: JPEG, ASCII, GIF, MPEG, MIDI, TIFF.",
+    "The heart of the OSI model: reliable, error-free, in-sequence, end-to-end delivery with no loss or duplication. Uses the three-way handshake.",
+    "All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors.",
+    "Breaks data into frames, detects errors with the Frame Check Sequence, implements flow control. Switches, bridges and WAPs work here; MAC addresses are Layer 2 addresses."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here.”",
+   "o": [
+    "Transport layer (4)",
+    "Network",
+    "LAN",
+    "Network layer (3)"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Data link layer (2)”?",
+   "o": [
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Controls the dialogue between two end systems: starts, controls and ends sessions, handles log-on and password validation and terminates the connection.",
+    "Breaks data into frames, detects errors with the Frame Check Sequence, implements flow control. Switches, bridges and WAPs work here; MAC addresses are Layer 2 addresses.",
+    "The heart of the OSI model: reliable, error-free, in-sequence, end-to-end delivery with no loss or duplication. Uses the three-way handshake."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Moves individual bits as electrical pulses or light across the medium; defines voltages, timing, data rates, distances and connectors.”",
+   "o": [
+    "Physical layer (1)",
+    "Session layer (5)",
+    "Ring topology",
+    "Network"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Data encapsulation”?",
+   "o": [
+    "All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors.",
+    "Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it.",
+    "Transmits data as infrared light waves from one device to another, giving wireless links between PCs and peripherals.",
+    "Hosts the resources for clients to use and provides security."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Two or more computers linked together; more generally, something that connects things together for a specific purpose.”",
+   "o": [
+    "Infrared technology",
+    "Data encapsulation",
+    "Network layer (3)",
+    "Network"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Infrared technology”?",
+   "o": [
+    "Hosts the resources for clients to use and provides security.",
+    "All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors.",
+    "Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it.",
+    "Transmits data as infrared light waves from one device to another, giving wireless links between PCs and peripherals."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Bus topology”?",
+   "o": [
+    "The heart of the OSI model: reliable, error-free, in-sequence, end-to-end delivery with no loss or duplication. Uses the three-way handshake.",
+    "All computers are linked by a single line of cable.",
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Ring topology”?",
+   "o": [
+    "The heart of the OSI model: reliable, error-free, in-sequence, end-to-end delivery with no loss or duplication. Uses the three-way handshake.",
+    "Each computer is connected to two other computers, with the entire network forming a circle.",
+    "All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors.",
+    "Local area network: contained within a company or department in a single geographic area."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Server”?",
+   "o": [
+    "Handles OS compatibility, encapsulation, data formatting (ASCII, binary), encryption, compression and translation. File types: JPEG, ASCII, GIF, MPEG, MIDI, TIFF.",
+    "Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here.",
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Hosts the resources for clients to use and provides security."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “LAN”?",
+   "o": [
+    "Local area network: contained within a company or department in a single geographic area.",
+    "Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it.",
+    "Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here.",
+    "All computers are linked by a single line of cable."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Wide area network: spans multiple geographic areas, usually connected by common telecommunication carriers.”",
+   "o": [
+    "Data encapsulation",
+    "Presentation layer (6)",
+    "Transport layer (4)",
+    "WAN"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Networking hardware”?",
+   "o": [
+    "Provides networking services to the user; also called the desktop layer. Services are identified by port numbers.",
+    "Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it.",
+    "All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors.",
+    "Moves individual bits as electrical pulses or light across the medium; defines voltages, timing, data rates, distances and connectors."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Application layer (7)”?",
+   "o": [
+    "Transmits data as infrared light waves from one device to another, giving wireless links between PCs and peripherals.",
+    "The heart of the OSI model: reliable, error-free, in-sequence, end-to-end delivery with no loss or duplication. Uses the three-way handshake.",
+    "Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here.",
+    "Provides networking services to the user; also called the desktop layer. Services are identified by port numbers."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Handles OS compatibility, encapsulation, data formatting (ASCII, binary), encryption, compression and translation. File types: JPEG, ASCII, GIF, MPEG, MIDI, TIFF.”",
+   "o": [
+    "Presentation layer (6)",
+    "Session layer (5)",
+    "LAN",
+    "Data link layer (2)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Session layer (5)”?",
+   "o": [
+    "Breaks data into frames, detects errors with the Frame Check Sequence, implements flow control. Switches, bridges and WAPs work here; MAC addresses are Layer 2 addresses.",
+    "Controls the dialogue between two end systems: starts, controls and ends sessions, handles log-on and password validation and terminates the connection.",
+    "Handles OS compatibility, encapsulation, data formatting (ASCII, binary), encryption, compression and translation. File types: JPEG, ASCII, GIF, MPEG, MIDI, TIFF.",
+    "All computers are linked by a single line of cable."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The heart of the OSI model: reliable, error-free, in-sequence, end-to-end delivery with no loss or duplication. Uses the three-way handshake.”",
+   "o": [
+    "Physical layer (1)",
+    "Networking hardware",
+    "LAN",
+    "Transport layer (4)"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Network layer (3)”?",
+   "o": [
+    "Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here.",
+    "Controls the dialogue between two end systems: starts, controls and ends sessions, handles log-on and password validation and terminates the connection.",
+    "Each computer is connected to two other computers, with the entire network forming a circle.",
+    "Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Breaks data into frames, detects errors with the Frame Check Sequence, implements flow control. Switches, bridges and WAPs work here; MAC addresses are Layer 2 addresses.”",
+   "o": [
+    "Network",
+    "Presentation layer (6)",
+    "WAN",
+    "Data link layer (2)"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Physical layer (1)”?",
+   "o": [
+    "All the physical components of a network, such as the NIC, cable, hub, switch, router and related connectors.",
+    "Moves individual bits as electrical pulses or light across the medium; defines voltages, timing, data rates, distances and connectors.",
+    "Wide area network: spans multiple geographic areas, usually connected by common telecommunication carriers.",
+    "Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it.”",
+   "o": [
+    "Networking hardware",
+    "WAN",
+    "Data encapsulation",
+    "Presentation layer (6)"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The link through which data is transmitted from one computer to another. Sending data through it needs physical or wireless transmission media.”",
+   "o": [
+    "ISDN line",
+    "Media",
+    "Communications channel",
+    "Twisted-pair cable"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Twisted-pair cable”?",
+   "o": [
+    "The link through which data is transmitted from one computer to another. Sending data through it needs physical or wireless transmission media.",
+    "An insulated centre wire grounded by a shield of braided wire. The main cabling of the cable television industry; more expensive than twisted pair.",
+    "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems.",
+    "Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “An insulated centre wire grounded by a shield of braided wire. The main cabling of the cable television industry; more expensive than twisted pair.”",
+   "o": [
+    "Communications channel",
+    "Cellular technology",
+    "Fiber-optic cable",
+    "Coaxial cable"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Fiber-optic cable”?",
+   "o": [
+    "Network interface card: a device that lets a computer or other device connect to a network through the media.",
+    "Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive.",
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals.",
+    "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A special digital telephone line that transmits and receives information at very high speeds.”",
+   "o": [
+    "Cellular technology",
+    "Coaxial cable",
+    "ISDN line",
+    "Media"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Microwave system”?",
+   "o": [
+    "Wireless medium that transmits data via high-frequency radio signals through the atmosphere.",
+    "Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive.",
+    "An insulated centre wire grounded by a shield of braided wire. The main cabling of the cable television industry; more expensive than twisted pair.",
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Satellites receive transmitted signals, amplify them and transmit them to the appropriate locations.”",
+   "o": [
+    "Cellular technology",
+    "Satellite system",
+    "Fiber-optic cable",
+    "Communications channel"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Cellular technology”?",
+   "o": [
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell.",
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals.",
+    "Wireless medium that transmits data via high-frequency radio signals through the atmosphere.",
+    "The link through which data is transmitted from one computer to another. Sending data through it needs physical or wireless transmission media."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals.”",
+   "o": [
+    "Twisted-pair cable",
+    "NIC",
+    "Media",
+    "Microwave system"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “NIC”?",
+   "o": [
+    "Satellites receive transmitted signals, amplify them and transmit them to the appropriate locations.",
+    "An insulated centre wire grounded by a shield of braided wire. The main cabling of the cable television industry; more expensive than twisted pair.",
+    "Network interface card: a device that lets a computer or other device connect to a network through the media.",
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Communications channel”?",
+   "o": [
+    "Wireless medium that transmits data via high-frequency radio signals through the atmosphere.",
+    "The link through which data is transmitted from one computer to another. Sending data through it needs physical or wireless transmission media.",
+    "Satellites receive transmitted signals, amplify them and transmit them to the appropriate locations.",
+    "Network interface card: a device that lets a computer or other device connect to a network through the media."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems.”",
+   "o": [
+    "Coaxial cable",
+    "Twisted-pair cable",
+    "Fiber-optic cable",
+    "Microwave system"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Coaxial cable”?",
+   "o": [
+    "An insulated centre wire grounded by a shield of braided wire. The main cabling of the cable television industry; more expensive than twisted pair.",
+    "Wireless medium that transmits data via high-frequency radio signals through the atmosphere.",
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell.",
+    "Satellites receive transmitted signals, amplify them and transmit them to the appropriate locations."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive.”",
+   "o": [
+    "NIC",
+    "Media",
+    "Fiber-optic cable",
+    "Coaxial cable"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “ISDN line”?",
+   "o": [
+    "A special digital telephone line that transmits and receives information at very high speeds.",
+    "Network interface card: a device that lets a computer or other device connect to a network through the media.",
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals.",
+    "Satellites receive transmitted signals, amplify them and transmit them to the appropriate locations."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Wireless medium that transmits data via high-frequency radio signals through the atmosphere.”",
+   "o": [
+    "Media",
+    "Microwave system",
+    "ISDN line",
+    "Twisted-pair cable"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Satellite system”?",
+   "o": [
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell.",
+    "Hundreds of clear fiberglass or plastic fibres. Greater bandwidth, lighter than metal and less susceptible to interference, but fragile and expensive.",
+    "Wireless medium that transmits data via high-frequency radio signals through the atmosphere.",
+    "Satellites receive transmitted signals, amplify them and transmit them to the appropriate locations."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell.”",
+   "o": [
+    "Fiber-optic cable",
+    "Cellular technology",
+    "Microwave system",
+    "Coaxial cable"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Media”?",
+   "o": [
+    "A special digital telephone line that transmits and receives information at very high speeds.",
+    "Two independently insulated wires twisted around each other. The least expensive cable, used in many telephone systems.",
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals.",
+    "Satellites receive transmitted signals, amplify them and transmit them to the appropriate locations."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Network interface card: a device that lets a computer or other device connect to a network through the media.”",
+   "o": [
+    "Twisted-pair cable",
+    "ISDN line",
+    "NIC",
+    "Communications channel"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Network topology”?",
+   "o": [
+    "Multiple computers and peripherals are linked to a central computer, called a host.",
+    "A combination of layout types, mixing topologies to meet the organisation's needs.",
+    "MOdulator-DEModulator: converts digital data from a computer to analog signals for voice networks such as the telephone system, and back again.",
+    "The layout: the way computers and peripherals are configured to form a network."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Star topology”?",
+   "o": [
+    "Every computer acts as both a client and a server. Also known as a workgroup.",
+    "Multiple computers and peripherals are linked to a central computer, called a host.",
+    "The layout: the way computers and peripherals are configured to form a network.",
+    "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Hybrid topology”?",
+   "o": [
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network.",
+    "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table.",
+    "A combination of layout types, mixing topologies to meet the organisation's needs.",
+    "Multiple computers and peripherals are linked to a central computer, called a host."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Client”?",
+   "o": [
+    "The computer that requests resources from the server.",
+    "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork.",
+    "An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others.",
+    "The layout: the way computers and peripherals are configured to form a network."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Peer-to-peer network”?",
+   "o": [
+    "Connected to two cable segments; it amplifies a signal arriving from one segment and retransmits it to the other, overcoming signal weakening over distance.",
+    "Every computer acts as both a client and a server. Also known as a workgroup.",
+    "Multiple computers and peripherals are linked to a central computer, called a host.",
+    "An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “SAN”?",
+   "o": [
+    "The computer that requests resources from the server.",
+    "A combination of layout types, mixing topologies to meet the organisation's needs.",
+    "Every computer acts as both a client and a server. Also known as a workgroup.",
+    "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Network operating system: allows communication, security and distribution of data, files and applications over a network.”",
+   "o": [
+    "NOS",
+    "Hybrid topology",
+    "Network topology",
+    "Modem"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Hub”?",
+   "o": [
+    "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table.",
+    "An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others.",
+    "A combination of layout types, mixing topologies to meet the organisation's needs.",
+    "MOdulator-DEModulator: converts digital data from a computer to analog signals for voice networks such as the telephone system, and back again."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Connected to two cable segments; it amplifies a signal arriving from one segment and retransmits it to the other, overcoming signal weakening over distance.”",
+   "o": [
+    "Client",
+    "Repeater",
+    "Network topology",
+    "Peer-to-peer network"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Modem”?",
+   "o": [
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network.",
+    "MOdulator-DEModulator: converts digital data from a computer to analog signals for voice networks such as the telephone system, and back again.",
+    "The computer that requests resources from the server.",
+    "Multiple computers and peripherals are linked to a central computer, called a host."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Connects two or more networks and forwards data packets between them, choosing the segment from its routing table.”",
+   "o": [
+    "Router",
+    "Network topology",
+    "NOS",
+    "Peer-to-peer network"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “The layout: the way computers and peripherals are configured to form a network.”",
+   "o": [
+    "Hub",
+    "Network topology",
+    "Peer-to-peer network",
+    "SAN"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Multiple computers and peripherals are linked to a central computer, called a host.”",
+   "o": [
+    "Hub",
+    "Star topology",
+    "SAN",
+    "Client"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A combination of layout types, mixing topologies to meet the organisation's needs.”",
+   "o": [
+    "Hybrid topology",
+    "Hub",
+    "Client",
+    "Star topology"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “The computer that requests resources from the server.”",
+   "o": [
+    "Hybrid topology",
+    "NOS",
+    "Modem",
+    "Client"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Every computer acts as both a client and a server. Also known as a workgroup.”",
+   "o": [
+    "Client",
+    "Router",
+    "Peer-to-peer network",
+    "Hybrid topology"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork.”",
+   "o": [
+    "Repeater",
+    "SAN",
+    "Hybrid topology",
+    "Network topology"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “NOS”?",
+   "o": [
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network.",
+    "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork.",
+    "Connected to two cable segments; it amplifies a signal arriving from one segment and retransmits it to the other, overcoming signal weakening over distance.",
+    "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “An electronic device with a number of ports used in a LAN to link groups of computers; it replicates data received from one device to all the others.”",
+   "o": [
+    "Hub",
+    "Peer-to-peer network",
+    "Repeater",
+    "Client"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Repeater”?",
+   "o": [
+    "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table.",
+    "The computer that requests resources from the server.",
+    "Connected to two cable segments; it amplifies a signal arriving from one segment and retransmits it to the other, overcoming signal weakening over distance.",
+    "Storage area network: storage devices networked together to give very fast data storage for a network or subnetwork."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “MOdulator-DEModulator: converts digital data from a computer to analog signals for voice networks such as the telephone system, and back again.”",
+   "o": [
+    "Peer-to-peer network",
+    "Star topology",
+    "Modem",
+    "SAN"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Router”?",
+   "o": [
+    "Connects two or more networks and forwards data packets between them, choosing the segment from its routing table.",
+    "The layout: the way computers and peripherals are configured to form a network.",
+    "A combination of layout types, mixing topologies to meet the organisation's needs.",
+    "Network operating system: allows communication, security and distribution of data, files and applications over a network."
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city.”",
+   "o": [
+    "Communications channel",
+    "Repeater",
+    "Network architecture",
+    "MAN"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Network architecture”?",
+   "o": [
+    "Data becomes a segment (transport), a packet (network), a frame (data link) and bits (physical) on the way down; de-capsulation reverses it.",
+    "Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city.",
+    "Breaks data into frames, detects errors with the Frame Check Sequence, implements flow control. Switches, bridges and WAPs work here; MAC addresses are Layer 2 addresses.",
+    "The way a network is designed and built. The two major types are peer-to-peer and client/server."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “MAN”?",
+   "o": [
+    "Metropolitan area network: the intermediate stage between a LAN and a WAN, covering a town or city.",
+    "The way a network is designed and built. The two major types are peer-to-peer and client/server.",
+    "Transmits data as infrared light waves from one device to another, giving wireless links between PCs and peripherals.",
+    "Provides networking services to the user; also called the desktop layer. Services are identified by port numbers."
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “The way a network is designed and built. The two major types are peer-to-peer and client/server.”",
+   "o": [
+    "Hybrid topology",
+    "MAN",
+    "Client",
+    "Network architecture"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Three-way handshake”?",
+   "o": [
+    "Moves individual bits as electrical pulses or light across the medium; defines voltages, timing, data rates, distances and connectors.",
+    "The transport-layer method that establishes the connection between two devices, used for flow control.",
+    "How the data link layer detects errors. The layer detects errors but does not perform error recovery.",
+    "The wire cabling that forms the connections in most networks; some networks use wireless media such as infrared or radio signals."
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “How the data link layer detects errors. The layer detects errors but does not perform error recovery.”",
+   "o": [
+    "Three-way handshake",
+    "Ring topology",
+    "Peer-to-peer network",
+    "Frame Check Sequence"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “The transport-layer method that establishes the connection between two devices, used for flow control.”",
+   "o": [
+    "Three-way handshake",
+    "Twisted-pair cable",
+    "Frame Check Sequence",
+    "Network topology"
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “Frame Check Sequence”?",
+   "o": [
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area called a cell.",
+    "The transport-layer method that establishes the connection between two devices, used for flow control.",
+    "Routes packets through the network along the best path, using logical (IP) addressing. Routers and L3 switches work here.",
+    "How the data link layer detects errors. The layer detects errors but does not perform error recovery."
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “One wire is used; collisions can happen if both ends transmit at once, so it uses CSMA/CD.”",
+   "o": [
+    "Ethernet cable",
+    "Half duplex",
+    "Rolled-over cable",
+    "Crossover cable"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Full duplex”?",
+   "o": [
+    "Connects different devices: computer to switch, hub to switch, router to computer.",
+    "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent.",
+    "Not used for Ethernet connections; connects a host to a router's console serial (COM) port.",
+    "A popular network cable for high-speed networking between devices such as PCs, routers and switches on a LAN. Made of 4 twisted pairs: orange, green, blue and brown."
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions.”",
+   "o": [
+    "Crossover cable",
+    "Ethernet cable",
+    "CSMA/CD",
+    "Rolled-over cable"
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Ethernet cable”?",
+   "o": [
+    "Not used for Ethernet connections; connects a host to a router's console serial (COM) port.",
+    "A popular network cable for high-speed networking between devices such as PCs, routers and switches on a LAN. Made of 4 twisted pairs: orange, green, blue and brown.",
+    "Connects different devices: computer to switch, hub to switch, router to computer.",
+    "One wire is used; collisions can happen if both ends transmit at once, so it uses CSMA/CD."
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Connects different devices: computer to switch, hub to switch, router to computer.”",
+   "o": [
+    "Rolled-over cable",
+    "Half duplex",
+    "Straight-through cable",
+    "CSMA/CD"
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Crossover cable”?",
+   "o": [
+    "A popular network cable for high-speed networking between devices such as PCs, routers and switches on a LAN. Made of 4 twisted pairs: orange, green, blue and brown.",
+    "Connects the same kind of device: computer to computer, router to router, switch to switch.",
+    "Connects different devices: computer to switch, hub to switch, router to computer.",
+    "Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions."
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Not used for Ethernet connections; connects a host to a router's console serial (COM) port.”",
+   "o": [
+    "Rolled-over cable",
+    "Ethernet cable",
+    "Straight-through cable",
+    "Half duplex"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Half duplex”?",
+   "o": [
+    "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent.",
+    "Not used for Ethernet connections; connects a host to a router's console serial (COM) port.",
+    "Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions.",
+    "One wire is used; collisions can happen if both ends transmit at once, so it uses CSMA/CD."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent.”",
+   "o": [
+    "Full duplex",
+    "Rolled-over cable",
+    "Crossover cable",
+    "Ethernet cable"
+   ],
+   "a": 0,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “CSMA/CD”?",
+   "o": [
+    "One wire is used; collisions can happen if both ends transmit at once, so it uses CSMA/CD.",
+    "Connects different devices: computer to switch, hub to switch, router to computer.",
+    "A popular network cable for high-speed networking between devices such as PCs, routers and switches on a LAN. Made of 4 twisted pairs: orange, green, blue and brown.",
+    "Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions."
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “A popular network cable for high-speed networking between devices such as PCs, routers and switches on a LAN. Made of 4 twisted pairs: orange, green, blue and brown.”",
+   "o": [
+    "Crossover cable",
+    "Rolled-over cable",
+    "CSMA/CD",
+    "Ethernet cable"
+   ],
+   "a": 3,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Straight-through cable”?",
+   "o": [
+    "Not used for Ethernet connections; connects a host to a router's console serial (COM) port.",
+    "One wire is used; collisions can happen if both ends transmit at once, so it uses CSMA/CD.",
+    "Connects different devices: computer to switch, hub to switch, router to computer.",
+    "Connects the same kind of device: computer to computer, router to router, switch to switch."
+   ],
+   "a": 2,
+   "section": "F"
+  },
+  {
+   "q": "Which term matches this description: “Connects the same kind of device: computer to computer, router to router, switch to switch.”",
+   "o": [
+    "Half duplex",
+    "Crossover cable",
+    "CSMA/CD",
+    "Straight-through cable"
+   ],
+   "a": 1,
+   "section": "F"
+  },
+  {
+   "q": "Which of the following best describes “Rolled-over cable”?",
+   "o": [
+    "One wire is used; collisions can happen if both ends transmit at once, so it uses CSMA/CD.",
+    "Not used for Ethernet connections; connects a host to a router's console serial (COM) port.",
+    "Carrier Sense Multiple Access with Collision Detection: the protocol half-duplex Ethernet uses to deal with collisions.",
+    "Two wires are used; there are no collisions, CSMA/CD is not needed and the data transmission rate is 100 percent."
+   ],
+   "a": 1,
+   "section": "F"
+  }
+ ]
+}

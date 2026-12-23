@@ -1,0 +1,3329 @@
+{
+ "id": "cyb1-day14",
+ "day": 14,
+ "title": "Threats & Attacks I: Social Engineering",
+ "short": "SE",
+ "subtitle": "Phishing, vishing, smishing, pretexting and physical tricks, and how to be the human firewall.",
+ "facilitator": "Munachi Umeh",
+ "color": "#c62828",
+ "icon": "🎣",
+ "sections": {
+  "A": "What social engineering is and why it works",
+  "B": "Phishing, spear phishing, whaling, BEC, vishing, smishing and pretexting",
+  "C": "Physical and in-person threats",
+  "D": "Red flags, responding and the human firewall"
+ },
+ "notes": [
+  {
+   "type": "p",
+   "text": "These notes cover **Threats & Attacks I: Social Engineering and Human Threats**: what social engineering is and why it works, common attack techniques, physical threats, recognising and responding, and building a human firewall."
+  },
+  {
+   "type": "h1",
+   "text": "Why this matters"
+  },
+  {
+   "type": "p",
+   "text": "**People are the real target.** Most breaches start with a person, not a firewall: attackers find it easier to trick a human than to break encryption. Banks are high-value targets. A single reply, click or approved request can open the door to a much larger attack. **You are the last line of defence.**"
+  },
+  {
+   "type": "h1",
+   "text": "1. Understanding social engineering"
+  },
+  {
+   "type": "p",
+   "text": "**Social engineering** is the art of manipulating people into breaking normal security procedures or revealing confidential information. It targets **human behaviour** instead of technical vulnerabilities, relying on trust, urgency, fear or a desire to be helpful. It can happen by email, phone, text, in person or on social media, and is often **the first step in a much larger attack**."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Attacking a system",
+    "Attacking a person"
+   ],
+   "rows": [
+    [
+     "Requires technical skill and tools",
+     "Only requires a believable message or story"
+    ],
+    [
+     "Often blocked by firewalls, patching, monitoring",
+     "Bypasses most technical controls entirely"
+    ],
+    [
+     "Leaves detectable technical traces",
+     "Exploits trust, urgency or helpfulness"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Psychological trigger",
+    "Example tactic"
+   ],
+   "rows": [
+    [
+     "Authority",
+     "“This is the branch manager — I need this now.”"
+    ],
+    [
+     "Urgency",
+     "“Your account will be locked in 10 minutes.”"
+    ],
+    [
+     "Fear",
+     "“Suspicious activity detected on your account.”"
+    ],
+    [
+     "Trust",
+     "Impersonating a known colleague or vendor."
+    ],
+    [
+     "Helpfulness",
+     "“Can you just hold the door, my hands are full?”"
+    ],
+    [
+     "Curiosity",
+     "An enticing subject line or a “found” USB drive."
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "2. Common attack techniques"
+  },
+  {
+   "type": "p",
+   "text": "**Phishing is the most common attack.**"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Type",
+    "How it works",
+    "Typical goal"
+   ],
+   "rows": [
+    [
+     "Mass phishing",
+     "Generic emails sent to thousands of people at once",
+     "Steal login credentials at scale"
+    ],
+    [
+     "Spear phishing",
+     "Targeted at a specific person, using personal details",
+     "Access to one account or system"
+    ],
+    [
+     "Whaling",
+     "Targeted at senior executives specifically",
+     "Large financial transfers or major data"
+    ],
+    [
+     "Clone phishing",
+     "A copy of a real, previously seen email, altered slightly",
+     "Bypass suspicion by looking familiar"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Anatomy of a phishing email (red flags):** sender domain looks unofficial; manufactured urgency and threats; generic greeting, not your name; suspicious link language; spelling errors (e.g. “Securty”)."
+  },
+  {
+   "type": "h2",
+   "text": "Spear phishing, whaling and BEC"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Spear phishing**: targeted using details about you or your role.",
+    "**Whaling**: spear phishing aimed at senior leaders.",
+    "**BEC (Business Email Compromise)**: impersonating an executive or vendor to authorise a payment."
+   ]
+  },
+  {
+   "type": "ex",
+   "text": "The fake CFO: “I'm in a closed-door meeting and can't talk. I need you to process an urgent wire transfer to a new supplier today — please don't call me, just reply here to confirm.” Why it works: authority + urgency + explicitly avoiding verification."
+  },
+  {
+   "type": "h2",
+   "text": "Vishing, smishing and pretexting"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Vishing (voice phishing)**: a phone call from someone claiming to be IT, a bank official or a regulator. “This is IT Security — I need your login to fix a critical issue right now.”",
+    "**Smishing (SMS phishing)**: a text with a fraudulent link or urgent request. “Your card has been blocked. Verify now: bit.ly/bank-verify”",
+    "**Pretexting and impersonation**: a made-up role. The new vendor (“we've just been onboarded as your payment processor — here are our new bank details”); the panicked executive (“I'm travelling and locked out — reset my password and email it to me”); the IT technician (“urgent maintenance — I need your login”)."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "3. Physical and in-person threats"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Tailgating: how it happens",
+    "The right response"
+   ],
+   "rows": [
+    [
+     "Someone carrying boxes asks you to hold the door",
+     "Politely ask everyone to badge in individually"
+    ],
+    [
+     "A person in a delivery uniform walks in behind you",
+     "Direct unbadged visitors to reception, courteously"
+    ],
+    [
+     "Someone claims they 'forgot their badge' at a busy entrance",
+     "Report repeated tailgating attempts to security"
+    ]
+   ]
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Baiting**: leaving something tempting, like a USB drive labelled “Layoffs 2026” in the car park, for someone to plug in out of curiosity.",
+    "**Quid pro quo**: a favour for a favour. “I'll fix your slow laptop — just give me your login first.”",
+    "**Shoulder surfing**: watching you type a password or PIN, or reading your screen; common in open-plan offices and on public transport.",
+    "**Dumpster diving**: searching discarded paper for account or personal details, sticky notes with passwords, or printed reports."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "4. Recognising and responding"
+  },
+  {
+   "type": "h2",
+   "text": "Red flags checklist"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Unexpected urgency or pressure to act immediately",
+    "A request to bypass normal procedures or approvals",
+    "Asked to keep the request secret or avoid verifying it",
+    "Sender address or phone number looks slightly “off”",
+    "Unusual request for credentials, codes or payments",
+    "Emotional pressure: fear, guilt, excitement or curiosity",
+    "Generic greeting despite claiming a personal relationship",
+    "Spelling, grammar or formatting that feels inconsistent"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do when you suspect an attack"
+  },
+  {
+   "type": "n",
+   "items": [
+    "**Pause**: don't click, reply, transfer or share; slow down first.",
+    "**Verify**: contact the person through a known, separate channel.",
+    "**Report**: alert your security or IT team right away.",
+    "**Don't engage**: avoid replying to or confronting the attacker."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "5. Building a human firewall"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Stay sceptical, stay kind**: question unusual requests without becoming paranoid of colleagues.",
+    "**Slow down under pressure**: urgency is a tactic; treat it as a reason to verify, not to rush.",
+    "**Verify independently**: use contact details you already trust, never ones just given to you.",
+    "**Speak up**: a quick question to security costs nothing; a mistake can cost a lot."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Reporting:** report suspicious emails, calls or visitors right away, through the official channel every time, and share what you learn. Reporting helps security block the attack for others, builds a record if the same attacker tries again, confirms whether a wider campaign is underway, and turns one person's catch into everyone's protection."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Control",
+    "How it helps"
+   ],
+   "rows": [
+    [
+     "Callback verification",
+     "Confirm unusual requests using a known, pre-saved number"
+    ],
+    [
+     "Dual control / maker-checker",
+     "A second person must independently approve sensitive actions"
+    ],
+    [
+     "Out-of-band confirmation",
+     "Verify a request through a different channel than it arrived on"
+    ],
+    [
+     "Payment detail change rules",
+     "Extra verification whenever bank details are updated"
+    ],
+    [
+     "Clear escalation path",
+     "Everyone knows who to contact when something feels wrong"
+    ]
+   ]
+  },
+  {
+   "type": "ex",
+   "text": "Spot the phish: an email from 'HR-Updates@bank-portal-login.com' says you must review a mandatory policy update by end of day or face suspension, with a 'Log in to portal' link. Red flags: unofficial sender domain; manufactured urgency and threat of suspension; suspicious login link. Action: report via the official phishing button or channel. Do NOT click the link, reply or forward it to colleagues."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Channel or area",
+    "Red flags / response"
+   ],
+   "rows": [
+    [
+     "Email",
+     "Urgent tone, odd sender address, unexpected link or attachment"
+    ],
+    [
+     "Phone",
+     "Caller creates pressure, asks for credentials, refuses to be called back"
+    ],
+    [
+     "In person",
+     "No visible badge, tailgating at doors, overly familiar stranger"
+    ],
+    [
+     "Requests",
+     "Bypass normal process, secrecy requested, new payment details"
+    ],
+    [
+     "Language",
+     "Threats or deadlines, flattery or favours, generic greeting"
+    ],
+    [
+     "Your response",
+     "Pause and verify, use known contact info, report immediately"
+    ]
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "term": "Social engineering",
+   "meaning": "The art of manipulating people into breaking normal security procedures or revealing confidential information. It targets human behaviour instead of technical vulnerabilities."
+  },
+  {
+   "term": "Why attackers target people",
+   "meaning": "Attacking a person needs only a believable message or story, bypasses most technical controls and exploits trust, urgency or helpfulness; attacking a system needs skill and tools, is often blocked and leaves traces."
+  },
+  {
+   "term": "You are the last line of defence",
+   "meaning": "Most breaches start with a person, not a firewall: it is easier to trick a human than to break encryption. One reply, click or approval can open the door."
+  },
+  {
+   "term": "Authority trigger",
+   "meaning": "Pressure from a claimed position of power, e.g. “This is the branch manager — I need this now.”"
+  },
+  {
+   "term": "Urgency trigger",
+   "meaning": "A deadline to stop you thinking, e.g. “Your account will be locked in 10 minutes.”"
+  },
+  {
+   "term": "Fear trigger",
+   "meaning": "Alarm to provoke action, e.g. “Suspicious activity detected on your account.”"
+  },
+  {
+   "term": "Trust trigger",
+   "meaning": "Impersonating a known colleague or vendor."
+  },
+  {
+   "term": "Helpfulness trigger",
+   "meaning": "Exploiting kindness, e.g. “Can you just hold the door, my hands are full?”"
+  },
+  {
+   "term": "Curiosity trigger",
+   "meaning": "An enticing subject line or a “found” USB drive."
+  },
+  {
+   "term": "Phishing",
+   "meaning": "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting."
+  },
+  {
+   "term": "Mass phishing",
+   "meaning": "Generic emails sent to thousands of people at once to steal login credentials at scale."
+  },
+  {
+   "term": "Spear phishing",
+   "meaning": "Phishing targeted at a specific person using details about them or their role, to access one account or system."
+  },
+  {
+   "term": "Whaling",
+   "meaning": "Spear phishing aimed at senior executives, for large financial transfers or major data."
+  },
+  {
+   "term": "Clone phishing",
+   "meaning": "A copy of a real, previously seen email, altered slightly, to bypass suspicion by looking familiar."
+  },
+  {
+   "term": "BEC",
+   "meaning": "Business Email Compromise: impersonating an executive or vendor to authorise a payment, e.g. the fake CFO asking for an urgent wire transfer and saying 'don't call me'."
+  },
+  {
+   "term": "Phishing email red flags",
+   "meaning": "Unofficial sender domain, manufactured urgency and threats, generic greeting, suspicious link language and spelling errors."
+  },
+  {
+   "term": "Vishing",
+   "meaning": "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”"
+  },
+  {
+   "term": "Smishing",
+   "meaning": "SMS phishing: a text with a fraudulent link or urgent request, e.g. “Your card has been blocked. Verify now: bit.ly/…”"
+  },
+  {
+   "term": "Pretexting",
+   "meaning": "Inventing a believable story or role to get information or access, e.g. the new vendor with new bank details, the panicked travelling executive, the IT technician."
+  },
+  {
+   "term": "Tailgating",
+   "meaning": "Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'."
+  },
+  {
+   "term": "Baiting",
+   "meaning": "Leaving something tempting, like a USB drive labelled “Layoffs 2026” in the car park, for someone to plug in out of curiosity."
+  },
+  {
+   "term": "Quid pro quo",
+   "meaning": "A 'favour for a favour': offering something in exchange for information or access, e.g. “I'll fix your slow laptop — just give me your login first.”"
+  },
+  {
+   "term": "Shoulder surfing",
+   "meaning": "Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport."
+  },
+  {
+   "term": "Dumpster diving",
+   "meaning": "Searching discarded paper for account or personal details, sticky notes with passwords, or printed reports."
+  },
+  {
+   "term": "Pause, verify, report, don't engage",
+   "meaning": "The four steps when you suspect an attack: don't click or share; contact the person through a known, separate channel; alert security or IT; don't reply to or confront the attacker."
+  },
+  {
+   "term": "Human firewall",
+   "meaning": "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up."
+  },
+  {
+   "term": "Verify independently",
+   "meaning": "Use contact details you already trust, never ones given to you in the request itself."
+  },
+  {
+   "term": "Callback verification",
+   "meaning": "Confirm unusual requests using a known, pre-saved number."
+  },
+  {
+   "term": "Dual control / maker-checker",
+   "meaning": "A second person must independently approve sensitive actions."
+  },
+  {
+   "term": "Out-of-band confirmation",
+   "meaning": "Verify a request through a different channel than the one it arrived on."
+  },
+  {
+   "term": "Payment detail change rules",
+   "meaning": "Extra verification is required whenever bank details are updated."
+  },
+  {
+   "term": "Clear escalation path",
+   "meaning": "Everyone knows exactly who to contact when something feels wrong."
+  },
+  {
+   "term": "Why reporting matters",
+   "meaning": "It helps security block the attack for others, builds a record if the attacker returns, confirms whether a wider campaign is underway and turns one catch into everyone's protection."
+  }
+ ],
+ "examples": [
+  {
+   "type": "p",
+   "text": "Name the attack and the right response."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Scenario",
+    "Attack",
+    "Right response"
+   ],
+   "rows": [
+    [
+     "Email from the 'CFO' asking for an urgent wire to a new supplier, 'don't call me'",
+     "BEC / whaling-style impersonation",
+     "Verify by calling a known number; follow payment rules"
+    ],
+    [
+     "Text: 'Your card has been blocked. Verify now: bit.ly/…'",
+     "Smishing",
+     "Don't click; report"
+    ],
+    [
+     "Caller from 'IT Security' wants your login",
+     "Vishing",
+     "Refuse; call IT on a known number"
+    ],
+    [
+     "USB labelled 'Layoffs 2026' in the car park",
+     "Baiting",
+     "Don't plug it in; hand to security"
+    ],
+    [
+     "Stranger with boxes asks you to hold the secure door",
+     "Tailgating",
+     "Ask them to badge in or go to reception"
+    ],
+    [
+     "'I'll fix your laptop if you give me your login'",
+     "Quid pro quo",
+     "Refuse; report"
+    ],
+    [
+     "'New payment processor' sends new bank details",
+     "Pretexting",
+     "Payment detail change rules and callback verification"
+    ],
+    [
+     "Email looks like last week's invoice but the link is different",
+     "Clone phishing",
+     "Verify with the sender through a known channel"
+    ]
+   ]
+  }
+ ],
+ "cheatsheet": [
+  {
+   "type": "h2",
+   "text": "Social engineering: one page"
+  },
+  {
+   "type": "p",
+   "text": "**Triggers:** authority · urgency · fear · trust · helpfulness · curiosity."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Attack",
+    "One line"
+   ],
+   "rows": [
+    [
+     "Mass phishing",
+     "Generic emails sent to thousands of people at once"
+    ],
+    [
+     "Spear phishing",
+     "Targeted at a specific person, using personal details"
+    ],
+    [
+     "Whaling",
+     "Targeted at senior executives specifically"
+    ],
+    [
+     "Clone phishing",
+     "A copy of a real, previously seen email, altered slightly"
+    ],
+    [
+     "BEC",
+     "Impersonate an executive or vendor to authorise a payment"
+    ],
+    [
+     "Vishing / smishing",
+     "Phone / SMS"
+    ],
+    [
+     "Pretexting",
+     "A made-up role or story"
+    ],
+    [
+     "Tailgating",
+     "Follow someone through a secure door"
+    ],
+    [
+     "Baiting",
+     "Tempting USB drive"
+    ],
+    [
+     "Quid pro quo",
+     "Favour for a favour"
+    ],
+    [
+     "Shoulder surfing / dumpster diving",
+     "Watching / searching discarded paper"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "**Respond:** pause → verify (known, separate channel) → report → don't engage."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Control",
+    "How it helps"
+   ],
+   "rows": [
+    [
+     "Callback verification",
+     "Confirm unusual requests using a known, pre-saved number"
+    ],
+    [
+     "Dual control / maker-checker",
+     "A second person must independently approve sensitive actions"
+    ],
+    [
+     "Out-of-band confirmation",
+     "Verify a request through a different channel than it arrived on"
+    ],
+    [
+     "Payment detail change rules",
+     "Extra verification whenever bank details are updated"
+    ],
+    [
+     "Clear escalation path",
+     "Everyone knows who to contact when something feels wrong"
+    ]
+   ]
+  }
+ ],
+ "infographics": [
+  {
+   "kind": "grid",
+   "title": "Six psychological triggers",
+   "sub": "What attackers exploit",
+   "items": [
+    {
+     "t": "Authority",
+     "d": "“This is the branch manager — I need this now.”"
+    },
+    {
+     "t": "Urgency",
+     "d": "“Your account will be locked in 10 minutes.”"
+    },
+    {
+     "t": "Fear",
+     "d": "“Suspicious activity detected on your account.”"
+    },
+    {
+     "t": "Trust",
+     "d": "Impersonating a known colleague or vendor."
+    },
+    {
+     "t": "Helpfulness",
+     "d": "“Can you just hold the door, my hands are full?”"
+    },
+    {
+     "t": "Curiosity",
+     "d": "An enticing subject line or a “found” USB drive."
+    }
+   ],
+   "slide": 7
+  },
+  {
+   "kind": "compare",
+   "title": "Attacking a system vs a person",
+   "sub": "Why people are targeted",
+   "cols": [
+    {
+     "t": "System",
+     "items": [
+      "Needs skill and tools",
+      "Often blocked by controls",
+      "Leaves traces"
+     ]
+    },
+    {
+     "t": "Person",
+     "tone": "bad",
+     "items": [
+      "Needs only a believable story",
+      "Bypasses technical controls",
+      "Exploits trust, urgency, helpfulness"
+     ]
+    }
+   ],
+   "slide": 6
+  },
+  {
+   "kind": "grid",
+   "title": "The phishing family",
+   "sub": "Who is targeted and why",
+   "items": [
+    {
+     "t": "Mass phishing",
+     "d": "Generic emails sent to thousands of people at once. Goal: steal login credentials at scale"
+    },
+    {
+     "t": "Spear phishing",
+     "d": "Targeted at a specific person, using personal details. Goal: access to one account or system"
+    },
+    {
+     "t": "Whaling",
+     "d": "Targeted at senior executives specifically. Goal: large financial transfers or major data"
+    },
+    {
+     "t": "Clone phishing",
+     "d": "A copy of a real, previously seen email, altered slightly. Goal: bypass suspicion by looking familiar"
+    },
+    {
+     "t": "BEC",
+     "d": "Impersonate an executive or vendor to authorise a payment"
+    }
+   ],
+   "slide": 9
+  },
+  {
+   "kind": "compare",
+   "title": "Vishing vs smishing",
+   "sub": "Phone and text",
+   "cols": [
+    {
+     "t": "Vishing (voice)",
+     "items": [
+      "Call claiming IT, bank official or regulator",
+      "“I need your login to fix a critical issue”"
+     ]
+    },
+    {
+     "t": "Smishing (SMS)",
+     "items": [
+      "Text with a fraudulent link",
+      "“Your card has been blocked. Verify now”"
+     ]
+    }
+   ],
+   "slide": 12
+  },
+  {
+   "kind": "grid",
+   "title": "In-person threats",
+   "sub": "It walks through the door too",
+   "items": [
+    {
+     "t": "Tailgating",
+     "d": "Following you through a secure door"
+    },
+    {
+     "t": "Baiting",
+     "d": "A tempting USB drive"
+    },
+    {
+     "t": "Quid pro quo",
+     "d": "A favour for your login"
+    },
+    {
+     "t": "Shoulder surfing",
+     "d": "Watching your PIN or screen"
+    },
+    {
+     "t": "Dumpster diving",
+     "d": "Searching discarded paper"
+    }
+   ],
+   "slide": 15
+  },
+  {
+   "kind": "flow",
+   "title": "When you suspect an attack",
+   "sub": "Four steps",
+   "steps": [
+    {
+     "t": "1. Pause",
+     "d": "Don't click, reply, transfer or share"
+    },
+    {
+     "t": "2. Verify",
+     "d": "Known, separate channel"
+    },
+    {
+     "t": "3. Report",
+     "d": "Security or IT, right away"
+    },
+    {
+     "t": "4. Don't engage",
+     "d": "Don't reply to or confront the attacker"
+    }
+   ],
+   "note": "Never use contact details from the request itself.",
+   "slide": 20
+  },
+  {
+   "kind": "grid",
+   "title": "Policies that protect you",
+   "sub": "Controls against social engineering",
+   "items": [
+    {
+     "t": "Callback verification",
+     "d": "Confirm unusual requests using a known, pre-saved number"
+    },
+    {
+     "t": "Dual control / maker-checker",
+     "d": "A second person must independently approve sensitive actions"
+    },
+    {
+     "t": "Out-of-band confirmation",
+     "d": "Verify a request through a different channel than it arrived on"
+    },
+    {
+     "t": "Payment detail change rules",
+     "d": "Extra verification whenever bank details are updated"
+    },
+    {
+     "t": "Clear escalation path",
+     "d": "Everyone knows who to contact when something feels wrong"
+    }
+   ],
+   "slide": 24
+  }
+ ],
+ "questions": [
+  {
+   "id": "cyb14a-001",
+   "section": "A",
+   "q": "What is social engineering?",
+   "answer": "Manipulating people into breaking security procedures or revealing confidential information",
+   "wrong": [
+    "Writing secure software",
+    "Installing a firewall",
+    "Encrypting a hard disk"
+   ],
+   "why": "It targets human behaviour, not technology.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-002",
+   "section": "A",
+   "q": "Social engineering targets:",
+   "answer": "Human behaviour instead of technical vulnerabilities",
+   "wrong": [
+    "Only hardware",
+    "Only encryption keys",
+    "Only databases"
+   ],
+   "why": "It relies on trust, urgency, fear or helpfulness.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-003",
+   "section": "A",
+   "q": "Most breaches start with:",
+   "answer": "A person, not a firewall",
+   "wrong": [
+    "A broken cable",
+    "A power cut",
+    "A database crash"
+   ],
+   "why": "It is easier to trick a human than to break encryption.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-004",
+   "section": "A",
+   "q": "Why do attackers find people easier to target than systems?",
+   "answer": "It is easier to trick a human than to break encryption",
+   "wrong": [
+    "People leave more technical traces",
+    "People are protected by firewalls",
+    "Systems are always offline"
+   ],
+   "why": "People are the real target.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-005",
+   "section": "A",
+   "q": "In social engineering, who is the last line of defence?",
+   "answer": "You, the staff member",
+   "wrong": [
+    "The firewall",
+    "The antivirus",
+    "The printer"
+   ],
+   "why": "A single reply, click or approval can open the door.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-006",
+   "section": "A",
+   "q": "Social engineering is often:",
+   "answer": "The first step in a much larger attack",
+   "wrong": [
+    "The last step of an audit",
+    "A type of encryption",
+    "A software update"
+   ],
+   "why": "It opens the door.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-007",
+   "section": "A",
+   "q": "Which is a feature of attacking a person rather than a system?",
+   "answer": "It bypasses most technical controls entirely",
+   "wrong": [
+    "It needs advanced tools",
+    "It leaves detectable technical traces",
+    "It is blocked by patching"
+   ],
+   "why": "Only a believable story is needed.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-008",
+   "section": "A",
+   "q": "Which is a feature of attacking a system rather than a person?",
+   "answer": "It leaves detectable technical traces",
+   "wrong": [
+    "It needs only a believable message",
+    "It exploits helpfulness",
+    "It bypasses technical controls"
+   ],
+   "why": "System attacks need skill and leave traces.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-009",
+   "section": "A",
+   "q": "“This is the branch manager — I need this now.” Which trigger is this?",
+   "answer": "Authority",
+   "wrong": [
+    "Curiosity",
+    "Helpfulness",
+    "Trust"
+   ],
+   "why": "Claimed power.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-010",
+   "section": "A",
+   "q": "“Your account will be locked in 10 minutes.” Which trigger is this?",
+   "answer": "Urgency",
+   "wrong": [
+    "Curiosity",
+    "Trust",
+    "Helpfulness"
+   ],
+   "why": "A deadline to stop you thinking.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-011",
+   "section": "A",
+   "q": "“Suspicious activity detected on your account.” Which trigger is this?",
+   "answer": "Fear",
+   "wrong": [
+    "Helpfulness",
+    "Curiosity",
+    "Authority"
+   ],
+   "why": "Alarm to provoke action.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-012",
+   "section": "A",
+   "q": "Impersonating a known colleague or vendor exploits which trigger?",
+   "answer": "Trust",
+   "wrong": [
+    "Fear",
+    "Curiosity",
+    "Urgency"
+   ],
+   "why": "Trust.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-013",
+   "section": "A",
+   "q": "“Can you just hold the door, my hands are full?” exploits which trigger?",
+   "answer": "Helpfulness",
+   "wrong": [
+    "Fear",
+    "Authority",
+    "Urgency"
+   ],
+   "why": "Kindness used against you.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-014",
+   "section": "A",
+   "q": "A “found” USB drive or an enticing subject line exploits which trigger?",
+   "answer": "Curiosity",
+   "wrong": [
+    "Authority",
+    "Fear",
+    "Trust"
+   ],
+   "why": "Curiosity.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-015",
+   "section": "B",
+   "q": "What is the most common social engineering attack?",
+   "answer": "Phishing",
+   "wrong": [
+    "Tailgating",
+    "Dumpster diving",
+    "Shoulder surfing"
+   ],
+   "why": "Phishing is the most common.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-016",
+   "section": "B",
+   "q": "Generic emails sent to thousands of people at once are:",
+   "answer": "Mass phishing",
+   "wrong": [
+    "Spear phishing",
+    "Whaling",
+    "Clone phishing"
+   ],
+   "why": "Goal: credentials at scale.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-017",
+   "section": "B",
+   "q": "Phishing targeted at a specific person using personal details is:",
+   "answer": "Spear phishing",
+   "wrong": [
+    "Mass phishing",
+    "Smishing",
+    "Baiting"
+   ],
+   "why": "Targeted using details about you or your role.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-018",
+   "section": "B",
+   "q": "Phishing aimed specifically at senior executives is:",
+   "answer": "Whaling",
+   "wrong": [
+    "Spear fishing for staff",
+    "Vishing",
+    "Clone phishing"
+   ],
+   "why": "Whaling targets senior leaders.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-019",
+   "section": "B",
+   "q": "A slightly altered copy of a real, previously seen email is:",
+   "answer": "Clone phishing",
+   "wrong": [
+    "Whaling",
+    "Mass phishing",
+    "Pretexting"
+   ],
+   "why": "It looks familiar to bypass suspicion.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-020",
+   "section": "B",
+   "q": "The typical goal of whaling is:",
+   "answer": "Large financial transfers or major data",
+   "wrong": [
+    "A free lunch",
+    "Credentials at scale from thousands",
+    "Physical access to a car park"
+   ],
+   "why": "Senior executives can authorise big transfers.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-021",
+   "section": "B",
+   "q": "The typical goal of mass phishing is:",
+   "answer": "Stealing login credentials at scale",
+   "wrong": [
+    "Access to one executive",
+    "Physical entry",
+    "Hardware theft"
+   ],
+   "why": "Volume over precision.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-022",
+   "section": "B",
+   "q": "What does BEC stand for?",
+   "answer": "Business Email Compromise",
+   "wrong": [
+    "Bank Encryption Control",
+    "Basic Email Check",
+    "Business Entry Control"
+   ],
+   "why": "BEC: Business Email Compromise.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-023",
+   "section": "B",
+   "q": "BEC involves:",
+   "answer": "Impersonating an executive or vendor to authorise a payment",
+   "wrong": [
+    "Leaving a USB in a car park",
+    "Following someone through a door",
+    "Reading discarded paper"
+   ],
+   "why": "Fake CFO, fake vendor.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-024",
+   "section": "B",
+   "q": "The fake CFO email works because of:",
+   "answer": "Authority, urgency and avoiding verification",
+   "wrong": [
+    "Curiosity and helpfulness only",
+    "Spelling errors",
+    "A generic greeting"
+   ],
+   "why": "'Don't call me' avoids verification.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-025",
+   "section": "B",
+   "q": "Which is a red flag in a phishing email?",
+   "answer": "A generic greeting, not your name",
+   "wrong": [
+    "Your correct full name",
+    "An official company domain",
+    "No links at all"
+   ],
+   "why": "Generic greetings are a red flag.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-026",
+   "section": "B",
+   "q": "Which is NOT a red flag in a phishing email?",
+   "answer": "A sender you verified by calling a known number",
+   "wrong": [
+    "An unofficial sender domain",
+    "Manufactured urgency",
+    "Spelling errors such as 'Securty'"
+   ],
+   "why": "Verified through a known channel is the defence.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-027",
+   "section": "B",
+   "q": "Vishing is:",
+   "answer": "Voice phishing by phone call",
+   "wrong": [
+    "Phishing by SMS",
+    "Phishing by email",
+    "Following someone through a door"
+   ],
+   "why": "Vishing = voice.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-028",
+   "section": "B",
+   "q": "Smishing is:",
+   "answer": "Phishing by SMS text message",
+   "wrong": [
+    "Phishing by phone call",
+    "Phishing in person",
+    "Searching bins"
+   ],
+   "why": "Smishing = SMS.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-029",
+   "section": "B",
+   "q": "“This is IT Security — I need your login to fix a critical issue right now” by phone is:",
+   "answer": "Vishing",
+   "wrong": [
+    "Smishing",
+    "Baiting",
+    "Clone phishing"
+   ],
+   "why": "A phone call.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-030",
+   "section": "B",
+   "q": "“Your card has been blocked. Verify now: bit.ly/bank-verify” by text is:",
+   "answer": "Smishing",
+   "wrong": [
+    "Vishing",
+    "Whaling",
+    "Tailgating"
+   ],
+   "why": "A text with a fraudulent link.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-031",
+   "section": "B",
+   "q": "A vishing caller typically claims to be:",
+   "answer": "IT, a bank official or a regulator",
+   "wrong": [
+    "A delivery driver at the door",
+    "A USB manufacturer",
+    "A cleaner"
+   ],
+   "why": "Authority figures.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-032",
+   "section": "B",
+   "q": "Inventing a believable story or role to get information is:",
+   "answer": "Pretexting",
+   "wrong": [
+    "Baiting",
+    "Dumpster diving",
+    "Shoulder surfing"
+   ],
+   "why": "Pretexting and impersonation.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-033",
+   "section": "B",
+   "q": "“We've just been onboarded as your payment processor — here are our new bank details” is an example of:",
+   "answer": "Pretexting (the new vendor)",
+   "wrong": [
+    "Shoulder surfing",
+    "Baiting",
+    "Mass phishing"
+   ],
+   "why": "A made-up vendor role.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-034",
+   "section": "B",
+   "q": "“I'm travelling and locked out — can you reset my password and email it to me?” is:",
+   "answer": "Pretexting (the panicked executive)",
+   "wrong": [
+    "Baiting",
+    "Tailgating",
+    "Dumpster diving"
+   ],
+   "why": "A made-up urgent executive.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-035",
+   "section": "B",
+   "q": "Which channels can social engineering use?",
+   "answer": "Email, phone, text, in person and social media",
+   "wrong": [
+    "Email only",
+    "Phone only",
+    "Only in person"
+   ],
+   "why": "Any channel.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-036",
+   "section": "C",
+   "q": "Following an authorised person through a secure door is:",
+   "answer": "Tailgating",
+   "wrong": [
+    "Baiting",
+    "Phishing",
+    "Quid pro quo"
+   ],
+   "why": "Tailgating.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-037",
+   "section": "C",
+   "q": "Someone in a delivery uniform walks in behind you at a secure door. This is:",
+   "answer": "Tailgating",
+   "wrong": [
+    "Smishing",
+    "Clone phishing",
+    "Whaling"
+   ],
+   "why": "In-person threat.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-038",
+   "section": "C",
+   "q": "What is the right response to tailgating?",
+   "answer": "Politely ask everyone to badge in individually",
+   "wrong": [
+    "Hold the door for everyone",
+    "Lend them your badge",
+    "Ignore it"
+   ],
+   "why": "Badge in individually.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-039",
+   "section": "C",
+   "q": "Where should unbadged visitors be directed?",
+   "answer": "To reception, courteously",
+   "wrong": [
+    "Into the server room",
+    "Out through the fire exit",
+    "To any empty desk"
+   ],
+   "why": "Courteously to reception.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-040",
+   "section": "C",
+   "q": "Repeated tailgating attempts should be:",
+   "answer": "Reported to security",
+   "wrong": [
+    "Ignored",
+    "Posted on social media",
+    "Handled by confronting the person"
+   ],
+   "why": "Report repeats.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-041",
+   "section": "C",
+   "q": "Leaving a tempting USB drive for someone to plug in is:",
+   "answer": "Baiting",
+   "wrong": [
+    "Quid pro quo",
+    "Shoulder surfing",
+    "Vishing"
+   ],
+   "why": "Baiting.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-042",
+   "section": "C",
+   "q": "A USB drive labelled “Layoffs 2026” left in the car park is an example of:",
+   "answer": "Baiting",
+   "wrong": [
+    "Whaling",
+    "Tailgating",
+    "Smishing"
+   ],
+   "why": "Curiosity bait.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-043",
+   "section": "C",
+   "q": "Offering something in exchange for information or access is:",
+   "answer": "Quid pro quo",
+   "wrong": [
+    "Baiting",
+    "Tailgating",
+    "Clone phishing"
+   ],
+   "why": "A favour for a favour.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-044",
+   "section": "C",
+   "q": "“I'll fix your slow laptop — just give me your login first” is:",
+   "answer": "Quid pro quo",
+   "wrong": [
+    "Baiting",
+    "Dumpster diving",
+    "Mass phishing"
+   ],
+   "why": "Favour for login.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-045",
+   "section": "C",
+   "q": "Watching someone type a password or PIN is:",
+   "answer": "Shoulder surfing",
+   "wrong": [
+    "Dumpster diving",
+    "Baiting",
+    "Whaling"
+   ],
+   "why": "Shoulder surfing.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-046",
+   "section": "C",
+   "q": "Where is shoulder surfing common?",
+   "answer": "Open-plan offices and public transport",
+   "wrong": [
+    "Locked server rooms only",
+    "Underwater",
+    "Only at home"
+   ],
+   "why": "Busy shared spaces.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-047",
+   "section": "C",
+   "q": "Searching discarded paper for account or personal details is:",
+   "answer": "Dumpster diving",
+   "wrong": [
+    "Shoulder surfing",
+    "Tailgating",
+    "Pretexting"
+   ],
+   "why": "Dumpster diving.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-048",
+   "section": "C",
+   "q": "Recovering sticky notes with passwords from the bin is an example of:",
+   "answer": "Dumpster diving",
+   "wrong": [
+    "Vishing",
+    "Whaling",
+    "Quid pro quo"
+   ],
+   "why": "Searching discarded paper.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-049",
+   "section": "D",
+   "q": "Which is a red flag of a social engineering attempt?",
+   "answer": "Unexpected urgency or pressure to act immediately",
+   "wrong": [
+    "A request through the normal approval process",
+    "A known colleague calling from their usual number",
+    "A scheduled meeting invite"
+   ],
+   "why": "Urgency is a red flag.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-050",
+   "section": "D",
+   "q": "Being asked to keep a request secret or avoid verifying it is:",
+   "answer": "A red flag",
+   "wrong": [
+    "Normal procedure",
+    "A security control",
+    "A sign of a genuine request"
+   ],
+   "why": "Secrecy is a red flag.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-051",
+   "section": "D",
+   "q": "A request to bypass normal procedures or approvals is:",
+   "answer": "A red flag",
+   "wrong": [
+    "Good practice",
+    "A maker-checker control",
+    "Required by policy"
+   ],
+   "why": "Bypassing process is a red flag.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-052",
+   "section": "D",
+   "q": "What is the first step when you suspect an attack?",
+   "answer": "Pause",
+   "wrong": [
+    "Reply",
+    "Transfer the money",
+    "Forward to colleagues"
+   ],
+   "why": "Pause, verify, report, don't engage.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-053",
+   "section": "D",
+   "q": "What are the four steps when you suspect an attack?",
+   "answer": "Pause, verify, report, don't engage",
+   "wrong": [
+    "Click, reply, forward, delete",
+    "Ignore, hide, deny, blame",
+    "Reply, confront, warn, close"
+   ],
+   "why": "Pause, verify, report, don't engage.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-054",
+   "section": "D",
+   "q": "How should you verify a suspicious request?",
+   "answer": "Contact the person through a known, separate channel",
+   "wrong": [
+    "Reply to the same email",
+    "Call the number in the message",
+    "Click the link to check"
+   ],
+   "why": "Never use contact details from the request.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-055",
+   "section": "D",
+   "q": "Should you confront or reply to the attacker?",
+   "answer": "No; don't engage",
+   "wrong": [
+    "Yes, to warn them",
+    "Yes, to waste their time",
+    "Only by email"
+   ],
+   "why": "Avoid replying to or confronting the attacker.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-056",
+   "section": "D",
+   "q": "In the human firewall, urgency should be treated as:",
+   "answer": "A reason to verify, not to rush",
+   "wrong": [
+    "A reason to act immediately",
+    "A sign of a genuine request",
+    "Irrelevant"
+   ],
+   "why": "Slow down under pressure.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-057",
+   "section": "D",
+   "q": "'Stay sceptical, stay kind' means:",
+   "answer": "Question unusual requests without becoming paranoid of colleagues",
+   "wrong": [
+    "Trust every request",
+    "Refuse to help anyone",
+    "Report every colleague"
+   ],
+   "why": "Balanced scepticism.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-058",
+   "section": "D",
+   "q": "Which contact details should you use to verify?",
+   "answer": "Details you already trust, never ones just given to you",
+   "wrong": [
+    "The phone number in the email",
+    "The link in the text",
+    "Whatever the caller gives"
+   ],
+   "why": "Verify independently.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-059",
+   "section": "D",
+   "q": "Why does reporting a phish matter?",
+   "answer": "It helps security block the attack for others",
+   "wrong": [
+    "It slows the network",
+    "It deletes your mailbox",
+    "It is optional and pointless"
+   ],
+   "why": "One catch protects everyone.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-060",
+   "section": "D",
+   "q": "Confirming an unusual request using a known, pre-saved number is:",
+   "answer": "Callback verification",
+   "wrong": [
+    "Out-of-band confirmation",
+    "Dual control",
+    "Escalation path"
+   ],
+   "why": "Callback verification.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-061",
+   "section": "D",
+   "q": "A second person independently approving sensitive actions is:",
+   "answer": "Dual control / maker-checker",
+   "wrong": [
+    "Callback verification",
+    "Baiting",
+    "Pretexting"
+   ],
+   "why": "Maker-checker.",
+   "level": 1
+  },
+  {
+   "id": "cyb14a-062",
+   "section": "D",
+   "q": "Verifying a request through a different channel than it arrived on is:",
+   "answer": "Out-of-band confirmation",
+   "wrong": [
+    "Callback on the same channel",
+    "Clone phishing",
+    "Tailgating"
+   ],
+   "why": "Out-of-band.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-063",
+   "section": "D",
+   "q": "Extra verification whenever bank details are updated is:",
+   "answer": "Payment detail change rules",
+   "wrong": [
+    "A clear escalation path",
+    "Shoulder surfing",
+    "Quid pro quo"
+   ],
+   "why": "Stops fake-vendor fraud.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-064",
+   "section": "D",
+   "q": "Everyone knowing exactly who to contact when something feels wrong is:",
+   "answer": "A clear escalation path",
+   "wrong": [
+    "Dual control",
+    "Callback verification",
+    "Mass phishing"
+   ],
+   "why": "Clear escalation path.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-065",
+   "section": "D",
+   "q": "You receive a phishing email. What should you NOT do?",
+   "answer": "Click the link, reply or forward it to colleagues",
+   "wrong": [
+    "Report it through the official channel",
+    "Pause",
+    "Verify with the sender through a known number"
+   ],
+   "why": "Report; don't click, reply or forward.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-066",
+   "section": "D",
+   "q": "On the phone, which is a red flag?",
+   "answer": "The caller refuses to be called back",
+   "wrong": [
+    "The caller gives their name",
+    "The caller is polite",
+    "The caller uses the main switchboard"
+   ],
+   "why": "Refusing a callback avoids verification.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-067",
+   "section": "D",
+   "q": "In person, which is a red flag?",
+   "answer": "No visible badge",
+   "wrong": [
+    "Wearing a badge",
+    "Signing in at reception",
+    "Being escorted by staff"
+   ],
+   "why": "No badge, tailgating, overly familiar stranger.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-068",
+   "section": "A",
+   "q": "Social engineering relies on which of these?",
+   "answer": "Trust, urgency, fear or a desire to be helpful",
+   "wrong": [
+    "Faster processors",
+    "Stronger encryption",
+    "Software patches"
+   ],
+   "why": "It exploits human behaviour.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-069",
+   "section": "A",
+   "q": "Banks are attractive targets for social engineers because:",
+   "answer": "They are high-value targets",
+   "wrong": [
+    "They have no staff",
+    "They never use email",
+    "They have no money"
+   ],
+   "why": "A single click can open the door to a larger attack.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-070",
+   "section": "B",
+   "q": "Spelling errors such as 'Securty' in an email are:",
+   "answer": "A phishing red flag",
+   "wrong": [
+    "Proof the email is genuine",
+    "A sign of encryption",
+    "Normal in official bank mail"
+   ],
+   "why": "Inconsistent spelling is a red flag.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-071",
+   "section": "B",
+   "q": "Spear phishing that targets the CEO is called:",
+   "answer": "Whaling",
+   "wrong": [
+    "Smishing",
+    "Baiting",
+    "Tailgating"
+   ],
+   "why": "Whaling is spear phishing aimed at senior leaders.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-072",
+   "section": "B",
+   "q": "“We're doing urgent maintenance — I need your login to fix your account” is which pretext?",
+   "answer": "The IT technician",
+   "wrong": [
+    "The new vendor",
+    "The panicked executive",
+    "The delivery driver"
+   ],
+   "why": "Impersonating IT.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-073",
+   "section": "C",
+   "q": "Someone at a busy entrance claims they 'forgot their badge'. This is a common way to:",
+   "answer": "Tailgate into a secure area",
+   "wrong": [
+    "Send a smishing text",
+    "Clone an email",
+    "Run a whaling attack"
+   ],
+   "why": "A tailgating pretext.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-074",
+   "section": "C",
+   "q": "Reading sensitive information on your screen from nearby is:",
+   "answer": "Shoulder surfing",
+   "wrong": [
+    "Baiting",
+    "Whaling",
+    "Clone phishing"
+   ],
+   "why": "Shoulder surfing covers screens too.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-075",
+   "section": "D",
+   "q": "Emotional pressure such as fear, guilt, excitement or curiosity is:",
+   "answer": "A red flag",
+   "wrong": [
+    "A security control",
+    "Normal procedure",
+    "A sign of a verified request"
+   ],
+   "why": "Emotional pressure is a red flag.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-076",
+   "section": "D",
+   "q": "Unusual requests for credentials, codes or payments are:",
+   "answer": "A red flag",
+   "wrong": [
+    "Routine and safe",
+    "A maker-checker control",
+    "Always genuine"
+   ],
+   "why": "Unusual requests are a red flag.",
+   "level": 2
+  },
+  {
+   "id": "cyb14a-077",
+   "section": "D",
+   "q": "What should you use to report a suspicious email?",
+   "answer": "Your organisation's official reporting channel or phishing button",
+   "wrong": [
+    "Reply-all to warn everyone",
+    "The link in the email",
+    "A personal social media post"
+   ],
+   "why": "Use the official channel every time.",
+   "level": 2
+  }
+ ],
+ "general": [
+  {
+   "id": "cyb14ag-001",
+   "section": "A",
+   "q": "An attacker spends weeks trying to break a bank's encryption, then gets in by phoning a teller. What does this show?",
+   "answer": "It is easier to trick a human than to break encryption",
+   "wrong": [
+    "Encryption does not work",
+    "Phones are always secure",
+    "Tellers have no access"
+   ],
+   "why": "People are the real target.",
+   "level": 3
+  },
+  {
+   "id": "cyb14ag-002",
+   "section": "A",
+   "q": "A message says 'Your account will be locked in 10 minutes unless you confirm your PIN.' Which two triggers are used?",
+   "answer": "Urgency and fear",
+   "wrong": [
+    "Curiosity and helpfulness",
+    "Trust and helpfulness",
+    "Authority and curiosity"
+   ],
+   "why": "A deadline plus alarm.",
+   "level": 2
+  },
+  {
+   "id": "cyb14ag-003",
+   "section": "A",
+   "q": "Which pairing of trigger and example is correct?",
+   "answer": "Helpfulness – 'Can you hold the door?'",
+   "wrong": [
+    "Curiosity – 'This is the branch manager'",
+    "Authority – a found USB drive",
+    "Fear – impersonating a vendor"
+   ],
+   "why": "Each trigger has a typical tactic.",
+   "level": 3
+  },
+  {
+   "id": "cyb14ag-004",
+   "section": "B",
+   "q": "An email that looks exactly like last week's genuine invoice arrives, but the payment link is different. What is it?",
+   "answer": "Clone phishing",
+   "wrong": [
+    "Whaling",
+    "Mass phishing",
+    "Vishing"
+   ],
+   "why": "An altered copy of a real email.",
+   "level": 3
+  },
+  {
+   "id": "cyb14ag-005",
+   "section": "B",
+   "q": "The managing director receives a tailored email about a confidential acquisition asking for a large transfer. Which attack is this?",
+   "answer": "Whaling",
+   "wrong": [
+    "Mass phishing",
+    "Smishing",
+    "Dumpster diving"
+   ],
+   "why": "Spear phishing aimed at senior leaders.",
+   "level": 3
+  },
+  {
+   "id": "cyb14ag-006",
+   "section": "B",
+   "q": "A finance officer gets an email from the 'CFO' demanding an urgent transfer and saying 'don't call me'. What should they do?",
+   "answer": "Pause, verify by calling the CFO on a known number, and report",
+   "wrong": [
+    "Transfer quickly as asked",
+    "Reply asking if it is real",
+    "Forward to all colleagues"
+   ],
+   "why": "BEC; verify out of band.",
+   "level": 3
+  },
+  {
+   "id": "cyb14ag-007",
+   "section": "B",
+   "q": "A vendor emails new bank details for future payments. Which control applies?",
+   "answer": "Payment detail change rules with callback verification",
+   "wrong": [
+    "Process it immediately",
+    "Reply to the same email to confirm",
+    "Ignore all vendors"
+   ],
+   "why": "Extra verification on bank detail changes.",
+   "level": 2
+  },
+  {
+   "id": "cyb14ag-008",
+   "section": "B",
+   "q": "How is spear phishing different from mass phishing?",
+   "answer": "Spear phishing uses personal details to target one person; mass phishing sends generic emails to thousands",
+   "wrong": [
+    "They are identical",
+    "Mass phishing targets executives only",
+    "Spear phishing uses SMS only"
+   ],
+   "why": "Precision vs volume.",
+   "level": 3
+  },
+  {
+   "id": "cyb14ag-009",
+   "section": "C",
+   "q": "A man with a laptop bag says he forgot his badge and asks you to let him through the secure door. What do you do?",
+   "answer": "Courteously direct him to reception",
+   "wrong": [
+    "Let him in",
+    "Lend him your badge",
+    "Ignore him and walk on"
+   ],
+   "why": "No badge, no entry.",
+   "level": 2
+  },
+  {
+   "id": "cyb14ag-010",
+   "section": "C",
+   "q": "A helpful 'IT contractor' offers to speed up your laptop if you share your password. Which attack, and what response?",
+   "answer": "Quid pro quo; refuse and report",
+   "wrong": [
+    "Baiting; plug in his USB",
+    "Tailgating; hold the door",
+    "Whaling; forward to the CEO"
+   ],
+   "why": "A favour for your login.",
+   "level": 3
+  },
+  {
+   "id": "cyb14ag-011",
+   "section": "C",
+   "q": "How can staff reduce dumpster diving risk?",
+   "answer": "Never leave passwords or sensitive reports in ordinary bins",
+   "wrong": [
+    "Write passwords on sticky notes",
+    "Print every report",
+    "Leave documents on desks"
+   ],
+   "why": "Discarded paper is a goldmine.",
+   "level": 2
+  },
+  {
+   "id": "cyb14ag-012",
+   "section": "D",
+   "q": "Which response shows a strong human firewall?",
+   "answer": "Questioning an unusual payment request and calling the requester on a known number",
+   "wrong": [
+    "Paying quickly to be helpful",
+    "Replying to ask if it is real",
+    "Ignoring it without reporting"
+   ],
+   "why": "Verify independently and report.",
+   "level": 3
+  },
+  {
+   "id": "cyb14ag-013",
+   "section": "D",
+   "q": "A teller spots a phishing email and reports it. Why does it help others?",
+   "answer": "Security can block the same attack across the bank and spot a wider campaign",
+   "wrong": [
+    "It doesn't; only the teller is protected",
+    "It deletes the attacker's account",
+    "It slows down e-mail"
+   ],
+   "why": "One catch protects everyone.",
+   "level": 2
+  },
+  {
+   "id": "cyb14ag-014",
+   "section": "D",
+   "q": "Which control stops one person from completing a fraudulent payment on their own?",
+   "answer": "Dual control / maker-checker",
+   "wrong": [
+    "Callback verification only",
+    "A clear escalation path only",
+    "Shoulder surfing"
+   ],
+   "why": "A second person must approve.",
+   "level": 3
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "People are the target",
+   "remember": "Most breaches start with a person.",
+   "points": [
+    "It is easier to trick a human than to break encryption. Banks are high-value targets; you are the last line of defence.",
+    "Social engineering manipulates people into breaking security procedures or revealing confidential information, by email, phone, text, in person or social media; often the first step of a bigger attack."
+   ]
+  },
+  {
+   "title": "Six psychological triggers",
+   "remember": "Authority, urgency, fear, trust, helpfulness, curiosity.",
+   "points": [
+    "**Authority**: “This is the branch manager — I need this now.”",
+    "**Urgency**: “Your account will be locked in 10 minutes.”",
+    "**Fear**: “Suspicious activity detected on your account.”",
+    "**Trust**: Impersonating a known colleague or vendor.",
+    "**Helpfulness**: “Can you just hold the door, my hands are full?”",
+    "**Curiosity**: An enticing subject line or a “found” USB drive."
+   ]
+  },
+  {
+   "title": "Phishing family",
+   "remember": "Mass, spear, whaling, clone, BEC.",
+   "points": [
+    "Mass: thousands, credentials at scale. Spear: one person, personal details. Whaling: executives. Clone: altered copy of a real email.",
+    "**BEC**: impersonate an executive or vendor to authorise a payment. Why it works: authority + urgency + avoiding verification."
+   ]
+  },
+  {
+   "title": "Voice, text and stories",
+   "remember": "Vishing, smishing, pretexting.",
+   "points": [
+    "Vishing = phone call; smishing = SMS with a link; pretexting = a made-up role (new vendor, panicked executive, IT technician)."
+   ]
+  },
+  {
+   "title": "Physical threats",
+   "remember": "It walks through the door too.",
+   "points": [
+    "Tailgating: badge in individually; send visitors to reception; report repeats.",
+    "Baiting (USB in the car park) and quid pro quo (favour for login).",
+    "Shoulder surfing and dumpster diving."
+   ]
+  },
+  {
+   "title": "Respond",
+   "remember": "Pause, verify, report, don't engage.",
+   "points": [
+    "Verify through a known, separate channel, never contact details from the request.",
+    "Report via the official channel; don't click, reply or forward."
+   ]
+  },
+  {
+   "title": "Controls that protect you",
+   "remember": "Callback, maker-checker, out-of-band.",
+   "points": [
+    "Callback verification, dual control / maker-checker, out-of-band confirmation, payment detail change rules, clear escalation path."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "id": "s1",
+   "module": "BEC",
+   "title": "The fake CFO",
+   "problem": "An email signed by the CFO asks for an urgent wire transfer to a new supplier today and says 'please don't call me, just reply here'.",
+   "ask": "What is it and what should you do?",
+   "input": null,
+   "steps": [
+    "Authority (CFO) + urgency (today) + avoid verification ('don't call') = **BEC**.",
+    "**Pause**: don't transfer or reply.",
+    "**Verify** via a known, pre-saved number (callback, out-of-band).",
+    "**Report** to security."
+   ],
+   "answer": "A BEC attempt: pause, verify through a known channel, report.",
+   "why": "Authority + urgency + avoiding verification is the BEC pattern."
+  },
+  {
+   "id": "s2",
+   "module": "Phishing",
+   "title": "Spot three red flags",
+   "problem": "'HR-Updates@bank-portal-login.com' says review a policy by end of day or face suspension, with a 'Log in to portal' link.",
+   "ask": "Name three red flags, the action and what not to do.",
+   "input": null,
+   "steps": [
+    "Unofficial sender domain.",
+    "Manufactured urgency and threat of suspension.",
+    "Suspicious 'log in' link.",
+    "Action: report via the official phishing button or channel."
+   ],
+   "answer": "Report it; do not click, reply or forward.",
+   "why": "Forwarding spreads the risk to colleagues."
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is social engineering?",
+   "a": "Manipulating people into breaking security procedures or revealing confidential information",
+   "section": "A",
+   "w": [
+    "Writing secure software",
+    "Installing a firewall",
+    "Encrypting a hard disk"
+   ]
+  },
+  {
+   "q": "Social engineering targets:",
+   "a": "Human behaviour instead of technical vulnerabilities",
+   "section": "A",
+   "w": [
+    "Only hardware",
+    "Only encryption keys",
+    "Only databases"
+   ]
+  },
+  {
+   "q": "Most breaches start with:",
+   "a": "A person, not a firewall",
+   "section": "A",
+   "w": [
+    "A broken cable",
+    "A power cut",
+    "A database crash"
+   ]
+  },
+  {
+   "q": "Why do attackers find people easier to target than systems?",
+   "a": "It is easier to trick a human than to break encryption",
+   "section": "A",
+   "w": [
+    "People leave more technical traces",
+    "People are protected by firewalls",
+    "Systems are always offline"
+   ]
+  },
+  {
+   "q": "In social engineering, who is the last line of defence?",
+   "a": "You, the staff member",
+   "section": "A",
+   "w": [
+    "The firewall",
+    "The antivirus",
+    "The printer"
+   ]
+  },
+  {
+   "q": "Social engineering is often:",
+   "a": "The first step in a much larger attack",
+   "section": "A",
+   "w": [
+    "The last step of an audit",
+    "A type of encryption",
+    "A software update"
+   ]
+  },
+  {
+   "q": "“This is the branch manager — I need this now.” Which trigger is this?",
+   "a": "Authority",
+   "section": "A",
+   "w": [
+    "Curiosity",
+    "Helpfulness",
+    "Trust"
+   ]
+  },
+  {
+   "q": "“Your account will be locked in 10 minutes.” Which trigger is this?",
+   "a": "Urgency",
+   "section": "A",
+   "w": [
+    "Curiosity",
+    "Trust",
+    "Helpfulness"
+   ]
+  },
+  {
+   "q": "Impersonating a known colleague or vendor exploits which trigger?",
+   "a": "Trust",
+   "section": "A",
+   "w": [
+    "Fear",
+    "Curiosity",
+    "Urgency"
+   ]
+  },
+  {
+   "q": "“Can you just hold the door, my hands are full?” exploits which trigger?",
+   "a": "Helpfulness",
+   "section": "A",
+   "w": [
+    "Fear",
+    "Authority",
+    "Urgency"
+   ]
+  },
+  {
+   "q": "Social engineering relies on which of these?",
+   "a": "Trust, urgency, fear or a desire to be helpful",
+   "section": "A",
+   "w": [
+    "Faster processors",
+    "Stronger encryption",
+    "Software patches"
+   ]
+  },
+  {
+   "q": "Banks are attractive targets for social engineers because:",
+   "a": "They are high-value targets",
+   "section": "A",
+   "w": [
+    "They have no staff",
+    "They never use email",
+    "They have no money"
+   ]
+  },
+  {
+   "q": "What is meant by **Phishing**?",
+   "a": "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting.",
+   "section": "B",
+   "w": [
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system.",
+    "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”",
+    "Spear phishing aimed at senior executives, for large financial transfers or major data."
+   ]
+  },
+  {
+   "q": "What is meant by **Mass phishing**?",
+   "a": "Generic emails sent to thousands of people at once to steal login credentials at scale.",
+   "section": "B",
+   "w": [
+    "Spear phishing aimed at senior executives, for large financial transfers or major data.",
+    "Business Email Compromise: impersonating an executive or vendor to authorise a payment, e.g. the fake CFO asking for an urgent wire transfer and saying 'don't call me'.",
+    "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up."
+   ]
+  },
+  {
+   "q": "What is meant by **Spear phishing**?",
+   "a": "Phishing targeted at a specific person using details about them or their role, to access one account or system.",
+   "section": "B",
+   "w": [
+    "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”",
+    "Business Email Compromise: impersonating an executive or vendor to authorise a payment, e.g. the fake CFO asking for an urgent wire transfer and saying 'don't call me'.",
+    "Spear phishing aimed at senior executives, for large financial transfers or major data."
+   ]
+  },
+  {
+   "q": "What is meant by **Whaling**?",
+   "a": "Spear phishing aimed at senior executives, for large financial transfers or major data.",
+   "section": "B",
+   "w": [
+    "Generic emails sent to thousands of people at once to steal login credentials at scale.",
+    "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up.",
+    "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting."
+   ]
+  },
+  {
+   "q": "What is meant by **BEC**?",
+   "a": "Business Email Compromise: impersonating an executive or vendor to authorise a payment, e.g. the fake CFO asking for an urgent wire transfer and saying 'don't call me'.",
+   "section": "B",
+   "w": [
+    "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up.",
+    "SMS phishing: a text with a fraudulent link or urgent request, e.g. “Your card has been blocked. Verify now: bit.ly/…”",
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system."
+   ]
+  },
+  {
+   "q": "What is meant by **Vishing**?",
+   "a": "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”",
+   "section": "B",
+   "w": [
+    "Generic emails sent to thousands of people at once to steal login credentials at scale.",
+    "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting.",
+    "Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport."
+   ]
+  },
+  {
+   "q": "What is meant by **Smishing**?",
+   "a": "SMS phishing: a text with a fraudulent link or urgent request, e.g. “Your card has been blocked. Verify now: bit.ly/…”",
+   "section": "B",
+   "w": [
+    "Spear phishing aimed at senior executives, for large financial transfers or major data.",
+    "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up.",
+    "Generic emails sent to thousands of people at once to steal login credentials at scale."
+   ]
+  },
+  {
+   "q": "What is the most common social engineering attack?",
+   "a": "Phishing",
+   "section": "B",
+   "w": [
+    "Tailgating",
+    "Dumpster diving",
+    "Shoulder surfing"
+   ]
+  },
+  {
+   "q": "Generic emails sent to thousands of people at once are:",
+   "a": "Mass phishing",
+   "section": "B",
+   "w": [
+    "Spear phishing",
+    "Whaling",
+    "Clone phishing"
+   ]
+  },
+  {
+   "q": "Phishing targeted at a specific person using personal details is:",
+   "a": "Spear phishing",
+   "section": "B",
+   "w": [
+    "Mass phishing",
+    "Smishing",
+    "Baiting"
+   ]
+  },
+  {
+   "q": "Phishing aimed specifically at senior executives is:",
+   "a": "Whaling",
+   "section": "B",
+   "w": [
+    "Spear fishing for staff",
+    "Vishing",
+    "Clone phishing"
+   ]
+  },
+  {
+   "q": "The typical goal of whaling is:",
+   "a": "Large financial transfers or major data",
+   "section": "B",
+   "w": [
+    "A free lunch",
+    "Credentials at scale from thousands",
+    "Physical access to a car park"
+   ]
+  },
+  {
+   "q": "The typical goal of mass phishing is:",
+   "a": "Stealing login credentials at scale",
+   "section": "B",
+   "w": [
+    "Access to one executive",
+    "Physical entry",
+    "Hardware theft"
+   ]
+  },
+  {
+   "q": "What does BEC stand for?",
+   "a": "Business Email Compromise",
+   "section": "B",
+   "w": [
+    "Bank Encryption Control",
+    "Basic Email Check",
+    "Business Entry Control"
+   ]
+  },
+  {
+   "q": "BEC involves:",
+   "a": "Impersonating an executive or vendor to authorise a payment",
+   "section": "B",
+   "w": [
+    "Leaving a USB in a car park",
+    "Following someone through a door",
+    "Reading discarded paper"
+   ]
+  },
+  {
+   "q": "The fake CFO email works because of:",
+   "a": "Authority, urgency and avoiding verification",
+   "section": "B",
+   "w": [
+    "Curiosity and helpfulness only",
+    "Spelling errors",
+    "A generic greeting"
+   ]
+  },
+  {
+   "q": "Vishing is:",
+   "a": "Voice phishing by phone call",
+   "section": "B",
+   "w": [
+    "Phishing by SMS",
+    "Phishing by email",
+    "Following someone through a door"
+   ]
+  },
+  {
+   "q": "Smishing is:",
+   "a": "Phishing by SMS text message",
+   "section": "B",
+   "w": [
+    "Phishing by phone call",
+    "Phishing in person",
+    "Searching bins"
+   ]
+  },
+  {
+   "q": "“This is IT Security — I need your login to fix a critical issue right now” by phone is:",
+   "a": "Vishing",
+   "section": "B",
+   "w": [
+    "Smishing",
+    "Baiting",
+    "Clone phishing"
+   ]
+  },
+  {
+   "q": "“Your card has been blocked. Verify now: bit.ly/bank-verify” by text is:",
+   "a": "Smishing",
+   "section": "B",
+   "w": [
+    "Vishing",
+    "Whaling",
+    "Tailgating"
+   ]
+  },
+  {
+   "q": "“We've just been onboarded as your payment processor — here are our new bank details” is an example of:",
+   "a": "Pretexting (the new vendor)",
+   "section": "B",
+   "w": [
+    "Shoulder surfing",
+    "Baiting",
+    "Mass phishing"
+   ]
+  },
+  {
+   "q": "“I'm travelling and locked out — can you reset my password and email it to me?” is:",
+   "a": "Pretexting (the panicked executive)",
+   "section": "B",
+   "w": [
+    "Baiting",
+    "Tailgating",
+    "Dumpster diving"
+   ]
+  },
+  {
+   "q": "Which channels can social engineering use?",
+   "a": "Email, phone, text, in person and social media",
+   "section": "B",
+   "w": [
+    "Email only",
+    "Phone only",
+    "Only in person"
+   ]
+  },
+  {
+   "q": "Spelling errors such as 'Securty' in an email are:",
+   "a": "A phishing red flag",
+   "section": "B",
+   "w": [
+    "Proof the email is genuine",
+    "A sign of encryption",
+    "Normal in official bank mail"
+   ]
+  },
+  {
+   "q": "“We're doing urgent maintenance — I need your login to fix your account” is which pretext?",
+   "a": "The IT technician",
+   "section": "B",
+   "w": [
+    "The new vendor",
+    "The panicked executive",
+    "The delivery driver"
+   ]
+  },
+  {
+   "q": "What is meant by **Tailgating**?",
+   "a": "Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'.",
+   "section": "C",
+   "w": [
+    "Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport.",
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system.",
+    "Generic emails sent to thousands of people at once to steal login credentials at scale."
+   ]
+  },
+  {
+   "q": "What is meant by **Shoulder surfing**?",
+   "a": "Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport.",
+   "section": "C",
+   "w": [
+    "Generic emails sent to thousands of people at once to steal login credentials at scale.",
+    "Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'.",
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system."
+   ]
+  },
+  {
+   "q": "Following an authorised person through a secure door is:",
+   "a": "Tailgating",
+   "section": "C",
+   "w": [
+    "Baiting",
+    "Phishing",
+    "Quid pro quo"
+   ]
+  },
+  {
+   "q": "What is the right response to tailgating?",
+   "a": "Politely ask everyone to badge in individually",
+   "section": "C",
+   "w": [
+    "Hold the door for everyone",
+    "Lend them your badge",
+    "Ignore it"
+   ]
+  },
+  {
+   "q": "Where should unbadged visitors be directed?",
+   "a": "To reception, courteously",
+   "section": "C",
+   "w": [
+    "Into the server room",
+    "Out through the fire exit",
+    "To any empty desk"
+   ]
+  },
+  {
+   "q": "Repeated tailgating attempts should be:",
+   "a": "Reported to security",
+   "section": "C",
+   "w": [
+    "Ignored",
+    "Posted on social media",
+    "Handled by confronting the person"
+   ]
+  },
+  {
+   "q": "Leaving a tempting USB drive for someone to plug in is:",
+   "a": "Baiting",
+   "section": "C",
+   "w": [
+    "Quid pro quo",
+    "Shoulder surfing",
+    "Vishing"
+   ]
+  },
+  {
+   "q": "Offering something in exchange for information or access is:",
+   "a": "Quid pro quo",
+   "section": "C",
+   "w": [
+    "Baiting",
+    "Tailgating",
+    "Clone phishing"
+   ]
+  },
+  {
+   "q": "Watching someone type a password or PIN is:",
+   "a": "Shoulder surfing",
+   "section": "C",
+   "w": [
+    "Dumpster diving",
+    "Baiting",
+    "Whaling"
+   ]
+  },
+  {
+   "q": "Where is shoulder surfing common?",
+   "a": "Open-plan offices and public transport",
+   "section": "C",
+   "w": [
+    "Locked server rooms only",
+    "Underwater",
+    "Only at home"
+   ]
+  },
+  {
+   "q": "Searching discarded paper for account or personal details is:",
+   "a": "Dumpster diving",
+   "section": "C",
+   "w": [
+    "Shoulder surfing",
+    "Tailgating",
+    "Pretexting"
+   ]
+  },
+  {
+   "q": "How can staff reduce dumpster diving risk?",
+   "a": "Never leave passwords or sensitive reports in ordinary bins",
+   "section": "C",
+   "w": [
+    "Email, phone, text, in person and social media",
+    "Details you already trust, never ones just given to you",
+    "Trust, urgency, fear or a desire to be helpful"
+   ]
+  },
+  {
+   "q": "What is meant by **Human firewall**?",
+   "a": "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up.",
+   "section": "D",
+   "w": [
+    "Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'.",
+    "Spear phishing aimed at senior executives, for large financial transfers or major data.",
+    "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”"
+   ]
+  },
+  {
+   "q": "Being asked to keep a request secret or avoid verifying it is:",
+   "a": "A red flag",
+   "section": "D",
+   "w": [
+    "Normal procedure",
+    "A security control",
+    "A sign of a genuine request"
+   ]
+  },
+  {
+   "q": "What is the first step when you suspect an attack?",
+   "a": "Pause",
+   "section": "D",
+   "w": [
+    "Reply",
+    "Transfer the money",
+    "Forward to colleagues"
+   ]
+  },
+  {
+   "q": "What are the four steps when you suspect an attack?",
+   "a": "Pause, verify, report, don't engage",
+   "section": "D",
+   "w": [
+    "Click, reply, forward, delete",
+    "Ignore, hide, deny, blame",
+    "Reply, confront, warn, close"
+   ]
+  },
+  {
+   "q": "How should you verify a suspicious request?",
+   "a": "Contact the person through a known, separate channel",
+   "section": "D",
+   "w": [
+    "Reply to the same email",
+    "Call the number in the message",
+    "Click the link to check"
+   ]
+  },
+  {
+   "q": "Should you confront or reply to the attacker?",
+   "a": "No; don't engage",
+   "section": "D",
+   "w": [
+    "Yes, to warn them",
+    "Yes, to waste their time",
+    "Only by email"
+   ]
+  },
+  {
+   "q": "In the human firewall, urgency should be treated as:",
+   "a": "A reason to verify, not to rush",
+   "section": "D",
+   "w": [
+    "A reason to act immediately",
+    "A sign of a genuine request",
+    "Irrelevant"
+   ]
+  },
+  {
+   "q": "'Stay sceptical, stay kind' means:",
+   "a": "Question unusual requests without becoming paranoid of colleagues",
+   "section": "D",
+   "w": [
+    "Trust every request",
+    "Refuse to help anyone",
+    "Report every colleague"
+   ]
+  },
+  {
+   "q": "Which contact details should you use to verify?",
+   "a": "Details you already trust, never ones just given to you",
+   "section": "D",
+   "w": [
+    "The phone number in the email",
+    "The link in the text",
+    "Whatever the caller gives"
+   ]
+  },
+  {
+   "q": "Why does reporting a phish matter?",
+   "a": "It helps security block the attack for others",
+   "section": "D",
+   "w": [
+    "It slows the network",
+    "It deletes your mailbox",
+    "It is optional and pointless"
+   ]
+  },
+  {
+   "q": "Confirming an unusual request using a known, pre-saved number is:",
+   "a": "Callback verification",
+   "section": "D",
+   "w": [
+    "Out-of-band confirmation",
+    "Dual control",
+    "Escalation path"
+   ]
+  },
+  {
+   "q": "Verifying a request through a different channel than it arrived on is:",
+   "a": "Out-of-band confirmation",
+   "section": "D",
+   "w": [
+    "Callback on the same channel",
+    "Clone phishing",
+    "Tailgating"
+   ]
+  },
+  {
+   "q": "Extra verification whenever bank details are updated is:",
+   "a": "Payment detail change rules",
+   "section": "D",
+   "w": [
+    "A clear escalation path",
+    "Shoulder surfing",
+    "Quid pro quo"
+   ]
+  },
+  {
+   "q": "Everyone knowing exactly who to contact when something feels wrong is:",
+   "a": "A clear escalation path",
+   "section": "D",
+   "w": [
+    "Dual control",
+    "Callback verification",
+    "Mass phishing"
+   ]
+  },
+  {
+   "q": "On the phone, which is a red flag?",
+   "a": "The caller refuses to be called back",
+   "section": "D",
+   "w": [
+    "The caller gives their name",
+    "The caller is polite",
+    "The caller uses the main switchboard"
+   ]
+  },
+  {
+   "q": "In person, which is a red flag?",
+   "a": "No visible badge",
+   "section": "D",
+   "w": [
+    "Wearing a badge",
+    "Signing in at reception",
+    "Being escorted by staff"
+   ]
+  },
+  {
+   "q": "What should you use to report a suspicious email?",
+   "a": "Your organisation's official reporting channel or phishing button",
+   "section": "D",
+   "w": [
+    "Reply-all to warn everyone",
+    "The link in the email",
+    "A personal social media post"
+   ]
+  }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “You are the last line of defence”?",
+   "o": [
+    "An enticing subject line or a “found” USB drive.",
+    "Most breaches start with a person, not a firewall: it is easier to trick a human than to break encryption. One reply, click or approval can open the door.",
+    "Exploiting kindness, e.g. “Can you just hold the door, my hands are full?”",
+    "Alarm to provoke action, e.g. “Suspicious activity detected on your account.”"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Pressure from a claimed position of power, e.g. “This is the branch manager — I need this now.””",
+   "o": [
+    "Authority trigger",
+    "Phishing email red flags",
+    "Curiosity trigger",
+    "Helpfulness trigger"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Urgency trigger”?",
+   "o": [
+    "Pressure from a claimed position of power, e.g. “This is the branch manager — I need this now.”",
+    "Alarm to provoke action, e.g. “Suspicious activity detected on your account.”",
+    "A deadline to stop you thinking, e.g. “Your account will be locked in 10 minutes.”",
+    "Exploiting kindness, e.g. “Can you just hold the door, my hands are full?”"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Alarm to provoke action, e.g. “Suspicious activity detected on your account.””",
+   "o": [
+    "Fear trigger",
+    "Trust trigger",
+    "Helpfulness trigger",
+    "Curiosity trigger"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Trust trigger”?",
+   "o": [
+    "Impersonating a known colleague or vendor.",
+    "An enticing subject line or a “found” USB drive.",
+    "A deadline to stop you thinking, e.g. “Your account will be locked in 10 minutes.”",
+    "Exploiting kindness, e.g. “Can you just hold the door, my hands are full?”"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Exploiting kindness, e.g. “Can you just hold the door, my hands are full?””",
+   "o": [
+    "You are the last line of defence",
+    "Helpfulness trigger",
+    "Fear trigger",
+    "Urgency trigger"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Curiosity trigger”?",
+   "o": [
+    "An enticing subject line or a “found” USB drive.",
+    "Unofficial sender domain, manufactured urgency and threats, generic greeting, suspicious link language and spelling errors.",
+    "Pressure from a claimed position of power, e.g. “This is the branch manager — I need this now.”",
+    "Exploiting kindness, e.g. “Can you just hold the door, my hands are full?”"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Unofficial sender domain, manufactured urgency and threats, generic greeting, suspicious link language and spelling errors.”",
+   "o": [
+    "You are the last line of defence",
+    "Urgency trigger",
+    "Phishing email red flags",
+    "Fear trigger"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Most breaches start with a person, not a firewall: it is easier to trick a human than to break encryption. One reply, click or approval can open the door.”",
+   "o": [
+    "Authority trigger",
+    "Trust trigger",
+    "Fear trigger",
+    "You are the last line of defence"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Authority trigger”?",
+   "o": [
+    "Pressure from a claimed position of power, e.g. “This is the branch manager — I need this now.”",
+    "Alarm to provoke action, e.g. “Suspicious activity detected on your account.”",
+    "Unofficial sender domain, manufactured urgency and threats, generic greeting, suspicious link language and spelling errors.",
+    "Impersonating a known colleague or vendor."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A deadline to stop you thinking, e.g. “Your account will be locked in 10 minutes.””",
+   "o": [
+    "Fear trigger",
+    "Authority trigger",
+    "You are the last line of defence",
+    "Urgency trigger"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Fear trigger”?",
+   "o": [
+    "Unofficial sender domain, manufactured urgency and threats, generic greeting, suspicious link language and spelling errors.",
+    "Alarm to provoke action, e.g. “Suspicious activity detected on your account.”",
+    "Exploiting kindness, e.g. “Can you just hold the door, my hands are full?”",
+    "Most breaches start with a person, not a firewall: it is easier to trick a human than to break encryption. One reply, click or approval can open the door."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Impersonating a known colleague or vendor.”",
+   "o": [
+    "Trust trigger",
+    "Helpfulness trigger",
+    "Curiosity trigger",
+    "Authority trigger"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Helpfulness trigger”?",
+   "o": [
+    "Impersonating a known colleague or vendor.",
+    "Exploiting kindness, e.g. “Can you just hold the door, my hands are full?”",
+    "Pressure from a claimed position of power, e.g. “This is the branch manager — I need this now.”",
+    "Unofficial sender domain, manufactured urgency and threats, generic greeting, suspicious link language and spelling errors."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “An enticing subject line or a “found” USB drive.”",
+   "o": [
+    "Urgency trigger",
+    "Helpfulness trigger",
+    "Curiosity trigger",
+    "You are the last line of defence"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Phishing email red flags”?",
+   "o": [
+    "Impersonating a known colleague or vendor.",
+    "An enticing subject line or a “found” USB drive.",
+    "Alarm to provoke action, e.g. “Suspicious activity detected on your account.”",
+    "Unofficial sender domain, manufactured urgency and threats, generic greeting, suspicious link language and spelling errors."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting.”",
+   "o": [
+    "Spear phishing",
+    "Whaling",
+    "Phishing",
+    "BEC"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Mass phishing”?",
+   "o": [
+    "A copy of a real, previously seen email, altered slightly, to bypass suspicion by looking familiar.",
+    "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting.",
+    "SMS phishing: a text with a fraudulent link or urgent request, e.g. “Your card has been blocked. Verify now: bit.ly/…”",
+    "Generic emails sent to thousands of people at once to steal login credentials at scale."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Phishing targeted at a specific person using details about them or their role, to access one account or system.”",
+   "o": [
+    "Whaling",
+    "Spear phishing",
+    "Vishing",
+    "Clone phishing"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Whaling”?",
+   "o": [
+    "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting.",
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system.",
+    "Spear phishing aimed at senior executives, for large financial transfers or major data.",
+    "A copy of a real, previously seen email, altered slightly, to bypass suspicion by looking familiar."
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “A copy of a real, previously seen email, altered slightly, to bypass suspicion by looking familiar.”",
+   "o": [
+    "Vishing",
+    "Clone phishing",
+    "Mass phishing",
+    "Phishing"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “BEC”?",
+   "o": [
+    "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”",
+    "Business Email Compromise: impersonating an executive or vendor to authorise a payment, e.g. the fake CFO asking for an urgent wire transfer and saying 'don't call me'.",
+    "SMS phishing: a text with a fraudulent link or urgent request, e.g. “Your card has been blocked. Verify now: bit.ly/…”",
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Vishing”?",
+   "o": [
+    "Generic emails sent to thousands of people at once to steal login credentials at scale.",
+    "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”",
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system.",
+    "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting."
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “SMS phishing: a text with a fraudulent link or urgent request, e.g. “Your card has been blocked. Verify now: bit.ly/…””",
+   "o": [
+    "Mass phishing",
+    "Phishing",
+    "Smishing",
+    "BEC"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Phishing”?",
+   "o": [
+    "A copy of a real, previously seen email, altered slightly, to bypass suspicion by looking familiar.",
+    "Generic emails sent to thousands of people at once to steal login credentials at scale.",
+    "Business Email Compromise: impersonating an executive or vendor to authorise a payment, e.g. the fake CFO asking for an urgent wire transfer and saying 'don't call me'.",
+    "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Generic emails sent to thousands of people at once to steal login credentials at scale.”",
+   "o": [
+    "Mass phishing",
+    "Spear phishing",
+    "Vishing",
+    "Phishing"
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Spear phishing”?",
+   "o": [
+    "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”",
+    "SMS phishing: a text with a fraudulent link or urgent request, e.g. “Your card has been blocked. Verify now: bit.ly/…”",
+    "A copy of a real, previously seen email, altered slightly, to bypass suspicion by looking familiar.",
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Spear phishing aimed at senior executives, for large financial transfers or major data.”",
+   "o": [
+    "Vishing",
+    "Spear phishing",
+    "Whaling",
+    "Phishing"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Clone phishing”?",
+   "o": [
+    "Business Email Compromise: impersonating an executive or vendor to authorise a payment, e.g. the fake CFO asking for an urgent wire transfer and saying 'don't call me'.",
+    "Generic emails sent to thousands of people at once to steal login credentials at scale.",
+    "The most common attack: fraudulent messages, usually email, that trick people into giving credentials, clicking links or acting.",
+    "A copy of a real, previously seen email, altered slightly, to bypass suspicion by looking familiar."
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Business Email Compromise: impersonating an executive or vendor to authorise a payment, e.g. the fake CFO asking for an urgent wire transfer and saying 'don't call me'.”",
+   "o": [
+    "Spear phishing",
+    "Vishing",
+    "Whaling",
+    "BEC"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.””",
+   "o": [
+    "Phishing",
+    "Whaling",
+    "Vishing",
+    "Mass phishing"
+   ],
+   "a": 2,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Smishing”?",
+   "o": [
+    "Phishing targeted at a specific person using details about them or their role, to access one account or system.",
+    "Generic emails sent to thousands of people at once to steal login credentials at scale.",
+    "Voice phishing: a phone call from someone claiming to be IT, a bank official or a regulator, e.g. “This is IT Security — I need your login.”",
+    "SMS phishing: a text with a fraudulent link or urgent request, e.g. “Your card has been blocked. Verify now: bit.ly/…”"
+   ],
+   "a": 3,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “Tailgating”?",
+   "o": [
+    "Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport.",
+    "Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'.",
+    "A 'favour for a favour': offering something in exchange for information or access, e.g. “I'll fix your slow laptop — just give me your login first.”",
+    "Leaving something tempting, like a USB drive labelled “Layoffs 2026” in the car park, for someone to plug in out of curiosity."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Leaving something tempting, like a USB drive labelled “Layoffs 2026” in the car park, for someone to plug in out of curiosity.”",
+   "o": [
+    "Shoulder surfing",
+    "Baiting",
+    "Tailgating",
+    "Quid pro quo"
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Quid pro quo”?",
+   "o": [
+    "Leaving something tempting, like a USB drive labelled “Layoffs 2026” in the car park, for someone to plug in out of curiosity.",
+    "Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'.",
+    "A 'favour for a favour': offering something in exchange for information or access, e.g. “I'll fix your slow laptop — just give me your login first.”",
+    "Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport.”",
+   "o": [
+    "Shoulder surfing",
+    "Baiting",
+    "Tailgating",
+    "Quid pro quo"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'.”",
+   "o": [
+    "Quid pro quo",
+    "Baiting",
+    "Shoulder surfing",
+    "Tailgating"
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Baiting”?",
+   "o": [
+    "Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport.",
+    "Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'.",
+    "Leaving something tempting, like a USB drive labelled “Layoffs 2026” in the car park, for someone to plug in out of curiosity.",
+    "A 'favour for a favour': offering something in exchange for information or access, e.g. “I'll fix your slow laptop — just give me your login first.”"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “A 'favour for a favour': offering something in exchange for information or access, e.g. “I'll fix your slow laptop — just give me your login first.””",
+   "o": [
+    "Quid pro quo",
+    "Baiting",
+    "Shoulder surfing",
+    "Tailgating"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Shoulder surfing”?",
+   "o": [
+    "Leaving something tempting, like a USB drive labelled “Layoffs 2026” in the car park, for someone to plug in out of curiosity.",
+    "Watching you type a password or PIN or reading your screen nearby; common in open-plan offices and on public transport.",
+    "A 'favour for a favour': offering something in exchange for information or access, e.g. “I'll fix your slow laptop — just give me your login first.”",
+    "Following an authorised person through a secure door, e.g. someone carrying boxes, in a delivery uniform, or who 'forgot their badge'."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Human firewall”?",
+   "o": [
+    "Extra verification is required whenever bank details are updated.",
+    "Use contact details you already trust, never ones given to you in the request itself.",
+    "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up.",
+    "Everyone knows exactly who to contact when something feels wrong."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Use contact details you already trust, never ones given to you in the request itself.”",
+   "o": [
+    "Verify independently",
+    "Callback verification",
+    "Payment detail change rules",
+    "Out-of-band confirmation"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Callback verification”?",
+   "o": [
+    "Verify a request through a different channel than the one it arrived on.",
+    "Confirm unusual requests using a known, pre-saved number.",
+    "A second person must independently approve sensitive actions.",
+    "Extra verification is required whenever bank details are updated."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “A second person must independently approve sensitive actions.”",
+   "o": [
+    "Human firewall",
+    "Dual control / maker-checker",
+    "Payment detail change rules",
+    "Verify independently"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Out-of-band confirmation”?",
+   "o": [
+    "Everyone knows exactly who to contact when something feels wrong.",
+    "Use contact details you already trust, never ones given to you in the request itself.",
+    "Confirm unusual requests using a known, pre-saved number.",
+    "Verify a request through a different channel than the one it arrived on."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Extra verification is required whenever bank details are updated.”",
+   "o": [
+    "Clear escalation path",
+    "Payment detail change rules",
+    "Verify independently",
+    "Human firewall"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Clear escalation path”?",
+   "o": [
+    "Use contact details you already trust, never ones given to you in the request itself.",
+    "A second person must independently approve sensitive actions.",
+    "Confirm unusual requests using a known, pre-saved number.",
+    "Everyone knows exactly who to contact when something feels wrong."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up.”",
+   "o": [
+    "Clear escalation path",
+    "Human firewall",
+    "Dual control / maker-checker",
+    "Payment detail change rules"
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Verify independently”?",
+   "o": [
+    "A second person must independently approve sensitive actions.",
+    "Confirm unusual requests using a known, pre-saved number.",
+    "Use contact details you already trust, never ones given to you in the request itself.",
+    "Extra verification is required whenever bank details are updated."
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Confirm unusual requests using a known, pre-saved number.”",
+   "o": [
+    "Callback verification",
+    "Clear escalation path",
+    "Out-of-band confirmation",
+    "Human firewall"
+   ],
+   "a": 0,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Dual control / maker-checker”?",
+   "o": [
+    "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up.",
+    "A second person must independently approve sensitive actions.",
+    "Confirm unusual requests using a known, pre-saved number.",
+    "Verify a request through a different channel than the one it arrived on."
+   ],
+   "a": 1,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Verify a request through a different channel than the one it arrived on.”",
+   "o": [
+    "Verify independently",
+    "Payment detail change rules",
+    "Dual control / maker-checker",
+    "Out-of-band confirmation"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Payment detail change rules”?",
+   "o": [
+    "Staff as a line of defence: stay sceptical but kind, slow down under pressure, verify independently, speak up.",
+    "A second person must independently approve sensitive actions.",
+    "Verify a request through a different channel than the one it arrived on.",
+    "Extra verification is required whenever bank details are updated."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Everyone knows exactly who to contact when something feels wrong.”",
+   "o": [
+    "Callback verification",
+    "Verify independently",
+    "Human firewall",
+    "Clear escalation path"
+   ],
+   "a": 3,
+   "section": "D"
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+{
+ "groups": [
+  {
+   "title": "Welcome and roadmap",
+   "from": 1,
+   "to": 4,
+   "section": "A"
+  },
+  {
+   "title": "Part 1: Agile, Scrum, Sprint, Product Backlog",
+   "from": 5,
+   "to": 9,
+   "section": "A"
+  },
+  {
+   "title": "Part 2: roles and Sprint Planning",
+   "from": 10,
+   "to": 14,
+   "section": "B"
+  },
+  {
+   "title": "Scrum board and user stories",
+   "from": 15,
+   "to": 17,
+   "section": "E"
+  },
+  {
+   "title": "Part 3: events and user stories",
+   "from": 18,
+   "to": 22,
+   "section": "C"
+  },
+  {
+   "title": "Part 4: Done, velocity, Kanban, increment",
+   "from": 23,
+   "to": 27,
+   "section": "D"
+  },
+  {
+   "title": "Estimation, capacity, burndown, review and retro",
+   "from": 28,
+   "to": 31,
+   "section": "E"
+  },
+  {
+   "title": "How it fits, myths and exercise",
+   "from": 32,
+   "to": 34,
+   "section": "A"
+  },
+  {
+   "title": "Quiz and wrap-up",
+   "from": 35,
+   "to": 52,
+   "section": "A"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/agile-day15/001.jpg",
+   "title": "Agile & Scrum",
+   "text": [
+    "Delivering banking software in small, fast, feedback-driven steps",
+    "Full-day workshop (about 6.8 hours with breaks)"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/agile-day15/002.jpg",
+   "title": "Today's plan",
+   "text": [
+    "Full-day workshop (about 6.8 hours with breaks)",
+    "09:00-09:20",
+    "Welcome, icebreaker and story",
+    "09:20-09:50",
+    "Part 1: concepts 1 to 4",
+    "09:50-10:20",
+    "Part 2: concepts 5 to 8",
+    "10:20-10:35",
+    "Break",
+    "10:35-11:30",
+    "Practical A: setup + labs 1-2",
+    "11:30-12:15",
+    "Lunch",
+    "12:15-12:45",
+    "Part 3: concepts 9 to 12",
+    "12:45-13:15",
+    "Part 4: concepts 13 to 16",
+    "13:15-13:30",
+    "Break",
+    "13:30-15:05",
+    "Practical B: labs 3-6",
+    "15:05-15:20",
+    "How it fits and myth vs fact",
+    "15:20-15:50",
+    "Exercise, quiz and wrap-up"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/agile-day15/003.jpg",
+   "title": "The story",
+   "text": [
+    "Tolu is a product owner at Fortress Bank who must launch a loan app.",
+    "The Problem",
+    "The bank once spent 18 months building an app in secret. At launch, customers wanted something different and the budget was gone.",
+    "The Turning Point",
+    "Tolu's new team ships a tiny version in two weeks, shows it to real customers and listens. Every two weeks it gets better.",
+    "The Outcome",
+    "Six sprints later the app has 40,000 users, and the team knows exactly what to build next."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/agile-day15/004.jpg",
+   "title": "Your roadmap",
+   "text": [
+    "Part 1",
+    "30 minutes",
+    "Agile  ·  Scrum  ·  Sprint  ·  Product Backlog",
+    "Part 2",
+    "30 minutes",
+    "Product Owner  ·  Scrum Master  ·  Developers  ·  Sprint Planning",
+    "Part 3",
+    "30 minutes",
+    "Daily Scrum  ·  Sprint Review  ·  Sprint Retrospective  ·  User Story",
+    "Part 4",
+    "30 minutes",
+    "Definition of Done  ·  Velocity  ·  Kanban  ·  Increment"
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/agile-day15/005.jpg",
+   "title": "Agile",
+   "text": [
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "Values people, working software, collaboration and change",
+    "Work in small steps with frequent feedback",
+    "Plans are updated as you learn",
+    "Like cooking a new dish: taste after every spoonful and adjust, instead of following the recipe blindly to the end.",
+    "Instead of a 200-page plan, Tolu's team agrees to deliver something customers can try every two weeks."
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/agile-day15/006.jpg",
+   "title": "Scrum",
+   "text": [
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "Three roles: Product Owner, Scrum Master, Developers",
+    "Five events: Sprint, Planning, Daily Scrum, Review, Retrospective",
+    "Three artifacts: Product Backlog, Sprint Backlog, Increment",
+    "Like a football team: fixed positions, a set match length, a coach and regular team talks.",
+    "The loan-app team follows Scrum: fixed roles, short sprints and regular check-ins to stay on track."
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/agile-day15/007.jpg",
+   "title": "Sprint",
+   "text": [
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "A time-box of one to four weeks; the length stays fixed",
+    "The team commits to a Sprint Goal",
+    "It ends with a usable increment, never half-finished work",
+    "Like a school term: fixed length, a goal and a result at the end.",
+    "Sprint 1 goal: let a customer see their loan eligibility within two weeks."
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/agile-day15/008.jpg",
+   "title": "Product Backlog",
+   "text": [
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "One list with one owner, always ordered",
+    "Items are refined until they are small and clear",
+    "The top items are ready for the next sprint",
+    "Like a shopping list kept in priority order and updated as needs change.",
+    "Tolu lists ideas such as eligibility check, e-sign and repayment reminders, then orders them by customer value."
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/agile-day15/009.jpg",
+   "title": "Part 1 activity",
+   "text": [
+    "Ask: which is easier to change, a 200-page plan or a two-week sprint? Why?",
+    "Time: 5 minutes  |  Recap: Agile, Scrum, Sprint, Product Backlog"
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/agile-day15/010.jpg",
+   "title": "Product Owner",
+   "text": [
+    "Maximises product value and decides the order of the backlog.",
+    "Talks to customers and stakeholders",
+    "Orders the backlog by value and risk",
+    "Accepts or rejects work against the Definition of Done",
+    "Like a restaurant owner who decides what goes on the menu for the customers.",
+    "Tolu decides the eligibility check ships before reminders because it unlocks the most value."
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/agile-day15/011.jpg",
+   "title": "Scrum Master",
+   "text": [
+    "Coaches the team on Scrum and removes obstacles that block progress.",
+    "Teaches Scrum to the team and the organisation",
+    "Removes blockers and protects focus",
+    "Does not assign tasks or act as a boss",
+    "Like a coach or referee who protects the rules and clears the pitch.",
+    "Ada notices the team waits days for test environments and gets IT to fix it."
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/agile-day15/012.jpg",
+   "title": "Developers",
+   "text": [
+    "The cross-functional people who build the increment during each sprint.",
+    "Cross-functional: code, design, test, security",
+    "Self-organise to meet the Sprint Goal",
+    "Own the quality of the increment",
+    "Like a mixed kitchen crew: chef, baker and server deliver one meal together.",
+    "Designers, coders and testers sit together, so nothing waits in a hand-off queue."
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/agile-day15/013.jpg",
+   "title": "Sprint Planning",
+   "text": [
+    "The event where the team chooses what it can deliver and how to do it.",
+    "Part 1: why this sprint matters (the goal)",
+    "Part 2: which items fit the team's capacity",
+    "Part 3: how to build them (tasks)",
+    "Like packing for a trip: choose what fits in the bag and decide how to carry it.",
+    "On Monday the team picks six items it trusts it can finish and breaks them into tasks."
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/agile-day15/014.jpg",
+   "title": "Part 2 activity",
+   "text": [
+    "Three volunteers stand as PO, Scrum Master and Developer and describe their job in one sentence each.",
+    "Time: 5 minutes  |  Recap: Product Owner, Scrum Master, Developers, Sprint Planning"
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/agile-day15/015.jpg",
+   "title": "Setup: Create your Trello account and board",
+   "text": [
+    "Set up the tool you will use as your Scrum board.",
+    "Open trello.com and click Sign up. Use your work email and confirm it.",
+    "Name your workspace (for example Fortress Bootcamp).",
+    "Click Create new board. Title: Loan App - Sprint 1. Choose Workspace visibility.",
+    "Untick 'Use template' and click Create.",
+    "Rename the default lists or delete them; you will create your own next.",
+    "board name",
+    "Loan App - Sprint 1",
+    "EXPECTED OUTPUT",
+    "A blank board named Loan App - Sprint 1"
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/agile-day15/016.jpg",
+   "title": "Lab 1: Build your Scrum board",
+   "text": [
+    "Create the lists that make work visible.",
+    "Click Add a list and create: Product Backlog.",
+    "Add more lists: Sprint Backlog, In Progress (max 3), Review and Test, Done.",
+    "Create three labels: Must (red), Should (yellow), Could (green) from the card menu > Labels.",
+    "Agree the team rule: no more than 3 cards in In Progress.",
+    "Take a screenshot of the empty board for your records.",
+    "lists in order",
+    "Product Backlog | Sprint Backlog | In Progress (max 3) | Review and Test | Done"
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/agile-day15/017.jpg",
+   "title": "Lab 2: Write good user stories",
+   "text": [
+    "Turn requirements into small, testable cards.",
+    "In Product Backlog click Add a card and type the title of story 1 from the template.",
+    "Open the card. In Description paste the As a / I want / so that sentence.",
+    "Add a Checklist called Acceptance criteria with 3 testable points.",
+    "Create 7 more stories for the loan app (use the list below or your own ideas).",
+    "Apply a Must, Should or Could label to every card.",
+    "Peer review: swap boards, check each story is small, clear and testable.",
+    "story template",
+    "Title: Check loan eligibility",
+    "As a borrower,",
+    "I want to see my loan limit instantly,",
+    "so that I can decide before visiting a branch.",
+    "Acceptance criteria:",
+    "[ ] Limit shows within 3 seconds",
+    "[ ] Shows a clear message when not eligible",
+    "[ ] Works on Android and iOS",
+    "Other story ideas: apply for a loan, e-sign agreement, repayment reminders, view loan statement, change repayment date, upload payslip, admin approval report"
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/agile-day15/018.jpg",
+   "title": "Daily Scrum",
+   "text": [
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "15 minutes, same time and place every day",
+    "Each person shares progress, plan and blockers",
+    "Problems are solved after the meeting, not during it",
+    "Like a sports huddle: quick, standing and about the next play.",
+    "Each morning: what moved yesterday, what is planned today and what is blocking us."
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/agile-day15/019.jpg",
+   "title": "Sprint Review",
+   "text": [
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "Show working software, not slides",
+    "Stakeholders give feedback live",
+    "The backlog is updated from what you learn",
+    "Like a chef serving a tasting plate and asking diners what they think.",
+    "Real customers try the eligibility screen and ask for a simpler form, which goes onto the backlog."
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/agile-day15/020.jpg",
+   "title": "Sprint Retrospective",
+   "text": [
+    "A team event to inspect how it worked and agree improvements.",
+    "Look at people, process and tools",
+    "Pick one or two improvements",
+    "Add them to the next sprint",
+    "Like a team watching match video to play better next week.",
+    "The team agrees to shorten meetings and adds a quick code-review rule."
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/agile-day15/021.jpg",
+   "title": "User Story",
+   "text": [
+    "A short requirement written from the user's view: As a..., I want..., so that...",
+    "Format: As a..., I want..., so that...",
+    "Add acceptance criteria to make it testable",
+    "Keep it small enough to finish in one sprint",
+    "Like a postcard: short, from the customer, saying what they need and why.",
+    "As a borrower, I want to see my limit instantly so that I can decide before visiting a branch."
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/agile-day15/022.jpg",
+   "title": "Part 3 activity",
+   "text": [
+    "Write a Sprint Goal for a feature the learners know. Compare goals.",
+    "Time: 5 minutes  |  Recap: Daily Scrum, Sprint Review, Sprint Retrospective, User Story"
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/agile-day15/023.jpg",
+   "title": "Definition of Done",
+   "text": [
+    "A shared checklist that says when an item is complete and releasable.",
+    "A shared list agreed by the whole team",
+    "Covers code, tests, security and documentation",
+    "Nothing is Done until every item is ticked",
+    "Like a kitchen checklist before a plate leaves: hot, garnished, correct.",
+    "A story is Done only when it is coded, tested, secure, documented and approved by compliance."
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/agile-day15/024.jpg",
+   "title": "Velocity",
+   "text": [
+    "The amount of work a team typically completes in one sprint, used for forecasting.",
+    "Add up the points finished each sprint",
+    "Use the average of the last three sprints",
+    "Use it to forecast, never to compare teams",
+    "Like a runner who knows their average pace and can predict race time.",
+    "The team averages 24 points a sprint, so Tolu plans a six-sprint roadmap with confidence."
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/agile-day15/025.jpg",
+   "title": "Kanban",
+   "text": [
+    "A flow method that visualises work on a board and limits work in progress.",
+    "Columns show the flow: To Do, Doing, Done",
+    "Limit work in progress in each column",
+    "Fix bottlenecks where cards pile up",
+    "Like a restaurant ticket rail: too many open tickets slow the whole kitchen.",
+    "Support fixes go on a board with a limit of three in progress, so nothing sits half-finished."
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/agile-day15/026.jpg",
+   "title": "Increment",
+   "text": [
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "Everything completed so far, combined",
+    "Must meet the Definition of Done",
+    "Can be released if the Product Owner chooses",
+    "Like opening one more finished room of a house each month, each one usable.",
+    "After sprint 3 the app can check eligibility and apply, and it is safe to release."
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/agile-day15/027.jpg",
+   "title": "Part 4 activity",
+   "text": [
+    "Show a backlog item and ask: does it meet the Definition of Done?",
+    "Time: 5 minutes  |  Recap: Definition of Done, Velocity, Kanban, Increment"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/agile-day15/028.jpg",
+   "title": "Lab 3: Estimate with planning poker",
+   "text": [
+    "Agree the size of each story as a team.",
+    "Everyone writes the numbers 1, 2, 3, 5, 8 on small cards (or use a phone poker app).",
+    "Product Owner reads one story and answers questions.",
+    "On three, everybody shows a card at the same time.",
+    "If numbers differ, the highest and lowest explain; vote again.",
+    "Write the agreed number in the card title, for example (5) Check loan eligibility.",
+    "Estimate all 8 stories.",
+    "sample estimates (points)",
+    "Check loan eligibility   5",
+    "Apply for a loan         5",
+    "E-sign agreement         8",
+    "Repayment reminders      3",
+    "Loan statement           3",
+    "Change repayment date    3",
+    "Upload payslip           2",
+    "Admin approval report    5"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/agile-day15/029.jpg",
+   "title": "Lab 4: Sprint planning and capacity",
+   "text": [
+    "Choose what fits into the sprint using velocity.",
+    "Open Google Sheets (sheets.google.com) and make a table of the last three sprints: 20, 24, 22 points.",
+    "In another cell type =AVERAGE(B2:B4). This gives about 22.",
+    "Choose cards from the Product Backlog until the total is close to 22.",
+    "Drag chosen cards to Sprint Backlog and write the Sprint Goal in the list description.",
+    "Break each chosen story into 2 to 4 tasks as checklist items.",
+    "sheet formulas and goal",
+    "Sprint   Points",
+    "1        20",
+    "2        24",
+    "3        22",
+    "Average velocity: =AVERAGE(B2:B4)  -> 22",
+    "Chosen: Check eligibility 5 + Apply 5 + E-sign 8 + Reminders 3 = 21",
+    "Sprint Goal: Customers can check eligibility and apply online."
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/agile-day15/030.jpg",
+   "title": "Lab 5: Run the sprint and draw a burndown",
+   "text": [
+    "Track progress day by day.",
+    "In Sheets, make columns: Day (0 to 10), Ideal, Actual.",
+    "In B2 type =24-24/10*A2 and copy down. Type the Actual numbers from the box.",
+    "Select the table and click Insert > Chart. Choose Line chart.",
+    "Simulate the sprint on Trello: each day move cards across the board and update the Actual number.",
+    "Hold a 5-minute Daily Scrum: done yesterday, plan today, blockers.",
+    "Read the chart: is the team on, above or below the ideal line?",
+    "burndown data",
+    "Day  Ideal              Actual",
+    "0    =24-24/10*A2       24",
+    "1    (copy down)        24",
+    "2                       21",
+    "3                       21",
+    "4                       18",
+    "5                       16",
+    "6                       16",
+    "7                       12",
+    "8                       8",
+    "9                       4",
+    "10                      0"
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/agile-day15/031.jpg",
+   "title": "Lab 6: Review and retrospective",
+   "text": [
+    "Demo the work and improve the way you work.",
+    "Sprint Review (10 min): the Developers demo the Done cards to a volunteer customer.",
+    "Product Owner writes new feedback as cards in Product Backlog and reorders.",
+    "Create a new Trello board named Retro with lists Start, Stop, Continue.",
+    "Everyone adds cards silently for 3 minutes, then the team groups similar cards and votes (3 votes each).",
+    "Create an Action list: top 2 improvements with an owner and due date.",
+    "Copy the actions to next sprint's Sprint Backlog.",
+    "retro board",
+    "Start: pair on reviews",
+    "Stop: meetings over 15 minutes",
+    "Continue: Daily Scrum at 9:00",
+    "Actions:",
+    "1. Add code review rule - Ada - Monday",
+    "2. Shorten planning to 1 hour - Tolu - next sprint"
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/agile-day15/032.jpg",
+   "title": "How it all fits together",
+   "text": [
+    "1. Backlog",
+    "Tolu orders ideas by value",
+    "2. Plan",
+    "Team commits to a sprint goal",
+    "3. Build",
+    "Daily work and Daily Scrum",
+    "4. Review",
+    "Customers inspect the increment",
+    "5. Improve",
+    "Retrospective feeds next sprint"
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/agile-day15/033.jpg",
+   "title": "Myth vs fact",
+   "text": [
+    "MYTH",
+    "Agile means no planning",
+    "FACT",
+    "Agile plans continuously, in small steps, with a clear goal every sprint.",
+    "MYTH",
+    "The Scrum Master is the team boss",
+    "FACT",
+    "The Scrum Master serves the team, which organises its own work.",
+    "MYTH",
+    "Faster delivery means lower quality",
+    "FACT",
+    "A Definition of Done and constant testing keep quality high."
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/agile-day15/034.jpg",
+   "title": "Hands-on exercise",
+   "text": [
+    "YOUR CHALLENGE",
+    "Build the backlog for a Send money to a friend feature.",
+    "Step 1",
+    "Write six user stories using As a / I want / so that",
+    "Step 2",
+    "Order them by customer value and risk",
+    "Step 3",
+    "Choose a two-week sprint goal and a Definition of Done"
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/agile-day15/035.jpg",
+   "title": "Quiz time: questions 1 and 2",
+   "text": [
+    "Which of the following best describes “Daily Scrum”?",
+    "A team event to inspect how it worked and agree improvements.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "A flow method that visualises work on a board and limits work in progress.",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "Which of the following best describes “Definition of Done”?",
+    "A shared checklist that says when an item is complete and releasable.",
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The ordered list of everything the product might need, owned by the Product Owner."
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/agile-day15/036.jpg",
+   "title": "Quiz time: questions 3 and 4",
+   "text": [
+    "Which term matches this description: “The cross-functional people who build the increment during each sprint.”",
+    "Sprint Retrospective",
+    "Developers",
+    "Definition of Done",
+    "Scrum",
+    "Which term matches this description: “A short requirement written from the user's view: As a..., I want..., so that...”",
+    "Product Owner",
+    "Scrum Master",
+    "Product Backlog",
+    "User Story"
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/agile-day15/037.jpg",
+   "title": "Quiz time: questions 5 and 6",
+   "text": [
+    "Which term matches this description: “A team event to inspect how it worked and agree improvements.”",
+    "Increment",
+    "Sprint Review",
+    "Sprint Planning",
+    "Sprint Retrospective",
+    "Which of the following best describes “Agile”?",
+    "The cross-functional people who build the increment during each sprint.",
+    "The event where the team chooses what it can deliver and how to do it.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The ordered list of everything the product might need, owned by the Product Owner."
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/agile-day15/038.jpg",
+   "title": "Quiz time: questions 7 and 8",
+   "text": [
+    "Which of the following best describes “Developers”?",
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "The cross-functional people who build the increment during each sprint.",
+    "The event where the team chooses what it can deliver and how to do it.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "Which term matches this description: “The ordered list of everything the product might need, owned by the Product Owner.”",
+    "Sprint",
+    "Product Backlog",
+    "Sprint Retrospective",
+    "Scrum"
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/agile-day15/039.jpg",
+   "title": "Quiz time: questions 9 and 10",
+   "text": [
+    "Which term matches this description: “The amount of work a team typically completes in one sprint, used for forecasting.”",
+    "Product Backlog",
+    "Velocity",
+    "Scrum",
+    "Definition of Done",
+    "Which term matches this description: “Maximises product value and decides the order of the backlog.”",
+    "Sprint Retrospective",
+    "Product Backlog",
+    "User Story",
+    "Product Owner"
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/agile-day15/040.jpg",
+   "title": "Quiz time: questions 11 and 12",
+   "text": [
+    "Which of the following best describes “Sprint Planning”?",
+    "The cross-functional people who build the increment during each sprint.",
+    "The event where the team chooses what it can deliver and how to do it.",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "Which term matches this description: “A flow method that visualises work on a board and limits work in progress.”",
+    "Daily Scrum",
+    "Product Owner",
+    "Sprint Review",
+    "Kanban"
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/agile-day15/041.jpg",
+   "title": "Quiz time: questions 13 and 14",
+   "text": [
+    "Which term matches this description: “The sum of all completed backlog items, usable at the end of every sprint.”",
+    "User Story",
+    "Increment",
+    "Scrum Master",
+    "Sprint Planning",
+    "Which of the following best describes “User Story”?",
+    "The cross-functional people who build the increment during each sprint.",
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "A short requirement written from the user's view: As a..., I want..., so that..."
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/agile-day15/042.jpg",
+   "title": "Quiz time: questions 15 and 16",
+   "text": [
+    "Which term matches this description: “A 15-minute daily check where developers align on progress toward the Sprint Goal.”",
+    "Daily Scrum",
+    "Sprint Review",
+    "Sprint Planning",
+    "User Story",
+    "Which term matches this description: “The event where the team chooses what it can deliver and how to do it.”",
+    "Sprint Retrospective",
+    "Agile",
+    "Product Backlog",
+    "Sprint Planning"
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/agile-day15/043.jpg",
+   "title": "Quiz time: questions 17 and 18",
+   "text": [
+    "Which term matches this description: “A shared checklist that says when an item is complete and releasable.”",
+    "Definition of Done",
+    "User Story",
+    "Velocity",
+    "Sprint",
+    "Which of the following best describes “Scrum”?",
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "A short requirement written from the user's view: As a..., I want..., so that..."
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/agile-day15/044.jpg",
+   "title": "Quiz time: questions 19 and 20",
+   "text": [
+    "Which term matches this description: “An event to inspect the increment with stakeholders and gather feedback.”",
+    "Scrum Master",
+    "Velocity",
+    "Developers",
+    "Sprint Review",
+    "Which term matches this description: “A lightweight framework where a small team delivers work in fixed-length sprints.”",
+    "Sprint Retrospective",
+    "Sprint",
+    "Scrum",
+    "Sprint Review"
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/agile-day15/045.jpg",
+   "title": "Quiz time: questions 21 and 22",
+   "text": [
+    "Which of the following best describes “Product Owner”?",
+    "Maximises product value and decides the order of the backlog.",
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "The sum of all completed backlog items, usable at the end of every sprint.",
+    "Which of the following best describes “Sprint Retrospective”?",
+    "A short requirement written from the user's view: As a..., I want..., so that...",
+    "A team event to inspect how it worked and agree improvements.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "An event to inspect the increment with stakeholders and gather feedback."
+   ]
+  },
+  {
+   "n": 46,
+   "img": "slides/agile-day15/046.jpg",
+   "title": "Quiz time: questions 23 and 24",
+   "text": [
+    "Which of the following best describes “Scrum Master”?",
+    "Coaches the team on Scrum and removes obstacles that block progress.",
+    "The event where the team chooses what it can deliver and how to do it.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "Which of the following best describes “Velocity”?",
+    "A 15-minute daily check where developers align on progress toward the Sprint Goal.",
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "A flow method that visualises work on a board and limits work in progress.",
+    "The amount of work a team typically completes in one sprint, used for forecasting."
+   ]
+  },
+  {
+   "n": 47,
+   "img": "slides/agile-day15/047.jpg",
+   "title": "Quiz time: questions 25 and 26",
+   "text": [
+    "Which term matches this description: “A time-box of one to four weeks that produces a usable product increment.”",
+    "Scrum Master",
+    "User Story",
+    "Sprint",
+    "Sprint Review",
+    "Which of the following best describes “Product Backlog”?",
+    "A team event to inspect how it worked and agree improvements.",
+    "A mindset of iterative delivery, customer collaboration and fast response to change.",
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "The cross-functional people who build the increment during each sprint."
+   ]
+  },
+  {
+   "n": 48,
+   "img": "slides/agile-day15/048.jpg",
+   "title": "Quiz time: questions 27 and 28",
+   "text": [
+    "Which of the following best describes “Sprint”?",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "A flow method that visualises work on a board and limits work in progress.",
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "Which term matches this description: “Coaches the team on Scrum and removes obstacles that block progress.”",
+    "Sprint Review",
+    "Scrum",
+    "Scrum Master",
+    "Developers"
+   ]
+  },
+  {
+   "n": 49,
+   "img": "slides/agile-day15/049.jpg",
+   "title": "Quiz time: questions 29 and 30",
+   "text": [
+    "Which of the following best describes “Sprint Review”?",
+    "A short requirement written from the user's view: As a..., I want..., so that...",
+    "An event to inspect the increment with stakeholders and gather feedback.",
+    "A lightweight framework where a small team delivers work in fixed-length sprints.",
+    "The ordered list of everything the product might need, owned by the Product Owner.",
+    "Which of the following best describes “Kanban”?",
+    "A time-box of one to four weeks that produces a usable product increment.",
+    "A flow method that visualises work on a board and limits work in progress.",
+    "Maximises product value and decides the order of the backlog.",
+    "The cross-functional people who build the increment during each sprint."
+   ]
+  },
+  {
+   "n": 50,
+   "img": "slides/agile-day15/050.jpg",
+   "title": "Quiz answer key",
+   "text": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q8",
+    "Q9",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20",
+    "Q21",
+    "Q22",
+    "Q23",
+    "Q24",
+    "Q25",
+    "Q26",
+    "Q27",
+    "Q28",
+    "Q29",
+    "Q30"
+   ]
+  },
+  {
+   "n": 51,
+   "img": "slides/agile-day15/051.jpg",
+   "title": "Key takeaways",
+   "text": [
+    "Small, frequent releases reduce risk and speed up feedback.",
+    "Scrum roles, events and artifacts give the team a predictable rhythm.",
+    "Continuous inspection and adaptation drive better banking products."
+   ]
+  },
+  {
+   "n": 52,
+   "img": "slides/agile-day15/052.jpg",
+   "title": "Thank you  |  Questions?",
+   "text": []
+  }
+ ]
+}

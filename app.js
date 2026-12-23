@@ -503,6 +503,7 @@
     if (path[0] === 'tips') return tips();
     if (path[0] === 'timetable') return timetable(q);
     if (path[0] === 'search') return search(q.get('q') || '');
+    if (path[0] === 'forecast') return forecast(path[1] || 'overview', q);
     view('<div class="empty">' + mascot('sad', 'sm') + '<p class="h2">Page not found</p><a class="link" href="#/">Back to the dashboard</a></div>');
   }
   function go(h) { if (location.hash === h) route(); else location.hash = h; }
@@ -576,6 +577,7 @@
       tool('#/plan', 'good', IC.plan, 'Study plan', 'A checklist that ticks itself off as you study.') +
       tool('#/tips', 'gold', IC.bulb, 'Exam tips', 'How to beat objective questions, plus every acronym.') +
       tool('#/timetable', 'flame', IC.plan, 'Timetable', 'Every bootcamp day with its facilitators. Past days tick off.') +
+      tool('#/forecast', 'gold', IC.bulb, 'Forecast', 'Read ahead for January and February, with tools to install and practice questions.') +
       tool('#/search', 'brand', IC.search, 'Search', 'Find any term across every course.') +
       '</div></section>' +
       '<p class="footer">Progress saves automatically in this browser' + (saveOk ? '' : ' (storage is blocked here, so it will not be kept)') + '.</p>';
@@ -591,15 +593,15 @@
     return m;
   }
   /* A day's week comes from the timetable. Week N's courses go inactive at 9:00 AM Lagos time (08:00 UTC)
-     on the Monday after week N, when that week's exams are written. ?now=ISO in the URL overrides the clock for testing. */
+     on the week's exam Monday (timetable weeks[].exam: the first class Monday after it). ?now=ISO in the URL overrides the clock for testing. */
   function nowTime() { var q = /[?&]now=([^&#]+)/.exec(location.search); var t = q ? Date.parse(decodeURIComponent(q[1])) : NaN; return isNaN(t) ? Date.now() : t; }
   function dayWeeks() {
     var m = {}, n = 0; if (!TT) return m;
-    TT.weeks.forEach(function (w) { var mon = w.days[0].date; w.days.forEach(function (d) { if (d.kind === 'class') m[++n] = { week: w.week, ends: Date.parse(mon + 'T08:00:00Z') + 7 * 864e5 }; }); });
+    TT.weeks.forEach(function (w) { var mon = w.days[0].date, ends = w.exam ? Date.parse(w.exam + 'T08:00:00Z') : null; w.days.forEach(function (d) { if (d.kind === 'class') m[++n] = { week: w.week, ends: ends }; }); });
     return m;
   }
   function weekOfDay(d) { var w = dayWeeks()[d]; return w && w.week ? w.week : Math.ceil(d / 5); }
-  function isInactive(c) { var w = dayWeeks()[c.day]; return !!w && nowTime() >= w.ends; }
+  function isInactive(c) { var w = dayWeeks()[c.day]; return !!w && !!w.ends && nowTime() >= w.ends; }
   function inactiveAt(c) { var w = dayWeeks()[c.day]; return w ? w.ends : null; }
   function stat(k, ic, v, l) { return '<div class="stat"><span class="ic ' + k + '">' + ic + '</span><div><b class="num">' + v + '</b><span>' + l + '</span></div></div>'; }
   function metric(l, v, p) { return '<div class="metric"><div class="lab"><span>' + l + '</span><b class="num">' + v + '</b></div>' + meter(p) + '</div>'; }
@@ -668,6 +670,9 @@
     Array.prototype.forEach.call(el.querySelectorAll('[data-jump]'), function (a) { a.onclick = function (e) { e.preventDefault(); var t = document.getElementById(a.getAttribute('data-jump')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; });
   }
 
+  // Software per course, from the bootcamp's software list (23 Dec) and, for Agile, the tools its slides use.
+  var PG = [['PostgreSQL', 'https://www.postgresql.org/download/'], ['pgAdmin 4 (in the PostgreSQL installer)', '']], PT = [['Cisco Packet Tracer', 'http://www.netacad.com/'], ['Kali Linux', 'https://www.kali.org/get-kali/#kali-platforms']];
+  var COURSE_TOOLS = { 'sql-day6': PG, 'sql2-day12': PG, 'net-day9': PT, 'cyb2-day14': PT, 'agile-day15': [['Trello', 'https://trello.com/'], ['Google Sheets', 'https://sheets.google.com/']] };
   function overview(c, el, q, s) {
     var ss = secStats(c);
     var rows = Object.keys(c.sections).map(function (k) {
@@ -677,7 +682,8 @@
         '<a class="btn btn-sm" href="#/course/' + c.id + '/quiz?section=' + k + '">Practise</a></div>';
     }).join('');
     var ex = s.exams.slice(-6).reverse();
-    el.innerHTML = '<div class="kpis">' +
+    var tl = COURSE_TOOLS[c.id];
+    el.innerHTML = (tl ? '<div class="note"><span class="lab">Software for this course</span>' + tl.map(function (t) { return t[1] ? '<a class="link" target="_blank" rel="noopener" href="' + t[1] + '">' + esc(t[0]) + '</a>' : esc(t[0]); }).join(' · ') + '</div>' : '') + '<div class="kpis">' +
       kpi('Key points read', s.read + '/' + s.mods, pct(s.read, s.mods)) + kpi('Flashcards known', s.known + '/' + s.cards, pct(s.known, s.cards)) +
       kpi('Questions solved', s.solved + '/' + s.qn, pct(s.solved, s.qn)) + kpi('Best exam (20+ Qs)', s.best ? s.best + '%' : '—', s.best) + '</div>' +
       '<section class="section"><div class="section-head"><h2 class="h2">By section</h2><span class="small muted">' + (s.answered ? 'Overall accuracy ' + s.acc + '%' : 'No answers yet') + '</span></div>' + rows + '</section>' +
@@ -1173,7 +1179,7 @@
     var cls = all.filter(function (d) { return d.kind === 'class'; }), doneN = cls.filter(function (d) { return d.date < today; }).length;
     var nowWk = (all.filter(function (d) { return d.date <= today && d.week; }).pop() || {}).week || 0, maxWk = Math.max.apply(null, all.map(function (d) { return d.week || 0; }));
     var next = all.filter(function (d) { return d.date >= today && d.kind !== 'break'; })[0];
-    var test = all.filter(function (d) { return d.date >= today && d.kind === 'test'; })[0];
+    var test = all.filter(function (d) { return d.date >= today && (d.kind === 'test' || d.tests); })[0];
     var daysTo = function (iso) { return Math.round((Date.parse(iso) - Date.parse(today)) / 864e5); };
     var who = {};
     cls.forEach(function (d) { d.sessions.forEach(function (x) { x.faculty.forEach(function (f) { var o = who[f] = who[f] || { n: 0, next: null, courses: {} }; o.n++; o.courses[x.course] = 1; if (d.date >= today && !o.next) o.next = d.date; }); }); });
@@ -1192,10 +1198,11 @@
     function dateBlock(d) { return '<div class="tt-date"><span>' + ttDate(d.date, { weekday: 'short' }) + '</span><b>' + ttDate(d.date, { day: 'numeric' }) + '</b><span>' + ttDate(d.date, { month: 'short' }) + '</span>' + (dn[d.date] ? '<em>Day ' + dn[d.date] + '</em>' : '') + '</div>'; }
     function dayHTML(d) {
       var st = state(d.date), badge = st === 'done' ? '<span class="tt-badge done">' + IC.check + 'Done</span>' : st === 'today' ? '<span class="tt-badge today">Today</span>' : '';
-      var text = (d.label || '') + ' ' + (d.sessions || []).map(function (x) { return x.course + ' ' + x.topic + ' ' + x.faculty.join(' ') + ' ' + x.supervisor; }).join(' ');
-      var body = d.kind === 'test' ? '<div class="tt-s"><div class="tt-c">' + IC.trophy + ' Weekly test</div><div class="tt-t">Covers this week’s sessions.</div></div>'
+      var text = (d.label || '') + (d.tests ? ' weekly test' : '') + ' ' + (d.sessions || []).map(function (x) { return x.course + ' ' + x.topic + ' ' + x.faculty.join(' ') + ' ' + x.supervisor; }).join(' ');
+      var tb = d.tests ? '<div class="tt-s tt-test"><div class="tt-c">' + IC.trophy + ' Weekly test: Week ' + d.tests.join(' and Week ') + '</div><div class="tt-t">Written this Monday, course by course.</div></div>' : '';
+      var body = tb + (d.kind === 'test' ? '<div class="tt-s"><div class="tt-c">' + IC.trophy + ' Weekly test</div><div class="tt-t">Covers this week’s sessions.</div></div>'
         : d.kind === 'break' ? '<div class="tt-s"><div class="tt-c">' + esc(d.label) + '</div></div>'
-        : (d.label ? '<div class="tt-c" style="margin-bottom:6px">' + esc(d.label) + '</div>' : '') + d.sessions.map(sessHTML).join('');
+        : (d.label ? '<div class="tt-c" style="margin-bottom:6px">' + esc(d.label) + '</div>' : '') + d.sessions.map(sessHTML).join(''));
       return '<article class="tt-day ' + st + ' k-' + d.kind + '" data-st="' + st + '" data-x="' + esc(text.toLowerCase()) + '" id="d-' + d.date + '">' + dateBlock(d) + '<div class="tt-body">' + badge + body + '</div></article>';
     }
     function weekHTML(w) {
@@ -1208,7 +1215,7 @@
       return '<section class="tt-week' + (wd ? ' wdone' : '') + '" data-wk="' + (w.week || 0) + '"><div class="tt-wh"><h2 class="h2">' + esc(title) + (wd ? ' <span class="tt-wtick">' + IC.check + '</span>' : '') + '</h2><span class="muted small">' + ttDate(d0, { day: 'numeric', month: 'short' }) + ' – ' + ttDate(d1, { day: 'numeric', month: 'short', year: 'numeric' }) + '</span></div><div class="tt-days">' + inner + '</div></section>';
     }
     var hero = next ? '<div class="tt-next ' + (next.date === today ? 'is-today' : '') + '"><div class="eyebrow">' + (next.date === today ? 'Today' : daysTo(next.date) === 1 ? 'Tomorrow' : 'Next up · in ' + daysTo(next.date) + ' days') + ' · ' + ttDate(next.date, { weekday: 'long', day: 'numeric', month: 'long' }) + '</div>' +
-      (next.kind === 'test' ? '<div class="tt-c big">' + IC.trophy + ' Weekly test</div>' : next.sessions.map(sessHTML).join('')) + '</div>' : '<div class="tt-next"><div class="eyebrow">Bootcamp complete</div><div class="tt-c big">Every day is done. Well done!</div></div>';
+      (next.kind === 'test' ? '<div class="tt-c big">' + IC.trophy + ' Weekly test</div>' : (next.tests ? '<div class="tt-c big">' + IC.trophy + ' Weekly test: Week ' + next.tests.join(' and Week ') + '</div>' : '') + next.sessions.map(sessHTML).join('')) + '</div>' : '<div class="tt-next"><div class="eyebrow">Bootcamp complete</div><div class="tt-c big">Every day is done. Well done!</div></div>';
     var html = '<div class="eyebrow">Timetable</div><h1 class="display">Cohort 1 <em>calendar</em>.</h1><p class="lede">' + esc(TT.range) + '. Each day ticks itself off once it has passed (Lagos time).</p>' +
       '<div class="tt-stats">' + stat('good', IC.check, doneN + '/' + cls.length, 'Class days done') + stat('brand', IC.plan, nowWk ? nowWk + '/' + maxWk : '—', 'Current week') + stat('gold', IC.trophy, test ? (daysTo(test.date) === 0 ? 'Today' : daysTo(test.date) + 'd') : '—', 'To next weekly test') + '</div>' +
       '<div class="tt-bar"><span style="width:' + pct(doneN, cls.length) + '%"></span></div>' + hero +
@@ -1248,6 +1255,90 @@
     view('<div class="eyebrow">Exam tips</div><h1 class="display">How to <em>answer</em>.</h1><p class="lede">Objective questions reward careful reading. These habits and traps come straight from the course material.</p>' +
       '<div class="section">' + docHTML(GUIDE.tips) + '<section class="section"><div class="section-head"><h2 class="h2">Acronyms by topic</h2></div><div class="acro-cols">' +
       courses().map(function (c) { return '<div style="' + tint(c.color) + '"><h3 class="h3" style="color:var(--course);margin-bottom:10px">' + esc(c.title) + '</h3>' + acronymHTML((GUIDE.acronymGroups || []).filter(function (g) { return g.course === c.id; })) + '</div>'; }).join('') + '</div></section></div>');
+  }
+
+  /* ---------------- Forecast (Harold, 23 Dec): read-ahead notes and practice questions for the classes still to come.
+     Preparation from general knowledge, not slides: kept out of every course bank, stats and the dashboard. ---------------- */
+  var FC = null, FCQ = null;
+  function forecast(tab, q) {
+    if (!FC) { view('<p class="loading">Loading…</p>'); getJSON('data/forecast.json').then(function (d) { FC = d; route(); }, function () { view('<div class="empty"><p class="h2">The forecast could not load</p><a class="link" href="#/">Back to the dashboard</a></div>'); }); return; }
+    var weeks = FC.weeks, all = [];
+    weeks.forEach(function (w) { w.sessions.forEach(function (s) { s.questions.forEach(function (x) { all.push({ q: x, s: s, w: w }); }); }); });
+    var tabs = [['overview', 'Overview'], ['tools', 'Tools to install']].concat(weeks.map(function (w) { return ['week' + w.week, 'Week ' + w.week]; })).concat([['quiz', 'Forecast quiz']]);
+    if (!tabs.some(function (t) { return t[0] === tab; })) tab = 'overview';
+    var quiz = tab === 'quiz', note = FC.note.replace(/^Preparation, not class content\.\s*/, '');
+    var head = '<div style="' + tint('#6d28d9') + '"><div class="eyebrow">Forecast · 6 January to 24 February</div>' + (quiz ? '' : '<h1 class="display">What is <em>coming</em>.</h1>' +
+      '<p class="lede">Read ahead for every class still to come, with the tools to install and objective practice questions.</p>') +
+      '<div class="note warn fc-flag"><span class="lab">Preparation, not class content</span>' + (quiz ? 'From general knowledge, not slides. Not part of any course quiz or your scores.' : esc(note) + ' These questions are not part of any course quiz or your scores.') + '</div>' +
+      '<nav class="tabs" aria-label="Forecast">' + tabs.map(function (t) { return '<a href="#/forecast/' + t[0] + '" class="' + (t[0] === tab ? 'active' : '') + '">' + t[1] + '</a>'; }).join('') + '</nav><div id="fct"></div></div>';
+    view(head);
+    var act = $('.tabs a.active'); if (act && act.scrollIntoView) act.parentNode.scrollLeft = act.offsetLeft - 16;
+    var el = $('#fct');
+    if (tab === 'overview') { el.innerHTML = '<div class="doc fc-doc">' + FC.start + '</div>'; return; }
+    if (tab === 'tools') { el.innerHTML = '<div class="doc fc-doc">' + FC.tools + '</div>'; return; }
+    if (tab.indexOf('week') === 0) {
+      var w = weeks.filter(function (x) { return 'week' + x.week === tab; })[0], nq = 0;
+      w.sessions.forEach(function (s) { nq += s.questions.length; });
+      el.innerHTML = '<div class="doc fc-doc">' + w.intro + (nq ? '<div class="row" style="margin-top:14px"><a class="btn btn-ink" href="#/forecast/quiz?w=' + w.week + '">Practise Week ' + w.week + ' · ' + nq + ' questions ' + ARROW + '</a></div>' : '') +
+        (w.sessions.length > 1 ? '<div class="fc-toc">' + w.sessions.map(function (s) { return '<a href="#" data-fcj="' + s.id + '">' + esc(s.title) + '</a>'; }).join('') + '</div>' : '') + '</div>' +
+        w.sessions.map(function (s) {
+          return '<section class="doc fc-doc fc-sess" id="' + s.id + '"><h2>' + esc(s.title) + '</h2>' + s.html +
+            (s.questions.length ? '<div class="row" style="margin-top:16px"><a class="btn btn-sm btn-ink" href="#/forecast/quiz?s=' + s.id + '">Practise this session · ' + s.questions.length + ' questions</a></div>' : '') + '</section>';
+        }).join('');
+      app.onclick = function (e) { var j = e.target.closest('[data-fcj]'); if (j) { e.preventDefault(); var t = document.getElementById(j.getAttribute('data-fcj')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } };
+      return;
+    }
+    // Quiz
+    var wsel = q.get('w'), ssel = q.get('s');
+    function pool() { return all.filter(function (x) { return ssel ? x.s.id === ssel : wsel ? String(x.w.week) === wsel : true; }); }
+    if (!FCQ || FCQ.key !== (wsel || '') + '|' + (ssel || '') || q.get('new')) {
+      if (!q.get('go')) {
+        var scope = ssel ? all.filter(function (x) { return x.s.id === ssel; })[0] : null;
+        el.innerHTML = '<div class="doc fc-doc"><h2>Forecast quiz</h2><p>Objective A to D questions from the read-ahead notes, in the style of the weekly papers: 20 questions in 15 minutes. You see the answer after each one.</p>' +
+          '<div class="fc-setup"><label>Cover<select id="fcScope"><option value="">Every week · ' + all.length + ' questions</option>' + weeks.filter(function (w) { return w.sessions.some(function (s) { return s.questions.length; }); }).map(function (w) {
+            var n = 0; w.sessions.forEach(function (s) { n += s.questions.length; });
+            return '<optgroup label="Week ' + w.week + '"><option value="w' + w.week + '"' + (wsel === String(w.week) && !ssel ? ' selected' : '') + '>All of Week ' + w.week + ' · ' + n + '</option>' + w.sessions.filter(function (s) { return s.questions.length; }).map(function (s) { return '<option value="s' + s.id + '"' + (ssel === s.id ? ' selected' : '') + '>' + esc(s.title) + ' · ' + s.questions.length + '</option>'; }).join('') + '</optgroup>';
+          }).join('') + '</select></label><label>Questions<select id="fcN"><option value="20" selected>20</option><option value="10">10</option><option value="0">All of them</option></select></label></div>' +
+          '<div class="row" style="margin-top:16px"><button class="btn btn-ink" id="fcGo">Start ' + ARROW + '</button></div>' + (scope ? '' : '') + '</div>';
+        app.onclick = function (e) {
+          if (!e.target.closest('#fcGo')) return;
+          var v = $('#fcScope').value, n = +$('#fcN').value, p = new URLSearchParams();
+          if (v.charAt(0) === 'w') p.set('w', v.slice(1)); if (v.charAt(0) === 's') p.set('s', v.slice(1));
+          wsel = p.get('w'); ssel = p.get('s');
+          var items = shuffle(pool()); if (n) items = items.slice(0, n);
+          FCQ = { key: (wsel || '') + '|' + (ssel || ''), items: items.map(function (x) { return { x: x, picked: null }; }), pos: 0 };
+          p.set('go', '1'); go('#/forecast/quiz?' + p.toString());
+        };
+        return;
+      }
+      var items0 = shuffle(pool()).slice(0, 20);
+      FCQ = { key: (wsel || '') + '|' + (ssel || ''), items: items0.map(function (x) { return { x: x, picked: null }; }), pos: 0 };
+    }
+    function draw() {
+      var se = FCQ, n = se.items.length;
+      if (se.pos >= n) {
+        var sc = se.items.filter(function (i) { return i.picked === i.x.q.a; }).length, miss = se.items.filter(function (i) { return i.picked !== i.x.q.a; });
+        el.innerHTML = '<div class="doc fc-doc"><h2>' + sc + ' of ' + n + ' correct · ' + pct(sc, n) + '%</h2>' + meter(pct(sc, n), pct(sc, n) >= 80 ? 'good' : '') +
+          (miss.length ? '<h3>Review what you missed</h3><ol class="fc-miss">' + miss.map(function (i) { return '<li><strong>' + esc(i.x.q.q) + '</strong><br>Answer: ' + 'ABCD'[i.x.q.a] + '. ' + esc(i.x.q.o[i.x.q.a]) + ' <span class="muted small">· ' + esc(i.x.s.title) + '</span></li>'; }).join('') + '</ol>' : '<p>Every answer right.</p>') +
+          '<div class="row" style="margin-top:16px"><button class="btn btn-ink" id="fcAgain">New quiz ' + ARROW + '</button>' + (miss.length ? '<button class="btn" id="fcMiss">Retry the ' + miss.length + ' missed</button>' : '') + '<a class="btn" href="#/forecast/quiz?new=1">Change what it covers</a></div></div>';
+        return;
+      }
+      var it = se.items[se.pos], qq = it.x.q, shown = it.picked != null;
+      el.innerHTML = '<div class="qwrap"><div class="qmeta">Question ' + (se.pos + 1) + ' of ' + n + ' · ' + esc(it.x.s.title) + '</div>' + meter(pct(se.pos, n), 'ink') +
+        '<h2 class="qtext">' + esc(qq.q) + '</h2><div class="opts">' + qq.o.map(function (o, i) {
+          var cls = shown ? (i === qq.a ? 'right' : i === it.picked ? 'wrong' : '') : '';
+          return '<button class="opt ' + cls + '" data-fo="' + i + '"' + (shown ? ' aria-disabled="true"' : '') + '><span class="l">' + 'ABCD'[i] + '</span><span>' + esc(o) + '</span></button>'; }).join('') + '</div>' +
+        (shown ? '<div class="note ' + (it.picked === qq.a ? '' : 'warn') + '"><span class="lab">' + (it.picked === qq.a ? 'Correct' : 'Answer: ' + 'ABCD'[qq.a]) + '</span>' + esc(it.picked === qq.a ? (qq.why || qq.o[qq.a]) : qq.o[qq.a] + (qq.why ? '. ' + qq.why : '')) + '</div>' +
+          '<div class="row"><button class="btn btn-ink" id="fcNext">' + (se.pos + 1 < n ? 'Next ' + ARROW : 'See results') + '</button></div>' : '') + '</div>';
+    }
+    draw();
+    app.onclick = function (e) {
+      var o = e.target.closest('[data-fo]'), it = FCQ.items[FCQ.pos];
+      if (o && it && it.picked == null) { it.picked = +o.getAttribute('data-fo'); draw(); return; }
+      if (e.target.closest('#fcNext')) { FCQ.pos++; draw(); window.scrollTo(0, 0); return; }
+      if (e.target.closest('#fcAgain')) { FCQ = { key: FCQ.key, items: shuffle(pool()).slice(0, FCQ.items.length).map(function (x) { return { x: x, picked: null }; }), pos: 0 }; draw(); return; }
+      if (e.target.closest('#fcMiss')) { FCQ = { key: FCQ.key, items: shuffle(FCQ.items.filter(function (i) { return i.picked !== i.x.q.a; })).map(function (i) { return { x: i.x, picked: null }; }), pos: 0 }; draw(); }
+    };
   }
 
   /* ---------------- Search ---------------- */

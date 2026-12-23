@@ -893,3 +893,20 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .qa-mw{color:var(--bad)}.qa-mr{color:var(--good);font-weight:700}
 .qa-mw svg,.qa-mr svg{width:16px;height:16px;flex:none;margin-top:2px}
 .qwrap{min-height:calc(100vh - 70px)}
+.tt-s.tt-test { border-left: 3px solid var(--gold-dark); padding-left: 10px; margin-bottom: 8px; }
+.tt-s.tt-test .tt-c { color: var(--gold-dark); }
+/* Forecast tab */
+.fc-flag { max-width: 860px; }
+.fc-doc details.fc-ans { margin: 10px 0; padding: 10px 14px; border: 2px dashed var(--line); border-radius: 14px; }
+.fc-doc details.fc-ans summary { cursor: pointer; font-weight: 800; color: var(--course); }
+.fc-doc pre { background: var(--sunk); padding: 12px 14px; border-radius: 12px; overflow-x: auto; font-size: .88rem; }
+.fc-doc table { display: block; overflow-x: auto; }
+.fc-toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.fc-toc a { text-decoration: none; font-weight: 700; font-size: .88rem; padding: 6px 12px; border: 2px solid var(--line); border-radius: 999px; color: var(--ink); }
+.fc-toc a:hover { border-color: var(--course); color: var(--course); }
+.fc-sess { scroll-margin-top: 90px; }
+.fc-setup { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
+.fc-setup label { display: flex; flex-direction: column; gap: 6px; font-weight: 800; font-size: .9rem; }
+.fc-setup select { padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--surface); font: inherit; font-weight: 600; max-width: 100%; }
+.fc-miss li { margin: 10px 0; }
+@media (max-width: 760px) { .bottomnav { grid-template-columns: repeat(6, 1fr); } .bottomnav a { font-size: .68rem; } }

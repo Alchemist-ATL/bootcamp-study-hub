@@ -1,0 +1,3120 @@
+{
+ "id": "cyb2-day14",
+ "day": 14,
+ "title": "Threats & Attacks II: Technical Attack Types",
+ "short": "TA2",
+ "subtitle": "Threat vs attack, internal and external threats, threats by domain, APTs, backdoors, rootkits and threat intelligence.",
+ "facilitator": "Abimbolu Olufemi",
+ "color": "#6a1b9a",
+ "icon": "🛡️",
+ "sections": {
+  "A": "Threat vs attack and the categories of threat",
+  "B": "Internal vs external threats and threats to devices",
+  "C": "Threats to the LAN, private cloud, public cloud and applications",
+  "D": "Threat complexity: APTs, algorithm attacks, backdoors and rootkits",
+  "E": "Threat intelligence: CVE, dark web, IOC and AIS"
+ },
+ "notes": [
+  {
+   "type": "p",
+   "text": "These notes cover **Threats & Attacks II: Technical Attack Types**: categories of threat, internal and external threats, threats to devices and to each domain, threat complexity, backdoors and rootkits, and threat intelligence sources."
+  },
+  {
+   "type": "key",
+   "text": "In cybersecurity, a **threat** is a potential danger that could happen, while an **attack** is the actual, deliberate action of trying to cause harm."
+  },
+  {
+   "type": "h1",
+   "text": "1. Technical attack types (categories of threat)"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Category",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Software errors",
+     "A software bug; an application going offline; a cross-site script or illegal file server share"
+    ],
+    [
+     "Sabotage",
+     "An authorised user successfully penetrating and compromising the primary database; defacement of the website"
+    ],
+    [
+     "Natural disasters",
+     "Severe storms (hurricanes, tornados), earthquakes, floods, fires"
+    ],
+    [
+     "Theft",
+     "Laptops or equipment stolen from an unlocked room"
+    ],
+    [
+     "Utility interruption",
+     "Electrical power outages; water damage from sprinkler failure"
+    ],
+    [
+     "Hardware failures",
+     "Hard drive crashes"
+    ],
+    [
+     "Human error",
+     "Inadvertent data entry errors; a firewall misconfiguration"
+    ]
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "2. Internal vs external threats"
+  },
+  {
+   "type": "p",
+   "text": "Threats can come from within or outside an organisation. Attackers seek valuable sensitive information such as **personnel records, intellectual property and financial data**."
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Internal threats** are usually carried out by current or former employees and other contract partners who **accidentally or intentionally** mishandle confidential data or threaten servers and network devices, for example by connecting infected media or accessing malicious emails or websites.",
+    "**External threats** come from **amateur or skilled attackers** who exploit vulnerabilities in networked devices or use social engineering (trickery) to gain access to internal resources."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Threats to devices"
+  },
+  {
+   "type": "b",
+   "items": [
+    "Devices left **powered on and unattended** risk unauthorised access to network resources.",
+    "**Downloading** files, photos, music or videos from unreliable sources can execute malicious code.",
+    "Cybercriminals exploit **software vulnerabilities** on devices.",
+    "Security teams must keep up with the daily discovery of **new viruses, worms and other malware**.",
+    "Inserting **unauthorised USB drives, CDs or DVDs** risks malware or compromised data.",
+    "**Policies** protect IT infrastructure; purposely violating them can have serious consequences.",
+    "**Outdated hardware or software** makes systems and data more vulnerable."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "3. Threats by domain"
+  },
+  {
+   "type": "h2",
+   "text": "The LAN"
+  },
+  {
+   "type": "p",
+   "text": "The **local area network** is a collection of devices, typically in the same area, connected by cables (wired) or airwaves (wireless). Because users reach systems, applications and data from the LAN, it needs strong security and stringent access controls."
+  },
+  {
+   "type": "b",
+   "items": [
+    "Unauthorised access to wiring closets, data centres and computer rooms.",
+    "Unauthorised access to systems, applications and data.",
+    "Network operating system or software vulnerabilities and updates.",
+    "Rogue users gaining unauthorised access to wireless networks.",
+    "Exploits of data in transit.",
+    "LAN servers with different hardware or operating systems are harder to manage and troubleshoot.",
+    "Unauthorised network probing and port scanning.",
+    "Misconfigured firewalls."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The private cloud"
+  },
+  {
+   "type": "p",
+   "text": "Private servers, resources and IT infrastructure available to members of **a single organisation** via the internet. Many feel their data is safer there, but it still faces: unauthorised network probing and port scanning; unauthorised access to resources; router, firewall or device OS or software vulnerabilities; router, firewall or device configuration errors; and remote users accessing the infrastructure and downloading sensitive data."
+  },
+  {
+   "type": "h2",
+   "text": "The public cloud"
+  },
+  {
+   "type": "p",
+   "text": "The entirety of computing services hosted by a cloud service or internet provider that are **available to the public or shared across organisations**. Three subscription models:"
+  },
+  {
+   "type": "table",
+   "header": [
+    "Model",
+    "What it provides"
+   ],
+   "rows": [
+    [
+     "SaaS",
+     "Centrally hosted software accessed through a browser, app or other software; run from the cloud, not stored locally"
+    ],
+    [
+     "IaaS",
+     "Virtual computing resources (hardware, software, servers, storage) over the internet"
+    ],
+    [
+     "PaaS",
+     "A platform to develop, run and manage applications on the service's hardware with its tools"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Applications"
+  },
+  {
+   "type": "p",
+   "text": "The application domain includes all critical systems, applications and data that support operations; email, security monitoring and database management are increasingly moving to the public cloud. Threats: unauthorised access to data centres, computer rooms, wiring closets or systems; **server downtime during maintenance**; network operating system software vulnerabilities; **data loss**; client-server or web application development vulnerabilities."
+  },
+  {
+   "type": "h1",
+   "text": "4. Threat complexity"
+  },
+  {
+   "type": "p",
+   "text": "Software vulnerabilities result from **programming mistakes, protocol vulnerabilities or system misconfigurations**, and attackers are increasingly sophisticated."
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Advanced persistent threat (APT)**: a continuous attack using elaborate espionage tactics with multiple actors and/or sophisticated malware. Attackers remain **undetected for a long time**. APTs typically target **governments and high-level organisations** and are well-orchestrated and well-funded.",
+    "**Algorithm attacks** take advantage of algorithms in legitimate software to cause unintended behaviour, e.g. energy-tracking algorithms used to select targets or trigger false alerts, or forcing a computer to use up all its RAM or overwork its CPU."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Backdoors and rootkits"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**Backdoor** programs such as **Netbus** and **Back Orifice** give unauthorised access by **bypassing normal authentication**. Users are tricked into running a **remote administrative tool (RAT)** that installs the backdoor and gives the criminal administrative control. Backdoors keep giving access **even after the original vulnerability is fixed**.",
+    "A **rootkit** modifies the operating system to create a backdoor for remote access. Most use software vulnerabilities to gain access to resources that should not be accessible (**privilege escalation**) and modify system files. They can also modify forensics and monitoring tools, so they are **very hard to detect**; an infected computer usually has to be **wiped and its software reinstalled**."
+   ]
+  },
+  {
+   "type": "h1",
+   "text": "5. Threat intelligence and research sources"
+  },
+  {
+   "type": "b",
+   "items": [
+    "**CVE (Common Vulnerabilities and Exposures)**: a database sponsored by **US-CERT and the U.S. Department of Homeland Security**, widely adopted to describe known vulnerabilities. Each entry has a **standard identifier number, a brief description and references** to related reports. The list is maintained by the not-for-profit **MITRE Corporation**.",
+    "**The dark web**: encrypted web content not indexed by conventional search engines, needing specific software, authorisation or configuration. Experts monitor it for new threat intelligence.",
+    "**Indicator of Compromise (IOC)**: evidence of a breach and its details, such as **malware signatures or malicious domain names**.",
+    "**Automated Indicator Sharing (AIS)**: a **CISA** capability for real-time exchange of threat indicators in a standardised, structured language, using the **STIX** and **TAXII** standards."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Next: once a cybercriminal understands the vulnerabilities of a device, system or network, they go to great lengths to deceive potential victims and gain access to sensitive information."
+  }
+ ],
+ "flashcards": [
+  {
+   "term": "Threat",
+   "meaning": "A potential danger that could happen."
+  },
+  {
+   "term": "Attack",
+   "meaning": "The actual, deliberate action of trying to cause harm."
+  },
+  {
+   "term": "Software errors",
+   "meaning": "A category of threat: a software bug, an application going offline, a cross-site script or an illegal file server share."
+  },
+  {
+   "term": "Sabotage",
+   "meaning": "A category of threat: an authorised user penetrating and compromising the primary database, or defacement of the organisation's website."
+  },
+  {
+   "term": "Human error",
+   "meaning": "A category of threat: inadvertent data entry errors or a firewall misconfiguration."
+  },
+  {
+   "term": "Utility interruption",
+   "meaning": "A category of threat: electrical power outages or water damage from sprinkler failure."
+  },
+  {
+   "term": "Hardware failures",
+   "meaning": "A category of threat such as hard drive crashes."
+  },
+  {
+   "term": "Natural disasters",
+   "meaning": "A category of threat: severe storms such as hurricanes or tornados, earthquakes, floods and fires."
+  },
+  {
+   "term": "Theft (threat)",
+   "meaning": "Laptops or equipment being stolen from an unlocked room."
+  },
+  {
+   "term": "Internal threat",
+   "meaning": "Usually current or former employees and contract partners who accidentally or intentionally mishandle confidential data or threaten operations, e.g. by connecting infected media or opening malicious emails or websites."
+  },
+  {
+   "term": "External threat",
+   "meaning": "Amateur or skilled attackers outside the organisation who exploit vulnerabilities in networked devices or use social engineering to gain access."
+  },
+  {
+   "term": "Valuable targets",
+   "meaning": "Personnel records, intellectual property and financial data."
+  },
+  {
+   "term": "Threats to devices",
+   "meaning": "Unattended powered-on devices, downloads from unreliable sources, software vulnerabilities, new malware, unauthorised USB drives/CDs/DVDs, policy violations and outdated hardware or software."
+  },
+  {
+   "term": "LAN domain",
+   "meaning": "A collection of devices in the same geographic area connected by cables or airwaves; users reach systems, applications and data from it, so it needs strong security and access controls."
+  },
+  {
+   "term": "Threats to the LAN",
+   "meaning": "Unauthorised access to wiring closets, data centres and systems; NOS or software vulnerabilities; rogue wireless users; exploits of data in transit; mixed server hardware/OS; network probing and port scanning; misconfigured firewalls."
+  },
+  {
+   "term": "Private cloud domain",
+   "meaning": "Private servers, resources and IT infrastructure available to members of a single organisation via the internet."
+  },
+  {
+   "term": "Threats to the private cloud",
+   "meaning": "Network probing and port scanning, unauthorised access, router/firewall/device vulnerabilities and configuration errors, and remote users downloading sensitive data."
+  },
+  {
+   "term": "Public cloud domain",
+   "meaning": "The entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organisations."
+  },
+  {
+   "term": "SaaS (public cloud)",
+   "meaning": "Subscription software that is centrally hosted and accessed by users via a browser, app or other software; not stored locally but run from the cloud."
+  },
+  {
+   "term": "IaaS (public cloud)",
+   "meaning": "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud."
+  },
+  {
+   "term": "PaaS (public cloud)",
+   "meaning": "A subscription platform to develop, run and manage applications on the service's hardware, using tools the service provides."
+  },
+  {
+   "term": "Application domain",
+   "meaning": "All the critical systems, applications and data used to support operations; increasingly moved to the public cloud (email, security monitoring, database management)."
+  },
+  {
+   "term": "Threats to applications",
+   "meaning": "Unauthorised access to data centres, computer rooms, wiring closets or systems; server downtime during maintenance; NOS software vulnerabilities; data loss; client-server or web development vulnerabilities."
+  },
+  {
+   "term": "Software vulnerabilities",
+   "meaning": "Weaknesses caused by programming mistakes, protocol vulnerabilities or system misconfigurations."
+  },
+  {
+   "term": "APT",
+   "meaning": "Advanced persistent threat: a continuous attack using elaborate espionage tactics, multiple actors and/or sophisticated malware; stays undetected for a long time; targets governments and high-level organisations; well-orchestrated and well-funded."
+  },
+  {
+   "term": "Algorithm attack",
+   "meaning": "Takes advantage of algorithms in legitimate software to generate unintended behaviour, e.g. abusing energy-tracking algorithms to select targets or trigger false alerts, or exhausting RAM or the CPU."
+  },
+  {
+   "term": "Backdoor",
+   "meaning": "A program (e.g. Netbus, Back Orifice) that gives unauthorised access by bypassing normal authentication; it keeps giving access even after the original vulnerability is fixed."
+  },
+  {
+   "term": "RAT",
+   "meaning": "Remote administrative tool: a program that users are tricked into running which installs a backdoor and gives the criminal administrative control."
+  },
+  {
+   "term": "Rootkit",
+   "meaning": "Malware that modifies the operating system to create a backdoor for remote access; uses privilege escalation, modifies system files and forensics tools, and usually means the computer must be wiped and reinstalled."
+  },
+  {
+   "term": "Privilege escalation",
+   "meaning": "Exploiting a vulnerability to gain access to resources that normally should not be accessible."
+  },
+  {
+   "term": "CVE",
+   "meaning": "Common Vulnerabilities and Exposures: a database sponsored by US-CERT and the U.S. Department of Homeland Security, describing known vulnerabilities, maintained by the not-for-profit MITRE Corporation."
+  },
+  {
+   "term": "CVE entry",
+   "meaning": "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports."
+  },
+  {
+   "term": "Dark web",
+   "meaning": "Encrypted web content not indexed by conventional search engines, needing specific software, authorisation or configuration to access; researchers monitor it for threat intelligence."
+  },
+  {
+   "term": "IOC",
+   "meaning": "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names."
+  },
+  {
+   "term": "AIS",
+   "meaning": "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language."
+  },
+  {
+   "term": "STIX and TAXII",
+   "meaning": "Structured Threat Information Expression and Trusted Automated Exchange of Intelligence Information: the standards used in AIS."
+  }
+ ],
+ "examples": [
+  {
+   "type": "p",
+   "text": "Classify each event."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Event",
+    "Category or term"
+   ],
+   "rows": [
+    [
+     "A clerk types the wrong account number",
+     "Human error"
+    ],
+    [
+     "A firewall rule is set wrongly",
+     "Human error (misconfiguration)"
+    ],
+    [
+     "The website is defaced",
+     "Sabotage"
+    ],
+    [
+     "A sprinkler fails and floods the server room",
+     "Utility interruption"
+    ],
+    [
+     "A hard drive crashes",
+     "Hardware failure"
+    ],
+    [
+     "A laptop is stolen from an unlocked room",
+     "Theft"
+    ],
+    [
+     "An app goes offline because of a bug",
+     "Software error"
+    ],
+    [
+     "An ex-employee leaks customer data",
+     "Internal threat"
+    ],
+    [
+     "An outsider exploits an unpatched router",
+     "External threat"
+    ],
+    [
+     "A long, stealthy, well-funded espionage campaign",
+     "APT"
+    ],
+    [
+     "Malware alters the OS and hides from forensic tools",
+     "Rootkit"
+    ],
+    [
+     "A malicious domain name found in logs",
+     "IOC"
+    ]
+   ]
+  }
+ ],
+ "cheatsheet": [
+  {
+   "type": "h2",
+   "text": "Threats & Attacks II: one page"
+  },
+  {
+   "type": "p",
+   "text": "**Threat** = potential danger. **Attack** = deliberate action to cause harm."
+  },
+  {
+   "type": "table",
+   "header": [
+    "Category",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Software errors",
+     "A software bug; an application going offline; a cross-site script or illegal file server share"
+    ],
+    [
+     "Sabotage",
+     "An authorised user successfully penetrating and compromising the primary database; defacement of the website"
+    ],
+    [
+     "Natural disasters",
+     "Severe storms (hurricanes, tornados), earthquakes, floods, fires"
+    ],
+    [
+     "Theft",
+     "Laptops or equipment stolen from an unlocked room"
+    ],
+    [
+     "Utility interruption",
+     "Electrical power outages; water damage from sprinkler failure"
+    ],
+    [
+     "Hardware failures",
+     "Hard drive crashes"
+    ],
+    [
+     "Human error",
+     "Inadvertent data entry errors; a firewall misconfiguration"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "header": [
+    "Term",
+    "One line"
+   ],
+   "rows": [
+    [
+     "Internal / external",
+     "Insiders (accidental or intentional) / outside attackers"
+    ],
+    [
+     "APT",
+     "Continuous, stealthy, multi-actor, well-funded"
+    ],
+    [
+     "Algorithm attack",
+     "Abuse legitimate algorithms; exhaust RAM or CPU"
+    ],
+    [
+     "Backdoor",
+     "Bypasses authentication (Netbus, Back Orifice) via a RAT"
+    ],
+    [
+     "Rootkit",
+     "Modifies the OS; privilege escalation; wipe and reinstall"
+    ],
+    [
+     "CVE",
+     "Known vulnerabilities list; MITRE; US-CERT/DHS"
+    ],
+    [
+     "IOC",
+     "Malware signatures, malicious domains"
+    ],
+    [
+     "AIS",
+     "CISA real-time sharing; STIX and TAXII"
+    ],
+    [
+     "Dark web",
+     "Encrypted, unindexed; monitored for intelligence"
+    ]
+   ]
+  }
+ ],
+ "infographics": [
+  {
+   "kind": "compare",
+   "title": "Threat vs attack",
+   "sub": "Potential vs actual",
+   "cols": [
+    {
+     "t": "Threat",
+     "items": [
+      "A potential danger",
+      "Could happen"
+     ]
+    },
+    {
+     "t": "Attack",
+     "tone": "bad",
+     "items": [
+      "The actual, deliberate action",
+      "Trying to cause harm"
+     ]
+    }
+   ],
+   "slide": 1
+  },
+  {
+   "kind": "grid",
+   "title": "Seven categories of threat",
+   "sub": "Technical attack types",
+   "items": [
+    {
+     "t": "Software errors",
+     "d": "A software bug; an application going offline; a cross-site script or illegal file server share"
+    },
+    {
+     "t": "Sabotage",
+     "d": "An authorised user successfully penetrating and compromising the primary database; defacement of the website"
+    },
+    {
+     "t": "Natural disasters",
+     "d": "Severe storms (hurricanes, tornados), earthquakes, floods, fires"
+    },
+    {
+     "t": "Theft",
+     "d": "Laptops or equipment stolen from an unlocked room"
+    },
+    {
+     "t": "Utility interruption",
+     "d": "Electrical power outages; water damage from sprinkler failure"
+    },
+    {
+     "t": "Hardware failures",
+     "d": "Hard drive crashes"
+    },
+    {
+     "t": "Human error",
+     "d": "Inadvertent data entry errors; a firewall misconfiguration"
+    }
+   ],
+   "slide": 2
+  },
+  {
+   "kind": "compare",
+   "title": "Internal vs external threats",
+   "sub": "Who is behind it",
+   "cols": [
+    {
+     "t": "Internal",
+     "items": [
+      "Current or former employees, contract partners",
+      "Accidental or intentional",
+      "Infected media, malicious emails or websites"
+     ]
+    },
+    {
+     "t": "External",
+     "tone": "bad",
+     "items": [
+      "Amateur or skilled attackers",
+      "Exploit networked device vulnerabilities",
+      "Use social engineering"
+     ]
+    }
+   ],
+   "slide": 3
+  },
+  {
+   "kind": "grid",
+   "title": "Threats by domain",
+   "sub": "Where the threat lands",
+   "items": [
+    {
+     "t": "Devices",
+     "d": "Unattended, downloads, USBs, outdated software"
+    },
+    {
+     "t": "LAN",
+     "d": "Wiring closets, rogue Wi-Fi, port scanning, firewalls"
+    },
+    {
+     "t": "Private cloud",
+     "d": "Probing, config errors, remote downloads"
+    },
+    {
+     "t": "Public cloud",
+     "d": "SaaS, IaaS, PaaS shared services"
+    },
+    {
+     "t": "Applications",
+     "d": "Downtime, data loss, dev vulnerabilities"
+    }
+   ],
+   "slide": 5
+  },
+  {
+   "kind": "compare",
+   "title": "Backdoor vs rootkit",
+   "sub": "Two kinds of persistent malware",
+   "cols": [
+    {
+     "t": "Backdoor",
+     "items": [
+      "Bypasses normal authentication",
+      "Netbus, Back Orifice; installed by a RAT",
+      "Survives the original fix"
+     ]
+    },
+    {
+     "t": "Rootkit",
+     "tone": "bad",
+     "items": [
+      "Modifies the OS",
+      "Privilege escalation; hides from forensics",
+      "Wipe and reinstall"
+     ]
+    }
+   ],
+   "slide": 10
+  },
+  {
+   "kind": "grid",
+   "title": "Threat intelligence sources",
+   "sub": "Where defenders learn",
+   "items": [
+    {
+     "t": "CVE",
+     "d": "Known vulnerabilities; MITRE; US-CERT/DHS"
+    },
+    {
+     "t": "Dark web",
+     "d": "Encrypted, unindexed, monitored"
+    },
+    {
+     "t": "IOC",
+     "d": "Malware signatures, malicious domains"
+    },
+    {
+     "t": "AIS",
+     "d": "CISA; STIX and TAXII"
+    }
+   ],
+   "slide": 11
+  }
+ ],
+ "questions": [
+  {
+   "id": "cyb14b-001",
+   "section": "A",
+   "q": "In cybersecurity, what is a threat?",
+   "answer": "A potential danger that could happen",
+   "wrong": [
+    "The actual action of causing harm",
+    "A firewall rule",
+    "A software licence"
+   ],
+   "why": "Threat = potential danger.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-002",
+   "section": "A",
+   "q": "In cybersecurity, what is an attack?",
+   "answer": "The actual, deliberate action of trying to cause harm",
+   "wrong": [
+    "A potential danger",
+    "A security patch",
+    "A backup"
+   ],
+   "why": "Attack = deliberate action.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-003",
+   "section": "A",
+   "q": "A software bug is an example of which threat category?",
+   "answer": "Software errors",
+   "wrong": [
+    "Sabotage",
+    "Natural disasters",
+    "Theft"
+   ],
+   "why": "Software errors.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-004",
+   "section": "A",
+   "q": "An application going offline is an example of:",
+   "answer": "A software error",
+   "wrong": [
+    "Theft",
+    "Utility interruption",
+    "A natural disaster"
+   ],
+   "why": "Software errors include apps going offline.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-005",
+   "section": "A",
+   "q": "A cross-site script or illegal file server share is classed as:",
+   "answer": "A software error",
+   "wrong": [
+    "Hardware failure",
+    "Theft",
+    "Natural disaster"
+   ],
+   "why": "Listed under software errors.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-006",
+   "section": "A",
+   "q": "The defacement of an organisation's website is an example of:",
+   "answer": "Sabotage",
+   "wrong": [
+    "Human error",
+    "Hardware failure",
+    "Utility interruption"
+   ],
+   "why": "Sabotage.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-007",
+   "section": "A",
+   "q": "An authorised user penetrating and compromising the primary database is:",
+   "answer": "Sabotage",
+   "wrong": [
+    "A natural disaster",
+    "A hardware failure",
+    "A utility interruption"
+   ],
+   "why": "Sabotage.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-008",
+   "section": "A",
+   "q": "Inadvertent data entry errors are an example of:",
+   "answer": "Human error",
+   "wrong": [
+    "Sabotage",
+    "Theft",
+    "Utility interruption"
+   ],
+   "why": "Human error.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-009",
+   "section": "A",
+   "q": "A firewall misconfiguration is classed as:",
+   "answer": "Human error",
+   "wrong": [
+    "Natural disaster",
+    "Theft",
+    "Hardware failure"
+   ],
+   "why": "Human error.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-010",
+   "section": "A",
+   "q": "Hard drive crashes are an example of:",
+   "answer": "Hardware failures",
+   "wrong": [
+    "Software errors",
+    "Sabotage",
+    "Human error"
+   ],
+   "why": "Hardware failures.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-011",
+   "section": "A",
+   "q": "Electrical power outages are an example of:",
+   "answer": "Utility interruption",
+   "wrong": [
+    "Hardware failure",
+    "Sabotage",
+    "Theft"
+   ],
+   "why": "Utility interruption.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-012",
+   "section": "A",
+   "q": "Water damage resulting from sprinkler failure is classed as:",
+   "answer": "Utility interruption",
+   "wrong": [
+    "Natural disaster",
+    "Human error",
+    "Sabotage"
+   ],
+   "why": "Utility interruption.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-013",
+   "section": "A",
+   "q": "Earthquakes, floods and fires are:",
+   "answer": "Natural disasters",
+   "wrong": [
+    "Software errors",
+    "Human errors",
+    "Utility interruptions"
+   ],
+   "why": "Natural disasters.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-014",
+   "section": "A",
+   "q": "Laptops stolen from an unlocked room are an example of:",
+   "answer": "Theft",
+   "wrong": [
+    "Sabotage",
+    "Hardware failure",
+    "Human error"
+   ],
+   "why": "Theft.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-015",
+   "section": "B",
+   "q": "Threats can originate from:",
+   "answer": "Both within and outside an organisation",
+   "wrong": [
+    "Only outside",
+    "Only inside",
+    "Only from the cloud"
+   ],
+   "why": "Internal and external threats.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-016",
+   "section": "B",
+   "q": "Which information do attackers typically seek?",
+   "answer": "Personnel records, intellectual property and financial data",
+   "wrong": [
+    "Public weather reports",
+    "Cafeteria menus",
+    "Office floor plans only"
+   ],
+   "why": "Valuable sensitive information.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-017",
+   "section": "B",
+   "q": "Internal threats are usually carried out by:",
+   "answer": "Current or former employees and contract partners",
+   "wrong": [
+    "Anonymous hackers overseas only",
+    "Natural disasters",
+    "Search engines"
+   ],
+   "why": "Insiders.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-018",
+   "section": "B",
+   "q": "Internal threats can be:",
+   "answer": "Accidental or intentional",
+   "wrong": [
+    "Only intentional",
+    "Only accidental",
+    "Never harmful"
+   ],
+   "why": "Insiders may mishandle data accidentally or on purpose.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-019",
+   "section": "B",
+   "q": "An employee connecting infected media to the network is an example of:",
+   "answer": "An internal threat",
+   "wrong": [
+    "An external threat",
+    "A natural disaster",
+    "A utility interruption"
+   ],
+   "why": "Insiders threaten operations this way.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-020",
+   "section": "B",
+   "q": "External threats typically come from:",
+   "answer": "Amateur or skilled attackers",
+   "wrong": [
+    "Current employees",
+    "Contract partners",
+    "Former staff only"
+   ],
+   "why": "Outside attackers.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-021",
+   "section": "B",
+   "q": "External attackers gain access by exploiting vulnerabilities in networked devices or by:",
+   "answer": "Using social engineering",
+   "wrong": [
+    "Replacing the CEO",
+    "Repairing hardware",
+    "Applying patches"
+   ],
+   "why": "Trickery to reach internal resources.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-022",
+   "section": "B",
+   "q": "Why are devices left powered on and unattended a threat?",
+   "answer": "Someone could gain unauthorised access to network resources",
+   "wrong": [
+    "They use too little power",
+    "They update too quickly",
+    "They cannot connect to the network"
+   ],
+   "why": "Unattended devices are a risk.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-023",
+   "section": "B",
+   "q": "Downloading files from unreliable sources can lead to:",
+   "answer": "Execution of malicious code",
+   "wrong": [
+    "Faster performance",
+    "Free licences",
+    "Automatic patching"
+   ],
+   "why": "Unreliable downloads can run malware.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-024",
+   "section": "B",
+   "q": "Inserting unauthorised USB drives, CDs or DVDs risks:",
+   "answer": "Introducing malware or compromising data",
+   "wrong": [
+    "Improving security",
+    "Encrypting the disk",
+    "Updating the OS"
+   ],
+   "why": "Unauthorised media is a threat.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-025",
+   "section": "B",
+   "q": "Using outdated hardware or software makes systems:",
+   "answer": "More vulnerable to attack",
+   "wrong": [
+    "More secure",
+    "Faster",
+    "Immune to malware"
+   ],
+   "why": "Outdated tech is more vulnerable.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-026",
+   "section": "B",
+   "q": "What can happen to a user who purposefully violates IT policies?",
+   "answer": "They can face serious consequences",
+   "wrong": [
+    "Nothing",
+    "They get promoted",
+    "They get more access"
+   ],
+   "why": "Policies protect the IT infrastructure.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-027",
+   "section": "C",
+   "q": "A LAN is:",
+   "answer": "A collection of devices in the same geographic area connected by cables or airwaves",
+   "wrong": [
+    "A public cloud service",
+    "A type of malware",
+    "A threat intelligence feed"
+   ],
+   "why": "Local area network.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-028",
+   "section": "C",
+   "q": "Why does the LAN need strong security and stringent access controls?",
+   "answer": "Users can access systems, applications and data from it",
+   "wrong": [
+    "It is never used",
+    "It has no devices",
+    "It is outside the organisation"
+   ],
+   "why": "The LAN is the gateway to systems and data.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-029",
+   "section": "C",
+   "q": "Which is a threat to the LAN?",
+   "answer": "Rogue users gaining unauthorised access to wireless networks",
+   "wrong": [
+    "Hurricanes in another country",
+    "A strong password policy",
+    "Encrypted backups"
+   ],
+   "why": "Rogue wireless users.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-030",
+   "section": "C",
+   "q": "Unauthorised network probing and port scanning threaten:",
+   "answer": "Both the LAN and the private cloud",
+   "wrong": [
+    "Only printed documents",
+    "Only mobile phones",
+    "Nothing"
+   ],
+   "why": "Listed for both domains.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-031",
+   "section": "C",
+   "q": "Why do LAN servers with different hardware or operating systems pose a threat?",
+   "answer": "They are harder to manage and troubleshoot",
+   "wrong": [
+    "They are always faster",
+    "They cannot be attacked",
+    "They need no patches"
+   ],
+   "why": "Mixed estates are harder to manage.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-032",
+   "section": "C",
+   "q": "Exploits of data in transit are a threat to the:",
+   "answer": "LAN",
+   "wrong": [
+    "Dark web",
+    "CVE list",
+    "Backup tapes only"
+   ],
+   "why": "Listed as a LAN threat.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-033",
+   "section": "C",
+   "q": "The private cloud domain serves:",
+   "answer": "Members of a single organisation via the internet",
+   "wrong": [
+    "The general public",
+    "Every organisation equally",
+    "No one"
+   ],
+   "why": "Private cloud = one organisation.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-034",
+   "section": "C",
+   "q": "Which is a threat to the private cloud?",
+   "answer": "Remote users downloading sensitive data",
+   "wrong": [
+    "Earthquakes only",
+    "Public Wi-Fi in a café only",
+    "Website design"
+   ],
+   "why": "Remote users accessing and downloading sensitive data.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-035",
+   "section": "C",
+   "q": "Router or firewall configuration errors are a threat to the:",
+   "answer": "Private cloud",
+   "wrong": [
+    "Dark web",
+    "CVE database",
+    "Rootkit"
+   ],
+   "why": "Listed for the private cloud.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-036",
+   "section": "C",
+   "q": "The public cloud domain is:",
+   "answer": "Computing services hosted by a provider and shared across organisations or the public",
+   "wrong": [
+    "Servers for one organisation only",
+    "A type of malware",
+    "An internal network cable"
+   ],
+   "why": "Public or shared services.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-037",
+   "section": "C",
+   "q": "How many models of public cloud service are there?",
+   "answer": "Three",
+   "wrong": [
+    "Two",
+    "Five",
+    "Seven"
+   ],
+   "why": "SaaS, IaaS, PaaS.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-038",
+   "section": "C",
+   "q": "Software that is centrally hosted and accessed via a web browser is:",
+   "answer": "SaaS",
+   "wrong": [
+    "IaaS",
+    "PaaS",
+    "LAN"
+   ],
+   "why": "SaaS runs from the cloud, not locally.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-039",
+   "section": "C",
+   "q": "Virtual computing resources such as servers and storage over the internet are:",
+   "answer": "IaaS",
+   "wrong": [
+    "SaaS",
+    "PaaS",
+    "AIS"
+   ],
+   "why": "IaaS.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-040",
+   "section": "C",
+   "q": "A platform to develop, run and manage applications using the provider's tools is:",
+   "answer": "PaaS",
+   "wrong": [
+    "IaaS",
+    "SaaS",
+    "CVE"
+   ],
+   "why": "PaaS.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-041",
+   "section": "C",
+   "q": "The application domain includes:",
+   "answer": "All critical systems, applications and data that support operations",
+   "wrong": [
+    "Only printers",
+    "Only the building's doors",
+    "Only personal phones"
+   ],
+   "why": "The application domain.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-042",
+   "section": "C",
+   "q": "Which is a threat to applications?",
+   "answer": "Server downtime during maintenance periods",
+   "wrong": [
+    "Strong passwords",
+    "Encrypted links",
+    "Up-to-date patches"
+   ],
+   "why": "Listed threat to applications.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-043",
+   "section": "C",
+   "q": "Data loss is a common threat to:",
+   "answer": "Applications",
+   "wrong": [
+    "The dark web",
+    "AIS",
+    "STIX"
+   ],
+   "why": "Threats to applications.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-044",
+   "section": "C",
+   "q": "Which applications are increasingly moved to the public cloud?",
+   "answer": "Email, security monitoring and database management",
+   "wrong": [
+    "Only games",
+    "Only printers",
+    "Only door locks"
+   ],
+   "why": "Organisations move these to the cloud.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-045",
+   "section": "D",
+   "q": "Software vulnerabilities occur as a result of:",
+   "answer": "Programming mistakes, protocol vulnerabilities or system misconfigurations",
+   "wrong": [
+    "Strong passwords",
+    "Regular backups",
+    "Encryption"
+   ],
+   "why": "Three causes.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-046",
+   "section": "D",
+   "q": "What does APT stand for?",
+   "answer": "Advanced Persistent Threat",
+   "wrong": [
+    "Automated Patch Tool",
+    "Application Protection Test",
+    "Advanced Password Technique"
+   ],
+   "why": "APT: Advanced Persistent Threat.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-047",
+   "section": "D",
+   "q": "An APT is:",
+   "answer": "A continuous attack using elaborate espionage tactics that stays undetected for a long time",
+   "wrong": [
+    "A one-off spam email",
+    "A hardware failure",
+    "A natural disaster"
+   ],
+   "why": "Continuous and stealthy.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-048",
+   "section": "D",
+   "q": "APTs typically target:",
+   "answer": "Governments and high-level organisations",
+   "wrong": [
+    "Random home users only",
+    "Children's games",
+    "Printers"
+   ],
+   "why": "Well-orchestrated, well-funded.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-049",
+   "section": "D",
+   "q": "Which describes APTs?",
+   "answer": "Well-orchestrated and well-funded",
+   "wrong": [
+    "Random and cheap",
+    "Short and noisy",
+    "Accidental"
+   ],
+   "why": "APTs are well-funded.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-050",
+   "section": "D",
+   "q": "Attacks that make legitimate software algorithms behave in unintended ways are:",
+   "answer": "Algorithm attacks",
+   "wrong": [
+    "Backdoors",
+    "Dumpster diving",
+    "Phishing"
+   ],
+   "why": "Algorithm attacks.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-051",
+   "section": "D",
+   "q": "An algorithm attack can disable a computer by:",
+   "answer": "Forcing it to use up all its RAM or overworking its CPU",
+   "wrong": [
+    "Unplugging it",
+    "Encrypting it legally",
+    "Updating it"
+   ],
+   "why": "Resource exhaustion.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-052",
+   "section": "D",
+   "q": "Netbus and Back Orifice are examples of:",
+   "answer": "Backdoor programs",
+   "wrong": [
+    "Rootkits",
+    "CVE entries",
+    "Firewalls"
+   ],
+   "why": "Backdoor programs.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-053",
+   "section": "D",
+   "q": "A backdoor gives unauthorised access by:",
+   "answer": "Bypassing the normal authentication procedures",
+   "wrong": [
+    "Asking for a password",
+    "Using two-factor authentication",
+    "Logging every access"
+   ],
+   "why": "Backdoors bypass authentication.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-054",
+   "section": "D",
+   "q": "What does RAT stand for?",
+   "answer": "Remote administrative tool",
+   "wrong": [
+    "Rapid access test",
+    "Real-time alert tracker",
+    "Root access token"
+   ],
+   "why": "RAT installs a backdoor.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-055",
+   "section": "D",
+   "q": "How does a backdoor usually get installed?",
+   "answer": "Users unknowingly run a RAT that installs it",
+   "wrong": [
+    "The firewall installs it",
+    "It comes with every patch",
+    "It is installed by MITRE"
+   ],
+   "why": "Victims run a remote administrative tool.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-056",
+   "section": "D",
+   "q": "Why is a backdoor dangerous even after the original vulnerability is fixed?",
+   "answer": "It grants continued access to the system",
+   "wrong": [
+    "It deletes itself",
+    "It patches the system",
+    "It blocks attackers"
+   ],
+   "why": "Backdoors give continued access.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-057",
+   "section": "D",
+   "q": "Malware that modifies the operating system to create a backdoor is a:",
+   "answer": "Rootkit",
+   "wrong": [
+    "Cookie",
+    "Patch",
+    "CVE"
+   ],
+   "why": "Rootkit.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-058",
+   "section": "D",
+   "q": "Gaining access to resources that normally shouldn't be accessible is:",
+   "answer": "Privilege escalation",
+   "wrong": [
+    "Patch management",
+    "Data entry",
+    "Port forwarding"
+   ],
+   "why": "Rootkits use privilege escalation.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-059",
+   "section": "D",
+   "q": "Why are rootkits very hard to detect?",
+   "answer": "They can modify system forensics and monitoring tools",
+   "wrong": [
+    "They are always visible",
+    "They only run when the PC is off",
+    "They announce themselves"
+   ],
+   "why": "They hide by altering tools.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-060",
+   "section": "D",
+   "q": "What usually has to happen to a computer infected by a rootkit?",
+   "answer": "It has to be wiped and its software reinstalled",
+   "wrong": [
+    "A restart fixes it",
+    "Delete one file",
+    "Nothing"
+   ],
+   "why": "Wipe and reinstall.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-061",
+   "section": "E",
+   "q": "What does CVE stand for?",
+   "answer": "Common Vulnerabilities and Exposures",
+   "wrong": [
+    "Cyber Virus Encyclopedia",
+    "Central Vulnerability Engine",
+    "Critical Version Error"
+   ],
+   "why": "CVE.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-062",
+   "section": "E",
+   "q": "Which organisation maintains the CVE list?",
+   "answer": "The MITRE Corporation",
+   "wrong": [
+    "Microsoft",
+    "CISA",
+    "US-CERT alone"
+   ],
+   "why": "A not-for-profit, on its public website.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-063",
+   "section": "E",
+   "q": "The CVE database is sponsored by:",
+   "answer": "US-CERT and the U.S. Department of Homeland Security",
+   "wrong": [
+    "The MITRE Corporation only",
+    "Netflix",
+    "The dark web"
+   ],
+   "why": "US-CERT and DHS sponsor it.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-064",
+   "section": "E",
+   "q": "Each CVE entry contains:",
+   "answer": "A standard identifier number, a brief description and references to related reports",
+   "wrong": [
+    "The attacker's name and address",
+    "Source code for the exploit",
+    "A fix for every system"
+   ],
+   "why": "ID, description, references.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-065",
+   "section": "E",
+   "q": "Encrypted web content not indexed by conventional search engines is:",
+   "answer": "The dark web",
+   "wrong": [
+    "The public cloud",
+    "The LAN",
+    "SaaS"
+   ],
+   "why": "Needs specific software or authorisation.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-066",
+   "section": "E",
+   "q": "Why do researchers monitor the dark web?",
+   "answer": "For new threat intelligence",
+   "wrong": [
+    "To advertise products",
+    "To host company websites",
+    "To store backups"
+   ],
+   "why": "Experts watch it for threats.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-067",
+   "section": "E",
+   "q": "What does IOC stand for?",
+   "answer": "Indicator of Compromise",
+   "wrong": [
+    "Internet Operations Centre",
+    "Index of Code",
+    "Internal Order Control"
+   ],
+   "why": "IOC.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-068",
+   "section": "E",
+   "q": "Which is an example of an IOC?",
+   "answer": "A malicious domain name",
+   "wrong": [
+    "A strong password",
+    "A user's job title",
+    "A printer model"
+   ],
+   "why": "Malware signatures and malicious domains.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-069",
+   "section": "E",
+   "q": "What does AIS stand for?",
+   "answer": "Automated Indicator Sharing",
+   "wrong": [
+    "Advanced Intrusion System",
+    "Automatic Internet Security",
+    "Application Integrity Scan"
+   ],
+   "why": "AIS.",
+   "level": 1
+  },
+  {
+   "id": "cyb14b-070",
+   "section": "E",
+   "q": "AIS is a capability of which agency?",
+   "answer": "CISA",
+   "wrong": [
+    "MITRE",
+    "Microsoft",
+    "ISO"
+   ],
+   "why": "Cybersecurity and Infrastructure Security Agency.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-071",
+   "section": "E",
+   "q": "Which standards are used in AIS?",
+   "answer": "STIX and TAXII",
+   "wrong": [
+    "HTTP and FTP",
+    "CVE and IOC",
+    "SaaS and PaaS"
+   ],
+   "why": "STIX and TAXII.",
+   "level": 2
+  },
+  {
+   "id": "cyb14b-072",
+   "section": "E",
+   "q": "AIS enables:",
+   "answer": "Real-time exchange of cybersecurity threat indicators in a standardised, structured language",
+   "wrong": [
+    "Free cloud storage",
+    "Website hosting",
+    "Password resets"
+   ],
+   "why": "Machine-speed sharing of indicators.",
+   "level": 2
+  }
+ ],
+ "general": [
+  {
+   "id": "cyb14bg-001",
+   "section": "A",
+   "q": "Which pairing of incident and threat category is correct?",
+   "answer": "Sprinkler failure flooding the server room – utility interruption",
+   "wrong": [
+    "Website defacement – natural disaster",
+    "Hard drive crash – sabotage",
+    "Typing the wrong account number – theft"
+   ],
+   "why": "Map each incident to its category.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-002",
+   "section": "A",
+   "q": "A storm is forecast but has not hit yet. Is it a threat or an attack?",
+   "answer": "A threat",
+   "wrong": [
+    "An attack",
+    "Neither",
+    "Both at once"
+   ],
+   "why": "A potential danger is a threat.",
+   "level": 2
+  },
+  {
+   "id": "cyb14bg-003",
+   "section": "A",
+   "q": "A hacker is actively trying to break into the bank's portal right now. Threat or attack?",
+   "answer": "An attack",
+   "wrong": [
+    "A threat only",
+    "A natural disaster",
+    "A hardware failure"
+   ],
+   "why": "A deliberate action is an attack.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-004",
+   "section": "B",
+   "q": "A former employee still has VPN access and downloads customer files. What kind of threat is this?",
+   "answer": "An internal threat",
+   "wrong": [
+    "An external threat",
+    "A natural disaster",
+    "A utility interruption"
+   ],
+   "why": "Former employees count as internal.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-005",
+   "section": "B",
+   "q": "A teller plugs in a USB drive found in the car park and malware spreads. Which device threat is this?",
+   "answer": "Unauthorised removable media introducing malware",
+   "wrong": [
+    "Outdated hardware",
+    "A natural disaster",
+    "A RAT installed by MITRE"
+   ],
+   "why": "Unauthorised USBs risk malware.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-006",
+   "section": "C",
+   "q": "An outsider connects to the office Wi-Fi without permission. Which domain and threat?",
+   "answer": "LAN: a rogue user gaining unauthorised wireless access",
+   "wrong": [
+    "Public cloud: SaaS",
+    "Application domain: maintenance downtime",
+    "Dark web: IOC"
+   ],
+   "why": "A LAN threat.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-007",
+   "section": "C",
+   "q": "A bank moves its email to a provider's hosted service accessed through a browser. Which model is this?",
+   "answer": "SaaS on the public cloud",
+   "wrong": [
+    "IaaS on a private cloud",
+    "PaaS on the LAN",
+    "A rootkit"
+   ],
+   "why": "Centrally hosted software.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-008",
+   "section": "C",
+   "q": "Why can a private cloud still be risky even though it serves one organisation?",
+   "answer": "It still faces probing, unauthorised access, device vulnerabilities, config errors and remote data downloads",
+   "wrong": [
+    "It cannot be attacked",
+    "It has no network",
+    "It is the same as the dark web"
+   ],
+   "why": "Private is not automatically safe.",
+   "level": 2
+  },
+  {
+   "id": "cyb14bg-009",
+   "section": "D",
+   "q": "A government ministry finds attackers have been inside its network for 18 months using several tools and actors. What is this?",
+   "answer": "An advanced persistent threat (APT)",
+   "wrong": [
+    "A software bug",
+    "A natural disaster",
+    "A one-off phishing email"
+   ],
+   "why": "Long, stealthy, multi-actor.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-010",
+   "section": "D",
+   "q": "A server is patched after a breach, but attackers still get in. What is the likely reason?",
+   "answer": "A backdoor was installed and gives continued access",
+   "wrong": [
+    "The patch made it worse",
+    "The server has no OS",
+    "CVE blocked the patch"
+   ],
+   "why": "Backdoors survive the original fix.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-011",
+   "section": "D",
+   "q": "Monitoring tools on a server show nothing wrong, yet data keeps leaking. Which malware fits?",
+   "answer": "A rootkit that modifies forensics and monitoring tools",
+   "wrong": [
+    "A cookie",
+    "A CVE",
+    "An IOC"
+   ],
+   "why": "Rootkits hide from tools.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-012",
+   "section": "E",
+   "q": "A security team wants to know if a newly announced flaw affects their systems. Where should they look it up?",
+   "answer": "The CVE list",
+   "wrong": [
+    "The dark web marketplace",
+    "A SaaS invoice",
+    "The LAN wiring closet"
+   ],
+   "why": "CVE describes known vulnerabilities.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-013",
+   "section": "E",
+   "q": "A bank wants to receive threat indicators automatically from a national agency in a standard format. Which capability fits?",
+   "answer": "AIS using STIX and TAXII",
+   "wrong": [
+    "CVE identifiers only",
+    "A rootkit",
+    "Port scanning"
+   ],
+   "why": "Automated Indicator Sharing.",
+   "level": 3
+  },
+  {
+   "id": "cyb14bg-014",
+   "section": "E",
+   "q": "Logs show traffic to a known malicious domain. What is this domain called in threat intelligence?",
+   "answer": "An indicator of compromise (IOC)",
+   "wrong": [
+    "A CVE number",
+    "A RAT",
+    "A STIX server"
+   ],
+   "why": "Evidence of a breach.",
+   "level": 2
+  }
+ ],
+ "keypoints": [
+  {
+   "title": "Threat vs attack",
+   "remember": "Could happen vs is happening.",
+   "points": [
+    "A **threat** is a potential danger; an **attack** is the deliberate action of trying to cause harm."
+   ]
+  },
+  {
+   "title": "Categories of threat",
+   "remember": "Seven types.",
+   "points": [
+    "**Software errors**: A software bug; an application going offline; a cross-site script or illegal file server share.",
+    "**Sabotage**: An authorised user successfully penetrating and compromising the primary database; defacement of the website.",
+    "**Natural disasters**: Severe storms (hurricanes, tornados), earthquakes, floods, fires.",
+    "**Theft**: Laptops or equipment stolen from an unlocked room.",
+    "**Utility interruption**: Electrical power outages; water damage from sprinkler failure.",
+    "**Hardware failures**: Hard drive crashes.",
+    "**Human error**: Inadvertent data entry errors; a firewall misconfiguration."
+   ]
+  },
+  {
+   "title": "Internal vs external",
+   "remember": "Insiders vs outsiders.",
+   "points": [
+    "Internal: current or former employees and contract partners, accidental or intentional (infected media, malicious emails or websites).",
+    "External: amateur or skilled attackers exploiting vulnerabilities or using social engineering.",
+    "Targets: personnel records, intellectual property, financial data."
+   ]
+  },
+  {
+   "title": "Threats to devices",
+   "remember": "Unattended, unreliable, unpatched, unauthorised.",
+   "points": [
+    "Powered-on unattended devices; downloads from unreliable sources; software vulnerabilities; new viruses, worms and malware; unauthorised USB/CD/DVD; policy violations; outdated hardware or software."
+   ]
+  },
+  {
+   "title": "Threats by domain",
+   "remember": "LAN, private cloud, public cloud, applications.",
+   "points": [
+    "LAN: wiring closets, rogue wireless users, data in transit, port scanning, misconfigured firewalls.",
+    "Private cloud: probing, unauthorised access, device vulnerabilities and config errors, remote users downloading data.",
+    "Public cloud: SaaS, IaaS, PaaS shared across organisations.",
+    "Applications: unauthorised access, maintenance downtime, NOS vulnerabilities, data loss, development vulnerabilities."
+   ]
+  },
+  {
+   "title": "Threat complexity",
+   "remember": "APTs and algorithm attacks.",
+   "points": [
+    "Vulnerabilities come from programming mistakes, protocol vulnerabilities or misconfigurations.",
+    "**APT**: continuous, stealthy, multi-actor, well-funded; targets governments and high-level organisations.",
+    "**Algorithm attacks**: abuse legitimate algorithms; can exhaust RAM or the CPU."
+   ]
+  },
+  {
+   "title": "Backdoors and rootkits",
+   "remember": "Bypass authentication; modify the OS.",
+   "points": [
+    "**Backdoor** (Netbus, Back Orifice) installed via a **RAT**: continued access even after the original hole is fixed.",
+    "**Rootkit**: modifies the OS and forensic tools, uses privilege escalation, very hard to detect; usually wipe and reinstall."
+   ]
+  },
+  {
+   "title": "Threat intelligence",
+   "remember": "CVE, dark web, IOC, AIS.",
+   "points": [
+    "**CVE**: US-CERT/DHS-sponsored list of known vulnerabilities, maintained by **MITRE**; each entry has an ID, description and references.",
+    "**Dark web**: encrypted, unindexed content researchers monitor.",
+    "**IOC**: malware signatures or malicious domains.",
+    "**AIS** (CISA): real-time indicator sharing using **STIX** and **TAXII**."
+   ]
+  }
+ ],
+ "worked": [
+  {
+   "id": "t1",
+   "module": "Categories",
+   "title": "Sort the incidents",
+   "problem": "In one week: a power outage, a wrong firewall rule, a stolen laptop and a website defacement by an insider.",
+   "ask": "Which category is each?",
+   "input": null,
+   "steps": [
+    "Power outage → **utility interruption**.",
+    "Wrong firewall rule → **human error**.",
+    "Stolen laptop → **theft**.",
+    "Insider defacement → **sabotage**."
+   ],
+   "answer": "Utility interruption, human error, theft, sabotage.",
+   "why": "Each incident maps to one of the seven categories."
+  },
+  {
+   "id": "t2",
+   "module": "Rootkits",
+   "title": "Patch it or wipe it?",
+   "problem": "A server was hacked through a now-patched flaw. Investigators find a backdoor and signs the OS and monitoring tools were modified.",
+   "ask": "Is patching enough?",
+   "input": null,
+   "steps": [
+    "A **backdoor** keeps access even after the original vulnerability is fixed.",
+    "Modified OS and monitoring tools point to a **rootkit**, very hard to detect.",
+    "In most cases the machine must be **wiped and reinstalled**."
+   ],
+   "answer": "No: wipe and reinstall.",
+   "why": "Backdoors and rootkits survive the original fix."
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is meant by **Threat**?",
+   "a": "A potential danger that could happen",
+   "section": "A",
+   "w": [
+    "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language.",
+    "The actual, deliberate action of trying to cause harm",
+    "The entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organisations."
+   ]
+  },
+  {
+   "q": "What is meant by **Attack**?",
+   "a": "The actual, deliberate action of trying to cause harm",
+   "section": "A",
+   "w": [
+    "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language.",
+    "Private servers, resources and IT infrastructure available to members of a single organisation via the internet.",
+    "Remote administrative tool: a program that users are tricked into running which installs a backdoor and gives the criminal administrative control."
+   ]
+  },
+  {
+   "q": "What is meant by **RAT**?",
+   "a": "Remote administrative tool: a program that users are tricked into running which installs a backdoor and gives the criminal administrative control.",
+   "section": "A",
+   "w": [
+    "A potential danger that could happen",
+    "The actual, deliberate action of trying to cause harm",
+    "Weaknesses caused by programming mistakes, protocol vulnerabilities or system misconfigurations."
+   ]
+  },
+  {
+   "q": "The defacement of an organisation's website is an example of:",
+   "a": "Sabotage",
+   "section": "A",
+   "w": [
+    "Human error",
+    "Hardware failure",
+    "Utility interruption"
+   ]
+  },
+  {
+   "q": "Inadvertent data entry errors are an example of:",
+   "a": "Human error",
+   "section": "A",
+   "w": [
+    "Sabotage",
+    "Theft",
+    "Utility interruption"
+   ]
+  },
+  {
+   "q": "Hard drive crashes are an example of:",
+   "a": "Hardware failures",
+   "section": "A",
+   "w": [
+    "Software errors",
+    "Sabotage",
+    "Human error"
+   ]
+  },
+  {
+   "q": "Electrical power outages are an example of:",
+   "a": "Utility interruption",
+   "section": "A",
+   "w": [
+    "Hardware failure",
+    "Sabotage",
+    "Theft"
+   ]
+  },
+  {
+   "q": "Earthquakes, floods and fires are:",
+   "a": "Natural disasters",
+   "section": "A",
+   "w": [
+    "Software errors",
+    "Human errors",
+    "Utility interruptions"
+   ]
+  },
+  {
+   "q": "Laptops stolen from an unlocked room are an example of:",
+   "a": "Theft",
+   "section": "A",
+   "w": [
+    "Sabotage",
+    "Hardware failure",
+    "Human error"
+   ]
+  },
+  {
+   "q": "What is meant by **External threat**?",
+   "a": "Amateur or skilled attackers outside the organisation who exploit vulnerabilities in networked devices or use social engineering to gain access.",
+   "section": "B",
+   "w": [
+    "Remote administrative tool: a program that users are tricked into running which installs a backdoor and gives the criminal administrative control.",
+    "Private servers, resources and IT infrastructure available to members of a single organisation via the internet.",
+    "A potential danger that could happen"
+   ]
+  },
+  {
+   "q": "Threats can originate from:",
+   "a": "Both within and outside an organisation",
+   "section": "B",
+   "w": [
+    "Only outside",
+    "Only inside",
+    "Only from the cloud"
+   ]
+  },
+  {
+   "q": "Which information do attackers typically seek?",
+   "a": "Personnel records, intellectual property and financial data",
+   "section": "B",
+   "w": [
+    "Public weather reports",
+    "Cafeteria menus",
+    "Office floor plans only"
+   ]
+  },
+  {
+   "q": "Internal threats are usually carried out by:",
+   "a": "Current or former employees and contract partners",
+   "section": "B",
+   "w": [
+    "Anonymous hackers overseas only",
+    "Natural disasters",
+    "Search engines"
+   ]
+  },
+  {
+   "q": "Internal threats can be:",
+   "a": "Accidental or intentional",
+   "section": "B",
+   "w": [
+    "Only intentional",
+    "Only accidental",
+    "Never harmful"
+   ]
+  },
+  {
+   "q": "External threats typically come from:",
+   "a": "Amateur or skilled attackers",
+   "section": "B",
+   "w": [
+    "Current employees",
+    "Contract partners",
+    "Former staff only"
+   ]
+  },
+  {
+   "q": "External attackers gain access by exploiting vulnerabilities in networked devices or by:",
+   "a": "Using social engineering",
+   "section": "B",
+   "w": [
+    "Replacing the CEO",
+    "Repairing hardware",
+    "Applying patches"
+   ]
+  },
+  {
+   "q": "Why are devices left powered on and unattended a threat?",
+   "a": "Someone could gain unauthorised access to network resources",
+   "section": "B",
+   "w": [
+    "They use too little power",
+    "They update too quickly",
+    "They cannot connect to the network"
+   ]
+  },
+  {
+   "q": "Downloading files from unreliable sources can lead to:",
+   "a": "Execution of malicious code",
+   "section": "B",
+   "w": [
+    "Faster performance",
+    "Free licences",
+    "Automatic patching"
+   ]
+  },
+  {
+   "q": "Inserting unauthorised USB drives, CDs or DVDs risks:",
+   "a": "Introducing malware or compromising data",
+   "section": "B",
+   "w": [
+    "Improving security",
+    "Encrypting the disk",
+    "Updating the OS"
+   ]
+  },
+  {
+   "q": "What can happen to a user who purposefully violates IT policies?",
+   "a": "They can face serious consequences",
+   "section": "B",
+   "w": [
+    "Nothing",
+    "They get promoted",
+    "They get more access"
+   ]
+  },
+  {
+   "q": "What is meant by **Private cloud domain**?",
+   "a": "Private servers, resources and IT infrastructure available to members of a single organisation via the internet.",
+   "section": "C",
+   "w": [
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports.",
+    "Weaknesses caused by programming mistakes, protocol vulnerabilities or system misconfigurations.",
+    "A potential danger that could happen"
+   ]
+  },
+  {
+   "q": "What is meant by **Public cloud domain**?",
+   "a": "The entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organisations.",
+   "section": "C",
+   "w": [
+    "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.",
+    "All the critical systems, applications and data used to support operations; increasingly moved to the public cloud (email, security monitoring, database management).",
+    "Private servers, resources and IT infrastructure available to members of a single organisation via the internet."
+   ]
+  },
+  {
+   "q": "What is meant by **Application domain**?",
+   "a": "All the critical systems, applications and data used to support operations; increasingly moved to the public cloud (email, security monitoring, database management).",
+   "section": "C",
+   "w": [
+    "A potential danger that could happen",
+    "Amateur or skilled attackers outside the organisation who exploit vulnerabilities in networked devices or use social engineering to gain access.",
+    "Private servers, resources and IT infrastructure available to members of a single organisation via the internet."
+   ]
+  },
+  {
+   "q": "Why does the LAN need strong security and stringent access controls?",
+   "a": "Users can access systems, applications and data from it",
+   "section": "C",
+   "w": [
+    "It is never used",
+    "It has no devices",
+    "It is outside the organisation"
+   ]
+  },
+  {
+   "q": "Unauthorised network probing and port scanning threaten:",
+   "a": "Both the LAN and the private cloud",
+   "section": "C",
+   "w": [
+    "Only printed documents",
+    "Only mobile phones",
+    "Nothing"
+   ]
+  },
+  {
+   "q": "Why do LAN servers with different hardware or operating systems pose a threat?",
+   "a": "They are harder to manage and troubleshoot",
+   "section": "C",
+   "w": [
+    "They are always faster",
+    "They cannot be attacked",
+    "They need no patches"
+   ]
+  },
+  {
+   "q": "Exploits of data in transit are a threat to the:",
+   "a": "LAN",
+   "section": "C",
+   "w": [
+    "Dark web",
+    "CVE list",
+    "Backup tapes only"
+   ]
+  },
+  {
+   "q": "The private cloud domain serves:",
+   "a": "Members of a single organisation via the internet",
+   "section": "C",
+   "w": [
+    "The general public",
+    "Every organisation equally",
+    "No one"
+   ]
+  },
+  {
+   "q": "Router or firewall configuration errors are a threat to the:",
+   "a": "Private cloud",
+   "section": "C",
+   "w": [
+    "Dark web",
+    "CVE database",
+    "Rootkit"
+   ]
+  },
+  {
+   "q": "The public cloud domain is:",
+   "a": "Computing services hosted by a provider and shared across organisations or the public",
+   "section": "C",
+   "w": [
+    "Servers for one organisation only",
+    "A type of malware",
+    "An internal network cable"
+   ]
+  },
+  {
+   "q": "How many models of public cloud service are there?",
+   "a": "Three",
+   "section": "C",
+   "w": [
+    "Two",
+    "Five",
+    "Seven"
+   ]
+  },
+  {
+   "q": "Software that is centrally hosted and accessed via a web browser is:",
+   "a": "SaaS",
+   "section": "C",
+   "w": [
+    "IaaS",
+    "PaaS",
+    "LAN"
+   ]
+  },
+  {
+   "q": "Virtual computing resources such as servers and storage over the internet are:",
+   "a": "IaaS",
+   "section": "C",
+   "w": [
+    "SaaS",
+    "PaaS",
+    "AIS"
+   ]
+  },
+  {
+   "q": "The application domain includes:",
+   "a": "All critical systems, applications and data that support operations",
+   "section": "C",
+   "w": [
+    "Only printers",
+    "Only the building's doors",
+    "Only personal phones"
+   ]
+  },
+  {
+   "q": "Data loss is a common threat to:",
+   "a": "Applications",
+   "section": "C",
+   "w": [
+    "The dark web",
+    "AIS",
+    "STIX"
+   ]
+  },
+  {
+   "q": "Which applications are increasingly moved to the public cloud?",
+   "a": "Email, security monitoring and database management",
+   "section": "C",
+   "w": [
+    "Only games",
+    "Only printers",
+    "Only door locks"
+   ]
+  },
+  {
+   "q": "Why can a private cloud still be risky even though it serves one organisation?",
+   "a": "It still faces probing, unauthorised access, device vulnerabilities, config errors and remote data downloads",
+   "section": "C",
+   "w": [
+    "It cannot be attacked",
+    "It has no network",
+    "It is the same as the dark web"
+   ]
+  },
+  {
+   "q": "What is meant by **Software vulnerabilities**?",
+   "a": "Weaknesses caused by programming mistakes, protocol vulnerabilities or system misconfigurations.",
+   "section": "D",
+   "w": [
+    "All the critical systems, applications and data used to support operations; increasingly moved to the public cloud (email, security monitoring, database management).",
+    "The actual, deliberate action of trying to cause harm",
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports."
+   ]
+  },
+  {
+   "q": "Software vulnerabilities occur as a result of:",
+   "a": "Programming mistakes, protocol vulnerabilities or system misconfigurations",
+   "section": "D",
+   "w": [
+    "Strong passwords",
+    "Regular backups",
+    "Encryption"
+   ]
+  },
+  {
+   "q": "What does APT stand for?",
+   "a": "Advanced Persistent Threat",
+   "section": "D",
+   "w": [
+    "Automated Patch Tool",
+    "Application Protection Test",
+    "Advanced Password Technique"
+   ]
+  },
+  {
+   "q": "APTs typically target:",
+   "a": "Governments and high-level organisations",
+   "section": "D",
+   "w": [
+    "Random home users only",
+    "Children's games",
+    "Printers"
+   ]
+  },
+  {
+   "q": "Which describes APTs?",
+   "a": "Well-orchestrated and well-funded",
+   "section": "D",
+   "w": [
+    "Random and cheap",
+    "Short and noisy",
+    "Accidental"
+   ]
+  },
+  {
+   "q": "Attacks that make legitimate software algorithms behave in unintended ways are:",
+   "a": "Algorithm attacks",
+   "section": "D",
+   "w": [
+    "Backdoors",
+    "Dumpster diving",
+    "Phishing"
+   ]
+  },
+  {
+   "q": "Netbus and Back Orifice are examples of:",
+   "a": "Backdoor programs",
+   "section": "D",
+   "w": [
+    "Rootkits",
+    "CVE entries",
+    "Firewalls"
+   ]
+  },
+  {
+   "q": "What does RAT stand for?",
+   "a": "Remote administrative tool",
+   "section": "D",
+   "w": [
+    "Rapid access test",
+    "Real-time alert tracker",
+    "Root access token"
+   ]
+  },
+  {
+   "q": "How does a backdoor usually get installed?",
+   "a": "Users unknowingly run a RAT that installs it",
+   "section": "D",
+   "w": [
+    "The firewall installs it",
+    "It comes with every patch",
+    "It is installed by MITRE"
+   ]
+  },
+  {
+   "q": "Why is a backdoor dangerous even after the original vulnerability is fixed?",
+   "a": "It grants continued access to the system",
+   "section": "D",
+   "w": [
+    "It deletes itself",
+    "It patches the system",
+    "It blocks attackers"
+   ]
+  },
+  {
+   "q": "Malware that modifies the operating system to create a backdoor is a:",
+   "a": "Rootkit",
+   "section": "D",
+   "w": [
+    "Cookie",
+    "Patch",
+    "CVE"
+   ]
+  },
+  {
+   "q": "Gaining access to resources that normally shouldn't be accessible is:",
+   "a": "Privilege escalation",
+   "section": "D",
+   "w": [
+    "Patch management",
+    "Data entry",
+    "Port forwarding"
+   ]
+  },
+  {
+   "q": "Why are rootkits very hard to detect?",
+   "a": "They can modify system forensics and monitoring tools",
+   "section": "D",
+   "w": [
+    "They are always visible",
+    "They only run when the PC is off",
+    "They announce themselves"
+   ]
+  },
+  {
+   "q": "What usually has to happen to a computer infected by a rootkit?",
+   "a": "It has to be wiped and its software reinstalled",
+   "section": "D",
+   "w": [
+    "A restart fixes it",
+    "Delete one file",
+    "Nothing"
+   ]
+  },
+  {
+   "q": "What is meant by **CVE entry**?",
+   "a": "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports.",
+   "section": "E",
+   "w": [
+    "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.",
+    "Amateur or skilled attackers outside the organisation who exploit vulnerabilities in networked devices or use social engineering to gain access.",
+    "A potential danger that could happen"
+   ]
+  },
+  {
+   "q": "What is meant by **IOC**?",
+   "a": "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.",
+   "section": "E",
+   "w": [
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports.",
+    "Amateur or skilled attackers outside the organisation who exploit vulnerabilities in networked devices or use social engineering to gain access.",
+    "A potential danger that could happen"
+   ]
+  },
+  {
+   "q": "What is meant by **AIS**?",
+   "a": "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language.",
+   "section": "E",
+   "w": [
+    "Private servers, resources and IT infrastructure available to members of a single organisation via the internet.",
+    "The actual, deliberate action of trying to cause harm",
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports."
+   ]
+  },
+  {
+   "q": "What does CVE stand for?",
+   "a": "Common Vulnerabilities and Exposures",
+   "section": "E",
+   "w": [
+    "Cyber Virus Encyclopedia",
+    "Central Vulnerability Engine",
+    "Critical Version Error"
+   ]
+  },
+  {
+   "q": "Which organisation maintains the CVE list?",
+   "a": "The MITRE Corporation",
+   "section": "E",
+   "w": [
+    "Microsoft",
+    "CISA",
+    "US-CERT alone"
+   ]
+  },
+  {
+   "q": "The CVE database is sponsored by:",
+   "a": "US-CERT and the U.S. Department of Homeland Security",
+   "section": "E",
+   "w": [
+    "The MITRE Corporation only",
+    "Netflix",
+    "The dark web"
+   ]
+  },
+  {
+   "q": "Each CVE entry contains:",
+   "a": "A standard identifier number, a brief description and references to related reports",
+   "section": "E",
+   "w": [
+    "The attacker's name and address",
+    "Source code for the exploit",
+    "A fix for every system"
+   ]
+  },
+  {
+   "q": "Encrypted web content not indexed by conventional search engines is:",
+   "a": "The dark web",
+   "section": "E",
+   "w": [
+    "The public cloud",
+    "The LAN",
+    "SaaS"
+   ]
+  },
+  {
+   "q": "Why do researchers monitor the dark web?",
+   "a": "For new threat intelligence",
+   "section": "E",
+   "w": [
+    "To advertise products",
+    "To host company websites",
+    "To store backups"
+   ]
+  },
+  {
+   "q": "What does IOC stand for?",
+   "a": "Indicator of Compromise",
+   "section": "E",
+   "w": [
+    "Internet Operations Centre",
+    "Index of Code",
+    "Internal Order Control"
+   ]
+  },
+  {
+   "q": "What does AIS stand for?",
+   "a": "Automated Indicator Sharing",
+   "section": "E",
+   "w": [
+    "Advanced Intrusion System",
+    "Automatic Internet Security",
+    "Application Integrity Scan"
+   ]
+  },
+  {
+   "q": "AIS is a capability of which agency?",
+   "a": "CISA",
+   "section": "E",
+   "w": [
+    "MITRE",
+    "Microsoft",
+    "ISO"
+   ]
+  },
+  {
+   "q": "Which standards are used in AIS?",
+   "a": "STIX and TAXII",
+   "section": "E",
+   "w": [
+    "HTTP and FTP",
+    "CVE and IOC",
+    "SaaS and PaaS"
+   ]
+  },
+  {
+   "q": "AIS enables:",
+   "a": "Real-time exchange of cybersecurity threat indicators in a standardised, structured language",
+   "section": "E",
+   "w": [
+    "Free cloud storage",
+    "Website hosting",
+    "Password resets"
+   ]
+  },
+  {
+   "q": "Logs show traffic to a known malicious domain. What is this domain called in threat intelligence?",
+   "a": "An indicator of compromise (IOC)",
+   "section": "E",
+   "w": [
+    "A CVE number",
+    "A RAT",
+    "A STIX server"
+   ]
+  }
+ ],
+ "qa2": [
+  {
+   "q": "Which of the following best describes “Threat”?",
+   "o": [
+    "A category of threat such as hard drive crashes.",
+    "Remote administrative tool: a program that users are tricked into running which installs a backdoor and gives the criminal administrative control.",
+    "Subscription software that is centrally hosted and accessed by users via a browser, app or other software; not stored locally but run from the cloud.",
+    "A potential danger that could happen."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “The actual, deliberate action of trying to cause harm.”",
+   "o": [
+    "Attack",
+    "Utility interruption",
+    "Sabotage",
+    "SaaS (public cloud)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Software errors”?",
+   "o": [
+    "The actual, deliberate action of trying to cause harm.",
+    "A potential danger that could happen.",
+    "A category of threat: a software bug, an application going offline, a cross-site script or an illegal file server share.",
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A category of threat: an authorised user penetrating and compromising the primary database, or defacement of the organisation's website.”",
+   "o": [
+    "Hardware failures",
+    "Valuable targets",
+    "Attack",
+    "Sabotage"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Human error”?",
+   "o": [
+    "Laptops or equipment being stolen from an unlocked room.",
+    "A category of threat: inadvertent data entry errors or a firewall misconfiguration.",
+    "A potential danger that could happen.",
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A category of threat: electrical power outages or water damage from sprinkler failure.”",
+   "o": [
+    "Utility interruption",
+    "IaaS (public cloud)",
+    "PaaS (public cloud)",
+    "Sabotage"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Hardware failures”?",
+   "o": [
+    "The actual, deliberate action of trying to cause harm.",
+    "A category of threat such as hard drive crashes.",
+    "A subscription platform to develop, run and manage applications on the service's hardware, using tools the service provides.",
+    "Subscription software that is centrally hosted and accessed by users via a browser, app or other software; not stored locally but run from the cloud."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A category of threat: severe storms such as hurricanes or tornados, earthquakes, floods and fires.”",
+   "o": [
+    "Natural disasters",
+    "RAT",
+    "Valuable targets",
+    "Sabotage"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Theft (threat)”?",
+   "o": [
+    "Network probing and port scanning, unauthorised access, router/firewall/device vulnerabilities and configuration errors, and remote users downloading sensitive data.",
+    "Remote administrative tool: a program that users are tricked into running which installs a backdoor and gives the criminal administrative control.",
+    "Laptops or equipment being stolen from an unlocked room.",
+    "A category of threat: inadvertent data entry errors or a firewall misconfiguration."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Valuable targets”?",
+   "o": [
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud.",
+    "A category of threat: an authorised user penetrating and compromising the primary database, or defacement of the organisation's website.",
+    "Personnel records, intellectual property and financial data.",
+    "Laptops or equipment being stolen from an unlocked room."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Threats to the private cloud”?",
+   "o": [
+    "Network probing and port scanning, unauthorised access, router/firewall/device vulnerabilities and configuration errors, and remote users downloading sensitive data.",
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud.",
+    "Laptops or equipment being stolen from an unlocked room.",
+    "The actual, deliberate action of trying to cause harm."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “SaaS (public cloud)”?",
+   "o": [
+    "The actual, deliberate action of trying to cause harm.",
+    "A category of threat: an authorised user penetrating and compromising the primary database, or defacement of the organisation's website.",
+    "Subscription software that is centrally hosted and accessed by users via a browser, app or other software; not stored locally but run from the cloud.",
+    "A category of threat: a software bug, an application going offline, a cross-site script or an illegal file server share."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud.”",
+   "o": [
+    "Natural disasters",
+    "IaaS (public cloud)",
+    "Valuable targets",
+    "Sabotage"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “PaaS (public cloud)”?",
+   "o": [
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud.",
+    "A category of threat: severe storms such as hurricanes or tornados, earthquakes, floods and fires.",
+    "Laptops or equipment being stolen from an unlocked room.",
+    "A subscription platform to develop, run and manage applications on the service's hardware, using tools the service provides."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Remote administrative tool: a program that users are tricked into running which installs a backdoor and gives the criminal administrative control.”",
+   "o": [
+    "RAT",
+    "Sabotage",
+    "Utility interruption",
+    "Attack"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A potential danger that could happen.”",
+   "o": [
+    "Threat",
+    "Software errors",
+    "Utility interruption",
+    "Sabotage"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Attack”?",
+   "o": [
+    "A category of threat: severe storms such as hurricanes or tornados, earthquakes, floods and fires.",
+    "A category of threat: an authorised user penetrating and compromising the primary database, or defacement of the organisation's website.",
+    "A category of threat such as hard drive crashes.",
+    "The actual, deliberate action of trying to cause harm."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A category of threat: a software bug, an application going offline, a cross-site script or an illegal file server share.”",
+   "o": [
+    "IaaS (public cloud)",
+    "Valuable targets",
+    "Threat",
+    "Software errors"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Sabotage”?",
+   "o": [
+    "A category of threat: an authorised user penetrating and compromising the primary database, or defacement of the organisation's website.",
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud.",
+    "Subscription software that is centrally hosted and accessed by users via a browser, app or other software; not stored locally but run from the cloud.",
+    "The actual, deliberate action of trying to cause harm."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A category of threat: inadvertent data entry errors or a firewall misconfiguration.”",
+   "o": [
+    "Utility interruption",
+    "SaaS (public cloud)",
+    "Human error",
+    "PaaS (public cloud)"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Utility interruption”?",
+   "o": [
+    "The actual, deliberate action of trying to cause harm.",
+    "A category of threat: electrical power outages or water damage from sprinkler failure.",
+    "A category of threat: a software bug, an application going offline, a cross-site script or an illegal file server share.",
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud."
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A category of threat such as hard drive crashes.”",
+   "o": [
+    "Threats to the private cloud",
+    "Threat",
+    "Software errors",
+    "Hardware failures"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “Natural disasters”?",
+   "o": [
+    "Laptops or equipment being stolen from an unlocked room.",
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud.",
+    "Personnel records, intellectual property and financial data.",
+    "A category of threat: severe storms such as hurricanes or tornados, earthquakes, floods and fires."
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Laptops or equipment being stolen from an unlocked room.”",
+   "o": [
+    "Sabotage",
+    "Valuable targets",
+    "Theft (threat)",
+    "Threat"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Personnel records, intellectual property and financial data.”",
+   "o": [
+    "IaaS (public cloud)",
+    "SaaS (public cloud)",
+    "PaaS (public cloud)",
+    "Valuable targets"
+   ],
+   "a": 3,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Network probing and port scanning, unauthorised access, router/firewall/device vulnerabilities and configuration errors, and remote users downloading sensitive data.”",
+   "o": [
+    "Threats to the private cloud",
+    "Hardware failures",
+    "Theft (threat)",
+    "PaaS (public cloud)"
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Subscription software that is centrally hosted and accessed by users via a browser, app or other software; not stored locally but run from the cloud.”",
+   "o": [
+    "PaaS (public cloud)",
+    "Theft (threat)",
+    "SaaS (public cloud)",
+    "Human error"
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “IaaS (public cloud)”?",
+   "o": [
+    "A category of threat: a software bug, an application going offline, a cross-site script or an illegal file server share.",
+    "A category of threat: electrical power outages or water damage from sprinkler failure.",
+    "Subscription virtual computing resources such as hardware, software, servers and storage over the internet, used via the public cloud.",
+    "Network probing and port scanning, unauthorised access, router/firewall/device vulnerabilities and configuration errors, and remote users downloading sensitive data."
+   ],
+   "a": 2,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “A subscription platform to develop, run and manage applications on the service's hardware, using tools the service provides.”",
+   "o": [
+    "Threat",
+    "PaaS (public cloud)",
+    "Threats to the private cloud",
+    "IaaS (public cloud)"
+   ],
+   "a": 1,
+   "section": "A"
+  },
+  {
+   "q": "Which of the following best describes “RAT”?",
+   "o": [
+    "Remote administrative tool: a program that users are tricked into running which installs a backdoor and gives the criminal administrative control.",
+    "Subscription software that is centrally hosted and accessed by users via a browser, app or other software; not stored locally but run from the cloud.",
+    "A category of threat such as hard drive crashes.",
+    "A potential danger that could happen."
+   ],
+   "a": 0,
+   "section": "A"
+  },
+  {
+   "q": "Which term matches this description: “Amateur or skilled attackers outside the organisation who exploit vulnerabilities in networked devices or use social engineering to gain access.”",
+   "o": [
+    "Natural disasters",
+    "External threat",
+    "Sabotage",
+    "Attack"
+   ],
+   "a": 1,
+   "section": "B"
+  },
+  {
+   "q": "Which of the following best describes “External threat”?",
+   "o": [
+    "Amateur or skilled attackers outside the organisation who exploit vulnerabilities in networked devices or use social engineering to gain access.",
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports.",
+    "A category of threat: an authorised user penetrating and compromising the primary database, or defacement of the organisation's website.",
+    "Exploiting a vulnerability to gain access to resources that normally should not be accessible."
+   ],
+   "a": 0,
+   "section": "B"
+  },
+  {
+   "q": "Which term matches this description: “Private servers, resources and IT infrastructure available to members of a single organisation via the internet.”",
+   "o": [
+    "Private cloud domain",
+    "Application domain",
+    "Public cloud domain",
+    "Software vulnerabilities"
+   ],
+   "a": 0,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “The entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organisations.”",
+   "o": [
+    "Private cloud domain",
+    "PaaS (public cloud)",
+    "Public cloud domain",
+    "Application domain"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which term matches this description: “All the critical systems, applications and data used to support operations; increasingly moved to the public cloud (email, security monitoring, database management).”",
+   "o": [
+    "Private cloud domain",
+    "Public cloud domain",
+    "Application domain",
+    "CVE entry"
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Private cloud domain”?",
+   "o": [
+    "All the critical systems, applications and data used to support operations; increasingly moved to the public cloud (email, security monitoring, database management).",
+    "Private servers, resources and IT infrastructure available to members of a single organisation via the internet.",
+    "The entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organisations.",
+    "Laptops or equipment being stolen from an unlocked room."
+   ],
+   "a": 1,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Public cloud domain”?",
+   "o": [
+    "Personnel records, intellectual property and financial data.",
+    "Private servers, resources and IT infrastructure available to members of a single organisation via the internet.",
+    "The entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organisations.",
+    "All the critical systems, applications and data used to support operations; increasingly moved to the public cloud (email, security monitoring, database management)."
+   ],
+   "a": 2,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Application domain”?",
+   "o": [
+    "The entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organisations.",
+    "Private servers, resources and IT infrastructure available to members of a single organisation via the internet.",
+    "A subscription platform to develop, run and manage applications on the service's hardware, using tools the service provides.",
+    "All the critical systems, applications and data used to support operations; increasingly moved to the public cloud (email, security monitoring, database management)."
+   ],
+   "a": 3,
+   "section": "C"
+  },
+  {
+   "q": "Which of the following best describes “Software vulnerabilities”?",
+   "o": [
+    "The entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organisations.",
+    "Exploiting a vulnerability to gain access to resources that normally should not be accessible.",
+    "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language.",
+    "Weaknesses caused by programming mistakes, protocol vulnerabilities or system misconfigurations."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which of the following best describes “Privilege escalation”?",
+   "o": [
+    "Personnel records, intellectual property and financial data.",
+    "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.",
+    "Weaknesses caused by programming mistakes, protocol vulnerabilities or system misconfigurations.",
+    "Exploiting a vulnerability to gain access to resources that normally should not be accessible."
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Weaknesses caused by programming mistakes, protocol vulnerabilities or system misconfigurations.”",
+   "o": [
+    "Application domain",
+    "SaaS (public cloud)",
+    "Privilege escalation",
+    "Software vulnerabilities"
+   ],
+   "a": 3,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Exploiting a vulnerability to gain access to resources that normally should not be accessible.”",
+   "o": [
+    "RAT",
+    "Application domain",
+    "Privilege escalation",
+    "Software vulnerabilities"
+   ],
+   "a": 2,
+   "section": "D"
+  },
+  {
+   "q": "Which term matches this description: “Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports.”",
+   "o": [
+    "AIS",
+    "IOC",
+    "STIX and TAXII",
+    "CVE entry"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “IOC”?",
+   "o": [
+    "Structured Threat Information Expression and Trusted Automated Exchange of Intelligence Information: the standards used in AIS.",
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports.",
+    "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.",
+    "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language."
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language.”",
+   "o": [
+    "CVE entry",
+    "STIX and TAXII",
+    "IOC",
+    "AIS"
+   ],
+   "a": 3,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “STIX and TAXII”?",
+   "o": [
+    "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.",
+    "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language.",
+    "Structured Threat Information Expression and Trusted Automated Exchange of Intelligence Information: the standards used in AIS.",
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports."
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “CVE entry”?",
+   "o": [
+    "Structured Threat Information Expression and Trusted Automated Exchange of Intelligence Information: the standards used in AIS.",
+    "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.",
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports.",
+    "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language."
+   ],
+   "a": 2,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.”",
+   "o": [
+    "STIX and TAXII",
+    "IOC",
+    "AIS",
+    "CVE entry"
+   ],
+   "a": 1,
+   "section": "E"
+  },
+  {
+   "q": "Which of the following best describes “AIS”?",
+   "o": [
+    "Automated Indicator Sharing: a CISA capability for real-time exchange of cyber threat indicators in a standardised, structured language.",
+    "Indicator of Compromise: evidence of a security breach and its details, e.g. malware signatures or malicious domain names.",
+    "Contains a standard identifier number, a brief description of the vulnerability and references to related vulnerability reports.",
+    "Structured Threat Information Expression and Trusted Automated Exchange of Intelligence Information: the standards used in AIS."
+   ],
+   "a": 0,
+   "section": "E"
+  },
+  {
+   "q": "Which term matches this description: “Structured Threat Information Expression and Trusted Automated Exchange of Intelligence Information: the standards used in AIS.”",
+   "o": [
+    "STIX and TAXII",
+    "IOC",
+    "AIS",
+    "CVE entry"
+   ],
+   "a": 0,
+   "section": "E"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "groups": [
+  {
+   "title": "Threat vs attack",
+   "from": 1,
+   "to": 1,
+   "section": "A"
+  },
+  {
+   "title": "Technical attack types",
+   "from": 2,
+   "to": 2,
+   "section": "A"
+  },
+  {
+   "title": "Internal and external threats, devices",
+   "from": 3,
+   "to": 4,
+   "section": "B"
+  },
+  {
+   "title": "Threats by domain",
+   "from": 5,
+   "to": 8,
+   "section": "C"
+  },
+  {
+   "title": "Threat complexity, backdoors and rootkits",
+   "from": 9,
+   "to": 10,
+   "section": "D"
+  },
+  {
+   "title": "Threat intelligence",
+   "from": 11,
+   "to": 12,
+   "section": "E"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/cyb2-day14/001.jpg",
+   "title": "Threats & Attacks II",
+   "text": [
+    "In cybersecurity, a threat is a potential danger that could happen, while an attack is the actual, deliberate action of trying to cause a harm"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/cyb2-day14/002.jpg",
+   "title": "Technical Attack Types",
+   "text": [
+    "Theft",
+    "Laptops or equipment being stolen from an unlocked room",
+    "Natural disasters",
+    "Severe storms such as hurricanes or tornados",
+    "Earthquakes",
+    "Floods",
+    "Fires",
+    "Software errors",
+    "A software bug.",
+    "An application going offline.",
+    "A cross-site script or illegal file server share.",
+    "Sabotage",
+    "An authorized user successfully penetrating and compromising an organization’s primary database.",
+    "The defacement of an organization’s website",
+    "Human error",
+    "Inadvertent data entry errors",
+    "A firewall misconfiguration",
+    "Hardware failures",
+    "Hard drive crashes",
+    "Utility interruption",
+    "Electrical power outages",
+    "Water damage resulting from sprinkler failure"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/cyb2-day14/003.jpg",
+   "title": "Internal vs External Threats",
+   "text": [
+    "Threats can originate from both within and outside of an organization, with attackers seeking access to valuable sensitive information such as personnel records, intellectual property, and financial data.",
+    "Internal threats are usually carried out by current or former employees and other contract partners who accidentally or intentionally mishandle confidential data or threaten the operations of servers or network infrastructure devices by connecting infected media or by accessing malicious emails or websites.",
+    "The source of an external threat typically stems from amateur or skilled attackers who can exploit vulnerabilities in networked devices or can use social engineering techniques, such as trickery, to gain access to an organization’s internal resources."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/cyb2-day14/004.jpg",
+   "title": "Threats to Devices",
+   "text": [
+    "Any devices left powered on and unattended pose the risk of someone gaining unauthorized access to network resources.",
+    "Downloading files, photos, music, or videos from unreliable sources could lead to the execution of malicious code on devices.",
+    "Cybercriminals often exploit security vulnerabilities within software installed on an organization’s devices to launch an attack.",
+    "An organization’s information security teams must try to keep up to date with the daily discovery of new viruses, worms, and other malware that pose a threat to their devices.",
+    "Users who insert unauthorized USB drives, CDs, or DVDs run the risk of introducing malware, or compromising data stored on their device.",
+    "Policies are in place to protect an organization’s IT infrastructure. A user can face serious consequences for purposefully violating such policies.",
+    "Using outdated hardware or software makes an organization’s systems and data more vulnerable to attack."
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/cyb2-day14/005.jpg",
+   "title": "Threats to the Local Area Network",
+   "text": [
+    "Examples of threats to the LAN include:",
+    "• Unauthorized access to wiring closets, data centers and computer rooms",
+    "• Unauthorized access to systems, applications and data",
+    "• Network operating system or software vulnerabilities and updates",
+    "• Rogue users gaining unauthorized access to wireless networks",
+    "• Exploits of data in transit",
+    "• Having LAN servers with different hardware or operating systems makes managing and troubleshooting them more difficult",
+    "• Unauthorized network probing and port scanning",
+    "• Misconfigured firewalls",
+    "The local area network (LAN) is a collection of devices, typically in the same geographic area, connected by cables (wired) or airwaves (wireless).",
+    "Because users can access an organization’s systems, applications, and data from the LAN domain, it is critical that it has strong security and stringent access controls.",
+    "Some common threats posed to the LAN."
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/cyb2-day14/006.jpg",
+   "title": "Threats to the Private Cloud",
+   "text": [
+    "The private cloud domain includes any private servers, resources, and IT infrastructure available to members of a single organization via the internet. While many organizations feel that their data is safer in a private cloud, this domain still poses significant security threats, including:",
+    "Unauthorized network probing and port scanning",
+    "Unauthorized access to resources",
+    "Router, firewall or network device operating system or software vulnerabilities",
+    "Router, firewall or network device configuration errors",
+    "Remote users accessing an organization’s infrastructure and downloading sensitive data"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/cyb2-day14/007.jpg",
+   "title": "Threats to the Public Cloud",
+   "text": [
+    "Software as a Service (SaaS)",
+    "This is a subscription-based model that provides organizations with software that is centrally hosted and accessed by users via a web browser, app, or other software. In other words, this is software that is not stored locally but instead is run from the cloud.",
+    "Infrastructure as a Service (IaaS)",
+    "This subscription-based model provides virtual computing resources such as hardware, software, servers, storage, and other infrastructure components over the internet. An organization will buy access to this infrastructure and use it via the public cloud.",
+    "Platform as a Service (PaaS)",
+    "This subscription-based model provides a platform that allows an organization to develop, run and manage its applications on the service’s hardware, using tools that the service provides. This platform is accessed via the public cloud.",
+    "Where a private cloud domain hosts computing resources for a single organization, the public cloud domain is the entirety of computing services hosted by a cloud service or internet provider that are available to the public or shared across organizations.",
+    "There are three models of public cloud services that organizations may choose to use.",
+    "Find out more about public cloud services below"
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/cyb2-day14/008.jpg",
+   "title": "Threats to Applications",
+   "text": [
+    "The application domain includes all of the critical systems, applications and data used by an organization to support operations. Increasingly, organizations are moving applications such as email, security monitoring and database management to the public cloud.",
+    "Common threats to applications include:",
+    "Someone gaining unauthorized access to data centers, computer rooms, wiring closets or systems.",
+    "Server downtime during maintenance periods.",
+    "Network operating system software vulnerabilities.",
+    "Data loss.",
+    "Client-server or web application development vulnerabilities."
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/cyb2-day14/009.jpg",
+   "title": "Threat Complexity",
+   "text": [
+    "Software vulnerabilities occur as a result of programming mistakes, protocol vulnerabilities or system misconfigurations. Cybercriminals seek to take advantage of such vulnerabilities and are becoming increasingly sophisticated in their attack methods.",
+    "Scroll down to find out more about some of these.",
+    "An advanced persistent threat (APT) is a continuous attack that uses elaborate espionage tactics involving multiple actors and/or sophisticated malware to gain access to the target’s network.\u000bAttackers remain undetected for a long period of time, with potentially devastating consequences. APTs typically target governments and high-level organizations and are usually well-orchestrated and well-funded.",
+    "As the name suggests, algorithm attacks take advantage of algorithms in a piece of legitimate software to generate unintended behaviors. For example, algorithms used to track and report how much energy a computer consumes can be used to select targets or trigger false alerts. They can also disable a computer by forcing it to use up all its RAM or by overworking its central processing unit (CPU)."
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/cyb2-day14/010.jpg",
+   "title": "Backdoors and Rootkits",
+   "text": [
+    "Backdoor programs, such as Netbus and Back Orifice, are used by cybercriminals to gain unauthorized access to systems by bypassing the normal authentication procedures.",
+    "Cybercriminals typically have authorized users unknowingly run a remote administrative tool program (RAT) on their computer that installs a backdoor. The backdoor gives the criminal administrative control over a target computer. Backdoors grant cybercriminals continued access to a system, even if the organization has fixed the original vulnerability used to attack the system.",
+    "This malware is designed to modify the operating system to create a backdoor that attackers can then use to access the computer remotely.",
+    "Most rootkits take advantage of software vulnerabilities to gain access to resources that normally shouldn’t be accessible (privilege escalation) and modify system files.",
+    "Rootkits can also modify system forensics and monitoring tools, making them very hard to detect. In most cases, a computer infected by a rootkit has to be wiped and any required software reinstalled.",
+    "Cybercriminals also use many different types of malicious software to carry out their attacks.",
+    "View the images to find out more about backdoors and rootkits."
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/cyb2-day14/011.jpg",
+   "title": "Threat Intelligence and Research Sources",
+   "text": [
+    "Automated Indicator Sharing (AIS)",
+    "Automated Indicator Sharing (AIS), a Cybersecurity and Infrastructure Security Agency (CISA) capability, enables the real-time exchange of cybersecurity threat indicators using a standardized and structured language.  Structured Threat Information Expression (STIX) and Trusted Automated Exchange of Intelligence Information (TAXII) are standards used in AIS.",
+    "Indicator of Compromise (IOC)",
+    "IOCs such as malware signatures or malicious domain names provide evidence of security breaches and details about them.",
+    "The United States Computer Emergency Readiness Team (US-CERT) and the U.S. Department of Homeland Security sponsor a database of common vulnerabilities and exposures (CVE). These CVEs have been widely adopted as a way to describe and reference known vulnerabilities.",
+    "Each CVE entry contains a standard identifier number, a brief description of the security vulnerability, and any important references to related vulnerability reports. The CVE list is maintained by a not-for-profit, the MITRE Corporation, on its public website.",
+    "View the images to find out more about backdoors and rootkits.",
+    "The Dark Web",
+    "This refers to encrypted web content that is not indexed by conventional search engines and requires specific software, authorization, or configurations to access. Expert researchers monitor the dark web for new threat intelligence."
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/cyb2-day14/012.jpg",
+   "title": "Next Up...",
+   "text": [
+    "Next Up...",
+    "Once a cybercriminal understands the vulnerabilities of a device, system or network, they will go to great lengths to deceive potential victims and gain access to sensitive information."
+   ]
+  }
+ ]
+}

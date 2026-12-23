@@ -1,0 +1,822 @@
+{
+ "groups": [
+  {
+   "title": "Title, agenda and objectives",
+   "from": 1,
+   "to": 4,
+   "section": null
+  },
+  {
+   "title": "OS, architecture, boot and file systems",
+   "from": 5,
+   "to": 9,
+   "section": "A"
+  },
+  {
+   "title": "AD, permissions, Registry, services",
+   "from": 10,
+   "to": 13,
+   "section": "B"
+  },
+  {
+   "title": "Networking, security and patching",
+   "from": 14,
+   "to": 17,
+   "section": "C"
+  },
+  {
+   "title": "PowerShell, logs and server roles",
+   "from": 18,
+   "to": 21,
+   "section": "D"
+  },
+  {
+   "title": "Virtualization foundations",
+   "from": 22,
+   "to": 34,
+   "section": "E"
+  },
+  {
+   "title": "Hyper-V and running VMs",
+   "from": 35,
+   "to": 43,
+   "section": "F"
+  },
+  {
+   "title": "Takeaways and next steps",
+   "from": 44,
+   "to": 46,
+   "section": "F"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/win-day11/001.jpg",
+   "title": "Windows OS & Virtualization",
+   "text": [
+    "NEW HIRE TECHNICAL TRAINING",
+    "Foundations for the IT & Technical Team",
+    "IT Onboarding Program"
+   ]
+  },
+  {
+   "n": 2,
+   "img": "slides/win-day11/002.jpg",
+   "title": "Agenda",
+   "text": [
+    "WHERE WE'RE HEADED",
+    "Windows OS Fundamentals",
+    "Architecture, administration, security, and the tools you'll use daily",
+    "Virtualization Foundations",
+    "Hypervisors, VMs, platforms, and how the bank's infrastructure runs on them",
+    "Wrap-Up & Resources",
+    "Key takeaways and where to go deeper after this session"
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/win-day11/003.jpg",
+   "title": "Learning Objectives",
+   "text": [
+    "BY THE END OF THIS SESSION",
+    "Explain",
+    "how Windows is structured, from the kernel to the tools you use for administration.",
+    "Operate",
+    "core Windows admin tasks: users, permissions, services, updates, and logs.",
+    "Understand",
+    "what virtualization is and why the bank runs its infrastructure on it.",
+    "Navigate",
+    "Hyper-V and comparable platforms well enough to support day-to-day operations."
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/win-day11/004.jpg",
+   "title": "Windows OS Fundamentals",
+   "text": [
+    "PART ONE",
+    "Architecture, administration, security, and the everyday tools you'll rely on."
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/win-day11/005.jpg",
+   "title": "What Is an Operating System?",
+   "text": [
+    "FOUNDATIONS",
+    "OS",
+    "The manager of hardware & software",
+    "The OS mediates every request between applications and hardware — CPU time, memory, disk, and I/O — so programs never touch hardware directly.",
+    "UI",
+    "The interface you and users see",
+    "Explorer, the Start menu, and the shell are the visible layer; most of the OS's real work happens beneath it.",
+    "SVC",
+    "A platform for everything else",
+    "Every app, service, and virtual machine at the bank ultimately runs on top of an OS — Windows is the one you'll support most."
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/win-day11/006.jpg",
+   "title": "Windows Client vs. Windows Server",
+   "text": [
+    "FOUNDATIONS",
+    "Windows Client (10 / 11)",
+    "•  Built for a single interactive user",
+    "•  Optimized for desktop apps & UX",
+    "•  Limited concurrent network connections",
+    "•  Used on employee workstations",
+    "Windows Server (2019 / 2022)",
+    "•  Built to host services for many users",
+    "•  No desktop bloat — roles & features instead",
+    "•  Runs Active Directory, DNS, DHCP, Hyper-V",
+    "•  The backbone of the bank's back-office"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/win-day11/007.jpg",
+   "title": "Windows Architecture, Layer by Layer",
+   "text": [
+    "FOUNDATIONS",
+    "HW",
+    "Hardware",
+    "CPU, memory, disk, network adapters — the physical layer everything else sits on.",
+    "HAL",
+    "HAL",
+    "Hardware Abstraction Layer hides device differences from the rest of the OS.",
+    "KRN",
+    "Kernel",
+    "Manages processes, threads, memory, and scheduling at the lowest software level.",
+    "SYS",
+    "System Services",
+    "Background processes (svchost, services.exe) that provide OS functionality.",
+    "API",
+    "Win32 / APIs",
+    "The interfaces applications call instead of talking to hardware directly.",
+    "APP",
+    "Applications",
+    "The software users and the bank's systems actually interact with."
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/win-day11/008.jpg",
+   "title": "The Windows Boot Process",
+   "text": [
+    "FOUNDATIONS",
+    "Firmware (UEFI/BIOS)",
+    "Power-on self test, then hands off to the boot loader.",
+    "Boot Manager",
+    "bootmgfw.efi locates and loads the Windows Boot Loader.",
+    "winload.exe",
+    "Loads the kernel, HAL, and boot-critical drivers into memory.",
+    "Kernel Init",
+    "ntoskrnl.exe initializes subsystems and starts session manager.",
+    "Logon",
+    "Winlogon presents the login screen; user session begins."
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/win-day11/009.jpg",
+   "title": "File Systems: NTFS vs. ReFS",
+   "text": [
+    "FOUNDATIONS",
+    "NTFS",
+    "•  Default for Windows client & most Server volumes",
+    "•  Supports permissions, encryption, compression",
+    "•  Mature, universally compatible",
+    "•  Best default choice for system & boot drives",
+    "ReFS (Resilient File System)",
+    "•  Built for large-scale, high-availability storage",
+    "•  Self-healing — detects & corrects corruption",
+    "•  Used with Storage Spaces & Hyper-V data volumes",
+    "•  Not bootable — data volumes only"
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/win-day11/010.jpg",
+   "title": "Active Directory & Domains",
+   "text": [
+    "FOUNDATIONS",
+    "Active Directory (AD) is the directory service that lets Windows Server centrally manage identities and resources. Instead of every server keeping its own user list, machines join a domain and trust one central authority — AD — for authentication and policy. At the bank, AD is how access to nearly every internal system is granted, tracked, and revoked.",
+    "Core AD Objects",
+    "✓",
+    "Domain — the security boundary",
+    "✓",
+    "Domain Controller — hosts AD & authenticates logons",
+    "✓",
+    "Organizational Units — organize objects & apply policy",
+    "✓",
+    "Group Policy — pushes settings to many machines at once"
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/win-day11/011.jpg",
+   "title": "Users, Groups & Permissions",
+   "text": [
+    "FOUNDATIONS",
+    "USR",
+    "User Accounts",
+    "Represent a person or service; carry the credentials used to log on.",
+    "GRP",
+    "Security Groups",
+    "Bundle users so permissions are assigned once, to the group, not each person.",
+    "ACL",
+    "Access Control Lists",
+    "Attached to files & resources; define which accounts can read, write, or execute.",
+    "RBA",
+    "Role-Based Access",
+    "Least-privilege model — staff get only the access their role requires."
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/win-day11/012.jpg",
+   "title": "The Windows Registry",
+   "text": [
+    "FOUNDATIONS",
+    "KEY",
+    "A hierarchical settings database",
+    "The Registry stores OS and application configuration in a tree of keys and values — think of it as Windows' central nervous system for settings.",
+    "HKY",
+    "Organized into root hives",
+    "HKEY_LOCAL_MACHINE (system-wide) and HKEY_CURRENT_USER (per-user) are the two you'll touch most often.",
+    "RISK",
+    "Powerful, and risky to edit by hand",
+    "A bad manual edit can stop Windows from booting — always back up a key before changing it, and prefer Group Policy or PowerShell where possible."
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/win-day11/013.jpg",
+   "title": "Understanding Windows Services",
+   "text": [
+    "FOUNDATIONS",
+    "RUN",
+    "Background processes",
+    "Services run without a user logged on — think print spooler, DNS client, or SQL Server.",
+    "SCM",
+    "Managed by the SCM",
+    "The Service Control Manager starts, stops, and monitors every registered service.",
+    "ACC",
+    "Run under service accounts",
+    "Each service runs with its own account & permission level — never more than it needs.",
+    "MGT",
+    "Managed via services.msc",
+    "Or Get-Service / Set-Service in PowerShell for scripted, repeatable control."
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/win-day11/014.jpg",
+   "title": "Windows Networking Basics",
+   "text": [
+    "FOUNDATIONS",
+    "IP",
+    "IP Addressing",
+    "Every device needs a unique address to send and receive traffic on the network.",
+    "DNS",
+    "DNS",
+    "Translates human-readable names (like intranet.bank) into IP addresses.",
+    "DHCP",
+    "DHCP",
+    "Automatically assigns IP addresses to devices as they join the network.",
+    "FW",
+    "Windows Firewall",
+    "Filters inbound & outbound traffic by rule, port, and application."
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/win-day11/015.jpg",
+   "title": "Windows Security Essentials",
+   "text": [
+    "FOUNDATIONS",
+    "Built-In Protections",
+    "•  Microsoft Defender — real-time malware protection",
+    "•  Windows Firewall — network traffic filtering",
+    "•  BitLocker — full-disk encryption at rest",
+    "•  Windows Hello — biometric / PIN sign-in",
+    "Why It Matters at a Bank",
+    "•  Customer & financial data demands strong controls",
+    "•  Regulators expect documented, enforced policy",
+    "•  Endpoint compromise is a top breach vector",
+    "•  Security settings are pushed via Group Policy"
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/win-day11/016.jpg",
+   "title": "Application Security (Mobile)",
+   "text": [
+    "FOUNDATIONS",
+    "APP",
+    "Every app is treated as untrusted by default",
+    "Mobile OS sandboxing isolates each app from the others — permissions to contacts, camera, storage, and more must be explicitly requested and granted.",
+    "ENC",
+    "Data must be protected at rest and in transit",
+    "Sensitive data such as credentials and account details is encrypted on-device and only ever sent over TLS-secured connections to the bank's APIs.",
+    "MDM",
+    "Managed through MDM and app vetting",
+    "Bank-approved mobile apps are distributed and monitored via Mobile Device Management, with regular review of permissions and third-party libraries."
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/win-day11/017.jpg",
+   "title": "Patch Management & Windows Update",
+   "text": [
+    "FOUNDATIONS",
+    "Unpatched systems are one of the most common ways attackers gain a foothold. Windows Update delivers security fixes, feature updates, and driver patches — but in a bank environment, patches are never applied blindly. They're tested, scheduled, and rolled out in controlled waves so a bad update can't take down production systems.",
+    "How Patching Works Here",
+    "✓",
+    "WSUS / Intune distributes approved updates",
+    "✓",
+    "Patch Tuesday sets the monthly cadence",
+    "✓",
+    "Test rings validate before broad rollout",
+    "✓",
+    "Compliance reporting confirms coverage"
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/win-day11/018.jpg",
+   "title": "Introduction to PowerShell",
+   "text": [
+    "FOUNDATIONS",
+    "CMD",
+    "A scripting shell, not just a command line",
+    "PowerShell works with structured .NET objects instead of plain text, making it far more powerful for automation than the classic Command Prompt.",
+    "VRB",
+    "Verb-Noun commands (cmdlets)",
+    "Get-Process, Stop-Service, New-ADUser — the naming pattern makes commands predictable and discoverable.",
+    "AUTO",
+    "The backbone of IT automation",
+    "Bulk user creation, health checks, and repetitive admin tasks are scripted in PowerShell rather than clicked through manually."
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/win-day11/019.jpg",
+   "title": "Event Viewer & Logging",
+   "text": [
+    "FOUNDATIONS",
+    "APP",
+    "Application Log",
+    "Events raised by installed applications and services.",
+    "SYS",
+    "System Log",
+    "Events raised by Windows itself and its drivers.",
+    "SEC",
+    "Security Log",
+    "Logon attempts, privilege use, and audit-policy events — critical for investigations.",
+    "SET",
+    "Setup Log",
+    "Records what happened during OS installation and updates."
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/win-day11/020.jpg",
+   "title": "Task Manager & Resource Monitor",
+   "text": [
+    "FOUNDATIONS",
+    "CPU",
+    "Watch resource consumption in real time",
+    "Task Manager's Performance tab shows CPU, memory, disk, and network load at a glance — your first stop when something feels slow.",
+    "PROC",
+    "Identify and end problem processes",
+    "The Processes tab isolates exactly what is consuming resources, by app or background service.",
+    "RES",
+    "Go deeper with Resource Monitor",
+    "For per-process disk and network detail, or to spot a handle conflict, Resource Monitor gives the finer-grained view."
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/win-day11/021.jpg",
+   "title": "Windows Server Roles & Features",
+   "text": [
+    "FOUNDATIONS",
+    "Active Directory DS",
+    "Identity & authentication for the whole domain.",
+    "DNS",
+    "DNS Server",
+    "Name resolution for internal & external hosts.",
+    "FS",
+    "File & Storage Services",
+    "Shared drives, quotas, and storage management.",
+    "HV",
+    "Hyper-V",
+    "Turns the server itself into a virtualization host.",
+    "WEB",
+    "Web Server (IIS)",
+    "Hosts internal web applications & portals.",
+    "RDS",
+    "Remote Desktop Services",
+    "Delivers desktops & apps to users remotely."
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/win-day11/022.jpg",
+   "title": "Virtualization Foundations",
+   "text": [
+    "PART TWO",
+    "How the bank runs dozens of systems on a fraction of the physical hardware."
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/win-day11/023.jpg",
+   "title": "What Is Virtualization?",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "VM",
+    "One physical machine, many logical ones",
+    "Virtualization uses software — a hypervisor — to split one physical server's CPU, memory, and storage into several independent virtual machines.",
+    "ISO",
+    "Each VM believes it's alone",
+    "Every VM runs its own OS and applications, isolated from the others, as if it had the hardware entirely to itself.",
+    "Far better use of hardware",
+    "Instead of one lightly-loaded server per application, many workloads share the same physical box safely and efficiently."
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/win-day11/024.jpg",
+   "title": "How does Virtualization work?",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "Virtualization uses a layer of software which is called a \"hypervisor,\" which enables a single computer to host many virtual machines (VMs)",
+    "Virtual machines (VMs) are containers (software) that run their own operating systems and act like standalone computers, although only using a small portion of the underlying hardware"
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/win-day11/025.jpg",
+   "title": "How Does Virtualization Work?",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "Hardware → hypervisor → many VMs"
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/win-day11/026.jpg",
+   "title": "Why Use Virtualization",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "Efficient use of resources",
+    "Simplified administration",
+    "High fault tolerance",
+    "Rapid provision",
+    "Lower TCO"
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/win-day11/027.jpg",
+   "title": "Terms to be familiar with: Host and Guest",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "Host: the hardware where a hypervisor is installed",
+    "Guest: a virtual machine created on a hypervisor",
+    "Virtual machine OS = guest operating system",
+    "Layers: physical infrastructure, host OS (optional), hypervisor, then VMs with guest OS, libraries and apps"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/win-day11/028.jpg",
+   "title": "Terms to be familiar with: VMware",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "VMware is a virtualization provider",
+    "Most widely used VM solution",
+    "Founded in 1998",
+    "VMware Workstation (1999)",
+    "VMware ESX (2001)"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/win-day11/029.jpg",
+   "title": "Terms to be familiar with: Hypervisor",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "A hypervisor is software or firmware that creates and runs virtual machines",
+    "Also known as a Virtual Machine Manager (VMM)"
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/win-day11/030.jpg",
+   "title": "Why Virtualization Matters for Banking",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "↓",
+    "Lower Costs",
+    "↑",
+    "Faster Provisioning",
+    "✓",
+    "Stronger DR",
+    "•  Fewer physical servers to buy, power, cool, and maintain in the data center",
+    "•  New test or production environments spin up in minutes, not weeks",
+    "•  VMs snapshot and replicate easily, shortening disaster-recovery time objectives",
+    "•  Workloads can be isolated per application — reducing blast radius of any single failure"
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/win-day11/031.jpg",
+   "title": "Types of Virtualization",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "SRV",
+    "Server Virtualization",
+    "Multiple virtual servers on one physical host — the core of most data centers.",
+    "DSK",
+    "Desktop Virtualization",
+    "User desktops run centrally and are streamed to thin clients or laptops.",
+    "NET",
+    "Network Virtualization",
+    "Virtual switches, routers, and firewalls decoupled from physical network gear.",
+    "STO",
+    "Storage Virtualization",
+    "Physical storage pooled and presented as flexible virtual disks."
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/win-day11/032.jpg",
+   "title": "Hypervisors: Type 1 vs. Type 2",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "Type 1 — Bare Metal",
+    "•  Runs directly on physical hardware",
+    "•  No host OS in between — better performance",
+    "•  Examples: Hyper-V, VMware ESXi",
+    "•  Standard for production data centers",
+    "Type 2 — Hosted",
+    "•  Runs as an application on a host OS",
+    "•  Simpler to install, more overhead",
+    "•  Examples: VMware Workstation, VirtualBox",
+    "•  Common for labs, dev, and personal testing"
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/win-day11/033.jpg",
+   "title": "Major Virtualization Platforms",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "Hyper-V",
+    "•  Built into Windows Server — no extra licensing",
+    "•  Deeply integrated with Active Directory",
+    "•  Managed via Hyper-V Manager or PowerShell",
+    "•  The platform used across most of the bank's estate",
+    "VMware vSphere",
+    "•  Long-standing enterprise market leader",
+    "•  Rich clustering & migration feature set",
+    "•  Managed via vCenter Server",
+    "•  Common in mixed / multi-vendor environments"
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/win-day11/034.jpg",
+   "title": "Virtual Machines vs. Containers",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "VMs and containers both isolate workloads, but at different levels. A VM virtualizes the hardware and runs a full guest OS — heavier, but strongly isolated. A container virtualizes at the OS level, sharing the host kernel and packaging just the app and its dependencies — lighter and faster to start. Most modern environments, including the bank's, use both: VMs for strong isolation of core systems, containers for fast-moving application workloads.",
+    "Quick Contrast",
+    "✓",
+    "VMs: full guest OS each — strong isolation",
+    "✓",
+    "Containers: share host kernel — lightweight",
+    "✓",
+    "VMs measured in minutes to boot",
+    "✓",
+    "Containers measured in seconds to start"
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/win-day11/035.jpg",
+   "title": "Hyper-V Deep Dive",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "MGR",
+    "Hyper-V Manager",
+    "The GUI console for creating and managing VMs on a host.",
+    "SW",
+    "Virtual Switch",
+    "Connects VMs to each other and to the physical network.",
+    "VHD",
+    "Virtual Hard Disks",
+    "VHDX files act as a VM's disk — portable and resizable.",
+    "CHK",
+    "Checkpoints",
+    "Point-in-time snapshots you can revert a VM to.",
+    "REP",
+    "Replica",
+    "Asynchronous replication of a VM to a second site for DR.",
+    "PS",
+    "PowerShell Module",
+    "Hyper-V cmdlets script everything the GUI can do, at scale."
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/win-day11/036.jpg",
+   "title": "Anatomy of a Virtual Machine",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "CPU",
+    "vCPU",
+    "Virtual processor cores allocated from the host's physical CPUs.",
+    "RAM",
+    "vRAM",
+    "Memory assigned to the VM, drawn from host physical memory.",
+    "DSK",
+    "vDisk",
+    "A virtual hard disk file standing in for a physical drive.",
+    "NIC",
+    "vNIC",
+    "A virtual network adapter connected to a virtual switch."
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/win-day11/037.jpg",
+   "title": "Snapshots & Checkpoints",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "PT",
+    "A point-in-time capture of a VM",
+    "A checkpoint records the VM's disk state (and optionally memory), so you can revert instantly if a change goes wrong.",
+    "USE",
+    "Ideal before risky changes",
+    "Take a checkpoint before a patch, config change, or upgrade test — revert in seconds if it fails.",
+    "WARN",
+    "Not a substitute for backup",
+    "Checkpoints live on the same host storage and chain together — they're a short-term safety net, not a disaster-recovery plan."
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/win-day11/038.jpg",
+   "title": "High Availability & Live Migration",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "Banking systems can't tolerate long outages, so hosts are clustered rather than run standalone. If one physical host fails, clustered VMs automatically restart on a surviving host. Live Migration goes further — it moves a running VM from one host to another with no downtime at all, which is what lets the team patch and maintain hardware during business hours without anyone noticing.",
+    "Key Mechanisms",
+    "✓",
+    "Failover Clustering — restarts VMs after a host failure",
+    "✓",
+    "Live Migration — zero-downtime VM moves",
+    "✓",
+    "Shared storage — lets any host reach the VM's disk",
+    "✓",
+    "Quorum — prevents a split-brain cluster"
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/win-day11/039.jpg",
+   "title": "Virtual Networking",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "VSW",
+    "Virtual Switch",
+    "Software switch connecting VMs to each other and the physical LAN.",
+    "VLAN",
+    "VLAN Tagging",
+    "Segments traffic logically without separate physical cabling.",
+    "NAT",
+    "NAT Networking",
+    "Lets isolated VMs reach external networks through one shared address.",
+    "ISO",
+    "Isolated / Private",
+    "Keeps a VM's traffic fully contained for testing or security."
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/win-day11/040.jpg",
+   "title": "Storage Virtualization",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "SAN (Storage Area Network)",
+    "•  Dedicated high-speed storage network",
+    "•  Presents block-level storage to hosts",
+    "•  Backbone for clustered, shared VM storage",
+    "•  Traditional choice for large data centers",
+    "Software-Defined (e.g. vSAN)",
+    "•  Pools local disks across hosts into one store",
+    "•  No separate SAN hardware required",
+    "•  Scales by adding hosts, not storage arrays",
+    "•  Increasingly common in modern deployments"
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/win-day11/041.jpg",
+   "title": "Security in Virtual Environments",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "ISO",
+    "Isolation is the first line of defense",
+    "A well-configured hypervisor keeps VMs from seeing or affecting each other — but misconfiguration can undermine that boundary.",
+    "PATCH",
+    "The hypervisor itself must be patched",
+    "A vulnerability in the host affects every VM running on it — host patching is as critical as guest patching.",
+    "ACC",
+    "Access to the management layer is high-value",
+    "Hyper-V Manager / vCenter credentials can control entire fleets of VMs — protect them like the crown jewels they are."
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/win-day11/042.jpg",
+   "title": "Backup & Disaster Recovery",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "Virtualization makes backup and DR dramatically easier than in the physical-server era — an entire VM, OS included, can be backed up or replicated as a single file. At the bank, production VMs are backed up on a defined schedule and critical systems are replicated to a secondary site, so a site-level failure doesn't mean data loss or extended downtime.",
+    "What Good DR Looks Like",
+    "✓",
+    "Regular, tested VM-level backups",
+    "✓",
+    "Offsite / secondary-site replication",
+    "✓",
+    "Defined RPO & RTO per system",
+    "✓",
+    "Periodic failover drills, not just plans"
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/win-day11/043.jpg",
+   "title": "Best Practices & Common Pitfalls",
+   "text": [
+    "VIRTUALIZATION BASICS",
+    "RES",
+    "Don't over-allocate resources",
+    "Giving every VM maximum CPU/RAM starves the host — size for actual need.",
+    "MON",
+    "Monitor host & VM health",
+    "Track resource contention before it becomes an outage.",
+    "DOC",
+    "Document what's running where",
+    "Sprawl is the enemy — untracked VMs become untracked risk.",
+    "PATCH",
+    "Patch hosts and guests alike",
+    "A hypervisor vulnerability threatens every VM it hosts."
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/win-day11/044.jpg",
+   "title": "Key Takeaways",
+   "text": [
+    "Windows is layered — kernel, HAL, services, and the tools you use sit on top of each other",
+    "Active Directory, users, and permissions are how the bank controls who can do what",
+    "Virtualization lets many workloads share hardware safely, cutting cost and boosting resilience",
+    "Hyper-V is the platform you'll encounter most day to day across the bank's environment",
+    "Security and patching apply at every layer — physical, host, and virtual machine alike"
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/win-day11/045.jpg",
+   "title": "Resources & Next Steps",
+   "text": [
+    "WHERE TO GO NEXT",
+    "DOC",
+    "Internal IT knowledge base",
+    "Runbooks, standard operating procedures, and environment-specific documentation for the systems you'll support.",
+    "LAB",
+    "Sandbox / lab environment",
+    "A safe non-production space to practice PowerShell, Hyper-V, and AD tasks before touching production.",
+    "MEN",
+    "Your onboarding mentor",
+    "The fastest way to get an answer or a second opinion — ask early and often."
+   ]
+  },
+  {
+   "n": 46,
+   "img": "slides/win-day11/046.jpg",
+   "title": "Questions?",
+   "text": [
+    "Thank you — welcome to the IT & Technical Team at the bank."
+   ]
+  }
+ ]
+}

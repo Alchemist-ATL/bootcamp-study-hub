@@ -1,0 +1,898 @@
+{
+ "groups": [
+  {
+   "title": "Title",
+   "from": 1,
+   "to": 1,
+   "section": null
+  },
+  {
+   "title": "Networks, benefits and risks",
+   "from": 2,
+   "to": 7,
+   "section": "A"
+  },
+  {
+   "title": "Transmission media",
+   "from": 8,
+   "to": 16,
+   "section": "B"
+  },
+  {
+   "title": "Topologies, terminology and hardware",
+   "from": 17,
+   "to": 32,
+   "section": "C"
+  },
+  {
+   "title": "Architecture and types of network",
+   "from": 33,
+   "to": 40,
+   "section": "D"
+  },
+  {
+   "title": "The OSI model",
+   "from": 41,
+   "to": 59,
+   "section": "E"
+  },
+  {
+   "title": "Duplex and Ethernet cabling",
+   "from": 60,
+   "to": 68,
+   "section": "F"
+  }
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "img": "slides/net-day9/001.jpg",
+   "title": "NETWORKING FUNDAMENTALS",
+   "text": []
+  },
+  {
+   "n": 2,
+   "img": "slides/net-day9/002.jpg",
+   "title": "What is network?",
+   "text": [
+    "A network is simply defined as a something  that connects things together for a specific purpose.",
+    "The term network is used in a variety of contexts including telephone,television, computer, or even people networks",
+    "A network is simply two or more computers that are linked together."
+   ]
+  },
+  {
+   "n": 3,
+   "img": "slides/net-day9/003.jpg",
+   "title": "Why Do We Use Networks?",
+   "text": [
+    "This question can be answered in one word: convenience",
+    "People expect interoperability from electronic devices",
+    "Computer networks allow:",
+    "For the transfer of files, data, and even shared applications without copying anything to floppy disk",
+    "Computers to share items such as printers, scanners, fax machines, processors, disk drives, and other resources",
+    "Networked computers can share data and peripherals"
+   ]
+  },
+  {
+   "n": 4,
+   "img": "slides/net-day9/004.jpg",
+   "title": "Why Do We Use Networks?(Contd.)",
+   "text": [
+    "The most common types of networks are :",
+    "Local Area Networks (LAN) , and",
+    "Wide Area Networks (WAN)  .",
+    "The primary difference between the two is that a LAN is generally confined to a limited geographical area, whereas a WAN covers a large geographical area.",
+    "Most WANs are made up of several connected LANs."
+   ]
+  },
+  {
+   "n": 5,
+   "img": "slides/net-day9/005.jpg",
+   "title": "BENEFITS OF A NETWORK",
+   "text": [
+    "Information sharing:  Authorized users can use other computers on the network to access and share information and data.  This could include special group projects, databases, etc.",
+    "Hardware sharing:  One device connected to a network, such as a printer or scanner, can be shared by many users.",
+    "Software sharing:  Instead of purchasing and installing a software program on each computer, it can be installed on the server.  All of the users can then access the program from a single location.",
+    "Collaborative environment:  Users can work together on group projects by combining the power and capabilities of diverse equipment."
+   ]
+  },
+  {
+   "n": 6,
+   "img": "slides/net-day9/006.jpg",
+   "title": "RISKS OF NETWORK COMPUTING",
+   "text": [
+    "The security of a computer network is challenged everyday by:",
+    "Equipment malfunctions",
+    "System failures",
+    "Note:  equipment malfunctions and system failures may be caused by natural disasters such as floods, storms, or fires, and electrical disturbances",
+    "Computer hackers",
+    "Virus attacks"
+   ]
+  },
+  {
+   "n": 7,
+   "img": "slides/net-day9/007.jpg",
+   "title": "Topic Objectives",
+   "text": [
+    "Explain Transmission Media- Communication,Physical And Wireless.",
+    "Explain How Network Categorized?",
+    "-\tNetwork Topologies.",
+    "-\tProtocols(Network Terminology)",
+    "-\tNetwork Architecture",
+    "Explain Different Type of Networks.",
+    "Explain OSI Model of Network.",
+    "Explain Ethernet Cabling."
+   ]
+  },
+  {
+   "n": 8,
+   "img": "slides/net-day9/008.jpg",
+   "title": "TRANSMISSION MEDIA",
+   "text": [
+    "1)\t\tCommunications Channel :",
+    "To transfer data from one computer to another, requires some type of link through which the data can be transmitted.  This link is known as the communications channel.",
+    "To send data through the channel requires some type of transmission media, which may be either physical or wireless."
+   ]
+  },
+  {
+   "n": 9,
+   "img": "slides/net-day9/009.jpg",
+   "title": "TRANSMISSION MEDIA(Cont.)",
+   "text": [
+    "2)\t\tPhysical Media :",
+    "Twisted-pair cable –",
+    "consists of two independently insulated wires twisted around each other (least expensive type of cable—the kind that is used in many telephone systems)"
+   ]
+  },
+  {
+   "n": 10,
+   "img": "slides/net-day9/010.jpg",
+   "title": "TRANSMISSION MEDIA(Cont.)",
+   "text": [
+    "2)\t\tPhysical Media(Contd.) :",
+    "Coaxial cable –",
+    "Consists of an insulated center wire grounded by a shield of braided wire (the primary type of cabling used by the cable television industry;  it is more expensive than twisted pair)."
+   ]
+  },
+  {
+   "n": 11,
+   "img": "slides/net-day9/011.jpg",
+   "title": "TRANSMISSION MEDIA(Cont.)",
+   "text": [
+    "2)\t\tPhysical Media(Contd.) :",
+    "Fiber-optic cable  :",
+    "Contains hundreds of clear fiberglass or plastic fibers (threads) (made from thin, flexible glass tubing; bandwidth is greater, so it can carry more data; it is lighter than metal wires and is less susceptible to interference; it is fragile and expensive)."
+   ]
+  },
+  {
+   "n": 12,
+   "img": "slides/net-day9/012.jpg",
+   "title": "TRANSMISSION MEDIA(Cont.)",
+   "text": [
+    "2)\t\tPhysical Media(Contd.) :",
+    "ISDN line  :",
+    "A special digital telephone line that transmits and receives information at very high speeds."
+   ]
+  },
+  {
+   "n": 13,
+   "img": "slides/net-day9/013.jpg",
+   "title": "TRANSMISSION MEDIA(Cont.)",
+   "text": [
+    "3)\tWireless Media(Contd.) :",
+    "Microwave system –",
+    "Transmits data via high-frequency radio signals through the atmosphere."
+   ]
+  },
+  {
+   "n": 14,
+   "img": "slides/net-day9/014.jpg",
+   "title": "TRANSMISSION MEDIA(Cont.)",
+   "text": [
+    "3)\tWireless Media(Contd.) :",
+    "Satellite System –",
+    "Receive transmitted signals, amplify them, and then transmit the signals to the appropriate locations."
+   ]
+  },
+  {
+   "n": 15,
+   "img": "slides/net-day9/015.jpg",
+   "title": "TRANSMISSION MEDIA(Cont.)",
+   "text": [
+    "3)\tWireless Media(Contd.) :",
+    "Cellular Technology –",
+    "Uses antennas resembling telephone towers to pick up radio signals within a specific area (cell)."
+   ]
+  },
+  {
+   "n": 16,
+   "img": "slides/net-day9/016.jpg",
+   "title": "TRANSMISSION MEDIA(Cont.)",
+   "text": [
+    "3)\tWireless Media(Contd.) :",
+    "Infrared technology –",
+    "Transmits data as infrared light waves from one device to another, providing wireless links between PCs and peripherals."
+   ]
+  },
+  {
+   "n": 17,
+   "img": "slides/net-day9/017.jpg",
+   "title": "HOW ARE NETWORKS CATEGORIZED?",
+   "text": [
+    "Networks are usually classified using three properties:",
+    "Topology",
+    "Protocol",
+    "Architecture"
+   ]
+  },
+  {
+   "n": 18,
+   "img": "slides/net-day9/018.jpg",
+   "title": "NETWORK TOPOLOGIES",
+   "text": [
+    "Network Topology (or layout) – refers to the way computers and peripherals are configured to form networks :",
+    "1)\tBus Topology –",
+    "All computers are linked by a single line of cable."
+   ]
+  },
+  {
+   "n": 19,
+   "img": "slides/net-day9/019.jpg",
+   "title": "NETWORK TOPOLOGIES(Contd.)",
+   "text": [
+    "2)\t Star Topology –",
+    "Multiple computers and peripheral devices are linked to a central computer, called a host."
+   ]
+  },
+  {
+   "n": 20,
+   "img": "slides/net-day9/020.jpg",
+   "title": "NETWORK TOPOLOGIES(Contd.)",
+   "text": [
+    "3)\tRing Topology –",
+    "Each computer or workstation is connected to two \tother computers, with the entire network forming a \tcircle."
+   ]
+  },
+  {
+   "n": 21,
+   "img": "slides/net-day9/021.jpg",
+   "title": "NETWORK TOPOLOGIES(Contd.)",
+   "text": [
+    "4)\tHybrid Topology –",
+    "combine network layout types to meet their needs \twith mix topologies."
+   ]
+  },
+  {
+   "n": 22,
+   "img": "slides/net-day9/022.jpg",
+   "title": "Networking Terminology",
+   "text": [
+    "1)\tMedia :",
+    "Refers to the wire cabling that form the connections in most networks",
+    "Some networks use wireless transmission media, such as infrared or radio signals",
+    "2)\tClient/Server networks :",
+    "Servers host the resources for the clients to use and provide security",
+    "A client is the computer that requests resources from the server"
+   ]
+  },
+  {
+   "n": 23,
+   "img": "slides/net-day9/023.jpg",
+   "title": "Networking Terminology(Contd.)",
+   "text": [
+    "3)\tPeer-To-Peer Network :",
+    "When every computer on a network acts as both a client and a server",
+    "Also known as “workgroups”"
+   ]
+  },
+  {
+   "n": 24,
+   "img": "slides/net-day9/024.jpg",
+   "title": "Networking Terminology(Contd.)",
+   "text": [
+    "4)\tLAN, WAN, MAN, SAN :",
+    "Local area network (LAN) is contained within a company or department and located in a single geographic area.",
+    "Wide area network (WAN) spans multiple geographic areas and is usually connected by common telecommunication carriers.",
+    "Metropolitan area network (MAN) refers to the intermediate stage between a LAN and a WAN"
+   ]
+  },
+  {
+   "n": 25,
+   "img": "slides/net-day9/025.jpg",
+   "title": "Networking Terminology(Contd.)",
+   "text": [
+    "LAN, WAN, MAN, SAN (continued)",
+    "Storage area network (SAN) refers to a series of storage devices that are networked together to provide very fast data storage for a network or subnetwork.",
+    "5)\tNetwork Operating System (NOS)  :",
+    "Allows communication, security, and distribution of data, files, and applications over a network."
+   ]
+  },
+  {
+   "n": 26,
+   "img": "slides/net-day9/026.jpg",
+   "title": "Networking Terminology(Contd.)",
+   "text": [
+    "6)\tNetwork Interface Card (NIC) :",
+    "A device that allows a computer or other    device to connect to a network through the  media"
+   ]
+  },
+  {
+   "n": 27,
+   "img": "slides/net-day9/027.jpg",
+   "title": "Networking Terminology(Contd.)",
+   "text": [
+    "7)\tNetworking Hardware  :",
+    "Describes all the physical components of a network, such as the NIC, cable, hub, switch, router, and any related connectors or devices.",
+    "Hub – electronic device (with a number of ports) used in a LAN to link groups of computers"
+   ]
+  },
+  {
+   "n": 28,
+   "img": "slides/net-day9/028.jpg",
+   "title": "Simply put, the hub's major function is to replicate data it receives from one device attached to it to all others.",
+   "text": [
+    "Networking Terminology(Contd.)"
+   ]
+  },
+  {
+   "n": 29,
+   "img": "slides/net-day9/029.jpg",
+   "title": "Networking Terminology(Contd.)",
+   "text": [
+    "Repeaters :",
+    "A common problem in the networking world is that of weakening electrical signals.  Electrical signals traveling through wires (such as copper wires used in most networks), weaken due to the wire's electrical resistance.  This effect limits the lengths of the cable that can be used.  A repeater will overcome this limit, when there is a need to connect two computers at a larger distance."
+   ]
+  },
+  {
+   "n": 30,
+   "img": "slides/net-day9/030.jpg",
+   "title": "A Repeater is connected to two cable segments.  Any electrical signal reaching the repeater from one segment, will be amplified and retransmitted to the other segment.",
+   "text": [
+    "Networking Terminology(Contd.)"
+   ]
+  },
+  {
+   "n": 31,
+   "img": "slides/net-day9/031.jpg",
+   "title": "Networking Terminology(Contd.)",
+   "text": [
+    "Modems :",
+    "A modem is a device that converts digital data originating from a terminal or computer, to analog signals used by voice communication networks such as the telephone system. At one end, modems convert the digital pulses to audible tones and convert audio tones back to digital pulses at the other.",
+    "The word \"Modem\" stands for \"MOdulator-DEModulator\"."
+   ]
+  },
+  {
+   "n": 32,
+   "img": "slides/net-day9/032.jpg",
+   "title": "Routers :",
+   "text": [
+    "Routers connect two or more networks and forward data packets between them.  When data arrives from one of the segments, the router decides, according to it's routing table, to which segment to forward that data.",
+    "Networking Terminology(Contd.)"
+   ]
+  },
+  {
+   "n": 33,
+   "img": "slides/net-day9/033.jpg",
+   "title": "NETWORK ARCHITECTURE",
+   "text": [
+    "Network Architecture – refers to the way a network is designed and built.  The two major types are:",
+    "1)\tPeer-To-Peer Architecture – Computers connect with each other in a workgroup to share files, printers, and Internet access.   This is used to connect a small number of computers."
+   ]
+  },
+  {
+   "n": 34,
+   "img": "slides/net-day9/034.jpg",
+   "title": "NETWORK ARCHITECTURE",
+   "text": [
+    "Advantages :",
+    "Use less expensive computer hardware",
+    "Easy to administer",
+    "No NOS required",
+    "More built in redundancy",
+    "Easy setup & low cost",
+    "Disadvantages :",
+    "Not very secure",
+    "No central point of storage or file archiving",
+    "Additional load on computer because of resource sharing",
+    "Hard to maintain version control"
+   ]
+  },
+  {
+   "n": 35,
+   "img": "slides/net-day9/035.jpg",
+   "title": "NETWORK ARCHITECTURE",
+   "text": [
+    "2)\tClient/Server Architecture – sends information from a client computer to a server, which then relays the information back to the client computer, or to other computers on the network"
+   ]
+  },
+  {
+   "n": 36,
+   "img": "slides/net-day9/036.jpg",
+   "title": "NETWORK ARCHITECTURE",
+   "text": [
+    "Advantages :",
+    "Very secure",
+    "Better performance",
+    "Centralized backup",
+    "very reliable",
+    "Disadvantages :",
+    "Requires professional administration",
+    "More hardware-intensive",
+    "More software intensive",
+    "Expensive dedicated software"
+   ]
+  },
+  {
+   "n": 37,
+   "img": "slides/net-day9/037.jpg",
+   "title": "TYPES OF NETWORK",
+   "text": [
+    "1)\tLocal Area Network(LAN) :",
+    "-\tThis is used in a small area, an office or organization.",
+    "-\tThe computers can be connected to each other and \tother devices, printer or a modem.",
+    "-\tThe rate at which the data is transmitted is very fast."
+   ]
+  },
+  {
+   "n": 38,
+   "img": "slides/net-day9/038.jpg",
+   "title": "TYPES OF NETWORK(Contd.)",
+   "text": [
+    "2)\tMetropolitan Area Network (MAN) :",
+    "This is used in a large geographical area, town or city.",
+    "Enables high speed connections using fiber optic."
+   ]
+  },
+  {
+   "n": 39,
+   "img": "slides/net-day9/039.jpg",
+   "title": "TYPES OF NETWORK(Contd.)",
+   "text": [
+    "3)\tWide Area Network (WAN) :",
+    "- This is used in a larger area than MAN, countries \t   or cities.",
+    "- Enables high speed connections using public \t \t  networks, telephone lines, satellites, or leased lines."
+   ]
+  },
+  {
+   "n": 40,
+   "img": "slides/net-day9/040.jpg",
+   "title": "DISTINGUISH BETWEEN LAN,WAN,MAN",
+   "text": [
+    "PARAMETERS · LAN · WAN · MAN",
+    "Ownership of network · Private · Private or public · Private or public",
+    "Geographical area covered · Small · Very large · Moderate",
+    "Design and maintenance · Easy · Not easy · Not easy",
+    "Communication medium · Coaxial cable · PSTN or satellite links · Coaxial cables, PSTN, optical fibre, cables, wireless",
+    "Bandwidth · Low · High · moderate",
+    "Data rates(speed) · High · Low · moderate"
+   ]
+  },
+  {
+   "n": 41,
+   "img": "slides/net-day9/041.jpg",
+   "title": "OSI LAYER MODEL",
+   "text": [
+    "What is OSI?  -",
+    "The Open Systems Interconnection (OSI) is a model that was developed by the ISO (International Organization for Standards ).",
+    "It describes how information from a software application in one computer, moves through a network medium to a  software application in another computer.",
+    "Developed by the International Organization for Standardization in 1974.",
+    "It consists of seven layers.Each layer has a different but specific processing function."
+   ]
+  },
+  {
+   "n": 42,
+   "img": "slides/net-day9/042.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Application",
+    "Presentation",
+    "Session",
+    "Transport",
+    "Network",
+    "Data Link",
+    "Physical",
+    "Layer - 7",
+    "Layer - 6",
+    "Layer - 5",
+    "Layer - 4",
+    "Layer - 3",
+    "Layer - 2",
+    "Layer - 1",
+    "Upper Layer",
+    "or",
+    "Software Layer",
+    "Lower Layer",
+    "or",
+    "Hardware Layer",
+    "Heart of OSI"
+   ]
+  },
+  {
+   "n": 43,
+   "img": "slides/net-day9/043.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Characteristics of the OSI :",
+    "The Upper Layers :",
+    "This deals with Application issues and generally are implemented only in software. The highest layer, application layer is closest to the end user. This layer is where communication from one end user to another begins through the interaction between the application layer processes and the end user.",
+    "The Lower layers :",
+    "This handles Data transport issues. The physical layer and Data link layers are implemented in hardware and software."
+   ]
+  },
+  {
+   "n": 44,
+   "img": "slides/net-day9/044.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Application Layer :",
+    "Application  Layer  is responsible for  providing  Networking Services  to the user.    It is also known as Desktop Layer. Identification of Services is done using Port Numbers.",
+    "Ports are Entry and Exit Points to the Layer",
+    "Application",
+    "Presentation",
+    "Session",
+    "Transport",
+    "Network",
+    "Data Link",
+    "Physical"
+   ]
+  },
+  {
+   "n": 45,
+   "img": "slides/net-day9/045.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Application  Layer (Contd.) :",
+    "Application layer interacts with application programs and is the highest level of OSI model.",
+    "Examples of application layer are applications such as file transfer, electronic mail, remote login etc.",
+    "The Application layer ensures that the remote communication partner is available, that the needed communication resource exist (e.g. A modem), and that both ends of the comunication agree on procedures involving data integrity, privacy, and error recovery."
+   ]
+  },
+  {
+   "n": 46,
+   "img": "slides/net-day9/046.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Presentation Layer  :",
+    "There are 4 primary tasks that this layer is concerned with :",
+    "Compatibility with OS.",
+    "Proper encapsulation of data for n/w transmission.",
+    "Data formatting ( ASCII, Binary)",
+    "Data encryption, compression and translation.",
+    "You've probably seen some of the file types that are used at Presentation layer : JPEG, ASCII, GIF, MPEG, MIDI and TIFF."
+   ]
+  },
+  {
+   "n": 47,
+   "img": "slides/net-day9/047.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Session Layer :",
+    "Session layer provides mechanism for controlling the dialogue between the two end systems. It defines how to start, control and end conversations (called sessions) between applications.",
+    "This layer requests for a logical connection to be established on an end-user’s request.",
+    "Any necessary log-on or password validation is also handled by this layer.",
+    "Session layer is also responsible for terminating the connection."
+   ]
+  },
+  {
+   "n": 48,
+   "img": "slides/net-day9/048.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Transport Layer :",
+    "Purpose of this layer is to provide a reliable mechanism for the exchange of data between two processes in different computers.",
+    "Ensures that the data units are delivered error free.",
+    "Ensures that data units are delivered in sequence.",
+    "Ensures that there is no loss or duplication of data units.",
+    "Provides connectionless or connection oriented service."
+   ]
+  },
+  {
+   "n": 49,
+   "img": "slides/net-day9/049.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Transport Layer (Contd.):",
+    "Flow Control using Three-Way Handshake.",
+    "Three-Way handshake helps to establish the connection between the two devices"
+   ]
+  },
+  {
+   "n": 50,
+   "img": "slides/net-day9/050.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Transport Layer (Contd.):",
+    "Is responsible for end-to-end connectivity. It is also known as  the heart  of  OSI  Layers. Following tasks are performed at the Transport Layer : -",
+    "Identifying Service",
+    "Multiplexing & De-multiplexing",
+    "Segmentation",
+    "Sequencing & Reassembling",
+    "Error Correction",
+    "Flow Control"
+   ]
+  },
+  {
+   "n": 51,
+   "img": "slides/net-day9/051.jpg",
+   "title": "Transport Layer (Contd.) :",
+   "text": [
+    "At this layer, there are two methods for transporting data :",
+    "-\tConnection oriented",
+    "-\tConnection less",
+    "ConnectionOriented Communication",
+    "Connectionless Communication",
+    "OSI LAYER MODEL (Contd.)"
+   ]
+  },
+  {
+   "n": 52,
+   "img": "slides/net-day9/052.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Network Layer :",
+    "Implements routing of packets through the network.",
+    "Defines the most optimum path the packet should take from the source to the destination",
+    "Defines logical addressing so that any endpoint can be identified.",
+    "Routers and L3 Switches works here.",
+    "IP address understandable layer",
+    "The network layer is responsible for the delivery of individual packets from the source host to the destination host."
+   ]
+  },
+  {
+   "n": 53,
+   "img": "slides/net-day9/053.jpg",
+   "title": "Source-to-destination delivery",
+   "text": [
+    "OSI LAYER MODEL (Contd.)"
+   ]
+  },
+  {
+   "n": 54,
+   "img": "slides/net-day9/054.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Data Link Layer :",
+    "Breaks the outgoing data into frames and reassemble the received frames.",
+    "Handle errors by implementing an acknowledgement and retransmission scheme.",
+    "Implement flow control.",
+    "Supports simplex, half-duplex or full-duplex communication.",
+    "The switches operate at Layer 2. Wireless Access Points (WAPs) also operate at this layer. Devices that you may be using to access the internet, cable modems also run at L2."
+   ]
+  },
+  {
+   "n": 55,
+   "img": "slides/net-day9/055.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Data Link Layer (Contd.) :",
+    "The Data Link Layer does perform error detection through something called the Frame Check Sequence, but this layer does not perform error recovery.",
+    "Data Link Layer is generally referred to as Layer 2, and MAC addresses as Layer 2 addresses.",
+    "Switches operate at Layer 2, as do bridges. L3 bridges do exist, but when operating at Layer 3, they are not switching or bridging. They are routing."
+   ]
+  },
+  {
+   "n": 56,
+   "img": "slides/net-day9/056.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Physical Layer :",
+    "Provides physical interface for transmission of information.",
+    "Defines rules by which bits are passed from one system to another on a physical communication medium.",
+    "Such characteristics as voltage levels, timing of voltage changes, physical data rates, maximum transmission distances, physical connectors, and other similar attributes are defined by physical layer specifications.",
+    "One of the major function of the physical layer is to move data in the form of electromagnetic signals across a transmission medium."
+   ]
+  },
+  {
+   "n": 57,
+   "img": "slides/net-day9/057.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Physical Layer (Contd.) :",
+    "Its responsible for movements of individual bits from one hop (Node) to next.",
+    "Both data and the signals can be either analog or digital.",
+    "is responsible for electrical, mechanical and procedural checks. Data will be converted into Binary (i.e) 0’s & 1’s. Data will be in the form of electrical pulses if it is Coaxial or Twisted Pair cable and in the form of Light if it is Fiber Optic Cable."
+   ]
+  },
+  {
+   "n": 58,
+   "img": "slides/net-day9/058.jpg",
+   "title": "TCP/IP Suit",
+   "text": [
+    "OSI Layers",
+    "Application",
+    "Telnet, FTP, SMTP, HTTP, DNS, SNMP, Specific address etc…",
+    "Session",
+    "Presentation",
+    "Transport",
+    "SCTP, TCP, UDP, Sockets and Ports address",
+    "Network",
+    "IP, ARP/RARP, ICMP, IGMP, Logical address",
+    "Data Link",
+    "IEEE 802 Standards, TR, FDDI, PPP, Physical address",
+    "Application",
+    "Session",
+    "Presentation",
+    "Transport",
+    "Network",
+    "Data Link",
+    "Activities",
+    "To allow access to network resources",
+    "To establish, manage, and terminate",
+    "session",
+    "To Translate, encrypt, and compress",
+    "data",
+    "To Provide reliable process-to-process",
+    "Message delivery and error recovery",
+    "To move packets from source to",
+    "destination; to provide internetworking",
+    "To organize bits into frames; to provide",
+    "Hop-to-hop delivery",
+    "OSI LAYER MODEL (Contd.)",
+    "Physical",
+    "Medium, Coax, Fiber, 10base, Wireless",
+    "Physical",
+    "To Transmit bits over a medium; to provide",
+    "Mechanical and electrical specifications"
+   ]
+  },
+  {
+   "n": 59,
+   "img": "slides/net-day9/059.jpg",
+   "title": "Segment",
+   "text": [
+    "Packet",
+    "Frame",
+    "Packet",
+    "Data",
+    "Data",
+    "Data",
+    "Bits",
+    "Data",
+    "Segment",
+    "Data Encapsulation  & De-capsulation",
+    "Packet",
+    "Data",
+    "Data",
+    "Data",
+    "Application",
+    "Presentation",
+    "Session",
+    "Transport",
+    "Network",
+    "Data Link",
+    "Physical",
+    "Application",
+    "Presentation",
+    "Session",
+    "Transport",
+    "Network",
+    "Data Link",
+    "Physical",
+    "Bits",
+    "DH",
+    "DT",
+    "NH",
+    "TH",
+    "Segment",
+    "Packet",
+    "DT",
+    "Packet",
+    "DH",
+    "DT",
+    "DH",
+    "NH",
+    "Segment",
+    "NH",
+    "TH",
+    "Data",
+    "TH",
+    "Frame",
+    "Packet"
+   ]
+  },
+  {
+   "n": 60,
+   "img": "slides/net-day9/060.jpg",
+   "title": "OSI LAYER MODEL (Contd.)",
+   "text": [
+    "Full and Half Duplex Ethernet :",
+    "Half Duplex · Full Duplex",
+    "One wire is used to connect the networks and transmit the data · Two wires are used to connect the networks and transmit the data",
+    "Chances of collision if client and server transmit data simultaneously · There are no chances of collision",
+    "It uses Carrier Sense Multiple Access with Collision Detection (CSMA/CD) protocol · CSMA/CD not required hence the data transmission rate is 100 percent"
+   ]
+  },
+  {
+   "n": 61,
+   "img": "slides/net-day9/061.jpg",
+   "title": "ETHERNET CABLING",
+   "text": [
+    "Introduction",
+    "Ethernet Cable",
+    "Category",
+    "How to wire",
+    "Straight through",
+    "Crossover"
+   ]
+  },
+  {
+   "n": 62,
+   "img": "slides/net-day9/062.jpg",
+   "title": "ETHERNET CABLING",
+   "text": [
+    "Ethernet Cable :",
+    "Is a populat type of Network cble used for a high-speed networking between two devices.It connects devices on locak area networkds such as  PCs, Routers and Switches.",
+    "The name, Ethernet Cable, always refers to the following category:",
+    "Category 5",
+    "Category 5e",
+    "Category 6",
+    "Or more than those categories."
+   ]
+  },
+  {
+   "n": 63,
+   "img": "slides/net-day9/063.jpg",
+   "title": "Category  :",
+   "text": [
+    "ETHERNET CABLING",
+    "Category · Data Rate · Signal Frequency · Standard",
+    "Cat5 · 100 Mbps · 100 MHz · TIA/EIA",
+    "Cat5e · 100 Mbps /1 Gbps · 100 MHz · TIA/EIA-568-B",
+    "Cat6 · 1Gbps / 10 Gbps · 250 MHz · TIA/EIA-568-B",
+    "Cat6a · 1Gbps / 10 Gbps · 500 MHz · ANSI/TIA/EIA-568-B.2-10"
+   ]
+  },
+  {
+   "n": 64,
+   "img": "slides/net-day9/064.jpg",
+   "title": "ETHERNET CABLING",
+   "text": [
+    "Ethernet Cable :",
+    "It is composed of 4-pair twist wirings.",
+    "Orange",
+    "Green",
+    "Blue",
+    "Brown"
+   ]
+  },
+  {
+   "n": 65,
+   "img": "slides/net-day9/065.jpg",
+   "title": "ETHERNET CABLING",
+   "text": [
+    "Straight Through Cable  :",
+    "Communicated to different device to each other like as :",
+    "Computer-to-Switch,",
+    "Hub-to-Switch, or",
+    "Router-to-Computer etc."
+   ]
+  },
+  {
+   "n": 66,
+   "img": "slides/net-day9/066.jpg",
+   "title": "ETHERNET CABLING",
+   "text": [
+    "Cross-Over Cable  :",
+    "Communicated to same device to each other.Such as",
+    "Computer-to-Computer",
+    "Router-to-Router,",
+    "Switch-to-Switch etc."
+   ]
+  },
+  {
+   "n": 67,
+   "img": "slides/net-day9/067.jpg",
+   "title": "ETHERNET CABLING",
+   "text": [
+    "Rolled Over Cable :",
+    "Although rolled cable isnot used to connect any Ethernet connections together, you can use a rolled ethernet cable to connect a host to a router console serial communication (Com) port.."
+   ]
+  },
+  {
+   "n": 68,
+   "img": "slides/net-day9/068.jpg",
+   "title": "THE END",
+   "text": []
+  }
+ ]
+}
