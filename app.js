@@ -16,6 +16,18 @@
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(S)); saveOk = true; } catch (e) { saveOk = false; }
   }
+  // Collapsible weeks and days (Harold, 23 Dec): state kept per key in S.prefs.fold, default open.
+  function folded(k) { return !!(S.prefs.fold || {})[k]; }
+  function foldBtn(k, label) { var f = folded(k); return '<button class="fold-btn" data-fold="' + k + '" aria-expanded="' + !f + '" aria-label="' + (f ? 'Show ' : 'Hide ') + esc(label) + '"><span>' + (f ? 'Show' : 'Hide') + '</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'; }
+  function foldCls(k) { return folded(k) ? ' is-folded' : ''; }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-fold]'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    var k = b.getAttribute('data-fold'), fo = S.prefs.fold = S.prefs.fold || {}, f = !fo[k];
+    if (f) fo[k] = 1; else delete fo[k]; save();
+    $$('[data-foldt="' + k + '"]').forEach(function (t) { t.classList.toggle('is-folded', f); });
+    $$('[data-fold="' + k + '"]').forEach(function (x) { x.setAttribute('aria-expanded', String(!f)); x.querySelector('span').textContent = f ? 'Show' : 'Hide'; x.setAttribute('aria-label', (f ? 'Show' : 'Hide') + x.getAttribute('aria-label').replace(/^(Show|Hide)/, '')); });
+  }, true);
   function dayKey(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
   function studied() { var t = dayKey(new Date()); if (S.days.indexOf(t) < 0) { S.days.push(t); save(); } }
   function streak() {
@@ -566,9 +578,9 @@
       show.forEach(function (d) {
         var w = weekOf(d);
         if (w !== lastW) { var wd = Object.keys(dates).map(Number).filter(function (x) { return weekOf(x) === w; }), wa = wd.length ? Math.min.apply(null, wd) : (w - 1) * 5 + 1, wb = wd.length ? Math.max.apply(null, wd) : w * 5;
-          h += '<div class="weekhead"><span>Week ' + w + '</span><small>Days ' + wa + '–' + wb + '</small></div>'; lastW = w; }
+          h += '<div class="weekhead' + foldCls('hw' + w) + '" data-foldt="hw' + w + '"><span>Week ' + w + '</span><small>Days ' + wa + '–' + wb + '</small>' + foldBtn('hw' + w, 'Week ' + w) + '</div>'; lastW = w; }
         var dc = dayCourses(d);
-        h += '<section class="section dayblock"><div class="section-head"><h2 class="h2">Day ' + d + (dates[d] ? ' <span class="muted daydate">' + ttDate(dates[d], { weekday: 'long', day: 'numeric', month: 'short' }) + '</span>' : '') + '</h2><span class="small muted" style="font-weight:700">' + dc.length + ' course' + (dc.length > 1 ? 's' : '') + '</span></div><div class="course-grid">' + dc.map(courseCard).join('') + '</div></section>';
+        h += '<section class="section dayblock' + foldCls('hw' + w) + '" data-foldt="hw' + w + '"><div class="dayfold' + foldCls('hd' + d) + '" data-foldt="hd' + d + '"><div class="section-head"><h2 class="h2">Day ' + d + (dates[d] ? ' <span class="muted daydate">' + ttDate(dates[d], { weekday: 'long', day: 'numeric', month: 'short' }) + '</span>' : '') + '</h2><span class="small muted" style="font-weight:700">' + dc.length + ' course' + (dc.length > 1 ? 's' : '') + '</span>' + foldBtn('hd' + d, 'Day ' + d) + '</div><div class="course-grid">' + dc.map(courseCard).join('') + '</div></div></section>';
       });
       return h;
     }
@@ -1212,7 +1224,8 @@
       var wd = w.days.every(function (d) { return d.date < today; });
       var inner = allBreak ? '<article class="tt-day k-break ' + (d1 < today ? 'done' : '') + '" data-st="' + (d1 < today ? 'done' : 'next') + '" data-x="' + esc(w.days[0].label.toLowerCase()) + '"><div class="tt-body"><div class="tt-s"><div class="tt-c">' + esc(w.days[0].label) + '</div><div class="tt-t">No classes ' + ttDate(d0, { day: 'numeric', month: 'short' }) + ' to ' + ttDate(d1, { day: 'numeric', month: 'short' }) + '.</div></div></div></article>'
         : w.days.map(dayHTML).join('');
-      return '<section class="tt-week' + (wd ? ' wdone' : '') + '" data-wk="' + (w.week || 0) + '"><div class="tt-wh"><h2 class="h2">' + esc(title) + (wd ? ' <span class="tt-wtick">' + IC.check + '</span>' : '') + '</h2><span class="muted small">' + ttDate(d0, { day: 'numeric', month: 'short' }) + ' – ' + ttDate(d1, { day: 'numeric', month: 'short', year: 'numeric' }) + '</span></div><div class="tt-days">' + inner + '</div></section>';
+      var fk = 'tw' + (w.week || d0);
+      return '<section class="tt-week' + (wd ? ' wdone' : '') + foldCls(fk) + '" data-foldt="' + fk + '" data-wk="' + (w.week || 0) + '"><div class="tt-wh"><h2 class="h2">' + esc(title) + (wd ? ' <span class="tt-wtick">' + IC.check + '</span>' : '') + '</h2>' + foldBtn(fk, title) + '<span class="muted small">' + ttDate(d0, { day: 'numeric', month: 'short' }) + ' – ' + ttDate(d1, { day: 'numeric', month: 'short', year: 'numeric' }) + '</span></div><div class="tt-days">' + inner + '</div></section>';
     }
     var hero = next ? '<div class="tt-next ' + (next.date === today ? 'is-today' : '') + '"><div class="eyebrow">' + (next.date === today ? 'Today' : daysTo(next.date) === 1 ? 'Tomorrow' : 'Next up · in ' + daysTo(next.date) + ' days') + ' · ' + ttDate(next.date, { weekday: 'long', day: 'numeric', month: 'long' }) + '</div>' +
       (next.kind === 'test' ? '<div class="tt-c big">' + IC.trophy + ' Weekly test</div>' : (next.tests ? '<div class="tt-c big">' + IC.trophy + ' Weekly test: Week ' + next.tests.join(' and Week ') + '</div>' : '') + next.sessions.map(sessHTML).join('')) + '</div>' : '<div class="tt-next"><div class="eyebrow">Bootcamp complete</div><div class="tt-c big">Every day is done. Well done!</div></div>';

@@ -928,3 +928,21 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .fc-dots button.on { background: var(--course); transform: scale(1.3); }
 .fc-prac h2:first-child { margin-top: 0; }
 @media (max-width: 760px) { .fc-slide { min-height: 0; padding: 20px; } .fc-slide h2 { font-size: 1.35rem; } .fc-dots { display: none; } }
+/* Collapsible weeks and days */
+.fold-btn { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; border: 2px solid var(--line); background: var(--surface); color: var(--muted); border-radius: 999px; padding: 3px 10px 3px 12px; font: inherit; font-size: .78rem; font-weight: 800; cursor: pointer; flex: none; }
+.fold-btn:hover { border-color: var(--brand); color: var(--brand); }
+.fold-btn svg { width: 16px; height: 16px; transform: rotate(180deg); transition: transform .15s; }
+.fold-btn[aria-expanded="false"] svg { transform: none; }
+.weekhead { align-items: center; }
+.dayblock.is-folded { display: none; }
+.dayfold .section-head { align-items: center; }
+.dayfold .section-head > .small { margin-left: auto; }
+.dayfold .section-head > .small + .fold-btn { margin-left: 10px; }
+.dayfold.is-folded .course-grid { display: none; }
+.tt-wh { align-items: center; }
+.tt-wh .fold-btn { order: 3; margin-left: 0; }
+.tt-week.is-folded .tt-days { display: none; }
+.weekhead .fold-btn span { font-family: inherit; font-size: inherit; letter-spacing: normal; text-transform: none; color: inherit; font-weight: 800; }
+.tt-wh { justify-content: flex-start; }
+.tt-wh > .muted { margin-left: auto; }
+.fold-btn svg { transition: none; }
