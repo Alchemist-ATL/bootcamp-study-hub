@@ -1,0 +1,810 @@
+{
+ "courses": [
+  {
+   "n": 1,
+   "name": "Orientation: vision, mission, culture and bank structure",
+   "date": "30 Nov",
+   "end": "2026-11-30",
+   "link": "",
+   "summary": "Who the bank is, how it is organised and led, and the culture and behaviour expected of trainees.",
+   "paths": [
+    "pro"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Project Management",
+   "date": "1 Dec",
+   "end": "2026-12-01",
+   "link": "pm-day2",
+   "summary": "Delivering work on time, on budget and to scope: the project lifecycle, the triple constraint, planning, RACI, risks and stakeholders.",
+   "paths": [
+    "product",
+    "gov"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Personal Effectiveness",
+   "date": "1 Dec",
+   "end": "2026-12-01",
+   "link": "pe-day2",
+   "summary": "Managing yourself at work: goals, time and priorities, habits, ownership and professional conduct.",
+   "paths": [
+    "pro"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Bank Technology Landscape",
+   "date": "2 Dec",
+   "end": "2026-12-02",
+   "link": "btl-day3",
+   "summary": "The systems a bank runs on: core banking, channels, payments, middleware, data warehouse and how they connect.",
+   "paths": [
+    "bank",
+    "arch"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Technology Governance, Risk and Compliance (GRC 1)",
+   "date": "2 Dec",
+   "end": "2026-12-02",
+   "link": "grc-day3",
+   "summary": "Who decides, what could go wrong and which rules apply: governance, the risk process, controls and Nigerian regulation such as the NDPA.",
+   "paths": [
+    "gov",
+    "cyber"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Software Engineering 1: Software Lifecycle and Testing",
+   "date": "3 Dec",
+   "end": "2026-12-03",
+   "link": "slt-day4",
+   "summary": "How software is built and checked: SDLC models, requirements, test levels and types, and automated testing.",
+   "paths": [
+    "front",
+    "back",
+    "devops"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Understanding Banking",
+   "date": "4 Dec",
+   "end": "2026-12-04",
+   "link": "ub-day5",
+   "summary": "How a bank earns money, its products, regulators (CBN, NDIC), KYC and real Nigerian case studies.",
+   "paths": [
+    "bank"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Technology in Modern Banking",
+   "date": "4 Dec",
+   "end": "2026-12-04",
+   "link": "tmb-day5",
+   "summary": "Digital channels, fintech, cloud, data and AI in today's banks, and how they change customer service.",
+   "paths": [
+    "bank",
+    "arch"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "SQL 1: Fundamentals",
+   "date": "7 Dec",
+   "end": "2026-12-07",
+   "link": "sql-day6",
+   "summary": "Tables, keys and types; SELECT, WHERE, ORDER BY; aggregates, GROUP BY and HAVING in PostgreSQL.",
+   "paths": [
+    "data",
+    "dataeng",
+    "back"
+   ]
+  },
+  {
+   "n": 10,
+   "name": "Communication Skills",
+   "date": "8 Dec",
+   "end": "2026-12-08",
+   "link": "",
+   "summary": "Clear writing and speaking at work: emails, meetings, presenting and listening.",
+   "paths": [
+    "pro"
+   ]
+  },
+  {
+   "n": 11,
+   "name": "Emotional Intelligence",
+   "date": "8 Dec",
+   "end": "2026-12-08",
+   "link": "",
+   "summary": "Understanding and managing your emotions and working well with others under pressure.",
+   "paths": [
+    "pro"
+   ]
+  },
+  {
+   "n": 12,
+   "name": "Python 1: Basics and Problem Solving",
+   "date": "9 Dec",
+   "end": "2026-12-09",
+   "link": "",
+   "summary": "Variables, types, conditions, loops, functions and lists, and breaking a problem into steps.",
+   "paths": [
+    "back",
+    "data",
+    "ai",
+    "devops"
+   ]
+  },
+  {
+   "n": 13,
+   "name": "Networking 1: Fundamentals",
+   "date": "10 Dec",
+   "end": "2026-12-10",
+   "link": "net-day9",
+   "summary": "How networks work: OSI and TCP/IP models, devices, cables, topologies, IP addressing and protocols.",
+   "paths": [
+    "infra",
+    "cyber"
+   ]
+  },
+  {
+   "n": 14,
+   "name": "Networking 2: Practical (Network and Cyber Lab)",
+   "date": "11 Dec",
+   "end": "2026-12-11",
+   "link": "",
+   "summary": "Hands-on networking in Cisco Packet Tracer and first steps with Kali Linux tools.",
+   "paths": [
+    "infra",
+    "cyber"
+   ]
+  },
+  {
+   "n": 15,
+   "name": "Infrastructure 1: Windows OS and Virtualization",
+   "date": "14 Dec",
+   "end": "2026-12-14",
+   "link": "win-day11",
+   "summary": "Windows architecture, admin tools, Event Viewer, PowerShell, patching and hypervisors (Type 1 and 2).",
+   "paths": [
+    "infra",
+    "cloud"
+   ]
+  },
+  {
+   "n": 16,
+   "name": "Infrastructure 2: Linux",
+   "date": "14 Dec",
+   "end": "2026-12-14",
+   "link": "",
+   "summary": "The Linux file system, the shell, users and permissions, packages and services.",
+   "paths": [
+    "infra",
+    "cloud",
+    "devops"
+   ]
+  },
+  {
+   "n": 17,
+   "name": "SQL 2: Query Practice (joins and multi-table queries)",
+   "date": "15 Dec",
+   "end": "2026-12-15",
+   "link": "sql2-day12",
+   "summary": "Joining tables, subqueries, CASE and CTEs on a banking database, with graded labs.",
+   "paths": [
+    "data",
+    "dataeng",
+    "back"
+   ]
+  },
+  {
+   "n": 18,
+   "name": "Cloud Computing",
+   "date": "16 Dec",
+   "end": "2026-12-16",
+   "link": "cloud-day13",
+   "summary": "IaaS, PaaS and SaaS; public, private and hybrid cloud; AWS regions and zones; the shared responsibility model.",
+   "paths": [
+    "cloud",
+    "devops",
+    "infra"
+   ]
+  },
+  {
+   "n": 19,
+   "name": "Cyber Security 1: Threats and Attacks I (social engineering)",
+   "date": "17 Dec",
+   "end": "2026-12-17",
+   "link": "cyb1-day14",
+   "summary": "Phishing, vishing, smishing, pretexting and physical tricks, and how to be the human firewall.",
+   "paths": [
+    "cyber"
+   ]
+  },
+  {
+   "n": 20,
+   "name": "Cyber Security 2: Threats and Attacks II (technical attacks)",
+   "date": "17 Dec",
+   "end": "2026-12-17",
+   "link": "cyb2-day14",
+   "summary": "Threat categories, internal and external threats, APTs, backdoors, rootkits and threat intelligence (CVE, IOC, AIS).",
+   "paths": [
+    "cyber"
+   ]
+  },
+  {
+   "n": 21,
+   "name": "Agile and Scrum",
+   "date": "18 Dec",
+   "end": "2026-12-18",
+   "link": "agile-day15",
+   "summary": "Delivering in short sprints: Scrum roles, events and artifacts, user stories, velocity, Kanban and burndown.",
+   "paths": [
+    "product",
+    "front",
+    "back",
+    "devops"
+   ]
+  },
+  {
+   "n": 22,
+   "name": "Digital Banking 1: Digital Payments and Payment Systems",
+   "date": "6 Jan",
+   "end": "2027-01-06",
+   "link": "fc4-1",
+   "summary": "How money moves: issuers, acquirers, switches, card payments, NIP/NPS, RTGS and payment security.",
+   "paths": [
+    "bank"
+   ]
+  },
+  {
+   "n": 23,
+   "name": "Digital Banking 2: Transaction Processing",
+   "date": "6 Jan",
+   "end": "2027-01-06",
+   "link": "fc4-2",
+   "summary": "Recording every payment correctly once: ACID, commit and rollback, OLTP vs batch, reconciliation and idempotency.",
+   "paths": [
+    "bank",
+    "back",
+    "dataeng"
+   ]
+  },
+  {
+   "n": 24,
+   "name": "APIs 1: API Fundamentals and Integration",
+   "date": "7 Jan",
+   "end": "2027-01-07",
+   "link": "fc4-3",
+   "summary": "How systems talk: REST, methods, status codes, JSON, API security, and building an API with Django.",
+   "paths": [
+    "back",
+    "front",
+    "bank"
+   ]
+  },
+  {
+   "n": 25,
+   "name": "DevOps 1: DevOps and CI/CD Fundamentals",
+   "date": "7 Jan",
+   "end": "2027-01-07",
+   "link": "fc4-4",
+   "summary": "Git, pipelines, CI vs CD, containers, Kubernetes and Infrastructure as Code.",
+   "paths": [
+    "devops",
+    "cloud"
+   ]
+  },
+  {
+   "n": 26,
+   "name": "Front End 1: HTML and CSS",
+   "date": "8 Jan",
+   "end": "2027-01-08",
+   "link": "fc4-5",
+   "summary": "Page structure, semantic HTML, selectors, the box model, Flexbox, Grid and responsive design.",
+   "paths": [
+    "front"
+   ]
+  },
+  {
+   "n": 27,
+   "name": "Front End 2: JavaScript",
+   "date": "8 Jan",
+   "end": "2027-01-08",
+   "link": "fc4-6",
+   "summary": "Variables, functions, arrays, objects, the DOM, events and fetching data from APIs.",
+   "paths": [
+    "front",
+    "back"
+   ]
+  },
+  {
+   "n": 28,
+   "name": "APIs 2: Open Banking",
+   "date": "11 Jan",
+   "end": "2027-01-11",
+   "link": "fc5-1",
+   "summary": "Sharing bank data with licensed third parties through APIs, consent flows and Nigeria's framework.",
+   "paths": [
+    "bank",
+    "back"
+   ]
+  },
+  {
+   "n": 29,
+   "name": "Infrastructure 3: Windows and Linux Operations",
+   "date": "12 Jan",
+   "end": "2027-01-12",
+   "link": "fc5-2",
+   "summary": "Day-to-day operations: Active Directory, PowerShell, Linux commands, permissions, cron, backups and troubleshooting.",
+   "paths": [
+    "infra",
+    "devops"
+   ]
+  },
+  {
+   "n": 30,
+   "name": "Data 1: Data Architecture",
+   "date": "13 Jan",
+   "end": "2027-01-13",
+   "link": "fc5-3",
+   "summary": "Data models, ERDs, normalisation, warehouses, lakes and star schemas.",
+   "paths": [
+    "data",
+    "dataeng",
+    "arch"
+   ]
+  },
+  {
+   "n": 31,
+   "name": "Data 2: Data Governance",
+   "date": "14 Jan",
+   "end": "2027-01-14",
+   "link": "fc5-4",
+   "summary": "Data owners and stewards, quality dimensions, classification, lineage and the NDPA.",
+   "paths": [
+    "data",
+    "gov"
+   ]
+  },
+  {
+   "n": 32,
+   "name": "Product Management 1: Competitive Analysis",
+   "date": "14 Jan",
+   "end": "2027-01-14",
+   "link": "fc5-5",
+   "summary": "Studying rivals with SWOT, PESTEL and Porter's Five Forces to decide where to win.",
+   "paths": [
+    "product"
+   ]
+  },
+  {
+   "n": 33,
+   "name": "Application Development: .NET and Java",
+   "date": "18 Jan",
+   "end": "2027-01-18",
+   "link": "fc6-1",
+   "summary": "Object-oriented programming, the .NET and Java platforms, and building back-end applications.",
+   "paths": [
+    "back"
+   ]
+  },
+  {
+   "n": 34,
+   "name": "Cyber Security 3: Network Security",
+   "date": "19 Jan",
+   "end": "2027-01-19",
+   "link": "fc6-2",
+   "summary": "Firewalls, IDS/IPS, VPNs, segmentation and common network attacks and their controls.",
+   "paths": [
+    "cyber",
+    "infra"
+   ]
+  },
+  {
+   "n": 35,
+   "name": "Cyber Security 4: Identity and Access Management",
+   "date": "20 Jan",
+   "end": "2027-01-20",
+   "link": "fc6-3",
+   "summary": "Authentication, MFA, SSO, roles and least privilege, and managing access through its lifecycle.",
+   "paths": [
+    "cyber",
+    "cloud"
+   ]
+  },
+  {
+   "n": 36,
+   "name": "Cyber Security 5: Cloud and Data Security",
+   "date": "20 Jan",
+   "end": "2027-01-20",
+   "link": "fc6-4",
+   "summary": "Protecting data in the cloud: encryption, keys, the shared responsibility model and misconfiguration.",
+   "paths": [
+    "cyber",
+    "cloud"
+   ]
+  },
+  {
+   "n": 37,
+   "name": "Cyber Security 6: Application Security",
+   "date": "21 Jan",
+   "end": "2027-01-21",
+   "link": "fc6-5",
+   "summary": "The OWASP Top 10, secure coding, SQL injection and testing applications for flaws.",
+   "paths": [
+    "cyber",
+    "back",
+    "front"
+   ]
+  },
+  {
+   "n": 38,
+   "name": "Front End 3: React",
+   "date": "22 Jan",
+   "end": "2027-01-22",
+   "link": "fc6-6",
+   "summary": "Components, props, state, hooks and building a single-page app.",
+   "paths": [
+    "front"
+   ]
+  },
+  {
+   "n": 39,
+   "name": "Application Support: Software and Application Management",
+   "date": "25 Jan",
+   "end": "2027-01-25",
+   "link": "fc7-1",
+   "summary": "Keeping business applications healthy: incidents, problems, changes, releases and service levels.",
+   "paths": [
+    "gov",
+    "infra"
+   ]
+  },
+  {
+   "n": 40,
+   "name": "GRC 2: Fraud, AML and KYC Case Study",
+   "date": "25 Jan",
+   "end": "2027-01-25",
+   "link": "fc7-2",
+   "summary": "How money laundering and fraud work, red flags, KYC and reporting rules, through a case.",
+   "paths": [
+    "bank",
+    "gov",
+    "cyber"
+   ]
+  },
+  {
+   "n": 41,
+   "name": "Cyber Security 7: SOC and Incident Response",
+   "date": "26 Jan",
+   "end": "2027-01-26",
+   "link": "fc7-3",
+   "summary": "How a security operations centre detects and responds: SIEM, alerts, roles and the incident response steps.",
+   "paths": [
+    "cyber"
+   ]
+  },
+  {
+   "n": 42,
+   "name": "Front End 4: Flutter (mobile apps)",
+   "date": "27 Jan",
+   "end": "2027-01-27",
+   "link": "fc7-4",
+   "summary": "Building cross-platform phone apps with Flutter and Dart: widgets, layouts and state.",
+   "paths": [
+    "front"
+   ]
+  },
+  {
+   "n": 43,
+   "name": "DevOps 2: CI/CD in Depth",
+   "date": "28 Jan",
+   "end": "2027-01-28",
+   "link": "fc7-5",
+   "summary": "Advanced pipelines, testing strategies, release patterns and the DORA metrics.",
+   "paths": [
+    "devops",
+    "cloud"
+   ]
+  },
+  {
+   "n": 44,
+   "name": "DevOps 3: Site Reliability Engineering",
+   "date": "29 Jan",
+   "end": "2027-01-29",
+   "link": "fc7-6",
+   "summary": "Keeping services reliable: SLIs, SLOs, error budgets, monitoring with Prometheus and Grafana, and Kubernetes.",
+   "paths": [
+    "devops",
+    "cloud",
+    "infra"
+   ]
+  },
+  {
+   "n": 45,
+   "name": "Statistics",
+   "date": "1 Feb",
+   "end": "2027-02-01",
+   "link": "fc8-1",
+   "summary": "Describing and reasoning with data: averages, spread, distributions, probability and sampling.",
+   "paths": [
+    "data",
+    "ai"
+   ]
+  },
+  {
+   "n": 46,
+   "name": "Cyber Security 8: Vulnerability Management",
+   "date": "2 Feb",
+   "end": "2027-02-02",
+   "link": "fc8-2",
+   "summary": "Finding, rating and fixing weaknesses: scanning, CVSS scores and the remediation cycle.",
+   "paths": [
+    "cyber"
+   ]
+  },
+  {
+   "n": 47,
+   "name": "Data 3: Data Engineering and ETL Pipelines",
+   "date": "3 Feb",
+   "end": "2027-02-03",
+   "link": "fc8-3",
+   "summary": "Moving and preparing data at scale: extract, transform, load, batch and streaming pipelines.",
+   "paths": [
+    "dataeng",
+    "data",
+    "cloud"
+   ]
+  },
+  {
+   "n": 48,
+   "name": "AI and Machine Learning 1: Foundations",
+   "date": "4 Feb",
+   "end": "2027-02-04",
+   "link": "fc8-4",
+   "summary": "How machines learn from data: supervised and unsupervised learning, training, testing and model metrics.",
+   "paths": [
+    "ai",
+    "data"
+   ]
+  },
+  {
+   "n": 49,
+   "name": "SQL 3: Advanced SQL",
+   "date": "8 Feb",
+   "end": "2027-02-08",
+   "link": "fc9-1",
+   "summary": "Beyond the basics: window functions, ranking, running totals, advanced joins and CTEs.",
+   "paths": [
+    "data",
+    "dataeng",
+    "back"
+   ]
+  },
+  {
+   "n": 50,
+   "name": "Python 2: Python for Data Analytics",
+   "date": "9 Feb",
+   "end": "2027-02-09",
+   "link": "fc9-2",
+   "summary": "pandas and matplotlib: loading, cleaning, summarising and charting data.",
+   "paths": [
+    "data",
+    "ai",
+    "dataeng"
+   ]
+  },
+  {
+   "n": 51,
+   "name": "Business Analysis",
+   "date": "10 Feb",
+   "end": "2027-02-10",
+   "link": "fc9-3",
+   "summary": "Understanding needs and writing requirements: stakeholders, process maps, user stories and acceptance criteria.",
+   "paths": [
+    "product",
+    "data"
+   ]
+  },
+  {
+   "n": 52,
+   "name": "UI/UX and Customer Experience",
+   "date": "11 Feb",
+   "end": "2027-02-11",
+   "link": "fc9-4",
+   "summary": "Designing for people: research, user journeys, wireframes and prototypes in Figma.",
+   "paths": [
+    "front",
+    "product"
+   ]
+  },
+  {
+   "n": 53,
+   "name": "Product Management 2: Product Visioning",
+   "date": "12 Feb",
+   "end": "2027-02-12",
+   "link": "fc9-5",
+   "summary": "Setting a product's vision, strategy, roadmap and success measures.",
+   "paths": [
+    "product"
+   ]
+  },
+  {
+   "n": 54,
+   "name": "Automation",
+   "date": "12 Feb",
+   "end": "2027-02-12",
+   "link": "fc9-6",
+   "summary": "Replacing repetitive manual work with scripts and workflow tools, and robotic process automation.",
+   "paths": [
+    "devops",
+    "back",
+    "data"
+   ]
+  },
+  {
+   "n": 55,
+   "name": "Enterprise Architecture",
+   "date": "15 Feb",
+   "end": "2027-02-15",
+   "link": "fc10-1",
+   "summary": "The big picture of a bank's business, data, application and technology layers, and frameworks such as TOGAF.",
+   "paths": [
+    "arch",
+    "gov"
+   ]
+  },
+  {
+   "n": 56,
+   "name": "AI and Machine Learning 2: Applied Lab and Generative AI Productivity",
+   "date": "16 Feb",
+   "end": "2027-02-16",
+   "link": "fc10-2",
+   "summary": "Using generative AI tools well at work: prompting, checking outputs and safe use.",
+   "paths": [
+    "ai",
+    "pro"
+   ]
+  },
+  {
+   "n": 57,
+   "name": "AI and Machine Learning 3: AI Inference Pipelines",
+   "date": "16 Feb",
+   "end": "2027-02-16",
+   "link": "fc10-3",
+   "summary": "Putting a trained model to work: scoring new data in batches and through a live API.",
+   "paths": [
+    "ai",
+    "back",
+    "devops"
+   ]
+  },
+  {
+   "n": 58,
+   "name": "IT Service Management (ITIL)",
+   "date": "17 Feb",
+   "end": "2027-02-17",
+   "link": "fc10-4",
+   "summary": "Running IT as a service: ITIL practices such as incident, problem, change and service level management.",
+   "paths": [
+    "gov",
+    "infra"
+   ]
+  },
+  {
+   "n": 59,
+   "name": "Data Visualization and BI",
+   "date": "18 Feb",
+   "end": "2027-02-18",
+   "link": "fc10-5",
+   "summary": "Turning data into dashboards with Power BI: charts, measures and storytelling.",
+   "paths": [
+    "data"
+   ]
+  },
+  {
+   "n": 60,
+   "name": "Digital Analytics",
+   "date": "19 Feb",
+   "end": "2027-02-19",
+   "link": "fc10-6",
+   "summary": "Measuring digital channels: web and app analytics, funnels, conversion and A/B tests.",
+   "paths": [
+    "data",
+    "product"
+   ]
+  },
+  {
+   "n": 61,
+   "name": "Capstone: Bank Immersion, Hackathon and Final Assessment",
+   "date": "22 to 24 Feb",
+   "end": "2027-02-24",
+   "link": "week11",
+   "summary": "Applying everything: a team builds and presents a working solution to a bank problem, then the final assessment.",
+   "paths": [
+    "pro"
+   ]
+  }
+ ],
+ "paths": [
+  {
+   "id": "data",
+   "name": "Data Analytics",
+   "desc": "Turn data into answers and dashboards."
+  },
+  {
+   "id": "dataeng",
+   "name": "Data Engineering",
+   "desc": "Build the pipelines and stores that data flows through."
+  },
+  {
+   "id": "ai",
+   "name": "AI and Machine Learning",
+   "desc": "Train and use models that learn from data."
+  },
+  {
+   "id": "front",
+   "name": "Front-End and Mobile Development",
+   "desc": "Build the screens customers use on web and phone."
+  },
+  {
+   "id": "back",
+   "name": "Back-End Development and APIs",
+   "desc": "Build the services, databases and APIs behind the screens."
+  },
+  {
+   "id": "devops",
+   "name": "DevOps and Site Reliability",
+   "desc": "Ship software fast and keep it running."
+  },
+  {
+   "id": "cloud",
+   "name": "Cloud Engineering",
+   "desc": "Run systems on cloud platforms securely and at scale."
+  },
+  {
+   "id": "infra",
+   "name": "Infrastructure and Networking",
+   "desc": "Keep servers, networks and operating systems healthy."
+  },
+  {
+   "id": "cyber",
+   "name": "Cyber Security (InfoSec)",
+   "desc": "Protect people, systems and data from attack."
+  },
+  {
+   "id": "gov",
+   "name": "IT Governance, Risk and Service Management",
+   "desc": "Set the rules, manage risk and run IT as a service."
+  },
+  {
+   "id": "arch",
+   "name": "Solution and Enterprise Architecture",
+   "desc": "Design how a bank's systems fit together."
+  },
+  {
+   "id": "product",
+   "name": "Product, Business Analysis and Delivery",
+   "desc": "Decide what to build, why, and deliver it."
+  },
+  {
+   "id": "bank",
+   "name": "Banking and Fintech Domain",
+   "desc": "Understand how banking and payments work."
+  },
+  {
+   "id": "pro",
+   "name": "Professional Skills",
+   "desc": "Work well with people and manage yourself."
+  }
+ ]
+}

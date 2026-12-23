@@ -1274,10 +1274,10 @@
      Preparation from general knowledge, not slides: kept out of every course bank, stats and the dashboard. ---------------- */
   var FC = null, FCQ = null;
   function forecast(tab, q, sid, sv) {
-    if (!FC) { view('<p class="loading">Loading…</p>'); getJSON('data/forecast.json').then(function (d) { FC = d; route(); }, function () { view('<div class="empty"><p class="h2">The forecast could not load</p><a class="link" href="#/">Back to the dashboard</a></div>'); }); return; }
+    if (!FC) { view('<p class="loading">Loading…</p>'); Promise.all([getJSON('data/forecast.json'), getJSON('data/catalog.json')]).then(function (r) { FC = r[0]; FC.cat = r[1]; route(); }, function () { view('<div class="empty"><p class="h2">The forecast could not load</p><a class="link" href="#/">Back to the dashboard</a></div>'); }); return; }
     var weeks = FC.weeks, all = [];
     weeks.forEach(function (w) { w.sessions.forEach(function (s) { s.questions.forEach(function (x) { all.push({ q: x, s: s, w: w }); }); }); });
-    var tabs = [['overview', 'Overview'], ['tools', 'Tools to install']].concat(weeks.map(function (w) { return ['week' + w.week, 'Week ' + w.week]; })).concat([['quiz', 'Forecast quiz']]);
+    var tabs = [['overview', 'Overview'], ['courses', 'All courses'], ['paths', 'Career paths'], ['tools', 'Tools to install']].concat(weeks.map(function (w) { return ['week' + w.week, 'Week ' + w.week]; })).concat([['quiz', 'Forecast quiz']]);
     var S1 = null, W1 = null;
     if (tab === 'session') weeks.forEach(function (w) { w.sessions.forEach(function (s) { if (s.id === sid) { S1 = s; W1 = w; } }); });
     if (S1) tab = 'week' + W1.week;
@@ -1292,6 +1292,7 @@
     var el = $('#fct');
     if (tab === 'overview') { el.innerHTML = '<div class="doc fc-doc">' + FC.start + '</div>'; return; }
     if (tab === 'tools') { el.innerHTML = '<div class="doc fc-doc">' + FC.tools + '</div>'; return; }
+    if (tab === 'courses' || tab === 'paths') return fcCatalog(el, tab, q);
     if (S1) return fcSession(el, S1, W1, sv);
     if (tab.indexOf('week') === 0) {
       var w = weeks.filter(function (x) { return 'week' + x.week === tab; })[0], nq = 0;
@@ -1362,6 +1363,36 @@
     };
   }
 
+
+
+  // All courses and career paths (Harold, 23 Dec): every course numbered, multi-part courses kept separate, grouped by path.
+  function fcCatalog(el, tab, q) {
+    var cat = FC.cat, P = {}, today = lagosToday();
+    cat.paths.forEach(function (p) { P[p.id] = p; });
+    function href(c) { return !c.link ? '' : c.link.indexOf('fc') === 0 ? '#/forecast/session/' + c.link + '/slides' : c.link === 'week11' ? '#/forecast/week11' : C[c.link] ? '#/course/' + c.link : ''; }
+    function done(c) { return c.end < today; }
+    function row(c) {
+      var h = href(c);
+      return '<li class="cat-row' + (done(c) ? ' done' : '') + '"><span class="cat-n">' + c.n + '</span><div class="cat-b"><div class="cat-t">' + (h ? '<a href="' + h + '">' + esc(c.name) + '</a>' : esc(c.name)) + '</div>' +
+        '<div class="small muted">' + esc(c.date) + ' · ' + (done(c) ? 'Done' : 'Coming up') + (h ? (done(c) ? (C[c.link] ? ' · study it' : '') : ' · forecast') : '') + '</div><p>' + esc(c.summary) + '</p>' +
+        (tab === 'courses' ? '<div class="cat-tags">' + c.paths.map(function (id) { return '<a class="cat-tag" href="#/forecast/paths?p=' + id + '">' + esc(P[id].name) + '</a>'; }).join('') + '</div>' : '') + '</div></li>';
+    }
+    if (tab === 'courses') {
+      var nd = cat.courses.filter(done).length;
+      el.innerHTML = '<div class="doc fc-doc"><h2>All courses</h2><p>Every course in the bootcamp, numbered in the order it is taught. Courses that come in parts are listed separately, such as SQL 1, 2 and 3. <strong>' + nd + ' of ' + cat.courses.length + '</strong> are done.</p><ol class="cat-list">' + cat.courses.map(row).join('') + '</ol></div>';
+      return;
+    }
+    var pick = q.get('p');
+    el.innerHTML = '<div class="doc fc-doc"><h2>Career paths</h2><p>The same courses grouped by the career path they lead to. A course can sit under more than one path. Numbers match the All courses list.</p>' +
+      '<div class="cat-paths">' + cat.paths.map(function (p) { var n = cat.courses.filter(function (c) { return c.paths.indexOf(p.id) >= 0; }).length; return '<a href="#" data-pj="' + p.id + '" class="cat-pill">' + esc(p.name) + ' · ' + n + '</a>'; }).join('') + '</div></div>' +
+      cat.paths.map(function (p) {
+        var cs = cat.courses.filter(function (c) { return c.paths.indexOf(p.id) >= 0; });
+        return '<section class="doc fc-doc cat-path" id="path-' + p.id + '"><h2>' + esc(p.name) + '</h2><p class="muted">' + esc(p.desc) + ' ' + cs.length + ' courses.</p><ol class="cat-list">' + cs.map(row).join('') + '</ol></section>';
+      }).join('');
+    function jump(id) { var t = document.getElementById('path-' + id); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    app.onclick = function (e) { var j = e.target.closest('[data-pj]'); if (j) { e.preventDefault(); jump(j.getAttribute('data-pj')); } };
+    if (pick) setTimeout(function () { jump(pick); }, 50);
+  }
 
   function fcSession(el, s, w, sv) {
     var views = [['slides', 'Forecast slides', s.slides && s.slides.length], ['notes', 'Notes', 1], ['practical', 'Practical for ' + (s.title.indexOf(':') > 0 ? s.title.slice(s.title.indexOf(':') + 1).trim() : s.title), s.practical]].filter(function (v) { return v[2]; });

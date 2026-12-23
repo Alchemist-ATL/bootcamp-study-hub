@@ -946,3 +946,19 @@ mark { background: var(--mark); color: inherit; border-radius: 4px; padding: 0 2
 .tt-wh { justify-content: flex-start; }
 .tt-wh > .muted { margin-left: auto; }
 .fold-btn svg { transition: none; }
+/* All courses and career paths */
+.cat-list { list-style: none; padding: 0; margin: 14px 0 0; }
+.cat-row { display: flex; gap: 14px; padding: 14px 0; border-top: 2px solid var(--line); }
+.cat-row::marker { content: none; }
+.cat-n { flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--course-soft); color: var(--course); font-weight: 800; display: grid; place-items: center; font-size: .9rem; }
+.cat-row.done .cat-n { background: var(--good-soft); color: var(--good); }
+.cat-b { min-width: 0; }
+.cat-t { font-weight: 800; }
+.cat-t a { color: inherit; text-decoration: none; }
+.cat-t a:hover { color: var(--course); text-decoration: underline; }
+.cat-b p { margin: 4px 0 0; }
+.cat-tags, .cat-paths { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.cat-tag, .cat-pill { text-decoration: none; font-size: .78rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; border: 2px solid var(--line); color: var(--muted); }
+.cat-pill { font-size: .86rem; padding: 6px 12px; color: var(--ink); }
+.cat-tag:hover, .cat-pill:hover { border-color: var(--course); color: var(--course); }
+.cat-path { scroll-margin-top: 90px; }
